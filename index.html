@@ -781,7 +781,7 @@
   <div class="status" id="status" role="status">
     <span class="spinner"></span>
     <strong>Loading the latest brief…</strong>
-    <p>A new brief arrives every night around 9 PM Malaysia time.</p>
+    <p>New briefs arrive around 7:45 AM and 8:45 PM Malaysia time.</p>
   </div>
 
   <div id="app" hidden>
@@ -856,7 +856,7 @@
   };
   const KIND_ORDER = Object.keys(EVENT_KINDS);
   const KIND_PRIORITY = ["exploited", "kev", "due", "patched", "disclosed", "reported", "event"];
-  const SCAN_HOUR_UTC = 13;              // the cloud routine runs daily at 13:00 UTC = 9 PM Malaysia time
+  const UPDATES_UTC = [[23, 45], [12, 45]]; // app updates ~7:45 AM and ~8:45 PM Malaysia time (scan, then copy to GitHub)
 
   const cardEls = new Map();             // url -> rendered row or card, for jumps
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -992,9 +992,9 @@
 
   function nextScan() {
     const now = new Date();
-    const n = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), SCAN_HOUR_UTC, 0));
-    if (n <= now) n.setUTCDate(n.getUTCDate() + 1);
-    return n;
+    return UPDATES_UTC.flatMap(([h, m]) => [0, 1].map(d =>
+      new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + d, h, m))))
+      .filter(t => t > now).sort((a, b) => a - b)[0];
   }
 
   // When the shown brief was last scanned, and when the next scan runs
@@ -1009,7 +1009,7 @@
       + `Last scan <b>${gen ? esc(fmtStamp(gen)) : esc(fmtFull(currentData.scanDate))}</b>`
       + (gen ? ` <span class="rel">· ${esc(timeAgo(gen))}</span>` : "") + `</span>`;
     if (!latest) html += `<span class="flag">Viewing the brief of ${esc(fmtFull(currentData.scanDate))}</span>`;
-    html += `<span class="item">Next scan <b>${esc(fmtStamp(nextScan()))}</b></span>`;
+    html += `<span class="item">Next update <b>${esc(fmtStamp(nextScan()))}</b></span>`;
     if (currentData.searchOnly) html += `<span class="flag warn" title="The scan could not open article pages, so details come from search results">Search-only scan</span>`;
     if (currentData.backfilled) html += `<span class="flag">Backfilled later</span>`;
     if (!liveOk && scans.length) html += `<span class="flag warn">Offline copy · <a href="#" id="reloadLink">reload</a></span>`;
@@ -1580,7 +1580,7 @@
     document.getElementById("emptyState").hidden = shown.length > 0;
 
     document.getElementById("footerNote").textContent =
-      "Brief of " + fmtFull(currentData.scanDate) + " · " + currentData.articles.length + " items · scanned daily at 9 PM Malaysia time";
+      "Brief of " + fmtFull(currentData.scanDate) + " · " + currentData.articles.length + " items · updated daily around 7:45 AM and 8:45 PM Malaysia time";
   }
 
   document.getElementById("searchBox").addEventListener("input", e => { searchTerm = e.target.value; render(); });
@@ -1624,7 +1624,7 @@
       await ensureLoaded(dates[0]);
       liveOk = navigator.onLine;         // offline, the service worker serves the last copy seen
       const now = scans.length ? scans[0].scanDate + scans[0].generatedAt + scans.length : "";
-      if (!scans.length) setStatus("No briefs yet", "The nightly scan adds a brief here around 9 PM Malaysia time.");
+      if (!scans.length) setStatus("No briefs yet", "Briefs arrive around 7:45 AM and 8:45 PM Malaysia time.");
       else if (now !== stamp) { stamp = now; applyScans(); }
       else renderScanline();
     } catch (e) {
