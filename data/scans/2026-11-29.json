@@ -1,0 +1,430 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-25",
+   "occurredDate": "2026-11-24",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Home Minister Saifuddin Nasution Ismail warned on 24 November that cyberattacks have become a serious national security threat able to cripple critical government institutions. Speaking at the launch of the AISSE'27 security summit at MITEC, he pointed to recent attacks on Belgium's tax systems, a US election body and Japanese police data as examples Malaysia must prepare for.",
+   "title": "‘Cyberattacks pose big threat’",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/25/cyberattacks-pose-big-threat"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-25",
+   "occurredDate": "2026-11-25",
+   "region": "Malaysia",
+   "sector": "National security · cyber policy",
+   "severity": "medium",
+   "source": "Bernama",
+   "summary": "At NEXSEC 2026 on 25 November, Communications Minister Fahmi Fadzil told MCMC to convene telcos and tower firms on quantum-safe migration. MCMC and NACSA signed an MoU on sharing threat intelligence and coordinating incident response, and a GASA report presented at the event put Malaysian scam losses at an estimated RM19.7 billion over one year.",
+   "title": "Malaysia Must Prepare For Quantum Migration Process – Fahmi",
+   "url": "https://www.bernama.com/en/general/news.php?id=2639268"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-29",
+   "occurredDate": "2026-11-26",
+   "region": "United Kingdom",
+   "sector": "Government · benefits services",
+   "severity": "critical",
+   "source": "The Star (Reuters)",
+   "summary": "The UK Department for Work and Pensions confirmed on 28 November that a deliberate attempt to gain unauthorised access, first detected on the night of 26 November, forced it to take online services offline. Services were still down on Saturday evening, while benefit and pension payments continued. The NCSC and the Government Cyber Coordination Centre are assisting, and no attacker has been named.",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/29/uk-pensions-department-says-it-was-targeted-in-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-27",
+   "region": "United States",
+   "sector": "Government · military cloud",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Citing Reuters, BleepingComputer reported on 27 November that attackers breached the US Air Force's Cloud One platform through an unidentified software flaw, found during an upgrade within the past month, and that US Cyber Command was called in. The Air Force declined to comment. The report links it to a run of recent US federal intrusions, including FBI and CIA systems.",
+   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-28",
+   "region": "Japan",
+   "sector": "Banking · third-party marketing platform",
+   "severity": "critical",
+   "source": "Japan Cyber Watch",
+   "summary": "A second wave of customer notices from the breach of PLAID's KARTE marketing platform pushed Japan's 2026 breach tally sharply higher this week. Affected firms include SMBC (about 14 million records), MUFG (6.5 million), ZOZO, Marui and World, alongside separate large incidents at Rakuten Securities, Tower Records and Keio. The week in review was published on 28 November.",
+   "title": "Japan Cybersecurity Week in Review: November 22–28, 2026",
+   "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-11-28"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-24",
+   "occurredDate": "2026-11-21",
+   "region": "France (Guadeloupe)",
+   "sector": "Healthcare",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "Ransomware hit the University Hospital of Guadeloupe on the evening of 21 November, encrypting databases and forcing paper records. Surgeries, chemotherapy and radiation therapy were postponed while emergency, dialysis and urgent cardiac care continued. ANSSI is checking a compromised IT supplier as the entry point; no ransom demand was received.",
+   "title": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
+   "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Dewan Rakyat passed the Supply Bill 2027 at third reading by voice vote on 26 November, Anwar Ibrahim's fifth federal budget. It allocates RM459.8 billion, RM376.8 billion operating and RM83 billion development. Passage was uncontested after a 29 October confidence and supply agreement with 13 opposition-linked MPs, including six Bersatu MPs and Muda's Syed Saddiq.",
+   "title": "Budget 2027 sails through Dewan Rakyat by voice vote, four weeks after Anwar’s CSA deal",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/budget-2027-sails-through-dewan-rakyat-by-voice-vote-four-weeks-after-anwars-csa-deal/244916"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-28",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "occurredDate": "2026-11-28",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "DayakDaily",
+   "summary": "The Election Commission confirmed 168 candidates for the 82-seat 13th Sarawak election after nominations closed on 28 November, with none rejected. GPS contests every seat, DAP 14, PBDS 29 and PBK 17, plus 22 independents. Of 53 contested seats, 29 are straight fights. Campaigning ends at 11.59pm on 11 December and polling is on 12 December.",
+   "title": "Sarawak Election 2026 sees 168 candidates, 22 independents in the race",
+   "url": "https://dayakdaily.com/sarawak-election-2026-sees-168-candidates-22-independents-in-the-race/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "milestones": [
+    {
+     "date": "2027-01-12",
+     "label": "Mention of former Undang Sungei Ujong sedition case"
+    }
+   ],
+   "occurredDate": "2026-11-27",
+   "sector": "Rulers & courts",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Seremban Sessions Court on 27 November stayed the sedition prosecution of former Undang Luak Sungei Ujong Mubarak Thahak until the High Court decides constitutional questions about his status and the court's jurisdiction. Prosecutors argued he was removed from the post on 13 May 2025, before being charged, and sought an arrest warrant over his absence. The case returns for mention on 12 January.",
+   "title": "Court halts sedition case against former Undang Sungei Ujong pending High Court ruling",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/court-halts-sedition-case-against-former-undang-sungei-ujong-pending-high-court-ruling/245002"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "sector": "Cabinet · trade policy",
+   "severity": "high",
+   "source": "The Vibes",
+   "summary": "Cabinet was set to discuss on 27 November proposed US Section 301 tariffs of 18 to 25 per cent on Malaysian goods, announced by the USTR on 25 November. MITI said the rates are indicative, a decision is expected in the first quarter of 2027, and Malaysia will push to keep total US tariffs below 19 per cent through talks under its reciprocal trade agreement.",
+   "title": "Cabinet to weigh US tariff threat as Malaysia defends 19% trade ceiling",
+   "url": "https://www.thevibes.com/index.php/articles/news/130019/cabinet-to-weigh-us-tariff-threat-as-malaysia-defends-19-trade-ceiling"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "sector": "MACC · anti-corruption",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "MACC on 27 November rejected as baseless DAP adviser Lim Guan Eng's claim that it applies double standards. It said it opened an investigation on 7 October into spending on the Rural Road Project involving the Rural and Regional Development Ministry, has recorded statements from 20 witnesses, and that the probe continues.",
+   "title": "MACC pushes back against ‘double standard’ claims, says facts guide probes",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/macc-pushes-back-against-double-standard-claims-says-facts-guide-probes/244962"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "milestones": [
+    {
+     "date": "2027-02-23",
+     "label": "Mention of RMAF Subang drug trafficking case"
+    }
+   ],
+   "occurredDate": "2026-11-27",
+   "sector": "Courts · armed forces",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Six people, including three RMAF officers, were charged at the Shah Alam Magistrate's Court on 27 November with jointly trafficking 96.2kg of suspected methamphetamine at the RMAF Subang Air Base on 17 November, an offence carrying the death penalty. No plea was recorded, bail was refused and the case is set for mention on 23 February. Seven other suspects face preventive detention.",
+   "title": "Tears in court as six, including three RMAF officers, face death penalty over 96kg meth trafficking at Subang air base",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/tears-in-court-as-six-including-three-rmaf-officers-face-death-penalty-over-96kg-meth-trafficking-at-subang-air-base/244959"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-123890",
+    "CVE-2026-123903"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-24",
+   "exploited": true,
+   "fixedIn": "Upgrade to vCenter 9.1.2, 9.0.2.0300, 8.0 U3m or VCF 5.2.5, which cover both flaws; vCenter 7.0 has no public fix, so extended-support customers must contact Broadcom.",
+   "kevAdded": "2026-11-20",
+   "kevDue": "2026-11-23",
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "Use XSIAM Vulnerability & Exposure Management to filter for both CVE IDs and list every vCenter appliance with its version and exposure. This gives the team a ranked remediation list in minutes without building new content. Track the patching through the issue Work Plan so owners and due dates stay visible.",
+     "title": "Emerging Vulnerabilities view first",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Build a playbook that, for each vCenter in scope, queries XQL for new SSO administrator accounts, unusual SAML token issuance and logins from unfamiliar sources since September. Hits are opened as incidents enriched with asset owner and network exposure. Account disablement or appliance isolation runs only after analyst approval, because vCenter outages affect every hosted workload.",
+     "title": "vCenter SSO compromise hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "Schedule a daily job that pulls vCenter build numbers from the asset inventory or vSphere integration and compares them with 9.1.2, 9.0.2.0300, 8.0 U3m and VCF 5.2.5. Any lagging or 7.0 appliance raises a ticket in the ticketing integration with the owner tagged. Analysts get a shrinking list of unpatched hosts instead of chasing teams manually.",
+     "title": "Daily vCenter version check",
+     "type": "Job"
+    },
+    {
+     "prompt": "Summarise known attacker tradecraft for VMware vCenter CVE-2026-123890 exploitation by the China-linked group Armory Castle, including initial access via BeyondTrust, LMDB database theft, SAML signing key extraction and forged SSO admin accounts. Produce a numbered hunt checklist for a SOC using Cortex XSIAM: which vCenter, ESXi and identity logs to query, what anomalies to look for, and what evidence would confirm compromise. Keep it under 250 words.",
+     "text": "Ask the Cortex AI assistant to turn the vendor and Mandiant reporting into hunt hypotheses for your environment. Analysts get a short checklist of logs and artefacts to review on vCenter and identity systems. Treat the output as a draft and verify each item against source reports.",
+     "title": "Summarise Armory Castle tradecraft",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Virtualisation management · VMware vCenter",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "Broadcom patched CVE-2026-123890 on 19 November after Google said China-linked Armory Castle had exploited the vCenter directory service bypass since early September to forge SAML tokens; CISA added it to KEV on 20 November. On 24 November Broadcom fixed a second CVSS 9.8 bypass, CVE-2026-123903, with no workaround and no exploitation reported yet.",
+   "timeline": [
+    {
+     "date": "2026-11-19",
+     "kind": "disclosed",
+     "label": "CVE-2026-123890 advisory published",
+     "source": "BreachNews",
+     "summary": "Broadcom disclosed CVE-2026-123890 as Google linked months of zero-day exploitation to Armory Castle.",
+     "title": "Broadcom Patches Second Critical vCenter Authentication Bypass in 5 Days",
+     "url": "https://breachnews.com/research/vmware-vcenter-cve-2026-123903-authentication-bypass/"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "First vCenter fix released",
+     "source": "BreachNews",
+     "summary": "Fixed vCenter builds shipped for the exploited directory service authentication bypass.",
+     "title": "Broadcom Patches Second Critical vCenter Authentication Bypass in 5 Days",
+     "url": "https://breachnews.com/research/vmware-vcenter-cve-2026-123903-authentication-bypass/"
+    },
+    {
+     "date": "2026-11-20",
+     "kind": "kev",
+     "label": "CVE-2026-123890 added to KEV",
+     "source": "BreachNews",
+     "summary": "CISA listed the exploited vCenter bypass with a three-day federal deadline.",
+     "title": "Broadcom Patches Second Critical vCenter Authentication Bypass in 5 Days",
+     "url": "https://breachnews.com/research/vmware-vcenter-cve-2026-123903-authentication-bypass/"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "due",
+     "label": "KEV deadline for CVE-2026-123890",
+     "source": "BreachNews",
+     "summary": "US federal agencies had to patch or mitigate CVE-2026-123890 by this date.",
+     "title": "Broadcom Patches Second Critical vCenter Authentication Bypass in 5 Days",
+     "url": "https://breachnews.com/research/vmware-vcenter-cve-2026-123903-authentication-bypass/"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "patched",
+     "label": "Second bypass CVE-2026-123903 patched",
+     "source": "SecurityWeek",
+     "summary": "Broadcom fixed 23 VMware flaws including a new CVSS 9.8 vCenter authentication bypass.",
+     "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
+     "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
+    }
+   ],
+   "title": "VMware vCenter directory service authentication bypasses, one exploited by China-nexus APT (CVE-2026-123890, CVE-2026-123903)",
+   "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-120705",
+    "CVE-2026-129243"
+   ],
+   "cvss": 8.8,
+   "date": "2026-11-25",
+   "exploited": true,
+   "fixedIn": "Upgrade GeoServer to 3.0.2, 2.28.6 or 2.27.7 (with matching GeoTools 35.2, 34.6 or 33.7), which also close the rest of the disclosed unauthenticated RCE chain.",
+   "kevAdded": "2026-11-27",
+   "kevDue": "2026-11-30",
+   "milestones": [
+    {
+     "date": "2026-11-30",
+     "label": "CISA deadline to fix GeoServer CVE-2026-120705 and CVE-2026-129243"
+    }
+   ],
+   "occurredDate": "2026-11-24",
+   "response": [
+    {
+     "text": "Until upgrades land, have the WAF or NGFW block or restrict unauthenticated WFS and OWS requests to GeoServer, especially stored-query creation. This cuts exposure for public GIS portals in hours rather than days. Coordinate with the GIS team so legitimate map clients keep working.",
+     "title": "WAF virtual patch on WFS",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Run an automation that searches asset inventory and va_endpoints data for GeoServer installs and checks their versions against 3.0.2, 2.28.6 and 2.27.7. It returns a table of hosts, versions and internet exposure for the incident. Analysts get the patch scope immediately without manual discovery.",
+     "title": "Find exposed GeoServer instances",
+     "type": "Automation"
+    },
+    {
+     "text": "Trigger a playbook on WAF or web logs showing WFS stored-query create and delete pairs or unusual XML payloads to GeoServer. It enriches source IPs, pulls recent web server logs and checks the host for new files or processes via the endpoint agent. Isolation of the server requires analyst approval because GIS services may be public-facing.",
+     "title": "GeoServer exploitation triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Write a concise internal advisory for GIS and web application owners about actively exploited GeoServer flaws CVE-2026-120705 and CVE-2026-129243 (added to CISA KEV on 27 November 2026). Explain the risk in plain language, that they are part of an unauthenticated RCE chain, the fixed versions 3.0.2, 2.28.6 and 2.27.7, interim mitigations (restrict WFS/OWS access, WAF rules), and ask owners to confirm their version within 24 hours. Under 200 words.",
+     "text": "Use the approved LLM to draft a short advisory for GIS and web teams explaining the risk and required upgrade. It saves analysts time and keeps the message consistent. Review the draft before sending.",
+     "title": "Draft GIS owner advisory",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Geospatial web server · GeoServer",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "GeoServer advisories published on 24 November fixed an unauthenticated WFS file read and XML injection (CVSS 8.6) and an OWS authorization bypass (CVSS 8.8). watchTowr saw exploitation against honeypots on 25 November, and CISA added both to KEV on 27 November. Maintainers warn they form part of a five-step unauthenticated remote code execution chain, so internet-facing GIS portals should patch now.",
+   "timeline": [
+    {
+     "date": "2026-08-02",
+     "kind": "event",
+     "label": "Rapid7 reports RCE chain",
+     "source": "The Hacker News",
+     "summary": "A Rapid7 researcher privately reported the unauthenticated remote code execution chain to GeoServer maintainers.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "disclosed",
+     "label": "GeoServer advisories published",
+     "source": "The Hacker News",
+     "summary": "Maintainers published advisories for the WFS file read, authorization bypass and related chain flaws.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "patched",
+     "label": "Fixed releases available",
+     "source": "The Hacker News",
+     "summary": "GeoServer 3.0.2, 2.28.6 and 2.27.7 shipped with the fixes.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "exploited",
+     "label": "watchTowr sees exploitation",
+     "source": "The Hacker News",
+     "summary": "Attackers hit watchTowr honeypots, creating and deleting stored queries to validate targets.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "ZeroHour (CISA alert)",
+     "summary": "CISA added both GeoServer flaws to KEV alongside a Drupal core bug.",
+     "title": "CISA adds three exploited GeoServer and Drupal flaws to KEV",
+     "url": "https://zerohour.day/item/43b51045fd66057586e80b07ca9b72d99d9be419"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "The Hacker News",
+     "summary": "US federal agencies must patch both GeoServer flaws by this date.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    }
+   ],
+   "title": "OSGeo GeoServer WFS file read and OWS authorization bypass exploited (CVE-2026-120705, CVE-2026-129243)",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-133968"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-24",
+   "exploited": true,
+   "fixedIn": "Upgrade MONAI Label to 0.8.6 or later, per the maintainers' GitHub security advisory, and keep the server off the internet.",
+   "kevAdded": "2026-11-23",
+   "kevDue": "2026-11-26",
+   "response": [
+    {
+     "text": "Run an automation that searches XQL process and network data for MONAI Label services and Python packages across agent-covered endpoints. It returns hosts, versions and whether the service port is reachable from outside. Analysts can then confirm with research teams which servers need the 0.8.6 upgrade.",
+     "title": "Locate MONAI Label servers",
+     "type": "Automation"
+    },
+    {
+     "text": "Run a playbook on each MONAI Label host that pulls recent file writes outside the expected data directories, new scheduled tasks and outbound connections from the endpoint agent. Findings are attached to the incident with a verdict suggestion. Host isolation waits for analyst approval because research workloads may be running.",
+     "title": "AI tooling compromise check",
+     "type": "Playbook"
+    },
+    {
+     "text": "Block inbound internet access to MONAI Label ports at the NGFW and allow only research subnets or VPN users. This removes the unauthenticated attack path immediately, even before patching. Review the rule with the data science owners to avoid breaking pipelines.",
+     "title": "Restrict access via NGFW",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Brief a SOC team in under 200 words on the MONAI Label CVE-2026-133968 case, where autonomous AI pentest agents moved from API mapping to arbitrary file writes in 11 minutes. Explain why speed changes detection and response, and list five detection ideas for Cortex XSIAM, such as bursts of unauthenticated API enumeration, path traversal patterns in upload requests and unexpected file writes by web services.",
+     "text": "Ask the Cortex AI assistant for a short briefing on what AI-driven exploitation means for detection. Analysts get practical detection ideas for fast, automated intrusion chains. Validate any suggested queries before use.",
+     "title": "Brief on agentic attacks",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Medical imaging AI · Project MONAI Label",
+   "severity": "critical",
+   "source": "Hardware Busters",
+   "summary": "Amazon reported that a China-nexus group's Cairn autonomous pentest agents found and exploited an unauthenticated upload path traversal in MONAI Label within 11 minutes, during a campaign against East Asian universities from 8 September. CISA added it to KEV on 23 November with a 26 November federal deadline. Hospitals and research groups running medical imaging AI should patch.",
+   "timeline": [
+    {
+     "date": "2026-09-08",
+     "kind": "exploited",
+     "label": "AI-agent campaign begins",
+     "source": "Hardware Busters",
+     "summary": "Cairn agents began a roughly 48-hour campaign that exploited the MONAI Label flaw.",
+     "title": "Cairn AI Agents Needed 11 Minutes to Find a MONAI Label Zero-Day, and CISA Has Now Flagged It as Exploited",
+     "url": "https://hwbusters.com/news/cairn-ai-agents-needed-11-minutes-to-find-a-monai-label-zero-day-and-cisa-has-now-flagged-it-as-exploited/"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Hardware Busters",
+     "summary": "CISA listed the MONAI Label path traversal as known exploited.",
+     "title": "Cairn AI Agents Needed 11 Minutes to Find a MONAI Label Zero-Day, and CISA Has Now Flagged It as Exploited",
+     "url": "https://hwbusters.com/news/cairn-ai-agents-needed-11-minutes-to-find-a-monai-label-zero-day-and-cisa-has-now-flagged-it-as-exploited/"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "Hardware Busters",
+     "summary": "US federal agencies had to patch MONAI Label by this date.",
+     "title": "Cairn AI Agents Needed 11 Minutes to Find a MONAI Label Zero-Day, and CISA Has Now Flagged It as Exploited",
+     "url": "https://hwbusters.com/news/cairn-ai-agents-needed-11-minutes-to-find-a-monai-label-zero-day-and-cisa-has-now-flagged-it-as-exploited/"
+    }
+   ],
+   "title": "MONAI Label upload path traversal zero-day found and exploited by AI agents (CVE-2026-133968)",
+   "url": "https://hwbusters.com/news/cairn-ai-agents-needed-11-minutes-to-find-a-monai-label-zero-day-and-cisa-has-now-flagged-it-as-exploited/"
+  }
+ ],
+ "generatedAt": "2026-11-29T20:30:02+08:00",
+ "scanDate": "2026-11-29",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
