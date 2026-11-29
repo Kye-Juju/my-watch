@@ -1,0 +1,603 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Prime Minister Anwar Ibrahim launched the National Security Policy 2026-2030 in Kuala Lumpur on 26 November, regrouping earlier core values into 10 Strategic Focus Areas with 'Cybersecurity and Technology' added as a new one. The policy lists 53 threats handled through 30 strategies under National Security Council coordination. At the launch Anwar said Malaysia faces thousands of cyberattacks daily and urged dedicated ministry units.",
+   "title": "Cybersecurity gets its own priority in Malaysia's new National Security Policy",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/cybersecurity-gets-its-own-priority-in-malaysias-new-national-security-policy/244925"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-25",
+   "occurredDate": "2026-11-24",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Home Minister Saifuddin Nasution Ismail warned on 24 November that cyberattacks have become a serious national security threat able to cripple critical government institutions. Speaking at the launch of the AISSE'27 security summit at MITEC, he pointed to recent attacks on Belgium's tax systems, a US election body and Japanese police data as examples Malaysia must prepare for.",
+   "title": "‘Cyberattacks pose big threat’",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/25/cyberattacks-pose-big-threat"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-25",
+   "occurredDate": "2026-11-25",
+   "region": "Malaysia",
+   "sector": "National security · cyber policy",
+   "severity": "medium",
+   "source": "Bernama",
+   "summary": "At NEXSEC 2026 on 25 November, Communications Minister Fahmi Fadzil told MCMC to convene telcos and tower firms on quantum-safe migration. MCMC and NACSA signed an MoU on sharing threat intelligence and coordinating incident response, and a GASA report presented at the event put Malaysian scam losses at an estimated RM19.7 billion over one year.",
+   "title": "Malaysia Must Prepare For Quantum Migration Process – Fahmi",
+   "url": "https://www.bernama.com/en/general/news.php?id=2639268"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-29",
+   "occurredDate": "2026-11-26",
+   "region": "United Kingdom",
+   "sector": "Government · benefits services",
+   "severity": "critical",
+   "source": "The Star (Reuters)",
+   "summary": "The UK Department for Work and Pensions confirmed on 28 November that a deliberate attempt to gain unauthorised access, first detected on the night of 26 November, forced it to take online services offline. Services were still down on Saturday evening, while benefit and pension payments continued. The NCSC and the Government Cyber Coordination Centre are assisting, and no attacker has been named.",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/29/uk-pensions-department-says-it-was-targeted-in-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-29",
+   "occurredDate": "2026-11-29",
+   "region": "Ghana",
+   "sector": "Banking · central bank",
+   "severity": "critical",
+   "source": "3News",
+   "summary": "In a 29 November statement, the Bank of Ghana tied recent disruptions to banking and digital payment services to cyber attacks on several sectors, including finance, while saying customer deposits appear safe. It cut daily limits on mobile money wallets and bank accounts with immediate effect and is working with the Cyber Security Authority, banks and GhIPSS. Some outages dated back to 25 November.",
+   "title": "Bank of Ghana links payment outages to cyber attacks and cuts daily limits",
+   "url": "https://3news.com/business/banking/bog-cyber-attacks-transaction-limits"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-28",
+   "occurredDate": "2026-11-27",
+   "region": "United States",
+   "sector": "Education · student data",
+   "severity": "high",
+   "source": "CBS News",
+   "summary": "The College Board, which runs the SAT and serves over seven million students a year, said on 27 November that attackers using what it believes were sophisticated AI tools reached the systems for creating accounts and submitting CSS Profile financial aid forms. New sign-ups are paused and CSS Profile is offline during forensics, with a small subset of users affected.",
+   "title": "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says",
+   "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-27",
+   "occurredDate": "2026-11-26",
+   "region": "Germany",
+   "sector": "Software supply chain · SAP",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "SAP confirmed it is investigating a security incident after Der Spiegel reported on 26 November that attackers used stolen employee authentication tokens to copy and alter code in SAP's GitHub environment. SAP replaced signing keys, restricted GitHub access and paused automated development pipelines, and says it has seen no access to customer business data. No group has been named.",
+   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-27",
+   "occurredDate": "2026-11-26",
+   "region": "France",
+   "sector": "Media · news distribution",
+   "severity": "medium",
+   "source": "The Record",
+   "summary": "Agence France-Presse took its AFP Forum client platform, used by media customers to download stories, photos and video, offline after a cyberattack overnight into 26 November. The service remained unavailable on 27 November while clients were offered other access routes. AFP has not said whether data was accessed or other systems affected, and no attacker has been identified.",
+   "title": "Cyberattack disrupts global news distribution platform at France's AFP",
+   "url": "https://therecord.media/france-afp-hit-by-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-29",
+   "region": "United States",
+   "sector": "Defence · cloud platform",
+   "severity": "high",
+   "source": "SecurityWeek (AP)",
+   "summary": "An Associated Press report republished on 29 November says hackers infiltrated the US Air Force's Cloud One platform earlier this year, but a person familiar with the case called it a minor nuisance that did not reach mission-critical or classified systems. The Pentagon's cyber defence command mitigated it and the White House security councils are investigating; the Air Force declined to comment.",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-27",
+   "region": "Thailand & Philippines",
+   "sector": "Government · military espionage",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "SOCRadar research reported on 27 November describes a suspected Vietnam-linked espionage group, tracked as WeaveLotus, targeting Southeast Asian military, government and legislative bodies with interest in South China Sea issues. Reporting says several Thai and Philippine agencies were breached and files stolen. Malaysian agencies with South China Sea equities should treat the campaign as relevant regional threat intelligence.",
+   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-24",
+   "occurredDate": "2026-11-21",
+   "region": "France (Guadeloupe)",
+   "sector": "Healthcare",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "Ransomware hit the University Hospital of Guadeloupe on the evening of 21 November, encrypting databases and forcing paper records. Surgeries, chemotherapy and radiation therapy were postponed while emergency, dialysis and urgent cardiac care continued. ANSSI is checking a compromised IT supplier as the entry point; no ransom demand was received.",
+   "title": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
+   "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-29",
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "label": "Sarawak state election early voting"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "occurredDate": "2026-11-28",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sarawak police said two reports were lodged on 28 November, nomination day for the 13th Sarawak state election, one investigated under Section 233 of the Communications and Multimedia Act and one referred to the Election Commission. Police received 19 permit applications for rallies. Early voting is on 8 December and polling day on 12 December.",
+   "title": "Sarawak polls: Two police reports filed, 19 permit applications received as campaign kicks off",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/29/sarawak-polls-two-police-reports-filed-19-permit-applications-received-as-campaign-kicks-off/245232"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-28",
+   "occurredDate": "2026-11-28",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "After nominations on 28 November, Gabungan Parti Sarawak is contesting all 82 state seats while national parties including BN, PKR, PAS and Bersatu stayed out. An analyst cited a watchdog estimate of 44 seats with only one candidate, enough for GPS to clear the 42-seat majority unopposed. Sarawak has about 2.06 million registered voters.",
+   "title": "GPS looks set for runaway victory",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/28/gps-looks-set-for-runaway-victory"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-24",
+   "milestones": [
+    {
+     "date": "2027-03-17",
+     "label": "Hearing on Bar's challenge to Najib house arrest"
+    }
+   ],
+   "occurredDate": "2026-11-24",
+   "sector": "Pardons & courts",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "The Attorney General's Chambers argues the Agong's order letting Najib Razak serve the rest of his SRC sentence under house arrest, made under Article 42, cannot be reviewed by courts, and opposes the Malaysian Bar's judicial review leave bid. Najib began house arrest after a 10 November High Court order; submissions will be heard on 17 March 2027.",
+   "title": "House arrest order for Najib beyond court review, says AGC",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/24/house-arrest-order-for-najib-beyond-court-review-says-agc/244564"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "sector": "Pardons & courts",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Opposition Leader Hamzah Zainuddin and PN whip Takiyuddin Hassan on 26 November questioned how Pardons Board minutes on Najib's house arrest were declassified, after Anwar told Parliament on 24 November it was to support the AGC's court reply to the Bar. They said the Bar had not received the document while excerpts circulated online, and asked whether the King was consulted.",
+   "title": "Perikatan seeks clarification on declassification of Pardons Board minutes",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/perikatan-seeks-clarification-on-declassification-of-pardons-board-minutes/244864"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "occurredDate": "2026-11-27",
+   "sector": "Cabinet decision · security",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Cabinet agreed to extend 17 airport anti-narcotics initiatives to military installations under Mindef after 13 arrests over a drug seizure at Subang Air Base, seven of them RMAF personnel. Six people, including three RMAF officers, have been charged with trafficking 96.2kg of suspected methamphetamine, Communications Minister Fahmi Fadzil said on 27 November.",
+   "title": "Not just airports anymore: Cabinet widens anti-narcotics checks to military sites",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/not-just-airports-anymore-cabinet-widens-anti-narcotics-checks-to-military-sites/245009"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-29",
+   "occurredDate": "2026-11-29",
+   "sector": "Government directive · tax",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "The Inland Revenue Board said on 29 November that purchase orders and quotations issued in the ordinary course of business are not subject to stamp duty and need not be stamped, effective immediately and covering earlier documents. It followed criticism by Bagan MP Lim Guan Eng, who warned of 0.5% ad valorem duty and planned to raise it in the 30 November finance bills debate.",
+   "title": "No stamp duty on routine purchase orders and quotations, IRB says after Lim Guan Eng calls for its removal",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/29/no-stamp-duty-on-routine-purchase-orders-and-quotations-irb-says-after-lim-guan-eng-calls-for-its-removal/245256"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Dewan Rakyat passed the Supply Bill 2027 at third reading by voice vote on 26 November, Anwar Ibrahim's fifth federal budget. It allocates RM459.8 billion, RM376.8 billion operating and RM83 billion development. Passage was uncontested after a 29 October confidence and supply agreement with 13 opposition-linked MPs, including six Bersatu MPs and Muda's Syed Saddiq.",
+   "title": "Budget 2027 sails through Dewan Rakyat by voice vote, four weeks after Anwar’s CSA deal",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/budget-2027-sails-through-dewan-rakyat-by-voice-vote-four-weeks-after-anwars-csa-deal/244916"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "milestones": [
+    {
+     "date": "2027-01-12",
+     "label": "Mention of former Undang Sungei Ujong sedition case"
+    }
+   ],
+   "occurredDate": "2026-11-27",
+   "sector": "Rulers & courts",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Seremban Sessions Court on 27 November stayed the sedition prosecution of former Undang Luak Sungei Ujong Mubarak Thahak until the High Court decides constitutional questions about his status and the court's jurisdiction. Prosecutors argued he was removed from the post on 13 May 2025, before being charged, and sought an arrest warrant over his absence. The case returns for mention on 12 January.",
+   "title": "Court halts sedition case against former Undang Sungei Ujong pending High Court ruling",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/court-halts-sedition-case-against-former-undang-sungei-ujong-pending-high-court-ruling/245002"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-76466"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-23",
+   "exploited": true,
+   "fixedIn": "Upgrade Expressway to X15.5.20 or later (X14 and earlier must migrate to a fixed release); if not yet possible, restrict TCP 4371-4372 to trusted cluster nodes.",
+   "kevAdded": "2026-11-20",
+   "occurredDate": "2026-10-21",
+   "response": [
+    {
+     "text": "A scheduled XSOAR job queries the asset inventory or attack-surface data for Cisco Expressway hosts and compares their versions against X15.5.20. Hosts still vulnerable or exposing TCP 4371-4372 get a ticket for the collaboration team, so analysts see the remaining exposure without checking each host by hand.",
+     "title": "Daily Expressway exposure check",
+     "type": "Job"
+    },
+    {
+     "text": "Triggered for each Expressway host, the playbook searches firewall and proxy logs for the published attacker IPs (66.179.31.32 and 18.130.47.116) and flags any SMB, WinRM, SQL Server or GitLab connections from the appliance to internal systems. Hits open an incident with the evidence attached; blocking the IPs at the NGFW requires analyst approval.",
+     "title": "Expressway compromise hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "Until patching is finished, an NGFW or ACL rule that allows TCP 4371-4372 only between known cluster peers closes the path attackers used, faster than building any automation. Record the temporary rule in the change ticket so it is reviewed after the upgrade.",
+     "title": "NGFW restriction of cluster ports",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are a SOC analyst. Using the attached firewall, proxy and Expressway log results, summarise whether any Cisco Expressway host shows signs of CVE-2026-76466 exploitation: connections to 66.179.31.32 or 18.130.47.116, unexpected Python scripts under /mnt/harddisk, or Erlang 'nodeup wombat@127.0.0.1' entries. List affected hosts, first-seen times, and recommended containment steps, and flag gaps in log coverage.",
+     "text": "Use the team's Cortex AI assistant or approved LLM to turn raw hunt results into a short analyst summary. Treat the output as a draft that must be checked against the logs.",
+     "title": "Summarise Expressway IOC hits",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Video collaboration gateway · Cisco Expressway",
+   "severity": "critical",
+   "source": "Help Net Security",
+   "summary": "An unauthenticated flaw in clustered Cisco Expressway-C and Expressway-E deployments allows root command execution. Patched on 21 October, it was exploited after a public proof of concept: F6 reported on 19 November that attackers breached two internet-facing nodes and pivoted to internal cluster nodes to steal credentials. CISA added it to KEV on 20 November.",
+   "timeline": [
+    {
+     "date": "2026-10-21",
+     "kind": "patched",
+     "label": "Cisco ships fixed releases",
+     "source": "The Hacker News",
+     "summary": "Cisco released fixed Expressway versions, including X15.5.20, for the hard-coded credential flaw.",
+     "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "exploited",
+     "label": "Exploitation reported by F6",
+     "source": "The Hacker News",
+     "summary": "F6 reported attackers gained root on four Expressway devices after a public PoC appeared.",
+     "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"
+    },
+    {
+     "date": "2026-11-20",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Help Net Security",
+     "summary": "CISA listed CVE-2026-76466 in KEV alongside a VMware vCenter authentication bypass.",
+     "title": "Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466)",
+     "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "reported",
+     "label": "IOCs and lateral movement detailed",
+     "source": "Help Net Security",
+     "summary": "Coverage published attacker IPs, script paths and Erlang log indicators for hunting.",
+     "title": "Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466)",
+     "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/"
+    }
+   ],
+   "title": "Cisco Expressway hard-coded credential flaw exploited for root and internal network access (CVE-2026-76466)",
+   "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-134624"
+   ],
+   "cvss": 9.3,
+   "date": "2026-11-23",
+   "exploited": true,
+   "fixedIn": "N-able fixed the hosted Mail Assure and SpamExperts Hosted Cloud service in build 20261121.1943; customers should rotate any API credentials used with the service.",
+   "kevAdded": "2026-11-23",
+   "kevDue": "2026-11-26",
+   "occurredDate": "2026-11-22",
+   "response": [
+    {
+     "text": "An XSOAR automation lists the integrations and service accounts that call the Mail Assure API and opens a rotation task for each credential. Analysts get one checklist of tokens to replace, and the actual revocation stays with the email team after approval.",
+     "title": "Rotate Mail Assure API tokens",
+     "type": "Automation"
+    },
+    {
+     "text": "This playbook pulls recent Mail Assure admin and API audit events plus mail-flow changes such as new routes, allow-lists or forwarding rules, and enriches any source IPs. It creates an incident summarising unexpected changes so the team can decide whether email filtering was tampered with.",
+     "title": "Third-party SaaS breach triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Draft a concise internal security advisory about N-able Mail Assure CVE-2026-134624, an authenticated SSRF fixed in build 20261121.1943 and found during a breach of one N-able hosted server. Explain the risk to our email filtering, the actions taken (API token rotation, audit-log review), what users should report, and who to contact. Keep it under 200 words and avoid speculation about attribution.",
+     "text": "Use the approved LLM to draft a short internal notice for teams that depend on Mail Assure. A human reviews it before sending.",
+     "title": "Draft MSP customer advisory",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Email filtering SaaS · N-able Mail Assure",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "N-able disclosed on about 22 November an authenticated server-side request forgery flaw in Mail Assure and SpamExperts Hosted Cloud, found while investigating unauthorised access to one hosted server that caused a week-long outage. Tokens and credentials were rotated. CISA added the flaw to KEV on 23 November with a 26 November deadline; MSPs using the service should review API activity.",
+   "timeline": [
+    {
+     "date": "2026-11-22",
+     "kind": "disclosed",
+     "label": "N-able advisory published",
+     "source": "The Hacker News",
+     "summary": "N-able disclosed the SSRF flaw found during its hosted-cloud breach investigation.",
+     "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
+     "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Daily CyberSecurity",
+     "summary": "CISA added the Mail Assure SSRF and a MONAI Label flaw to KEV.",
+     "title": "CISA Adds 2 Exploited Flaws to KEV: N-able MailAssure, MONAI Label",
+     "url": "https://securityonline.info/cisa-kev-monai-label-n-able-mailassure/"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Daily CyberSecurity",
+     "summary": "US federal agencies had to remediate or stop using the service by this date.",
+     "title": "CISA Adds 2 Exploited Flaws to KEV: N-able MailAssure, MONAI Label",
+     "url": "https://securityonline.info/cisa-kev-monai-label-n-able-mailassure/"
+    }
+   ],
+   "title": "N-able Mail Assure SSRF exploited after hosted-cloud breach (CVE-2026-134624)",
+   "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136716"
+   ],
+   "date": "2026-11-28",
+   "exploited": true,
+   "fixedIn": "Drupal core 11.4.14, 11.3.23 and 10.6.23 (SA-CORE-2026-019); affected production sites must also run the update hook after upgrading.",
+   "kevAdded": "2026-11-27",
+   "kevDue": "2026-11-30",
+   "occurredDate": "2026-11-25",
+   "response": [
+    {
+     "text": "Where Drupal hosts carry Cortex agents, XSIAM's vulnerability and exposure management views and an XQL query on the va_cves dataset list affected hosts faster than custom automation. Add the remaining web servers from the CMDB, since agentless sites will not appear.",
+     "title": "Use XSIAM vulnerability views",
+     "type": "Better alternative"
+    },
+    {
+     "text": "For each Drupal site, the playbook pulls web logs for requests to core/install.php and related installer paths and checks for new administrator accounts or changed settings since 18 November. Findings open an incident; taking a site offline or blocking at the WAF needs analyst approval.",
+     "title": "Drupal takeover compromise check",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job checks each site's reported core version and whether the required update hook has run, then updates the patch ticket. It gives the team a daily list of sites still exposed.",
+     "title": "Track Drupal patch and update hook",
+     "type": "Job"
+    },
+    {
+     "prompt": "Review these Drupal web server log lines for signs of CVE-2026-136716 or CVE-2026-132165 exploitation: requests to core/install.php or installer paths on production sites, new admin account creation, or settings changes after 18 November 2026. Summarise suspicious source IPs, timestamps and affected sites, rate confidence, and list next containment steps.",
+     "text": "Ask the approved assistant to interpret web log extracts for signs of installer abuse. Analysts confirm every finding.",
+     "title": "Explain installer log findings",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web CMS · Drupal",
+   "severity": "critical",
+   "source": "Security Affairs",
+   "summary": "A week after patching installer flaw CVE-2026-132165, Drupal disclosed on 25 November that a gap let attackers take over sites left in incomplete install states, and confirmed exploitation. CISA added CVE-2026-136716 to KEV in its 27 November alert with a 30 November deadline. Update since the earlier brief: it is now in KEV and the federal deadline falls today.",
+   "timeline": [
+    {
+     "date": "2026-11-18",
+     "kind": "event",
+     "label": "First installer flaw patched",
+     "source": "SecurityWeek",
+     "summary": "SA-CORE-2026-017 fixed CVE-2026-132165, which was exploited soon after.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "disclosed",
+     "label": "SA-CORE-2026-019 advisory",
+     "source": "SecurityWeek",
+     "summary": "Drupal disclosed CVE-2026-136716, an installer access bypass leading to site takeover.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "patched",
+     "label": "Fixed core releases shipped",
+     "source": "SecurityWeek",
+     "summary": "Drupal 11.4.14, 11.3.23 and 10.6.23 shipped with a required update hook.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "exploited",
+     "label": "In-the-wild exploitation reported",
+     "source": "SecurityWeek",
+     "summary": "Coverage reported Drupal's confirmation that the new flaw is exploited in the wild.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Security Affairs",
+     "summary": "CISA added CVE-2026-136716 with two GeoServer flaws to the KEV catalog.",
+     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Security Affairs",
+     "summary": "US federal agencies must patch affected Drupal sites by this date.",
+     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    }
+   ],
+   "title": "Drupal core installer site takeover follow-up flaw added to KEV (CVE-2026-136716)",
+   "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "cvss": 9.2,
+   "date": "2026-11-25",
+   "exploited": true,
+   "fixedIn": "PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35 (backports only for 8.1 and older); for appliances, apply each vendor's firmware fix and, for Check Point, the fix for CVE-2026-123039.",
+   "kevAdded": "2026-10-26",
+   "kevDue": "2026-10-29",
+   "occurredDate": "2026-10-21",
+   "response": [
+    {
+     "text": "The playbook queries Check Point and Palo Alto Networks gateway logs and any available file-integrity data for PHP webshells in portal template directories, /tmp/CPconfigdaemon, and SSH sessions from gateways to ESXi hosts. Matches raise a high-severity incident; isolating a gateway or ESXi host is left for analyst approval because of the outage risk.",
+     "title": "Gateway webshell and wiper hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "A weekly job compares appliance firmware versions from the asset inventory with vendor fixed versions and opens or updates tickets for each vendor still pending. Analysts get one view of which edge devices still bundle a vulnerable PHP.",
+     "title": "Appliance firmware tracker",
+     "type": "Job"
+    },
+    {
+     "text": "Restricting or turning off internet-facing Mobile Access and management portals, or putting them behind VPN-only access, removes the entry point quickly while vendor fixes are incomplete. Recording the change in the ticket keeps the exception visible.",
+     "title": "Disable exposed portals now",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "From the attached asset inventory and vulnerability scan export, list every system running PHP older than 8.5.12, 8.4.27, 8.3.36 or 8.2.35, and every network appliance (Palo Alto Networks, Check Point, Fortinet, Juniper and others) that may bundle PHP and is exposed to the internet. Rank them by exposure and criticality for CVE-2026-109618 and CVE-2026-109619 and suggest interim mitigations.",
+     "text": "Have the approved assistant turn scanner and inventory exports into a prioritised exposure list. Analysts confirm versions before acting.",
+     "title": "Map PHP exposure across estate",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Bundled runtime in firewalls · PHP",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Two PHP remote code execution bugs patched on 21 October are now being used against network appliances that bundle PHP. Check Point Research documented gateway intrusions chained with a root flaw and an ESXi wiper, and Eclypsium's report on 25 November says Palo Alto Networks and Check Point products are affected while fixes from several other vendors remain partial or missing.",
+   "timeline": [
+    {
+     "date": "2026-10-17",
+     "kind": "exploited",
+     "label": "First exploitation attempts seen",
+     "source": "SOCRadar",
+     "summary": "Exploitation attempts began four days before PHP released fixes.",
+     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
+     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+    },
+    {
+     "date": "2026-10-20",
+     "kind": "event",
+     "label": "Details leak, CERT-EU advisory",
+     "source": "SOCRadar",
+     "summary": "Details leaked ahead of coordinated disclosure and CERT-EU issued advisory 2026-018.",
+     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
+     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+    },
+    {
+     "date": "2026-10-21",
+     "kind": "patched",
+     "label": "PHP security releases",
+     "source": "SOCRadar",
+     "summary": "PHP shipped 8.5.12, 8.4.27, 8.3.36 and 8.2.35 with fixes.",
+     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
+     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+    },
+    {
+     "date": "2026-10-26",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SOCRadar",
+     "summary": "CISA added both PHP2Shell flaws to the KEV catalog.",
+     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
+     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+    },
+    {
+     "date": "2026-10-29",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SOCRadar",
+     "summary": "US federal agencies had to remediate affected PHP systems by this date.",
+     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
+     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+    },
+    {
+     "date": "2026-11-12",
+     "kind": "reported",
+     "label": "Check Point gateway wiper attacks",
+     "source": "Check Point Research",
+     "summary": "Check Point detailed gateway intrusions chained to root, a backdoor and an ESXi wiper.",
+     "title": "PHP2Shell Exploitation on Check Point Gateway",
+     "url": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "reported",
+     "label": "Appliance supply-chain warning",
+     "source": "BleepingComputer",
+     "summary": "Eclypsium reported partial or missing PHP2Shell fixes across several appliance vendors.",
+     "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+    }
+   ],
+   "title": "PHP2Shell PHP RCE flaws exploited on firewall gateways with ESXi wiper (CVE-2026-109618, CVE-2026-109619)",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+  }
+ ],
+ "generatedAt": "2026-11-30T07:31:16+08:00",
+ "scanDate": "2026-11-30",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
