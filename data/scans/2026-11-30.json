@@ -26,30 +26,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-11-25",
-   "occurredDate": "2026-11-25",
-   "region": "Malaysia",
-   "sector": "National security · cyber policy",
-   "severity": "medium",
-   "source": "Bernama",
-   "summary": "At NEXSEC 2026 on 25 November, Communications Minister Fahmi Fadzil told MCMC to convene telcos and tower firms on quantum-safe migration. MCMC and NACSA signed an MoU on sharing threat intelligence and coordinating incident response, and a GASA report presented at the event put Malaysian scam losses at an estimated RM19.7 billion over one year.",
-   "title": "Malaysia Must Prepare For Quantum Migration Process – Fahmi",
-   "url": "https://www.bernama.com/en/general/news.php?id=2639268"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-11-29",
-   "occurredDate": "2026-11-26",
-   "region": "United Kingdom",
-   "sector": "Government · benefits services",
-   "severity": "critical",
-   "source": "The Star (Reuters)",
-   "summary": "The UK Department for Work and Pensions confirmed on 28 November that a deliberate attempt to gain unauthorised access, first detected on the night of 26 November, forced it to take online services offline. Services were still down on Saturday evening, while benefit and pension payments continued. The NCSC and the Government Cyber Coordination Centre are assisting, and no attacker has been named.",
-   "title": "UK pensions department says cyberattack hit services, payments unaffected",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/29/uk-pensions-department-says-it-was-targeted-in-cyberattack"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-11-29",
    "occurredDate": "2026-11-29",
    "region": "Ghana",
@@ -59,42 +35,6 @@
    "summary": "In a 29 November statement, the Bank of Ghana tied recent disruptions to banking and digital payment services to cyber attacks on several sectors, including finance, while saying customer deposits appear safe. It cut daily limits on mobile money wallets and bank accounts with immediate effect and is working with the Cyber Security Authority, banks and GhIPSS. Some outages dated back to 25 November.",
    "title": "Bank of Ghana links payment outages to cyber attacks and cuts daily limits",
    "url": "https://3news.com/business/banking/bog-cyber-attacks-transaction-limits"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-11-28",
-   "occurredDate": "2026-11-27",
-   "region": "United States",
-   "sector": "Education · student data",
-   "severity": "high",
-   "source": "CBS News",
-   "summary": "The College Board, which runs the SAT and serves over seven million students a year, said on 27 November that attackers using what it believes were sophisticated AI tools reached the systems for creating accounts and submitting CSS Profile financial aid forms. New sign-ups are paused and CSS Profile is offline during forensics, with a small subset of users affected.",
-   "title": "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says",
-   "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-11-27",
-   "occurredDate": "2026-11-26",
-   "region": "Germany",
-   "sector": "Software supply chain · SAP",
-   "severity": "high",
-   "source": "SecurityWeek",
-   "summary": "SAP confirmed it is investigating a security incident after Der Spiegel reported on 26 November that attackers used stolen employee authentication tokens to copy and alter code in SAP's GitHub environment. SAP replaced signing keys, restricted GitHub access and paused automated development pipelines, and says it has seen no access to customer business data. No group has been named.",
-   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-11-27",
-   "occurredDate": "2026-11-26",
-   "region": "France",
-   "sector": "Media · news distribution",
-   "severity": "medium",
-   "source": "The Record",
-   "summary": "Agence France-Presse took its AFP Forum client platform, used by media customers to download stories, photos and video, offline after a cyberattack overnight into 26 November. The service remained unavailable on 27 November while clients were offered other access routes. AFP has not said whether data was accessed or other systems affected, and no attacker has been identified.",
-   "title": "Cyberattack disrupts global news distribution platform at France's AFP",
-   "url": "https://therecord.media/france-afp-hit-by-cyberattack"
   },
   {
    "category": "Cyberattacks",
@@ -120,15 +60,80 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-11-24",
-   "occurredDate": "2026-11-21",
-   "region": "France (Guadeloupe)",
-   "sector": "Healthcare",
+   "date": "2026-11-27",
+   "occurredDate": "2026-11-26",
+   "region": "Germany",
+   "sector": "Software supply chain · SAP",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "SAP confirmed it is investigating a security incident after Der Spiegel reported on 26 November that attackers used stolen employee authentication tokens to copy and alter code in SAP's GitHub environment. SAP replaced signing keys, restricted GitHub access and paused automated development pipelines, and says it has seen no access to customer business data. No group has been named.",
+   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · NCII",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "On 30 November Communications Minister Fahmi Fadzil directed MCMC to study a migration to quantum-safe communications so that national data and National Critical Information Infrastructure are protected from hacking, including by foreign intelligence services. He spoke a day after the Prime Minister warned of rising Mossad activity in neighbouring countries, and said MCMC had not yet reported any specific activity.",
+   "title": "Fahmi tells MCMC to study quantum-safe communications to protect Malaysia's national data from foreign espionage",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/fahmi-tells-mcmc-to-study-quantum-safe-communications-to-protect-malaysias-national-data-from-foreign-espionage/245388"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-27",
+   "region": "United Kingdom",
+   "sector": "Government · welfare services",
    "severity": "critical",
-   "source": "The Record",
-   "summary": "Ransomware hit the University Hospital of Guadeloupe on the evening of 21 November, encrypting databases and forcing paper records. Surgeries, chemotherapy and radiation therapy were postponed while emergency, dialysis and urgent cardiac care continued. ANSSI is checking a compromised IT supplier as the entry point; no ransom demand was received.",
-   "title": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
-   "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber"
+   "source": "Reuters (via TimesLIVE)",
+   "summary": "The Department for Work and Pensions took some online services offline on 27 November and confirmed a cyberattack the next day. On 30 November it said regular benefit and pension payments were still going out, added staff on its phone lines for urgent queries, and was still assessing the attack's nature and impact. It has found no evidence so far that personal data was lost.",
+   "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
+   "url": "https://www.timeslive.co.za/news/world/2026-11-30-uk-pensions-department-deploys-extra-staff-to-cope-with-cyberattack-fallout/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-25",
+   "milestones": [
+    {
+     "date": "2026-12-30",
+     "label": "FinCEN extended BSA report filing deadline after hack"
+    }
+   ],
+   "region": "United States",
+   "sector": "Government · financial regulator",
+   "severity": "high",
+   "source": "Nextgov/FCW",
+   "summary": "FinCEN, the US Treasury's financial crimes unit, said on 24 November that it had found unauthorised access to a limited subset of its systems and taken some of them offline. BSA E-Filing stayed up with some services degraded. Treasury pushed reporting deadlines due between 18 November and 29 December back to 30 December. The data accessed and the attacker have not been disclosed.",
+   "title": "Treasury's financial crimes bureau takes systems offline after hack",
+   "url": "https://www.nextgov.com/cybersecurity/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417442/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-25",
+   "occurredDate": "2026-10-17",
+   "region": "17 countries incl. Thailand, Vietnam, India & Australia",
+   "sector": "Multi-sector · firewall management (edge)",
+   "severity": "high",
+   "source": "CSO Online",
+   "summary": "GreyNoise reported an AI-assisted campaign, tracked as GT13, that compromised 24 Check Point Security Management servers at 22 organisations in 17 countries, including Thailand, Vietnam and India. The victims were in finance, energy, government and transport. The attackers used the patched CVE-2026-16232, and activity ran from 17 October to 2 November. Check Point urged customers to patch, restrict management access and audit admin activity.",
+   "title": "Check Point security management servers hit in global cyberattack campaign",
+   "url": "https://www.csoonline.com/article/4253068/check-point-security-management-servers-hit-in-global-cyberattack-campaign.html"
   },
   {
    "category": "Law & Government",
@@ -150,17 +155,6 @@
    "summary": "Sarawak police said two reports were lodged on 28 November, nomination day for the 13th Sarawak state election, one investigated under Section 233 of the Communications and Multimedia Act and one referred to the Election Commission. Police received 19 permit applications for rallies. Early voting is on 8 December and polling day on 12 December.",
    "title": "Sarawak polls: Two police reports filed, 19 permit applications received as campaign kicks off",
    "url": "https://www.malaymail.com/news/malaysia/2026/11/29/sarawak-polls-two-police-reports-filed-19-permit-applications-received-as-campaign-kicks-off/245232"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-11-28",
-   "occurredDate": "2026-11-28",
-   "sector": "Elections",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "After nominations on 28 November, Gabungan Parti Sarawak is contesting all 82 state seats while national parties including BN, PKR, PAS and Bersatu stayed out. An analyst cited a watchdog estimate of 44 seats with only one candidate, enough for GPS to clear the 42-seat majority unopposed. Sarawak has about 2.06 million registered voters.",
-   "title": "GPS looks set for runaway victory",
-   "url": "https://www.thestar.com.my/news/nation/2026/11/28/gps-looks-set-for-runaway-victory"
   },
   {
    "category": "Law & Government",
@@ -192,28 +186,6 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-11-27",
-   "occurredDate": "2026-11-27",
-   "sector": "Cabinet decision · security",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "The Cabinet agreed to extend 17 airport anti-narcotics initiatives to military installations under Mindef after 13 arrests over a drug seizure at Subang Air Base, seven of them RMAF personnel. Six people, including three RMAF officers, have been charged with trafficking 96.2kg of suspected methamphetamine, Communications Minister Fahmi Fadzil said on 27 November.",
-   "title": "Not just airports anymore: Cabinet widens anti-narcotics checks to military sites",
-   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/not-just-airports-anymore-cabinet-widens-anti-narcotics-checks-to-military-sites/245009"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-11-29",
-   "occurredDate": "2026-11-29",
-   "sector": "Government directive · tax",
-   "severity": "medium",
-   "source": "Malay Mail",
-   "summary": "The Inland Revenue Board said on 29 November that purchase orders and quotations issued in the ordinary course of business are not subject to stamp duty and need not be stamped, effective immediately and covering earlier documents. It followed criticism by Bagan MP Lim Guan Eng, who warned of 0.5% ad valorem duty and planned to raise it in the 30 November finance bills debate.",
-   "title": "No stamp duty on routine purchase orders and quotations, IRB says after Lim Guan Eng calls for its removal",
-   "url": "https://www.malaymail.com/news/malaysia/2026/11/29/no-stamp-duty-on-routine-purchase-orders-and-quotations-irb-says-after-lim-guan-eng-calls-for-its-removal/245256"
-  },
-  {
-   "category": "Law & Government",
    "date": "2026-11-26",
    "occurredDate": "2026-11-26",
    "sector": "Parliament · budget",
@@ -241,357 +213,396 @@
    "url": "https://www.malaymail.com/news/malaysia/2026/11/27/court-halts-sedition-case-against-former-undang-sungei-ujong-pending-high-court-ruling/245002"
   },
   {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-76466"
-   ],
-   "cvss": 9.8,
-   "date": "2026-11-23",
-   "exploited": true,
-   "fixedIn": "Upgrade Expressway to X15.5.20 or later (X14 and earlier must migrate to a fixed release); if not yet possible, restrict TCP 4371-4372 to trusted cluster nodes.",
-   "kevAdded": "2026-11-20",
-   "occurredDate": "2026-10-21",
-   "response": [
-    {
-     "text": "A scheduled XSOAR job queries the asset inventory or attack-surface data for Cisco Expressway hosts and compares their versions against X15.5.20. Hosts still vulnerable or exposing TCP 4371-4372 get a ticket for the collaboration team, so analysts see the remaining exposure without checking each host by hand.",
-     "title": "Daily Expressway exposure check",
-     "type": "Job"
-    },
-    {
-     "text": "Triggered for each Expressway host, the playbook searches firewall and proxy logs for the published attacker IPs (66.179.31.32 and 18.130.47.116) and flags any SMB, WinRM, SQL Server or GitLab connections from the appliance to internal systems. Hits open an incident with the evidence attached; blocking the IPs at the NGFW requires analyst approval.",
-     "title": "Expressway compromise hunt",
-     "type": "Playbook"
-    },
-    {
-     "text": "Until patching is finished, an NGFW or ACL rule that allows TCP 4371-4372 only between known cluster peers closes the path attackers used, faster than building any automation. Record the temporary rule in the change ticket so it is reviewed after the upgrade.",
-     "title": "NGFW restriction of cluster ports",
-     "type": "Better alternative"
-    },
-    {
-     "prompt": "You are a SOC analyst. Using the attached firewall, proxy and Expressway log results, summarise whether any Cisco Expressway host shows signs of CVE-2026-76466 exploitation: connections to 66.179.31.32 or 18.130.47.116, unexpected Python scripts under /mnt/harddisk, or Erlang 'nodeup wombat@127.0.0.1' entries. List affected hosts, first-seen times, and recommended containment steps, and flag gaps in log coverage.",
-     "text": "Use the team's Cortex AI assistant or approved LLM to turn raw hunt results into a short analyst summary. Treat the output as a draft that must be checked against the logs.",
-     "title": "Summarise Expressway IOC hits",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "Video collaboration gateway · Cisco Expressway",
-   "severity": "critical",
-   "source": "Help Net Security",
-   "summary": "An unauthenticated flaw in clustered Cisco Expressway-C and Expressway-E deployments allows root command execution. Patched on 21 October, it was exploited after a public proof of concept: F6 reported on 19 November that attackers breached two internet-facing nodes and pivoted to internal cluster nodes to steal credentials. CISA added it to KEV on 20 November.",
-   "timeline": [
-    {
-     "date": "2026-10-21",
-     "kind": "patched",
-     "label": "Cisco ships fixed releases",
-     "source": "The Hacker News",
-     "summary": "Cisco released fixed Expressway versions, including X15.5.20, for the hard-coded credential flaw.",
-     "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"
-    },
-    {
-     "date": "2026-11-19",
-     "kind": "exploited",
-     "label": "Exploitation reported by F6",
-     "source": "The Hacker News",
-     "summary": "F6 reported attackers gained root on four Expressway devices after a public PoC appeared.",
-     "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"
-    },
-    {
-     "date": "2026-11-20",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "Help Net Security",
-     "summary": "CISA listed CVE-2026-76466 in KEV alongside a VMware vCenter authentication bypass.",
-     "title": "Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466)",
-     "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/"
-    },
-    {
-     "date": "2026-11-23",
-     "kind": "reported",
-     "label": "IOCs and lateral movement detailed",
-     "source": "Help Net Security",
-     "summary": "Coverage published attacker IPs, script paths and Erlang log indicators for hunting.",
-     "title": "Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466)",
-     "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/"
-    }
-   ],
-   "title": "Cisco Expressway hard-coded credential flaw exploited for root and internal network access (CVE-2026-76466)",
-   "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-134624"
-   ],
-   "cvss": 9.3,
-   "date": "2026-11-23",
-   "exploited": true,
-   "fixedIn": "N-able fixed the hosted Mail Assure and SpamExperts Hosted Cloud service in build 20261121.1943; customers should rotate any API credentials used with the service.",
-   "kevAdded": "2026-11-23",
-   "kevDue": "2026-11-26",
-   "occurredDate": "2026-11-22",
-   "response": [
-    {
-     "text": "An XSOAR automation lists the integrations and service accounts that call the Mail Assure API and opens a rotation task for each credential. Analysts get one checklist of tokens to replace, and the actual revocation stays with the email team after approval.",
-     "title": "Rotate Mail Assure API tokens",
-     "type": "Automation"
-    },
-    {
-     "text": "This playbook pulls recent Mail Assure admin and API audit events plus mail-flow changes such as new routes, allow-lists or forwarding rules, and enriches any source IPs. It creates an incident summarising unexpected changes so the team can decide whether email filtering was tampered with.",
-     "title": "Third-party SaaS breach triage",
-     "type": "Playbook"
-    },
-    {
-     "prompt": "Draft a concise internal security advisory about N-able Mail Assure CVE-2026-134624, an authenticated SSRF fixed in build 20261121.1943 and found during a breach of one N-able hosted server. Explain the risk to our email filtering, the actions taken (API token rotation, audit-log review), what users should report, and who to contact. Keep it under 200 words and avoid speculation about attribution.",
-     "text": "Use the approved LLM to draft a short internal notice for teams that depend on Mail Assure. A human reviews it before sending.",
-     "title": "Draft MSP customer advisory",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "Email filtering SaaS · N-able Mail Assure",
-   "severity": "high",
-   "source": "The Hacker News",
-   "summary": "N-able disclosed on about 22 November an authenticated server-side request forgery flaw in Mail Assure and SpamExperts Hosted Cloud, found while investigating unauthorised access to one hosted server that caused a week-long outage. Tokens and credentials were rotated. CISA added the flaw to KEV on 23 November with a 26 November deadline; MSPs using the service should review API activity.",
-   "timeline": [
-    {
-     "date": "2026-11-22",
-     "kind": "disclosed",
-     "label": "N-able advisory published",
-     "source": "The Hacker News",
-     "summary": "N-able disclosed the SSRF flaw found during its hosted-cloud breach investigation.",
-     "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-     "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
-    },
-    {
-     "date": "2026-11-23",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "Daily CyberSecurity",
-     "summary": "CISA added the Mail Assure SSRF and a MONAI Label flaw to KEV.",
-     "title": "CISA Adds 2 Exploited Flaws to KEV: N-able MailAssure, MONAI Label",
-     "url": "https://securityonline.info/cisa-kev-monai-label-n-able-mailassure/"
-    },
-    {
-     "date": "2026-11-26",
-     "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "Daily CyberSecurity",
-     "summary": "US federal agencies had to remediate or stop using the service by this date.",
-     "title": "CISA Adds 2 Exploited Flaws to KEV: N-able MailAssure, MONAI Label",
-     "url": "https://securityonline.info/cisa-kev-monai-label-n-able-mailassure/"
-    }
-   ],
-   "title": "N-able Mail Assure SSRF exploited after hosted-cloud breach (CVE-2026-134624)",
-   "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-136716"
-   ],
+   "category": "Law & Government",
    "date": "2026-11-28",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "occurredDate": "2026-11-28",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "Malaysiakini",
+   "summary": "On nomination day, 28 November, Gabungan Parti Sarawak won 29 of the 82 Sarawak assembly seats unopposed, a state record that leaves it 13 seats short of a simple majority. The Election Commission listed 168 candidates. PKR, Amanah, Bersatu and Perikatan Nasional chose not to contest, and DAP added two candidates. Polling day is 12 December.",
+   "title": "GPS bags 29 seats uncontested, 13 short of outright win",
+   "url": "https://www.malaysiakini.com/news/890048-gps-wins-29-seats-uncontested-just-13-short-of-winning"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-25",
+   "sector": "Online regulation · courts",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "On 25 November MCMC announced two suits against Google LLC seeking RM300 million each. One alleges YouTube failed to act on harmful gambling, scam and fraud content; the other concerns content already covered by a High Court injunction. MCMC relies on the Communications and Multimedia Act 1998 and the Online Safety Act 2025. Fahmi later said Google's US$15 billion investment is unaffected.",
+   "title": "MCMC files RM600mil suit against Google",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/26/mcmc-files-rm600mil-suit-against-google"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "sector": "Courts · corruption",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "On 30 November the Kuala Lumpur High Court upheld the 15-year sentence of Otman Arsahd, the Youth and Sports Ministry's former finance secretary, on false-claim, abuse-of-position and money-laundering counts, and raised his total fine from RM284.2 million to RM377.69 million. Execution was stayed and bail raised to RM5 million while he appeals. He was first charged in 2016.",
+   "title": "Court dismisses appeal of ex-youth and sports ministry officer in graft case, fine increased to RM377.69mil",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/30/court-dismisses-appeal-of-ex-youth-and-sports-ministry-officer-in-graft-case-fine-increased-to-rm37769mil"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-120705",
+    "CVE-2026-129243"
+   ],
+   "cvss": 8.8,
+   "date": "2026-11-29",
    "exploited": true,
-   "fixedIn": "Drupal core 11.4.14, 11.3.23 and 10.6.23 (SA-CORE-2026-019); affected production sites must also run the update hook after upgrading.",
+   "fixedIn": "Upgrade GeoServer to 3.0.2, 2.28.6 or 2.27.7 (gs-wfs-core and gs-ows), with GeoTools gt-metadata 35.2, 34.6 or 33.7.",
    "kevAdded": "2026-11-27",
    "kevDue": "2026-11-30",
-   "occurredDate": "2026-11-25",
+   "occurredDate": "2026-11-24",
    "response": [
     {
-     "text": "Where Drupal hosts carry Cortex agents, XSIAM's vulnerability and exposure management views and an XQL query on the va_cves dataset list affected hosts faster than custom automation. Add the remaining web servers from the CMDB, since agentless sites will not appear.",
-     "title": "Use XSIAM vulnerability views",
-     "type": "Better alternative"
-    },
-    {
-     "text": "For each Drupal site, the playbook pulls web logs for requests to core/install.php and related installer paths and checks for new administrator accounts or changed settings since 18 November. Findings open an incident; taking a site offline or blocking at the WAF needs analyst approval.",
-     "title": "Drupal takeover compromise check",
-     "type": "Playbook"
-    },
-    {
-     "text": "A scheduled job checks each site's reported core version and whether the required update hook has run, then updates the patch ticket. It gives the team a daily list of sites still exposed.",
-     "title": "Track Drupal patch and update hook",
+     "text": "A scheduled XSIAM job runs an XQL query over the va_cves and va_endpoints datasets, together with asset inventory, to find hosts running GeoServer older than 2.27.7, 2.28.6 or 3.0.2. Each match opens an issue assigned to its owner, with internet exposure noted. Hosts without an agent should be cross-checked against external attack-surface data.",
+     "title": "Hunt exposed GeoServer instances",
      "type": "Job"
     },
     {
-     "prompt": "Review these Drupal web server log lines for signs of CVE-2026-136716 or CVE-2026-132165 exploitation: requests to core/install.php or installer paths on production sites, new admin account creation, or settings changes after 18 November 2026. Summarise suspicious source IPs, timestamps and affected sites, rate confidence, and list next containment steps.",
-     "text": "Ask the approved assistant to interpret web log extracts for signs of installer abuse. Analysts confirm every finding.",
-     "title": "Explain installer log findings",
+     "text": "This playbook triggers on WAF or NGFW alerts for unusual WFS requests, including prefixed service names such as x/WFS or stored-query creation and deletion. It enriches the source IPs with threat intelligence and pulls web logs for the affected GeoServer. An analyst must approve before the playbook blocks the IPs or isolates the server.",
+     "title": "WFS abuse triage playbook",
+     "type": "Playbook"
+    },
+    {
+     "text": "Until the upgrade is done, block or tightly restrict access to the /geoserver OWS and WFS endpoints from the internet with WAF or NGFW rules. This shuts the unauthenticated attack path quickly without building new automation. Remove the rule once the fixed version is confirmed.",
+     "title": "Virtual patch at WAF/NGFW",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Review the attached GeoServer access logs from the last 14 days. Flag requests to WFS or OWS endpoints that use prefixed service names (for example x/WFS), create or delete stored queries, or request local file paths or external URLs. Group them by source IP with first and last seen times and counts, and say which IPs need blocking. Keep it under 200 words and do not speculate past the evidence.",
+     "text": "Have the assistant review recent GeoServer web logs for signs of the exploitation pattern. Analysts get a short list of suspicious source IPs and requests to verify by hand.",
+     "title": "Summarise GeoServer exposure",
      "type": "AI prompt"
     }
    ],
-   "sector": "Web CMS · Drupal",
+   "sector": "Geospatial web server · GeoServer",
    "severity": "critical",
-   "source": "Security Affairs",
-   "summary": "A week after patching installer flaw CVE-2026-132165, Drupal disclosed on 25 November that a gap let attackers take over sites left in incomplete install states, and confirmed exploitation. CISA added CVE-2026-136716 to KEV in its 27 November alert with a 30 November deadline. Update since the earlier brief: it is now in KEV and the federal deadline falls today.",
+   "source": "Cloud Security Alliance",
+   "summary": "Two GeoServer flaws, an unauthenticated WFS file-read and SSRF bug (CVSS 8.6) and a prefixed-service authorization bypass (CVSS 8.8), are being chained toward remote code execution. Advisories were published on 24 November, watchTowr saw in-the-wild probing on 25 November, and CISA added both to KEV on 27 November with a 30 November deadline. Fixed releases have been available since October.",
    "timeline": [
     {
-     "date": "2026-11-18",
-     "kind": "event",
-     "label": "First installer flaw patched",
-     "source": "SecurityWeek",
-     "summary": "SA-CORE-2026-017 fixed CVE-2026-132165, which was exploited soon after.",
-     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-    },
-    {
-     "date": "2026-11-25",
-     "kind": "disclosed",
-     "label": "SA-CORE-2026-019 advisory",
-     "source": "SecurityWeek",
-     "summary": "Drupal disclosed CVE-2026-136716, an installer access bypass leading to site takeover.",
-     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-    },
-    {
-     "date": "2026-11-25",
+     "date": "2026-10-19",
      "kind": "patched",
-     "label": "Fixed core releases shipped",
-     "source": "SecurityWeek",
-     "summary": "Drupal 11.4.14, 11.3.23 and 10.6.23 shipped with a required update hook.",
-     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+     "label": "Fixed GeoServer builds available",
+     "source": "Cloud Security Alliance",
+     "summary": "Fixed 2.27.7, 2.28.6 and 3.0.2 builds were available from 19 October, per Eye Security.",
+     "title": "GeoServer Under Active Exploitation: KEV-Listed RCE Chains and the WeaveLotus Campaign",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-geoserver-kev-rce-chains-20261129-csa-styl/"
     },
     {
-     "date": "2026-11-26",
+     "date": "2026-11-24",
+     "kind": "disclosed",
+     "label": "GitHub security advisories published",
+     "source": "The Hacker News",
+     "summary": "GHSA advisories disclosed the file-read and authorization-bypass flaws and the wider RCE chain.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    },
+    {
+     "date": "2026-11-25",
      "kind": "exploited",
-     "label": "In-the-wild exploitation reported",
-     "source": "SecurityWeek",
-     "summary": "Coverage reported Drupal's confirmation that the new flaw is exploited in the wild.",
-     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+     "label": "watchTowr honeypots see exploitation",
+     "source": "The Hacker News",
+     "summary": "watchTowr saw multiple IPs creating, checking and deleting stored queries on its honeypots.",
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
     },
     {
      "date": "2026-11-27",
      "kind": "kev",
      "label": "Added to CISA KEV",
-     "source": "Security Affairs",
-     "summary": "CISA added CVE-2026-136716 with two GeoServer flaws to the KEV catalog.",
-     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
-     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+     "source": "Shattered",
+     "summary": "CISA added both GeoServer CVEs to KEV, citing evidence of active exploitation.",
+     "title": "CISA KEV Adds 2 GeoServer Flaws: Upgrade to 3.0.2",
+     "url": "https://shattered.io/cisa-kev-geoserver-cve-2026-120705-cve-2026-129243-patched-versions-nov-28"
     },
     {
      "date": "2026-11-30",
      "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "Security Affairs",
-     "summary": "US federal agencies must patch affected Drupal sites by this date.",
-     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
-     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+     "label": "CISA KEV remediation deadline",
+     "source": "Cloud Security Alliance",
+     "summary": "US federal civilian agencies must patch or mitigate both GeoServer flaws by today.",
+     "title": "GeoServer Under Active Exploitation: KEV-Listed RCE Chains and the WeaveLotus Campaign",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-geoserver-kev-rce-chains-20261129-csa-styl/"
     }
    ],
-   "title": "Drupal core installer site takeover follow-up flaw added to KEV (CVE-2026-136716)",
-   "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+   "title": "GeoServer unauthenticated WFS file read and authorization bypass chain exploited (CVE-2026-120705, CVE-2026-129243)",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-geoserver-kev-rce-chains-20261129-csa-styl/"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
+    "CVE-2026-133323",
+    "CVE-2026-133303",
+    "CVE-2026-133275",
+    "CVE-2026-133311",
+    "CVE-2026-133324"
    ],
-   "cvss": 9.2,
+   "cvss": 10,
    "date": "2026-11-25",
    "exploited": true,
-   "fixedIn": "PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35 (backports only for 8.1 and older); for appliances, apply each vendor's firmware fix and, for Check Point, the fix for CVE-2026-123039.",
-   "kevAdded": "2026-10-26",
-   "kevDue": "2026-10-29",
-   "occurredDate": "2026-10-21",
+   "fixedIn": "Apply the MiCollab 10.3 (10.3.0.18) security patch in Mitel KB000129195, or upgrade to a later release; restrict external access to the AWV component.",
+   "kevAdded": "2026-11-25",
+   "kevDue": "2026-11-28",
+   "occurredDate": "2026-11-16",
    "response": [
     {
-     "text": "The playbook queries Check Point and Palo Alto Networks gateway logs and any available file-integrity data for PHP webshells in portal template directories, /tmp/CPconfigdaemon, and SSH sessions from gateways to ESXi hosts. Matches raise a high-severity incident; isolating a gateway or ESXi host is left for analyst approval because of the outage risk.",
-     "title": "Gateway webshell and wiper hunt",
+     "text": "An automation queries asset inventory and the va_cves dataset for MiCollab servers at 10.3.0.18 or earlier, then checks NGFW logs for inbound internet traffic to the AWV web paths. The analyst gets a list of exposed, unpatched servers with their owners. It only reads data and changes nothing.",
+     "title": "Find MiCollab AWV exposure",
+     "type": "Automation"
+    },
+    {
+     "text": "When a MiCollab host raises EDR alerts for unusual child processes from the web service, or makes unexpected outbound connections, this playbook collects process trees, file uploads and web logs. It also checks for web shells in the AWV upload directories. An analyst must approve before the host is isolated, because isolating it can disrupt voice and conferencing.",
+     "title": "MiCollab compromise triage",
      "type": "Playbook"
     },
     {
-     "text": "A weekly job compares appliance firmware versions from the asset inventory with vendor fixed versions and opens or updates tickets for each vendor still pending. Analysts get one view of which edge devices still bundle a vulnerable PHP.",
-     "title": "Appliance firmware tracker",
-     "type": "Job"
-    },
-    {
-     "text": "Restricting or turning off internet-facing Mobile Access and management portals, or putting them behind VPN-only access, removes the entry point quickly while vendor fixes are incomplete. Recording the change in the ticket keeps the exception visible.",
-     "title": "Disable exposed portals now",
+     "text": "Mitel's own mitigation is to restrict external access to the AWV component, which an NGFW policy can do in minutes. Apply it now and patch during the next maintenance window. Afterwards, confirm with an external scan that the AWV paths can no longer be reached from the internet.",
+     "title": "Restrict AWV external access",
      "type": "Better alternative"
     },
     {
-     "prompt": "From the attached asset inventory and vulnerability scan export, list every system running PHP older than 8.5.12, 8.4.27, 8.3.36 or 8.2.35, and every network appliance (Palo Alto Networks, Check Point, Fortinet, Juniper and others) that may bundle PHP and is exposed to the internet. Rank them by exposure and criticality for CVE-2026-109618 and CVE-2026-109619 and suggest interim mitigations.",
-     "text": "Have the approved assistant turn scanner and inventory exports into a prioritised exposure list. Analysts confirm versions before acting.",
-     "title": "Map PHP exposure across estate",
+     "prompt": "Write a brief, plain-English notice to our telephony team. Mitel MiCollab 10.3.0.18 and earlier have five vulnerabilities (MISA-2026-0012) that are actively exploited, including CVE-2026-133323 (CVSS 10, unauthenticated command injection). Ask them to apply the KB000129195 patch or upgrade, to restrict internet access to the AWV component today, and to confirm completion by reply. Keep it under 150 words.",
+     "text": "Have the assistant draft a short patch notice for the telephony team. It saves the analyst time and keeps the message accurate.",
+     "title": "Draft MiCollab patch notice",
      "type": "AI prompt"
     }
    ],
-   "sector": "Bundled runtime in firewalls · PHP",
+   "sector": "Unified communications · Mitel MiCollab",
    "severity": "critical",
-   "source": "BleepingComputer",
-   "summary": "Two PHP remote code execution bugs patched on 21 October are now being used against network appliances that bundle PHP. Check Point Research documented gateway intrusions chained with a root flaw and an ESXi wiper, and Eclypsium's report on 25 November says Palo Alto Networks and Check Point products are affected while fixes from several other vendors remain partial or missing.",
+   "source": "Ostorlab",
+   "summary": "Mitel's 16 November advisory MISA-2026-0012 covers five flaws in the MiCollab audio, web and video conferencing component, among them a CVSS 10.0 unauthenticated blind command injection and a CVSS 9.0 XML injection. CVE records followed on 19 November, and CISA added all five to KEV on 25 November as actively exploited. No public proof of concept has been reported.",
    "timeline": [
     {
-     "date": "2026-10-17",
-     "kind": "exploited",
-     "label": "First exploitation attempts seen",
-     "source": "SOCRadar",
-     "summary": "Exploitation attempts began four days before PHP released fixes.",
-     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
-     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+     "date": "2026-11-16",
+     "kind": "disclosed",
+     "label": "Mitel advisory MISA-2026-0012 issued",
+     "source": "Mitel",
+     "summary": "Mitel disclosed five MiCollab AWV flaws affecting 10.3.0.18 and earlier.",
+     "title": "Mitel Product Security Advisory MISA-2026-0012",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
     },
     {
-     "date": "2026-10-20",
-     "kind": "event",
-     "label": "Details leak, CERT-EU advisory",
-     "source": "SOCRadar",
-     "summary": "Details leaked ahead of coordinated disclosure and CERT-EU issued advisory 2026-018.",
-     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
-     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
-    },
-    {
-     "date": "2026-10-21",
+     "date": "2026-11-16",
      "kind": "patched",
-     "label": "PHP security releases",
-     "source": "SOCRadar",
-     "summary": "PHP shipped 8.5.12, 8.4.27, 8.3.36 and 8.2.35 with fixes.",
-     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
-     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+     "label": "Patch for MiCollab 10.3 released",
+     "source": "Mitel",
+     "summary": "A security patch for MiCollab 10.3.0.18 was published in KB000129195.",
+     "title": "Mitel Product Security Advisory MISA-2026-0012",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
     },
     {
-     "date": "2026-10-26",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "SOCRadar",
-     "summary": "CISA added both PHP2Shell flaws to the KEV catalog.",
-     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
-     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
+     "date": "2026-11-19",
+     "kind": "event",
+     "label": "CVE records published",
+     "source": "Ostorlab",
+     "summary": "CVE IDs for all five MiCollab flaws were published.",
+     "title": "Mitel MiCollab AWV Command Injection Exploited (CVE-2026-133323)",
+     "url": "https://blog.ostorlab.co/mitel-micollab-awv-command-injection-cve-2026-133323.html"
     },
     {
-     "date": "2026-10-29",
-     "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "SOCRadar",
-     "summary": "US federal agencies had to remediate affected PHP systems by this date.",
-     "title": "PHP2Shell CVE-2026-109618 & 109619: Affected Versions & Fix",
-     "url": "https://socradar.io/blog/php2shell-cve-2026-109618-cve-2026-109619/"
-    },
-    {
-     "date": "2026-11-12",
-     "kind": "reported",
-     "label": "Check Point gateway wiper attacks",
-     "source": "Check Point Research",
-     "summary": "Check Point detailed gateway intrusions chained to root, a backdoor and an ESXi wiper.",
-     "title": "PHP2Shell Exploitation on Check Point Gateway",
-     "url": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"
+     "date": "2026-11-24",
+     "kind": "event",
+     "label": "Advisory updated with CVE IDs",
+     "source": "Mitel",
+     "summary": "Mitel issued revision 2.0 of the advisory, adding the CVE numbers.",
+     "title": "Mitel Product Security Advisory MISA-2026-0012",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
     },
     {
      "date": "2026-11-25",
-     "kind": "reported",
-     "label": "Appliance supply-chain warning",
-     "source": "BleepingComputer",
-     "summary": "Eclypsium reported partial or missing PHP2Shell fixes across several appliance vendors.",
-     "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityOnline",
+     "summary": "CISA listed all five MiCollab flaws as exploited in the wild.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "Ostorlab",
+     "summary": "The KEV deadline for four of the MiCollab CVEs passed; CVE-2026-133311 is due 9 December.",
+     "title": "Mitel MiCollab AWV Command Injection Exploited (CVE-2026-133323)",
+     "url": "https://blog.ostorlab.co/mitel-micollab-awv-command-injection-cve-2026-133323.html"
     }
    ],
-   "title": "PHP2Shell PHP RCE flaws exploited on firewall gateways with ESXi wiper (CVE-2026-109618, CVE-2026-109619)",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+   "title": "Mitel MiCollab AWV unauthenticated command injection exploited (CVE-2026-133323, CVE-2026-133303)",
+   "url": "https://blog.ostorlab.co/mitel-micollab-awv-command-injection-cve-2026-133323.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-133469"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-25",
+   "exploited": true,
+   "fixedIn": "Upgrade xo-server to 5.213.1 or 5.211.2 (Xen Orchestra 6.10.0 or 6.9.1 channels), keep XO off the internet, and rotate secrets on any exposed instance.",
+   "kevAdded": "2026-11-25",
+   "kevDue": "2026-11-28",
+   "occurredDate": "2026-11-10",
+   "response": [
+    {
+     "text": "A daily job pulls Xen Orchestra and xo-server versions from CMDB or inventory and opens an issue for anything older than 5.211.2 or 5.213.1. It also flags XO instances that the external attack-surface view shows as reachable from the internet. Owners get a single ticket per instance with the fixed version to install.",
+     "title": "Daily XO version check",
+     "type": "Job"
+    },
+    {
+     "text": "This playbook searches XSIAM for the published indicators: connections to 91.211.251.112:8001, the cron files /etc/cron.d/zz-ustar and zz-ustar2, the /.ustar5 and /.ustar6 files, and a VM named pivot2. Any hits create a high-severity incident, attached to the affected pool. An analyst must approve before hosts are isolated or VMs shut down.",
+     "title": "XCP-ng takeover hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "The vendor suggests blocking empty authentication tokens at a WAF or reverse proxy and keeping XO off the internet. Together these close the bypass faster than building automation. After patching, rotate XO credentials and API tokens.",
+     "title": "Block empty auth tokens at proxy",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Virtualisation management · Vates Xen Orchestra",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "Vates advisory VSA-2026-062 describes an authentication bypass in Xen Orchestra: an empty object sent as the authentication token is accepted and grants Admin rights, which can lead to root takeover of XCP-ng hosts. Exploitation was reported on 10 November, with indicators including cron persistence files. The flaw received CVE-2026-133469 (CVSS 9.8) and was added to CISA KEV on 25 November.",
+   "timeline": [
+    {
+     "date": "2026-11-10",
+     "kind": "exploited",
+     "label": "Exploitation reported by The Hacker News",
+     "source": "The Hacker News",
+     "summary": "Attackers abused the VSA-2026-062 bypass to gain Admin access and take over XCP-ng nodes.",
+     "title": "Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html"
+    },
+    {
+     "date": "2026-11-10",
+     "kind": "patched",
+     "label": "Fixed xo-server releases available",
+     "source": "The Hacker News",
+     "summary": "Fixes shipped in xo-server 5.211.2 and 5.213.1 (Xen Orchestra 6.9.1 and 6.10.0).",
+     "title": "Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityOnline",
+     "summary": "CISA added CVE-2026-133469 to KEV as exploited; a public Nuclei template exists.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "SecurityOnline",
+     "summary": "The federal remediation deadline for the November 25 KEV batch passed.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    }
+   ],
+   "title": "Xen Orchestra authentication bypass exploited to hijack XCP-ng hosts (CVE-2026-133469)",
+   "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-103406"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-25",
+   "exploited": true,
+   "fixedIn": "Upgrade Session Smart Router and Conductor to 7.0.5, 7.1.7 or 7.2.3 or later (JSA112183).",
+   "kevAdded": "2026-11-25",
+   "kevDue": "2026-11-28",
+   "occurredDate": "2026-10-28",
+   "response": [
+    {
+     "text": "An automation lists Session Smart Router and Conductor devices from the network management or CMDB integration and compares each version against 7.0.5, 7.1.7 and 7.2.3. The analyst gets a table of vulnerable devices by site. Upgrades are handed to the network team through the ticketing integration.",
+     "title": "Inventory Session Smart versions",
+     "type": "Automation"
+    },
+    {
+     "text": "Triggered by NGFW or NDR alerts for unexpected management-plane traffic or new outbound connections from Session Smart devices, this playbook gathers the device logs, config diffs and recent admin sessions. It enriches any external IPs involved. An analyst must approve before management access is blocked, since that could cut off branch connectivity.",
+     "title": "Router compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Explain to our network operations team, in under 150 words, why CVE-2026-103406 in Juniper Session Smart Router and Conductor (CVSS 9.8, unauthenticated command injection, exploited and listed in CISA KEV on 25 Nov 2026) needs an emergency upgrade to 7.0.5, 7.1.7 or 7.2.3. Suggest interim steps: restrict management-plane access to trusted admin networks and review recent admin logins.",
+     "text": "Have the assistant write a short risk explanation for network owners. It helps them prioritise the upgrade over routine change work.",
+     "title": "Explain risk to network team",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "SD-WAN router · Juniper Session Smart",
+   "severity": "critical",
+   "source": "Ostorlab",
+   "summary": "A CVSS 9.8 unauthenticated OS command injection in Juniper Session Smart Router and Conductor key management can be triggered with a crafted Salt minion ID. Juniper fixed it in its 28 October bulletin JSA112183 and on 24 November reported at least one case of malicious exploitation. CISA added the flaw to KEV on 25 November.",
+   "timeline": [
+    {
+     "date": "2026-10-28",
+     "kind": "disclosed",
+     "label": "Juniper bulletin JSA112183 published",
+     "source": "Ostorlab",
+     "summary": "Juniper disclosed 18 internally found Session Smart flaws, including CVE-2026-103406.",
+     "title": "Juniper Session Smart Router RCE, Exploited (CVE-2026-103406)",
+     "url": "https://blog.ostorlab.co/juniper-session-smart-router-rce-cve-2026-103406.html"
+    },
+    {
+     "date": "2026-10-28",
+     "kind": "patched",
+     "label": "Fixed 7.0.5, 7.1.7, 7.2.3 released",
+     "source": "Ostorlab",
+     "summary": "Fixed Session Smart Router and Conductor releases were made available.",
+     "title": "Juniper Session Smart Router RCE, Exploited (CVE-2026-103406)",
+     "url": "https://blog.ostorlab.co/juniper-session-smart-router-rce-cve-2026-103406.html"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "exploited",
+     "label": "Juniper SIRT reports exploitation",
+     "source": "Ostorlab",
+     "summary": "Juniper updated the bulletin to report at least one malicious exploitation instance.",
+     "title": "Juniper Session Smart Router RCE, Exploited (CVE-2026-103406)",
+     "url": "https://blog.ostorlab.co/juniper-session-smart-router-rce-cve-2026-103406.html"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityOnline",
+     "summary": "CISA added CVE-2026-103406 to KEV in a 10-entry batch.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "Ostorlab",
+     "summary": "The federal remediation deadline for CVE-2026-103406 passed.",
+     "title": "Juniper Session Smart Router RCE, Exploited (CVE-2026-103406)",
+     "url": "https://blog.ostorlab.co/juniper-session-smart-router-rce-cve-2026-103406.html"
+    }
+   ],
+   "title": "Juniper Session Smart Router and Conductor command injection exploited (CVE-2026-103406)",
+   "url": "https://blog.ostorlab.co/juniper-session-smart-router-rce-cve-2026-103406.html"
   }
  ],
- "generatedAt": "2026-11-30T07:31:16+08:00",
+ "generatedAt": "2026-11-30T20:34:31+08:00",
  "scanDate": "2026-11-30",
  "threatLevel": {
   "level": "Medium",
