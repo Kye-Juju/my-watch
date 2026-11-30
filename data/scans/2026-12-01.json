@@ -1,0 +1,611 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "AFP via Yahoo News",
+   "summary": "An AFP fact-check published on 26 November traced viral WhatsApp claims that Malaysian banks would freeze withdrawals back to a hack of Bank Rakyat's corporate website, which Fahmi Fadzil said changed only the site's appearance and exposed no data. Bank Negara said on 11 November it had issued no such order, and NACSA urged the public not to make panic withdrawals.",
+   "title": "Fearmongering cash withdrawal messages spread after Malaysian bank website hack",
+   "url": "https://www.yahoo.com/news/world/articles/fearmongering-cash-withdrawal-messages-spread-025634726.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Launching the National Security Policy 2026-2030 on 26 November, Prime Minister Anwar Ibrahim said Malaysia faces thousands, possibly tens of thousands, of cyberattacks daily. He called for new specialised units in ministries, tighter coordination between the Home and Defence ministries and the National Security Council, and a special briefing for MPs the following week.",
+   "title": "M'sia boosting readiness for sophisticated security threats, says PM",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/26/m039sia-boosting-readiness-for-sophisticated-security-threats-says-pm"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-29",
+   "region": "Malaysia",
+   "sector": "National security · policy",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "The Star's 29 November editorial weighs Malaysia's cyber exposure after the Prime Minister's warning of daily attacks and Home Ministry figures showing RM7.33 billion lost to online scams since 2023, RM1.56 billion of it in the first ten months of 2026. It welcomes cybersecurity's own focus area in the new security policy but urges faster information sharing, drills and scrutiny of smaller contractors.",
+   "title": "Putting our cyber defences to the test",
+   "url": "https://www.thestar.com.my/opinion/columnists/the-star-says/2026/11/29/putting-our-cyber-defences-to-the-test"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · NCII",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "On 30 November Communications Minister Fahmi Fadzil directed MCMC to study a migration to quantum-safe communications so that national data and National Critical Information Infrastructure are protected from hacking, including by foreign intelligence services. He spoke a day after the Prime Minister warned of rising Mossad activity in neighbouring countries, and said MCMC had not yet reported any specific activity.",
+   "title": "Fahmi tells MCMC to study quantum-safe communications to protect Malaysia's national data from foreign espionage",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/fahmi-tells-mcmc-to-study-quantum-safe-communications-to-protect-malaysias-national-data-from-foreign-espionage/245388"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "United Kingdom",
+   "sector": "Government · welfare services",
+   "severity": "critical",
+   "source": "TechCrunch",
+   "summary": "Prime Minister Andy Burnham told MPs on 30 November that the attack on the Department for Work and Pensions was likely AI-enabled, judging by its speed. The department took many public-facing systems offline after detecting the intrusion last week; payments continue but new claims are disrupted. Officials say there is no evidence yet that personal data was stolen, and restoration is ongoing.",
+   "title": "UK says cyberattack on welfare department was 'AI-enabled'",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "United States",
+   "sector": "Defence · cloud platform",
+   "severity": "high",
+   "source": "Reuters via Insurance Journal",
+   "summary": "Reuters reported on 30 November, citing three sources, that hackers breached the US Air Force's Cloud One platform, run with major cloud providers. The intrusion, found during an upgrade within roughly the past month, paused application migrations, blocked updates and led to some admin rights being revoked. US Cyber Command is investigating; the attacker, scope and any data theft remain unknown and the Air Force declined comment.",
+   "title": "Hackers Breach Air Force Flagship Cloud One Computing Platform",
+   "url": "https://www.insurancejournal.com/news/national/2026/11/30/893864.htm"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-19",
+   "region": "Canada (global customers)",
+   "sector": "Identity · password manager",
+   "severity": "high",
+   "source": "Cybersecurity Dive",
+   "summary": "1Password confirmed an attacker used a compromised employee GitHub account, from around 19 November, to copy source code, push malicious code to backend services and reach CI/CD systems. Names, emails, account identifiers and some invitation and recovery tokens were taken for a small number of notified users; vaults were not accessed. The firm rotated credentials and warned customers about phishing.",
+   "title": "1Password says hacker breached employee GitHub account and stole limited customer data",
+   "url": "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-27",
+   "region": "Switzerland (global)",
+   "sector": "Sports body · corporate data",
+   "severity": "high",
+   "source": "Security Affairs",
+   "summary": "FIFA confirmed on 26 November that attackers accessed a limited set of personal and business information and said it is working with law enforcement, without giving dates or technical details. A new group, the Handsome Boy Hacking Club, claimed the breach and appears to claim a 12 GB leak; that volume is the group's own unverified claim.",
+   "title": "FIFA Confirms a Cyberattack, Hackers Claim 12 GB of Internal Files",
+   "url": "https://securityaffairs.com/204100/data-breach/fifa-confirms-a-cyberattack-hackers-claim-12-gb-of-internal-files.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-04",
+   "region": "Germany (global customers)",
+   "sector": "Payments · software reseller",
+   "severity": "high",
+   "source": "Fox News",
+   "summary": "Software payment processor Cleverbridge confirmed that an unauthorised party who got into part of its production environment, detected on 4 November, copied stored payment card data including card numbers, expiry dates and CVV codes. It began notifying affected customers on 20 November and says a small percentage of customers were hit; the investigation and the list of affected merchant brands remain open.",
+   "title": "Hackers steal credit card numbers and CVV codes in major breach",
+   "url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-29",
+   "occurredDate": "2026-11-29",
+   "region": "Ghana",
+   "sector": "Banking · central bank",
+   "severity": "critical",
+   "source": "3News",
+   "summary": "In a 29 November statement, the Bank of Ghana tied recent disruptions to banking and digital payment services to cyber attacks on several sectors, including finance, while saying customer deposits appear safe. It cut daily limits on mobile money wallets and bank accounts with immediate effect and is working with the Cyber Security Authority, banks and GhIPSS. Some outages dated back to 25 November.",
+   "title": "Bank of Ghana links payment outages to cyber attacks and cuts daily limits",
+   "url": "https://3news.com/business/banking/bog-cyber-attacks-transaction-limits"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-27",
+   "region": "Thailand & Philippines",
+   "sector": "Government · military espionage",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "SOCRadar research reported on 27 November describes a suspected Vietnam-linked espionage group, tracked as WeaveLotus, targeting Southeast Asian military, government and legislative bodies with interest in South China Sea issues. Reporting says several Thai and Philippine agencies were breached and files stolen. Malaysian agencies with South China Sea equities should treat the campaign as relevant regional threat intelligence.",
+   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "The Star (Bernama)",
+   "summary": "The Dewan Rakyat passed the Finance Bill 2026 by voice vote on 30 November, amending five Acts including the Income Tax Act and Stamp Act to carry Budget 2027 measures. MSME tax rates drop one point to 14% on the first RM150,000 and 16% on the next RM450,000, and purchase orders and quotations are now exempt from stamp duty.",
+   "title": "Dewan Rakyat passes Finance Bill 2026",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/30/dewan-rakyat-passes-finance-bill-2026"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Winding up debate on the Supply Bill 2027 in the Dewan Negara on 30 November, Anwar Ibrahim said the goods and services tax will not return for now because households' ability to cope with living costs outweighs tax efficiency. He acknowledged arguments for GST and noted Barisan Nasional's pledge to reintroduce it after the next general election.",
+   "title": "Cost of living comes first, PM Anwar says as govt keeps GST on hold",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/cost-of-living-comes-first-pm-anwar-says-as-govt-keeps-gst-on-hold/245383"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "sector": "Courts · enforced disappearances",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "A three-judge Court of Appeal bench led by Justice Wong Kian Kheong reserved judgment on 30 November in the government's and police's appeals against High Court awards of RM37 million to Pastor Raymond Koh's family and over RM3 million to activist Amri Che Mat's family. The High Court had found the state liable for both disappearances; no decision date was set.",
+   "title": "Court of Appeal reserves ruling on govt bid to overturn RM40m damages over Pastor Koh, Amri Che Mat disappearances",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/court-of-appeal-reserves-ruling-on-govt-bid-to-overturn-rm40m-damages-over-pastor-koh-amri-che-mat-disappearances/245406"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "label": "Sarawak state election early voting"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "sector": "Elections",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "The Election Commission said on 30 November it issued 16,159 postal ballots for the Sarawak state election, mostly to election officials, police, military and media, with 606 for voters abroad. None went to the 29 seats GPS won unopposed on 28 November, which exempts more than 632,000 voters. Early voting is on 8 December and polling on 12 December.",
+   "title": "EC Issues 16,159 Postal Ballot Papers For 13th Sarawak State Election",
+   "url": "https://www.bernama.com/en/general/news.php?id=2641679"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "sector": "Government directive",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Investment, Trade and Industry Minister Sim Tze Tzin told the Dewan Negara on 30 November that all data centre operators in Malaysia must comply with a US interim final rule on facilities using chips of 5nm and below. A Mida directive also bars renting space to, hosting or serving US-listed entities, and the government will monitor export risks through 2027.",
+   "title": "Miti: Malaysia to enforce US rules on data centres using advanced American chips",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/miti-malaysia-to-enforce-us-rules-on-data-centres-using-advanced-american-chips/245322"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "sector": "Pardons & courts",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Opposition Leader Hamzah Zainuddin and PN whip Takiyuddin Hassan on 26 November questioned how Pardons Board minutes on Najib's house arrest were declassified, after Anwar told Parliament on 24 November it was to support the AGC's court reply to the Bar. They said the Bar had not received the document while excerpts circulated online, and asked whether the King was consulted.",
+   "title": "Perikatan seeks clarification on declassification of Pardons Board minutes",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/perikatan-seeks-clarification-on-declassification-of-pardons-board-minutes/244864"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "milestones": [
+    {
+     "date": "2027-01-12",
+     "label": "Mention of former Undang Sungei Ujong sedition case"
+    }
+   ],
+   "occurredDate": "2026-11-27",
+   "sector": "Rulers & courts",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Seremban Sessions Court on 27 November stayed the sedition prosecution of former Undang Luak Sungei Ujong Mubarak Thahak until the High Court decides constitutional questions about his status and the court's jurisdiction. Prosecutors argued he was removed from the post on 13 May 2025, before being charged, and sought an arrest warrant over his absence. The case returns for mention on 12 January.",
+   "title": "Court halts sedition case against former Undang Sungei Ujong pending High Court ruling",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/27/court-halts-sedition-case-against-former-undang-sungei-ujong-pending-high-court-ruling/245002"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-25",
+   "sector": "Online regulation · courts",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "On 25 November MCMC announced two suits against Google LLC seeking RM300 million each. One alleges YouTube failed to act on harmful gambling, scam and fraud content; the other concerns content already covered by a High Court injunction. MCMC relies on the Communications and Multimedia Act 1998 and the Online Safety Act 2025. Fahmi later said Google's US$15 billion investment is unaffected.",
+   "title": "MCMC files RM600mil suit against Google",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/26/mcmc-files-rm600mil-suit-against-google"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136716",
+    "CVE-2026-132165"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-27",
+   "exploited": true,
+   "fixedIn": "Upgrade to Drupal 11.4.14, 11.3.23 or 10.6.23 and run update.php afterwards; until then block remote access to /core/install.php.",
+   "kevAdded": "2026-11-27",
+   "kevDue": "2026-11-30",
+   "occurredDate": "2026-11-25",
+   "response": [
+    {
+     "text": "Run an XQL query across web proxy, WAF and web server logs for requests to /core/install.php or install.php since 18 November and feed hits into a triage incident. Analysts get a list of exposed Drupal hosts and source IPs already probing them. Treat any successful 200 response as a potential compromise.",
+     "title": "Hunt install.php requests",
+     "type": "Automation"
+    },
+    {
+     "text": "Block external access to /core/install.php on the WAF or NGFW for every Drupal site, which closes both CVEs immediately without waiting for change windows. This is simpler and safer than building automation for exposure. Keep the rule until upgrades and update.php runs are verified.",
+     "title": "WAF virtual patch install.php",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook that, for each Drupal host, pulls the core version, checks for changes to user 1 and new admin accounts, and opens a ticket to the site owner with the fixed version. Analysts get a per-site status of patched, exposed or suspicious. Escalate suspicious sites to IR before any rebuild.",
+     "title": "Drupal compromise check",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Using the attached XQL results of requests to install.php and our Drupal asset list, summarise which sites are exposed to CVE-2026-136716 and CVE-2026-132165, which show suspicious hits since 18 November 2026, and which are patched to 11.4.14, 11.3.23 or 10.6.23. Give a prioritised action list with owners, in under 200 words.",
+     "text": "Have the Cortex AI assistant turn hunt and asset results into a short exposure summary for management. It saves analysts writing time and keeps the message consistent. Review the output before sending.",
+     "title": "Summarise Drupal exposure",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web CMS · Drupal",
+   "severity": "critical",
+   "source": "Security Affairs",
+   "summary": "A week after fixing the Fail2Install installer flaw (CVE-2026-132165) on 18 November, Drupal disclosed on 25 November a related access bypass, CVE-2026-136716, that lets attackers take over sites where install.php is still reachable, and confirmed exploitation in the wild. CISA added CVE-2026-132165 to KEV on 24 November and CVE-2026-136716 on 27 November, with a 30 November federal deadline.",
+   "timeline": [
+    {
+     "date": "2026-11-18",
+     "kind": "patched",
+     "label": "Fail2Install fix released",
+     "source": "BleepingComputer",
+     "summary": "Drupal SA-CORE-2026-017 fixed CVE-2026-132165 in 10.6.22, 11.3.22 and 11.4.13.",
+     "title": "Drupal patches critical RCE flaw, warns exploits may surface quickly",
+     "url": "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "kev",
+     "label": "CVE-2026-132165 added to KEV",
+     "source": "SecurityWeek",
+     "summary": "CISA listed the Fail2Install installer flaw as exploited.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "disclosed",
+     "label": "SA-CORE-2026-019 published",
+     "source": "SecurityWeek",
+     "summary": "Drupal disclosed CVE-2026-136716, a site-takeover gap left by the earlier installer fix.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "patched",
+     "label": "Fixed releases 11.4.14/11.3.23/10.6.23",
+     "source": "SecurityWeek",
+     "summary": "Drupal shipped fixed core releases and told admins to run the update hook.",
+     "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "exploited",
+     "label": "Drupal confirms in-the-wild attacks",
+     "source": "Security Affairs",
+     "summary": "Drupal said CVE-2026-136716 was already being exploited and advised checking user 1 changes.",
+     "title": "Drupal Warns of New Critical Flaw Exploited in the Wild",
+     "url": "https://securityaffairs.com/204085/security/drupal-warns-of-new-critical-flaw-exploited-in-the-wild.html"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "kev",
+     "label": "CVE-2026-136716 added to KEV",
+     "source": "Security Affairs",
+     "summary": "CISA added the installer access bypass alongside two GeoServer flaws.",
+     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "due",
+     "label": "CISA federal remediation deadline",
+     "source": "Security Affairs",
+     "summary": "Federal agencies had to patch the 27 November KEV additions by this date.",
+     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    }
+   ],
+   "title": "Drupal core installer access bypass and Fail2Install RCE exploited (CVE-2026-136716, CVE-2026-132165)",
+   "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "cvss": 9.3,
+   "date": "2026-11-30",
+   "exploited": true,
+   "fixedIn": "Upgrade Rejetto HFS to 3.2.1 or later, ideally the latest 3.3.x stable release (3.3.4 at last report).",
+   "kevAdded": "2026-11-30",
+   "occurredDate": "2026-07-13",
+   "response": [
+    {
+     "text": "Check XSIAM's Vulnerability & Exposure Management Emerging Vulnerabilities view and Vulnerability Intelligence for CVE-2026-61500 to see affected agent-covered hosts, then track fixes in the issue Work Plan. This avoids building custom detection for a niche product. Hosts without an agent still need a network scan.",
+     "title": "Use VEM Emerging Vulnerabilities",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job queries the va_cves dataset and external attack-surface results for HFS installs and open HFS ports, then updates one tracking incident. Analysts see the shrinking list of vulnerable servers each day. The job only reports and never stops services itself.",
+     "title": "Daily HFS exposure sweep",
+     "type": "Job"
+    },
+    {
+     "text": "When an HFS host shows admin logins from unknown IPs or new child processes from hfs.exe, the playbook collects process and network artefacts and proposes endpoint isolation. Analysts get evidence bundled for triage. Isolation runs only after analyst approval.",
+     "title": "Contain compromised HFS host",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "File transfer server · Rejetto HFS",
+   "severity": "critical",
+   "source": "WindowsForum",
+   "summary": "CISA added CVE-2026-61500 to KEV on 30 November. The flaw in Rejetto HTTP File Server 3.0.0 to 3.2.0 uses a predictable signing key, letting unauthenticated attackers forge admin sessions and run code. It was fixed in 3.2.1 on 13 July; Horizon3 published technical details on 30 September and VulnCheck saw exploitation attempts from 1 October.",
+   "timeline": [
+    {
+     "date": "2026-07-13",
+     "kind": "disclosed",
+     "label": "CVE published, vendor fix",
+     "source": "BleepingComputer",
+     "summary": "The session-forgery flaw was published as CVE-2026-61500.",
+     "title": "Rejetto HFS servers now actively scanned for critical RCE flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/rejetto-hfs-servers-now-actively-scanned-for-critical-rce-flaw/"
+    },
+    {
+     "date": "2026-07-13",
+     "kind": "patched",
+     "label": "HFS 3.2.1 released",
+     "source": "BleepingComputer",
+     "summary": "Rejetto shipped HFS 3.2.1 fixing the predictable signing key.",
+     "title": "Rejetto HFS servers now actively scanned for critical RCE flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/rejetto-hfs-servers-now-actively-scanned-for-critical-rce-flaw/"
+    },
+    {
+     "date": "2026-09-30",
+     "kind": "event",
+     "label": "Horizon3 publishes attack chain",
+     "source": "BleepingComputer",
+     "summary": "Horizon3 released a technical write-up and proof of concept.",
+     "title": "Rejetto HFS servers now actively scanned for critical RCE flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/rejetto-hfs-servers-now-actively-scanned-for-critical-rce-flaw/"
+    },
+    {
+     "date": "2026-10-01",
+     "kind": "exploited",
+     "label": "VulnCheck sees exploitation attempts",
+     "source": "eSecurityPlanet",
+     "summary": "VulnCheck canaries recorded attacks against exposed HFS instances.",
+     "title": "Rejetto HFS CVE-2026-61500 Under Active Exploitation",
+     "url": "https://www.esecurityplanet.com/cybersecurity-threats/news-rejetto-hfs-cve-2026-61500-exploitation/"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "WindowsForum",
+     "summary": "CISA listed CVE-2026-61500 as known exploited.",
+     "title": "CISA Adds Exploited Rejetto HFS RCE and TYPO3 Upload Path Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-exploited-rejetto-hfs-rce-and-typo3-upload-path-flaws-to-kev-catalog.454684/"
+    }
+   ],
+   "title": "Rejetto HFS weak-PRNG admin session forgery leading to RCE exploited (CVE-2026-61500)",
+   "url": "https://windowsforum.com/news/cisa-adds-exploited-rejetto-hfs-rce-and-typo3-upload-path-flaws-to-kev-catalog.454684/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125160"
+   ],
+   "cvss": 6.3,
+   "date": "2026-11-30",
+   "exploited": true,
+   "fixedIn": "Upgrade to TYPO3 13.4.40 LTS or 14.3.12 LTS, or ELTS 12.4.52, 11.5.57 or 10.4.63.",
+   "kevAdded": "2026-11-30",
+   "kevDue": "2026-12-14",
+   "milestones": [
+    {
+     "date": "2026-12-14",
+     "label": "CISA deadline to fix TYPO3 CVE-2026-125160"
+    }
+   ],
+   "occurredDate": "2026-11-17",
+   "response": [
+    {
+     "text": "An automation enriches the web asset inventory with TYPO3 version banners and flags sites below the fixed releases. Analysts get a short list of owners to chase. It reads only and makes no changes.",
+     "title": "Find TYPO3 sites and versions",
+     "type": "Automation"
+    },
+    {
+     "text": "A scheduled XQL job looks for bulk or unauthenticated requests to TYPO3 form upload storage paths and raises an alert on spikes. Analysts get early warning of data scraping. Tune thresholds per site to avoid noise.",
+     "title": "Watch form upload paths",
+     "type": "Job"
+    },
+    {
+     "prompt": "Draft a brief email to web application owners explaining that TYPO3 CVE-2026-125160 (form upload information disclosure) is exploited and listed in CISA KEV with a 14 December 2026 deadline. Ask them to upgrade to 13.4.40 LTS, 14.3.12 LTS or the matching ELTS release, confirm by reply, and report any unusual upload activity.",
+     "text": "Ask the Cortex AI assistant to draft a short patch notice for TYPO3 site owners. It speeds up outreach before the 14 December KEV deadline. Check versions in the draft before sending.",
+     "title": "Draft site-owner notice",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web CMS · TYPO3",
+   "severity": "medium",
+   "source": "ZeroHour",
+   "summary": "CISA added the TYPO3 CMS flaw CVE-2026-125160, which exposes files uploaded through forms, to KEV on 30 November with a 14 December deadline. TYPO3 fixed it in advisory TYPO3-CORE-SA-2026-029 on 17 November across the 10.4 to 14.3 branches. Although rated medium, confirmed exploitation means public-facing TYPO3 sites handling form uploads should be patched promptly.",
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "kind": "disclosed",
+     "label": "TYPO3-CORE-SA-2026-029 published",
+     "source": "WindowsForum",
+     "summary": "TYPO3 disclosed the form upload information disclosure flaw.",
+     "title": "CISA Adds Exploited Rejetto HFS RCE and TYPO3 Upload Path Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-exploited-rejetto-hfs-rce-and-typo3-upload-path-flaws-to-kev-catalog.454684/"
+    },
+    {
+     "date": "2026-11-17",
+     "kind": "patched",
+     "label": "Fixed TYPO3 releases shipped",
+     "source": "WindowsForum",
+     "summary": "Fixes shipped in 13.4.40 and 14.3.12 LTS plus ELTS branches.",
+     "title": "CISA Adds Exploited Rejetto HFS RCE and TYPO3 Upload Path Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-exploited-rejetto-hfs-rce-and-typo3-upload-path-flaws-to-kev-catalog.454684/"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "ZeroHour",
+     "summary": "CISA listed the TYPO3 flaw as exploited in the wild.",
+     "title": "CISA lists exploited TYPO3 CMS disclosure flaw (CVE-2026-125160)",
+     "url": "https://zerohour.day/item/168e3bacd9bc070fa640134a1ba429b609b3a64f"
+    },
+    {
+     "date": "2026-12-14",
+     "kind": "due",
+     "label": "CISA federal remediation deadline",
+     "source": "ZeroHour",
+     "summary": "Federal agencies must remediate CVE-2026-125160 by this date.",
+     "title": "CISA lists exploited TYPO3 CMS disclosure flaw (CVE-2026-125160)",
+     "url": "https://zerohour.day/item/168e3bacd9bc070fa640134a1ba429b609b3a64f"
+    }
+   ],
+   "title": "TYPO3 CMS form upload information disclosure exploited (CVE-2026-125160)",
+   "url": "https://zerohour.day/item/168e3bacd9bc070fa640134a1ba429b609b3a64f"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2025-41450",
+    "CVE-2023-25915",
+    "CVE-2023-25914"
+   ],
+   "cvss": 9.9,
+   "date": "2026-11-25",
+   "exploited": true,
+   "fixedIn": "Update AK-SM 800A firmware to 3.3 or later for CVE-2023-25914/25915 and 4.2 or later for CVE-2025-41450 (4.3.1 fixes related flaws), and remove controllers from direct internet exposure.",
+   "kevAdded": "2026-11-25",
+   "kevDue": "2026-11-28",
+   "milestones": [
+    {
+     "date": "2026-12-09",
+     "label": "CISA deadline to fix Danfoss CVE-2025-41450"
+    }
+   ],
+   "response": [
+    {
+     "text": "Work with facilities and OT teams to place AK-SM controllers behind VPN or NGFW allow-lists, which blocks remote tampering faster than any patch cycle. Analysts get an immediate drop in attack surface. Confirm with operators before changing access so monitoring is not lost.",
+     "title": "Pull controllers off internet",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job checks attack-surface results and firewall logs for exposed Danfoss AK-SM web interfaces and inbound connections to them, updating one tracking incident. Analysts see which sites still face the internet. Report only; no automatic blocking.",
+     "title": "Exposure check for Danfoss UI",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook triggered by alerts on unexpected logins or setpoint changes on refrigeration controllers gathers firewall sessions, notifies facilities and opens a ticket. Analysts get a ready timeline for the site. Any block of a source IP needs analyst approval.",
+     "title": "OT setpoint change triage",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "OT refrigeration controller · Danfoss AK-SM 800A",
+   "severity": "critical",
+   "source": "Cyber Security News",
+   "summary": "On 25 November CISA added three Danfoss AK-SM 800A flaws, an authentication bypass, input validation and path traversal bugs, to KEV. The listing follows tampering with internet-exposed supermarket refrigeration controllers in France from 11 October and across several European countries on 2 November, though no source ties those attacks to these CVEs. Two deadlines passed on 28 November; CVE-2025-41450 is due 9 December.",
+   "timeline": [
+    {
+     "date": "2026-10-11",
+     "kind": "event",
+     "label": "French supermarket controllers tampered",
+     "source": "Ostorlab",
+     "summary": "Attackers raised refrigeration temperatures at hundreds of French supermarkets.",
+     "title": "Danfoss AK-SM 800A Auth Bypass Exploited (CVE-2025-41450)",
+     "url": "https://blog.ostorlab.co/danfoss-ak-sm-800a-auth-bypass-cve-2025-41450.html"
+    },
+    {
+     "date": "2026-11-02",
+     "kind": "reported",
+     "label": "Second European wave hits freezers",
+     "source": "The Record",
+     "summary": "Freezers were remotely tampered with in Belgium, Sweden, Ireland and other countries.",
+     "title": "Second wave of suspected cyberattacks hits supermarket freezers across Europe",
+     "url": "https://therecord.media/cyberattack-grocery-freezers-europe"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "kev",
+     "label": "Three Danfoss flaws added to KEV",
+     "source": "Cyber Security News",
+     "summary": "CISA listed CVE-2025-41450, CVE-2023-25915 and CVE-2023-25914 as exploited.",
+     "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
+     "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "due",
+     "label": "Deadline for CVE-2023-25914/25915",
+     "source": "Cyber Security News",
+     "summary": "Federal remediation deadline for the two older Danfoss CVEs.",
+     "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
+     "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "due",
+     "label": "Deadline for CVE-2025-41450",
+     "source": "Cyber Security News",
+     "summary": "Federal remediation deadline for the Danfoss authentication bypass.",
+     "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
+     "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+    }
+   ],
+   "title": "Danfoss AK-SM 800A refrigeration controller flaws exploited (CVE-2025-41450, CVE-2023-25915, CVE-2023-25914)",
+   "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+  }
+ ],
+ "generatedAt": "2026-12-01T07:31:09+08:00",
+ "scanDate": "2026-12-01",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
