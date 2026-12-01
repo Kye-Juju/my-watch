@@ -1,0 +1,551 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "AFP via Yahoo News",
+   "summary": "An AFP fact-check published on 26 November traced viral WhatsApp claims that Malaysian banks would freeze withdrawals back to a hack of Bank Rakyat's corporate website, which Fahmi Fadzil said changed only the site's appearance and exposed no data. Bank Negara said on 11 November it had issued no such order, and NACSA urged the public not to make panic withdrawals.",
+   "title": "Fearmongering cash withdrawal messages spread after Malaysian bank website hack",
+   "url": "https://www.yahoo.com/news/world/articles/fearmongering-cash-withdrawal-messages-spread-025634726.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Launching the National Security Policy 2026-2030 on 26 November, Prime Minister Anwar Ibrahim said Malaysia faces thousands, possibly tens of thousands, of cyberattacks daily. He called for new specialised units in ministries, tighter coordination between the Home and Defence ministries and the National Security Council, and a special briefing for MPs the following week.",
+   "title": "M'sia boosting readiness for sophisticated security threats, says PM",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/26/m039sia-boosting-readiness-for-sophisticated-security-threats-says-pm"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · NCII",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "On 30 November Communications Minister Fahmi Fadzil directed MCMC to study a migration to quantum-safe communications so that national data and National Critical Information Infrastructure are protected from hacking, including by foreign intelligence services. He spoke a day after the Prime Minister warned of rising Mossad activity in neighbouring countries, and said MCMC had not yet reported any specific activity.",
+   "title": "Fahmi tells MCMC to study quantum-safe communications to protect Malaysia's national data from foreign espionage",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/fahmi-tells-mcmc-to-study-quantum-safe-communications-to-protect-malaysias-national-data-from-foreign-espionage/245388"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "Corporate · phishing",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "The Rakyat Post reported on 30 November a phishing wave aimed at Malaysian employees, using fake HR notices about 2026 annual leave compliance and links disguised as spreadsheets that lead to credential-harvesting pages or info-stealers. Stolen accounts can expose saved card details. Victims are urged to report emails to Cyber999 and call the NSRC 997 hotline if scammed.",
+   "title": "Fake HR Leave Emails Steal Malaysian Workers' Passwords And Card Details",
+   "url": "https://www.therakyatpost.com/news/malaysia/2026/11/30/fake-hr-leave-emails-steal-malaysian-workers-passwords-and-card-details"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "occurredDate": "2026-11-26",
+   "region": "United Kingdom",
+   "sector": "Government · welfare services",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "Prime Minister Andy Burnham told a Commons committee the attack on the Department for Work and Pensions, detected the previous Thursday, was AI-enabled. DWP online welfare and pension services remain offline with no return date, though payments continue. The department says there is no evidence of customer data loss, and no attacker or assessing agency has been named.",
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-25",
+   "region": "Canada",
+   "sector": "Government · national networks",
+   "severity": "critical",
+   "source": "CTV News (Reuters)",
+   "summary": "Canada's government said on 30 November it had detected unauthorised, apparently AI-enabled activity on its networks over several weeks, including a breach of a Global Affairs export-permit system found on 25 November that was shut and later restored. Some public websites and services may go offline temporarily while patches are applied. No attacker was named and data impact is unclear.",
+   "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+   "url": "https://www.ctvnews.ca/politics/article/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "region": "South Korea",
+   "sector": "Financial services · brokerage",
+   "severity": "high",
+   "source": "The Korea Times (Yonhap)",
+   "summary": "South Korean brokerage NH Investment & Securities said on 1 December it detected abnormal access that leaked personal information of 5,102 people, mostly employees plus 60 customers; resident registration numbers were not exposed. The same day insurer Hanwha Life disclosed a 30 November website breach affecting 288 people, adding to a run of Korean financial-sector intrusions authorities suspect may involve AI agents.",
+   "title": "NH Investment & Securities hit by cyberattack; data of some 5,100 employees, clients leaked",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261201/nh-investment-securities-hit-by-cyberattack-data-of-some-5100-employees-clients-leaked"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "Foreign e-commerce platforms must comply with e-invoicing"
+    }
+   ],
+   "occurredDate": "2026-12-01",
+   "sector": "Parliament · tax law",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "The Dewan Rakyat on 1 December passed by voice vote the Tax Collection, Administration and Enforcement Measures Bill 2026, amending seven tax laws. Foreign e-commerce platforms must register with the Inland Revenue Board and comply with e-invoicing from 1 January 2027, while merchants under RM3 million in annual sales stay exempt. A voluntary e-invoice disclosure programme runs to end-2027.",
+   "title": "Dewan Rakyat passes Bill to strengthen tax collection, administration and enforcement",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/dewan-rakyat-passes-bill-to-strengthen-tax-collection-administration-and-enforcement/245446"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "The Finance Bill 2026, which gives legal effect to Budget 2027 tax measures, cleared the Dewan Rakyat after Deputy Finance Minister Liew Chin Tong wound up debate. It cuts MSME income tax by one percentage point to 14% on the first RM150,000 and 16% on the next RM450,000, benefiting over 330,000 firms, and exempts ordinary purchase orders and quotations from stamp duty.",
+   "title": "Dewan Rakyat passes Finance Bill 2026 with tax relief for MSMEs",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/dewan-rakyat-passes-finance-bill-2026-with-tax-relief-for-msmes/245447"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "occurredDate": "2026-12-01",
+   "sector": "Courts · religion & jurisdiction",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "A three-judge Court of Appeal panel on 1 December unanimously dismissed appeals by the Perak government and state Islamic council, upholding a High Court declaration that a 27-year-old man never professed Islam despite his identity card listing it since 2012. The ruling confirms civil courts can decide such questions and rejected arguments over delay and a claimed 2017 conversion.",
+   "title": "Court of Appeal affirms civil jurisdiction over faith of Hindu man mistakenly labelled Muslim",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/court-of-appeal-affirms-civil-jurisdiction-over-faith-of-hindu-man-mistakenly-labelled-muslim/245517"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "sector": "Government policy · trade",
+   "severity": "medium",
+   "source": "The Edge Malaysia",
+   "summary": "Answering in the Dewan Rakyat on 1 December, Prime Minister Anwar Ibrahim said Malaysia accepts US conditions that chips made here by US firms go to the US, but will not let tightened AI chip export controls restrict Chinese or other foreign investors producing for their own markets. He said the issue was raised with US officials in Manila and cited planned Nvidia and Google investment.",
+   "title": "Anwar: Malaysia won't accept US curbs on other countries' chip investments",
+   "url": "https://theedgemalaysia.com/node/828007"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-28",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "occurredDate": "2026-11-28",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "The Edge Malaysia",
+   "summary": "On nomination day, 28 November, the Election Commission accepted 168 candidates for the 13th Sarawak state election. Gabungan Parti Sarawak contested all 82 seats and won a record 29 unopposed, leaving 53 seats contested: 29 straight fights, 15 three-cornered and 9 four-cornered. The 14-day campaign runs to polling on 12 December.",
+   "title": "Sarawak polls: 168 nominations accepted, GPS wins 29 seats unopposed — Election Commission",
+   "url": "https://theedgemalaysia.com/node/827741"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-30",
+   "sector": "Courts · enforced disappearances",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "A three-judge Court of Appeal bench led by Justice Wong Kian Kheong reserved judgment on 30 November in the government's and police's appeals against High Court awards of RM37 million to Pastor Raymond Koh's family and over RM3 million to activist Amri Che Mat's family. The High Court had found the state liable for both disappearances; no decision date was set.",
+   "title": "Court of Appeal reserves ruling on govt bid to overturn RM40m damages over Pastor Koh, Amri Che Mat disappearances",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/court-of-appeal-reserves-ruling-on-govt-bid-to-overturn-rm40m-damages-over-pastor-koh-amri-che-mat-disappearances/245406"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-29",
+   "region": "Czech Republic",
+   "sector": "Government · digital identity services",
+   "severity": "critical",
+   "source": "Dark Web Informer",
+   "summary": "Czechia's Digital and Information Agency detected an attack on the Citizen Portal on 29 November and took it offline as a precaution, along with the Public Administration Portal and the eDoklady mobile ID app. By 30 November the systems were technically ready to return but stayed down pending security checks. Early findings show no data leak, and no group has been blamed.",
+   "title": "Czechia Shuts Down Government Services After Cyberattack",
+   "url": "https://darkwebinformer.com/czechia-shuts-down-government-services-after-cyberattack/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "occurredDate": "2026-11-26",
+   "region": "United States",
+   "sector": "Government · courts & pensions",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "A Thanksgiving cyberattack knocked out the Cook County Circuit Court's case portal and Odyssey filing platform, forcing the court serving 5.1 million residents onto paper filings from 30 November. Separately, the Retirement Systems of Alabama, which manages about US$42 billion for nearly 400,000 members, took its system offline after an attempted attack and warned members about password-reset phishing.",
+   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "occurredDate": "2026-11-28",
+   "region": "Japan",
+   "sector": "Critical infrastructure · energy",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "JERA, which generates about 30% of Japan's electricity, detected unauthorised access to one system around 28 November and said on 29 November that more than 400 records were taken. A 30 November update said email addresses and business-partner details may be involved. The company says power generation and supply were not affected, and no group has claimed responsibility.",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "region": "Japan",
+   "sector": "Retail · third-party SaaS",
+   "severity": "critical",
+   "source": "TechRadar",
+   "summary": "New Balance Japan disclosed that up to about 3.74 million customer records were exposed through a breach at PLAID, maker of the KARTE marketing analytics platform. The exposed data includes customer IDs, gender, birth dates, recent purchases and about 120,000 hashed email addresses. The KARTE incident reportedly reaches around 570 Japanese organisations, a supply-chain risk for any firm using it.",
+   "title": "New Balance Japan data breach spills data on 3.7 million customers",
+   "url": "https://www.techradar.com/pro/security/new-balance-japan-data-breach-spills-data-on-3-7-million-customers"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "milestones": [
+    {
+     "date": "2026-12-03",
+     "label": "Muhyiddin defence submissions end"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "Prosecution replies in Muhyiddin trial"
+    },
+    {
+     "date": "2027-01-15",
+     "label": "Muhyiddin must return passport after UK trip"
+    },
+    {
+     "date": "2027-01-25",
+     "label": "Tentative ruling on Muhyiddin prima facie case"
+    }
+   ],
+   "occurredDate": "2026-12-01",
+   "sector": "MACC · high-profile trial",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "On 1 December the KL High Court halved former PM Muhyiddin Yassin's bail to RM1 million in his RM25.3 million abuse-of-power trial, saying he is not a flight risk, and released his passport for six months for a UK medical trip. Defence lawyers argue all three remaining charges are defective; the court tentatively set 25 January 2027 to rule on a prima facie case.",
+   "title": "High Court reduces Muhyiddin's bail to RM1m, allows passport release for six months",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/high-court-reduces-muhyiddins-bail-to-rm1m-allows-passport-release-for-six-months/245515"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "sector": "Government directive · national exams",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "The Education Ministry said on 1 December it is giving police CCTV footage of the exam strongroom and other records as they investigate claims that SPM 2026 papers, including History and Mathematics, were leaked and sold online. The Examinations Board lodged a police report and is reviewing the exams' integrity, warned of action under the Official Secrets Act, and said papers continue as scheduled.",
+   "title": "Education Ministry cooperating fully with police over alleged SPM paper leaks",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/01/edu-ministry-cooperating-fully-with-police-on-alleged-spm-paper-leaks"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-30",
+   "exploited": true,
+   "fixedIn": "Update WP Rocket to 3.24.2 or later (3.24.3 is current); if not possible, disable 'LazyLoad for CSS background images' and 'Host Fonts Locally'.",
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "Add a WAF or NGFW rule blocking WP Rocket beacon-endpoint requests that carry path traversal sequences or remote URLs, while web teams update plugins. This protects every WordPress site at once, including ones with no agent. Remove the rule only after all sites are confirmed on 3.24.2 or later.",
+     "title": "WAF virtual patch first",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job pulls plugin versions from the web hosting or CMS management integration and opens one tracking incident listing sites on WP Rocket below 3.24.2. Analysts get a shrinking list of exposed sites each day. The job only reports and does not change any site.",
+     "title": "Daily WordPress plugin inventory",
+     "type": "Job"
+    },
+    {
+     "text": "An XQL hunt on web-server agents looks for new .php files under wp-content written by the web-server process and outbound connections to nip.io, trycloudflare.com or bare IPs. Analysts get a list of hosts with likely web shells, since patching does not remove them. Matches open an incident for review rather than deleting files.",
+     "title": "Hunt planted PHP files",
+     "type": "Automation"
+    },
+    {
+     "prompt": "You are a SOC analyst. Using the attached list of WordPress sites, WP Rocket versions and any hunt hits, write a short notice per site owner about CVE-2026-125812 (WP Rocket < 3.24.2, unauthenticated RCE, exploited since 25 Nov 2026). Include: whether the site is vulnerable, update to 3.24.2+, or disable LazyLoad for CSS background images and Host Fonts Locally, check for unknown PHP files, and a 48-hour deadline. Keep each notice under 120 words.",
+     "text": "Use the team's approved AI assistant to turn the inventory and hunt results into a short notice for each site owner. Owners get clear steps and a deadline. An analyst reviews the text before it is sent.",
+     "title": "Summarise exposure for web owners",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "WordPress caching plugin · WP Rocket",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "A path traversal in WP Rocket before 3.24.2, used on over 5.6 million sites, lets unauthenticated attackers make the plugin fetch and run remote PHP when two non-default options are on. Fixed on 19 November and disclosed by Patchstack on 23 November, it was exploited from 25 November, with automated campaigns and a public PoC by 26 November.",
+   "timeline": [
+    {
+     "date": "2026-11-04",
+     "kind": "event",
+     "label": "Reported to Patchstack bounty",
+     "source": "SOCRadar",
+     "summary": "A researcher reported the path traversal flaw through the Patchstack bug bounty programme.",
+     "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+     "url": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "WP Rocket 3.24.2 released",
+     "source": "BleepingComputer",
+     "summary": "WP Media shipped version 3.24.2 fixing the flaw.",
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "disclosed",
+     "label": "Patchstack public disclosure",
+     "source": "SOCRadar",
+     "summary": "Patchstack publicly disclosed the vulnerability details.",
+     "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+     "url": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "exploited",
+     "label": "First exploitation attempts seen",
+     "source": "BleepingComputer",
+     "summary": "Patchstack saw manual exploitation attempts hours after the CVE was published.",
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "event",
+     "label": "Automated mass exploitation begins",
+     "source": "BleepingComputer",
+     "summary": "Attacks escalated to automated campaigns; tens of thousands of requests were blocked.",
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+    }
+   ],
+   "title": "WP Rocket WordPress plugin unauthenticated RCE exploited (CVE-2026-125812)",
+   "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-01",
+   "exploited": true,
+   "fixedIn": "Upgrade Movable Type/Advanced to 9.3.2, 9.0.12 or 8.8.8 (Premium 9.3.2, 9.0.12 or 2.20); Movable Type Cloud is already patched, and end-of-life releases should be removed or have mt-wizard.cgi blocked.",
+   "occurredDate": "2026-12-01",
+   "response": [
+    {
+     "text": "Use a WAF or NGFW rule to deny external access to mt-wizard.cgi on all Movable Type hosts until they are upgraded. The installer script is rarely needed after setup, so blocking it removes the attack path with little business impact. Keep the block in place permanently for end-of-life installs.",
+     "title": "Block mt-wizard.cgi at the edge",
+     "type": "Better alternative"
+    },
+    {
+     "text": "When an alert shows the web server process spawning shells or unusual commands on a Movable Type host, the playbook gathers process tree, recent web logs and new files, then proposes isolation. Analysts get one evidence bundle for a fast decision. Isolation runs only after analyst approval.",
+     "title": "Triage suspicious Movable Type host",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation searches web proxy, WAF and attack-surface data for requests to mt-wizard.cgi or mt.cgi paths and lists the hosts that answer. Analysts learn which internal and public sites run Movable Type, including forgotten ones. Results are written to an incident for owners to confirm.",
+     "title": "Find exposed installs",
+     "type": "Automation"
+    }
+   ],
+   "sector": "Web CMS · Six Apart Movable Type",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "Six Apart disclosed and patched an OS command injection in Movable Type's mt-wizard.cgi on 1 December and confirmed it is being exploited in the wild. Rated CVSS 9.8, it affects supported 9.3.1, 9.0.11 and 8.8.7 and earlier, plus all end-of-life releases from 3.3. Japan's JVN published an advisory the same day.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "Six Apart advisory published",
+     "source": "SecurityOnline",
+     "summary": "Six Apart published its advisory and JVN issued JVN#73624238.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "patched",
+     "label": "Fixed versions 9.3.2, 9.0.12, 8.8.8",
+     "source": "SecurityOnline",
+     "summary": "Fixed builds shipped alongside the advisory; Movable Type Cloud was updated by the vendor.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "exploited",
+     "label": "Vendor confirms in-the-wild attacks",
+     "source": "SecurityOnline",
+     "summary": "Six Apart said the flaw is already being exploited in live attacks.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    }
+   ],
+   "title": "Movable Type mt-wizard.cgi command injection RCE exploited (CVE-2026-125615)",
+   "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-133323",
+    "CVE-2026-133303",
+    "CVE-2026-133311",
+    "CVE-2026-133275",
+    "CVE-2026-133324"
+   ],
+   "cvss": 10,
+   "date": "2026-11-26",
+   "exploited": true,
+   "fixedIn": "Upgrade MiCollab to 10.3 (10.3.0.18) and apply patch KB000129195 per Mitel MISA-2026-0012, or move to a newer build; block web access to the AWV tool if patching is delayed.",
+   "kevAdded": "2026-11-25",
+   "kevDue": "2026-11-28",
+   "response": [
+    {
+     "text": "Restrict MiCollab AWV web access to VPN or trusted IPs with an NGFW rule while the Mitel patch is applied. This removes the exposed attack surface immediately. Confirm with the voice team before blocking so conferencing users are warned.",
+     "title": "Close AWV to the internet",
+     "type": "Better alternative"
+    },
+    {
+     "text": "An XQL query over NGFW and proxy logs looks for unusual requests to MiCollab AWV paths and new outbound connections from the MiCollab server since early November. Analysts see whether the server was probed or used to call out, as CISA asks for log review. Hits open an incident for analyst review.",
+     "title": "Hunt for AWV compromise",
+     "type": "Automation"
+    },
+    {
+     "prompt": "Summarise for IT management the risk from Mitel MiCollab CVE-2026-133323, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275 and CVE-2026-133324 (CISA KEV 25 Nov 2026, due 28 Nov). Use the attached server list and hunt results. State which servers are patched to 10.3.0.18 plus KB000129195, which are exposed, any suspicious activity found, and next steps. Under 150 words, plain language.",
+     "text": "Use the approved AI assistant to summarise the five CVEs, patch status and hunt results for IT management. Managers get a short brief with the overdue deadline highlighted. An analyst checks facts before sharing.",
+     "title": "Draft patch-status brief",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Unified communications · Mitel MiCollab",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "CISA added five Mitel MiCollab Audio, Web and Video Conferencing flaws to KEV on 25 November, led by CVE-2026-133323, a CVSS 10.0 OS command injection, and CVE-2026-133303, an XML injection. Versions up to 10.3.0.18 are affected. CISA set a 28 November deadline and asked agencies to review logs for compromise, so overdue patching should be treated as urgent.",
+   "timeline": [
+    {
+     "date": "2026-11-25",
+     "kind": "kev",
+     "label": "Five MiCollab CVEs added to KEV",
+     "source": "SecurityOnline",
+     "summary": "CISA listed five MiCollab AWV vulnerabilities as known exploited.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "reported",
+     "label": "Details and log-review advice published",
+     "source": "SecurityOnline",
+     "summary": "Coverage noted CISA requires log reviews for the two most severe MiCollab flaws.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityOnline",
+     "summary": "Federal agencies had to patch or mitigate by this date.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    }
+   ],
+   "title": "Mitel MiCollab AWV flaws exploited, added to CISA KEV (CVE-2026-133323, CVE-2026-133303 and three more)",
+   "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-103406"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-26",
+   "exploited": true,
+   "fixedIn": "Upgrade Session Smart Conductor/Router to 7.0.5-14-lts, 7.1.7-15-sts or 7.2.3-8r2 per Juniper advisory JSA112183.",
+   "kevAdded": "2026-11-25",
+   "kevDue": "2026-11-28",
+   "occurredDate": "2026-11-24",
+   "response": [
+    {
+     "text": "Limit access to the Session Smart Conductor web and API interfaces to a management VLAN or jump host with NGFW policy. This sharply cuts exposure while upgrades are scheduled. Verify the rule does not break router-to-conductor control traffic.",
+     "title": "Lock down conductor management",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job reads conductor and router versions from the asset inventory or network management integration and flags anything below the fixed releases. Analysts and the network team share one daily list. The job only reports and makes no device changes.",
+     "title": "Track SD-WAN firmware versions",
+     "type": "Job"
+    },
+    {
+     "text": "Triggered by unusual admin logins or outbound traffic from the conductor, the playbook pulls NGFW sessions, authentication logs and config-change records into one incident. Analysts can quickly judge whether the device was compromised. Any blocking or credential reset waits for analyst approval.",
+     "title": "Investigate conductor anomalies",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "SD-WAN controller · HPE Juniper Session Smart",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "CISA added CVE-2026-103406, a CVSS 9.8 OS command injection in HPE Juniper Session Smart Conductor, to KEV on 25 November, a day after Juniper updated advisory JSA112183 with fixed releases. Reports say attacks were seen before the update. The conductor manages SD-WAN routers, so a compromise can spread across branch networks; CISA asked agencies to review logs.",
+   "timeline": [
+    {
+     "date": "2026-11-24",
+     "kind": "patched",
+     "label": "Juniper JSA112183 fixes listed",
+     "source": "SecurityOnline",
+     "summary": "Juniper updated its advisory with fixed 7.0.5, 7.1.7 and 7.2.3 releases.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityOnline",
+     "summary": "CISA listed CVE-2026-103406 as known exploited.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    },
+    {
+     "date": "2026-11-28",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityOnline",
+     "summary": "Federal agencies had to patch or mitigate by this date.",
+     "title": "CISA Adds 10 Exploited Flaws to KEV: Mitel MiCollab, Xen Orchestra",
+     "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+    }
+   ],
+   "title": "Juniper Session Smart Conductor command injection exploited (CVE-2026-103406)",
+   "url": "https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/"
+  }
+ ],
+ "generatedAt": "2026-12-02T07:34:04+08:00",
+ "scanDate": "2026-12-02",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
