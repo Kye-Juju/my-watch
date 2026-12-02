@@ -1,0 +1,529 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "region": "Malaysia",
+   "sector": "National threat landscape · ransomware",
+   "severity": "high",
+   "source": "RTM Berita",
+   "summary": "Threat-intelligence firm Cyble told national broadcaster RTM on 2 December that Malaysian organisations suffered 85 ransomware attacks between January and 23 November 2026, up from 40 in 2025 and 16 in 2024. Qilin and The Gentlemen account for over 40% of cases; construction, logistics, manufacturing, healthcare and government were the most hit sectors.",
+   "title": "Malaysia rekod 85 serangan ransomware setakat 23 November",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-rekod-85-serangan-ransomware-setakat-23-november/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-11-24",
+   "region": "Malaysia",
+   "sector": "Cybercrime · scam syndicates",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "The Dewan Negara was told on 2 December that a Sarawakian among 130 Malaysians held by Pakistan's National Cyber Crime Investigation Agency since October over an alleged cyber-scam syndicate died in custody on 24 November. Police are seeking Pakistani approval to investigate; 129 Malaysians remain detained in Rawalpindi.",
+   "title": "One of 130 Malaysians detained in Pakistan over alleged cyber scam involvement dies in custody",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/one-of-130-malaysians-detained-in-pakistan-over-alleged-cyber-scam-involvement-dies-in-custody/245648"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "AFP via Yahoo News",
+   "summary": "An AFP fact-check published on 26 November traced viral WhatsApp claims that Malaysian banks would freeze withdrawals back to a hack of Bank Rakyat's corporate website, which Fahmi Fadzil said changed only the site's appearance and exposed no data. Bank Negara said on 11 November it had issued no such order, and NACSA urged the public not to make panic withdrawals.",
+   "title": "Fearmongering cash withdrawal messages spread after Malaysian bank website hack",
+   "url": "https://www.yahoo.com/news/world/articles/fearmongering-cash-withdrawal-messages-spread-025634726.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "Corporate · phishing",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "The Rakyat Post reported on 30 November a phishing wave aimed at Malaysian employees, using fake HR notices about 2026 annual leave compliance and links disguised as spreadsheets that lead to credential-harvesting pages or info-stealers. Stolen accounts can expose saved card details. Victims are urged to report emails to Cyber999 and call the NSRC 997 hotline if scammed.",
+   "title": "Fake HR Leave Emails Steal Malaysian Workers' Passwords And Card Details",
+   "url": "https://www.therakyatpost.com/news/malaysia/2026/11/30/fake-hr-leave-emails-steal-malaysian-workers-passwords-and-card-details"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-26",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "National security · policy",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Anwar Ibrahim launched the National Security Policy 2026–2030 on 26 November, making cybersecurity and technology a new strategic focus area. He cited attacks on financial systems, defence networks and critical infrastructure and urged ministries to consider dedicated cyber units. The National Security Council will coordinate 30 strategies covering 53 security issues, tracked through a National Security Index.",
+   "title": "Cybersecurity gets its own priority in Malaysia's new National Security Policy",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/cybersecurity-gets-its-own-priority-in-malaysias-new-national-security-policy/244925"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-11-25",
+   "region": "Canada",
+   "sector": "Government · foreign affairs & export controls",
+   "severity": "critical",
+   "source": "Al Jazeera",
+   "summary": "Foreign Minister Anita Anand said on 2 December that up to 125,000 Global Affairs Canada documents were exposed in AI-enabled intrusions that hit the NEXCOL export-permit portal and a defence recruitment platform. About 4,600 people and entities were notified; services were restored on 28 November and the issue goes to NATO ministers on 3 December.",
+   "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+   "url": "https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-12-01",
+   "region": "France",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "Beinsure",
+   "summary": "French bank BRED Banque Populaire disclosed on 2 December that a cyberattack the day before compromised customer data and forced it to suspend online banking, its mobile app and some transactions as a precaution. It reports no financial losses or fraudulent transactions so far, has not said what data or how many customers were affected, and has reportedly notified the CNIL.",
+   "title": "BRED Banque Populaire cyberattack exposes data, disrupts online banking",
+   "url": "https://beinsure.com/news/bred-banque-populaire-cyberattack/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-11-25",
+   "region": "Germany",
+   "sector": "Critical infrastructure · public transport",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "A suspected cyberattack on ticketing provider INIT Cloud Solutions, which detected irregularities on 25 November, has disrupted transit apps including the Deutschlandticket app for about a week across Berlin-Brandenburg, Bielefeld, Dresden, Mainz and smaller networks. Passengers could not log in, buy or renew tickets. Attribution, the entry method and any ransomware role remain unknown.",
+   "title": "German public transportation apps disrupted for week after suspected cyberattack",
+   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "region": "Thailand, Philippines & Indonesia",
+   "sector": "Government · espionage",
+   "severity": "high",
+   "source": "CybersecAsia",
+   "summary": "Researchers describe a RedOps campaign by a cluster dubbed WeaveLotus that breached Thai military, legislative and government bodies and a Philippine agency, and scanned Indonesian agencies, in South China Sea-themed spying. Entry came via unpatched open-source software such as GeoServer, default JasperReports credentials and osTicket SQL injection. The Vietnam link rests on code comments and timing, not proof.",
+   "title": "Suspected Vietnam-linked hackers target South-east Asian government systems",
+   "url": "https://cybersecasia.net/news/suspected-vietnam-linked-hackers-target-south-east-asian-government-systems/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "region": "Japan",
+   "sector": "Retail · third-party marketing platform",
+   "severity": "critical",
+   "source": "TechRadar",
+   "summary": "New Balance Japan disclosed around 1 December that unauthorised access at PLAID, maker of its KARTE customer analytics platform, may have exposed about 3.74 million records: customer IDs, gender, birth dates, last purchased product and about 120,000 hashed emails. Names, phone numbers, card details and passwords were not affected, the firm said, warning customers about phishing.",
+   "title": "New Balance Japan data breach spills data on 3.7 million customers",
+   "url": "https://www.techradar.com/pro/security/new-balance-japan-data-breach-spills-data-on-3-7-million-customers"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "region": "Ireland & Taiwan",
+   "sector": "IT services & manufacturing",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Foxconn said it secured compromised servers and patched flaws after the new WhiteArmor gang claimed around 30 November to have stolen employee, supplier and factory data and demanded US$15 million; it saw no encryption and operations are normal. Accenture is investigating INC ransomware's 2 December claim of 35 GB stolen, saying the matter is limited to one environment.",
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "Cabinet · royal intervention",
+   "severity": "critical",
+   "source": "The Rakyat Post",
+   "summary": "Sultan Ibrahim summoned Anthony Loke on 2 December and directed him to resume as Transport Minister. Loke had announced his resignation on 10 November over Najib Razak's house-arrest arrangement under a conditional royal pardon; Anwar never accepted it, kept him on leave, and proposed his return when meeting the King on 30 November.",
+   "title": "Agong Orders Anthony Loke To Resume Duties As Transport Minister",
+   "url": "https://www.therakyatpost.com/news/2026/12/02/agong-orders-anthony-loke-to-resume-duties-as-transport-minister/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "sector": "Elections · law reform",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Chairing the Special Cabinet Committee on National Governance on 2 December, Anwar said the government is reviewing an Election Commission study of the Election Offences Act 1954, covering use of government machinery in campaigns and caps on candidate spending, alongside the effectiveness of election-corruption probes. The review comes days before Sarawak's 12 December polls.",
+   "title": "Anwar: Election Offences Act under review over use of govt machinery during campaigns",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/anwar-election-offences-act-under-review-over-use-of-govt-machinery-during-campaigns/245679"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "occurredDate": "2026-10-21",
+   "sector": "MACC · tax authority corruption",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "MACC chief Abd Halim Aman said on 2 December the investigation into an Inland Revenue Board section director, remanded from 21 October over about RM30 million in bribes to cut RM140 million in tax assessments, is complete and charges have been recommended to the AGC. About RM4 million in assets were seized and further arrests are possible.",
+   "title": "MACC submits RM30m LHDN graft probe papers to AGC, more arrests not ruled out",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-submits-rm30m-lhdn-graft-probe-papers-to-agc-more-arrests-not-ruled-out/245669"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "milestones": [
+    {
+     "date": "2026-12-07",
+     "label": "Prosecution replies in Muhyiddin trial"
+    },
+    {
+     "date": "2027-01-15",
+     "label": "Muhyiddin must return passport after UK trip"
+    },
+    {
+     "date": "2027-01-25",
+     "label": "Tentative ruling on Muhyiddin prima facie case"
+    }
+   ],
+   "occurredDate": "2026-12-01",
+   "sector": "MACC · high-profile trial",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "On 1 December the KL High Court halved former PM Muhyiddin Yassin's bail to RM1 million in his RM25.3 million abuse-of-power trial, saying he is not a flight risk, and released his passport for six months for a UK medical trip. Defence lawyers argue all three remaining charges are defective; the court tentatively set 25 January 2027 to rule on a prima facie case.",
+   "title": "High Court reduces Muhyiddin's bail to RM1m, allows passport release for six months",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/high-court-reduces-muhyiddins-bail-to-rm1m-allows-passport-release-for-six-months/245515"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "occurredDate": "2026-12-02",
+   "sector": "Courts · 1MDB appeal",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Court of Appeal on 2 December gave Najib Razak 90 more days, unopposed by prosecutors, to file his petition of appeal against his 1MDB conviction, citing a 247-volume record of about 50,000 pages. He was jailed 15 years and fined RM11.4 billion on 26 December 2025, and has been under house arrest for his SRC sentence since 10 November.",
+   "title": "1MDB case: Najib gets 90 more days to file appeal petition, with 50,000 pages of court records to review",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/1mdb-case-najib-gets-90-more-days-to-file-appeal-petition-with-50000-pages-of-court-records-to-review/245646"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "milestones": [
+    {
+     "date": "2027-03-24",
+     "label": "Court of Appeal decision on Sabah 40% grant"
+    }
+   ],
+   "occurredDate": "2026-12-01",
+   "sector": "Courts · federal-state constitutional dispute",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "After submissions closed on 1 December, the Court of Appeal fixed 24 March 2027 to decide the Federal Government's appeal against the October 2025 High Court ruling that its failure to review Sabah's 40% special grant since 1974 was unconstitutional. A stay granted in April 2026 keeps the ordered review and agreement deadlines on hold until then.",
+   "title": "Sabah's 40pc entitlement: Court of Appeal to deliver decision on March 24 next year",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/sabahs-40pc-entitlement-court-of-appeal-to-deliver-decision-on-march-24-next-year/245576"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "Parliament · institutional reform",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Law Minister M. Kulasegaran told the Dewan Negara on 2 December that the finalised Malaysian Ombudsman Bill should be tabled in 2027, pending Cabinet approval. It would give statutory powers to the Public Complaints Bureau, absorb EAIC functions and, in a later phase, make the ombudsman the central agency running the Whistleblower Protection Act 2010.",
+   "title": "A central body for public complaints: Malaysian Ombudsman Bill to be tabled in Parliament next year",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/a-central-body-for-public-complaints-malaysian-ombudsman-bill-to-be-tabled-in-parliament-next-year/245662"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "MACC · ministry spending",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "MACC chief Abd Halim Aman said on 2 December that the probe, opened on 7 October, into rural road spending above approved allocations at the Rural and Regional Development Ministry is about 75% done and should end early 2027. He did not rule out calling Deputy Prime Minister Ahmad Zahid Hamidi, the minister, to assist; 20 witnesses have given statements.",
+   "title": "MACC probe into Rural and Regional Development Ministry's road project spending 75pc complete, expected to wrap up early next year",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-probe-into-rural-and-regional-development-ministrys-road-project-spending-75pc-complete-expected-to-wrap-up-early-next-year/245668"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-132165",
+    "CVE-2026-136716"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-02",
+   "exploited": true,
+   "fixedIn": "Drupal 10.6.23, 11.3.23 and 11.4.14 fix both installer flaws (the earlier 10.6.22, 11.3.22 and 11.4.13 fix only CVE-2026-132165); Drupal 8 and 9 are end-of-life and unpatched.",
+   "kevAdded": "2026-11-27",
+   "kevDue": "2026-11-30",
+   "milestones": [
+    {
+     "date": "2026-12-09",
+     "label": "Drupal 10 reaches end of life"
+    }
+   ],
+   "occurredDate": "2026-11-18",
+   "response": [
+    {
+     "text": "Use XSIAM Vulnerability & Exposure Management's Emerging Vulnerabilities view and Vulnerability Intelligence to find assets with both CVEs and open an issue Work Plan. Analysts get one owner-tracked list of exposed Drupal servers without building new automation. Agentless web servers may not appear, so pair it with the web-asset inventory.",
+     "title": "Emerging Vulnerabilities exposure check",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Triggered by WAF or web-log alerts for requests to core/install.php, the playbook enriches the source IP, pulls the site's Drupal version and checks for new admin accounts or a changed settings.php. Analysts get a verdict with evidence attached. Taking the site offline or blocking at the WAF requires analyst approval.",
+     "title": "Drupal installer takeover triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation pushes a WAF or NGFW rule that denies external access to Drupal's install.php on listed sites as a virtual patch until upgrades land. The analyst gets a change record with rule IDs for rollback. Run it only after the site owner confirms no installation is in progress.",
+     "title": "Block install.php at edge",
+     "type": "Automation"
+    },
+    {
+     "prompt": "Act as a SOC threat hunter. Drupal core installer flaws CVE-2026-132165 and CVE-2026-136716 let unauthenticated attackers take over sites where install.php is reachable; fixes are 10.6.23, 11.3.23 and 11.4.14. Write a prioritised hunt checklist for our web logs and endpoints: suspicious install.php requests, settings.php changes, new admin users, web-shell or PHP file drops, outbound connections from web servers. Suggest Cortex XQL query logic using generic field names I will map myself.",
+     "text": "Generates a hunt checklist and XQL query ideas for Drupal installer abuse across web-server logs. Analysts get focused hunting steps in minutes. Check any generated query against your real dataset fields before running it.",
+     "title": "Drupal compromise hunt brief",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web CMS · Drupal core",
+   "severity": "critical",
+   "source": "CSA Singapore",
+   "summary": "Singapore's CSA warned on 2 December that two Drupal core installer flaws are being exploited to take over sites. CVE-2026-132165, patched 18 November and in CISA KEV since 24 November, was attacked from 19 November; the follow-on CVE-2026-136716, fixed 25 November and added to KEV 27 November, bypasses that first fix where install.php stays reachable.",
+   "timeline": [
+    {
+     "date": "2026-11-18",
+     "kind": "disclosed",
+     "label": "SA-CORE-2026-017 published",
+     "source": "BreachNews",
+     "summary": "Drupal disclosed the Fail2Install installer flaw CVE-2026-132165 in advisory SA-CORE-2026-017.",
+     "title": "Hackers Exploit Critical Drupal Fail2Install Flaw as CISA Sets 3-Day Deadline",
+     "url": "https://breachnews.com/cyber-attacks/drupal-fail2install-cve-2026-132165-exploited/"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "patched",
+     "label": "Fixes 10.6.22, 11.3.22, 11.4.13",
+     "source": "BreachNews",
+     "summary": "Drupal shipped 10.6.22, 11.3.22 and 11.4.13 to fix CVE-2026-132165.",
+     "title": "Hackers Exploit Critical Drupal Fail2Install Flaw as CISA Sets 3-Day Deadline",
+     "url": "https://breachnews.com/cyber-attacks/drupal-fail2install-cve-2026-132165-exploited/"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "exploited",
+     "label": "Exploitation seen by Drupal",
+     "source": "The Hacker News",
+     "summary": "The Drupal Security Team saw exploitation attempts from 19 November, 19:00 UTC.",
+     "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+     "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "kev",
+     "label": "CVE-2026-132165 added to KEV",
+     "source": "The Hacker News",
+     "summary": "CISA added CVE-2026-132165 to KEV with a 27 November federal deadline.",
+     "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+     "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "patched",
+     "label": "SA-CORE-2026-019 follow-up fix",
+     "source": "Field Effect",
+     "summary": "Drupal fixed bypass flaw CVE-2026-136716 in 10.6.23, 11.3.23 and 11.4.14.",
+     "title": "Active exploitation of Drupal installer vulnerabilities leads to site takeover risk",
+     "url": "https://fieldeffect.com/blog/active-exploitation-drupal-installer-vulnerabilities"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "kev",
+     "label": "CVE-2026-136716 added to KEV",
+     "source": "BreachNews",
+     "summary": "CISA added CVE-2026-136716 to KEV with a 30 November federal deadline.",
+     "title": "Hackers Exploit Critical Drupal Fail2Install Flaw as CISA Sets 3-Day Deadline",
+     "url": "https://breachnews.com/cyber-attacks/drupal-fail2install-cve-2026-132165-exploited/"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "event",
+     "label": "Singapore CSA alert issued",
+     "source": "CSA Singapore",
+     "summary": "Singapore's CSA alerted organisations that both Drupal flaws are actively exploited.",
+     "title": "Active Exploitation of Critical Vulnerabilities in Drupal Core",
+     "url": "https://csa.gov.sg/alerts-and-advisories/alerts/al-2026-172"
+    }
+   ],
+   "title": "Drupal core 'Fail2Install' installer takeover flaws exploited (CVE-2026-132165, CVE-2026-136716)",
+   "url": "https://csa.gov.sg/alerts-and-advisories/alerts/al-2026-172"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-01",
+   "exploited": true,
+   "fixedIn": "Movable Type 9.3.2, 9.0.12 and 8.8.8 and Premium 9.3.2, 9.0.12 and 2.20; for all versions, including unsupported ones, delete mt-wizard.cgi or block it at the web server or WAF.",
+   "occurredDate": "2026-12-01",
+   "response": [
+    {
+     "text": "A scheduled job checks the web-asset inventory and recent web logs for hosts serving mt-wizard.cgi and opens a ticket per site owner. The SOC gets a running list of exposed Movable Type installs until it reaches zero. The job only reports and makes no changes.",
+     "title": "Daily mt-wizard.cgi exposure scan",
+     "type": "Job"
+    },
+    {
+     "text": "On a WAF or IDS hit for mt-wizard.cgi, the playbook enriches the source, collects process and file activity from the web server's agent and checks for child shells spawned by the web service. Analysts get a timeline and a containment recommendation. Isolating the endpoint requires analyst approval.",
+     "title": "Movable Type exploitation response",
+     "type": "Playbook"
+    },
+    {
+     "text": "Block all external requests to mt-wizard.cgi on the WAF or NGFW, which protects even unsupported versions that will never get a fix. It is faster and safer than building automation for a small install base. Confirm with site owners that no setup is under way.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Web CMS · Six Apart Movable Type",
+   "severity": "critical",
+   "source": "SOC Prime",
+   "summary": "Six Apart disclosed and patched on 1 December an unauthenticated OS command injection in Movable Type's mt-wizard.cgi installer, rated CVSS 9.8, and said attacks are already happening. JPCERT/CC and IPA issued alerts the same day. Every version since 3.3 from 2006 is affected; older branches get no fix, so removing mt-wizard.cgi is the first step.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "Six Apart advisory published",
+     "source": "Japan Cyber Watch",
+     "summary": "Six Apart disclosed the mt-wizard.cgi command injection flaw, tracked as JVN#73624238.",
+     "title": "Movable Type Flaw Already Under Attack: Every Version Since 2006 Affected, and Deleting One File Is the First Fix",
+     "url": "https://japancyberwatch.com/articles/movable-type-mt-wizard-flaw-exploited-cve-2026-125615"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "patched",
+     "label": "Fixed releases shipped",
+     "source": "Japan Cyber Watch",
+     "summary": "Versions 9.3.2, 9.0.12 and 8.8.8 shipped; Movable Type Cloud was patched by the vendor.",
+     "title": "Movable Type Flaw Already Under Attack: Every Version Since 2006 Affected, and Deleting One File Is the First Fix",
+     "url": "https://japancyberwatch.com/articles/movable-type-mt-wizard-flaw-exploited-cve-2026-125615"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "exploited",
+     "label": "Vendor confirms attacks",
+     "source": "SOC Prime",
+     "summary": "Six Apart said it had already observed attacks exploiting the flaw.",
+     "title": "CVE-2026-125615: Critical Movable Type RCE Vulnerability Exploited in the Wild",
+     "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "event",
+     "label": "JPCERT/CC alert issued",
+     "source": "SOC Prime",
+     "summary": "JPCERT/CC issued alert JPCERT-AT-2026-0036 confirming real-world exploitation.",
+     "title": "CVE-2026-125615: Critical Movable Type RCE Vulnerability Exploited in the Wild",
+     "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/"
+    }
+   ],
+   "title": "Movable Type installer wizard command injection exploited (CVE-2026-125615)",
+   "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-01",
+   "exploited": true,
+   "fixedIn": "WP Rocket 3.24.2 (released 19 November 2026) fixes the flaw; 3.24.3 is the latest release.",
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "An automation queries managed WordPress sites through the hosting or CMS integration, or XQL over va_endpoints and va_cves for agent-covered servers, and flags WP Rocket below 3.24.2. Analysts get a list of vulnerable sites with owners. It is read-only and makes no changes.",
+     "title": "WordPress plugin version sweep",
+     "type": "Automation"
+    },
+    {
+     "text": "Triggered by an XDR alert for a new .php file written by the web-server process under wp-content, the playbook hashes and enriches the file, checks for web-shell behaviour and gathers access-log lines around the write. Analysts get a ready verdict. Quarantining the file or isolating the host requires analyst approval.",
+     "title": "PHP drop on web server",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Write a concise notice (under 150 words) to internal WordPress site owners: WP Rocket before 3.24.2 has CVE-2026-125812 (CVSS 9.8), exploited since 25 November 2026, letting unauthenticated attackers plant PHP files when CSS background LazyLoad or Host Fonts Locally is enabled. Ask them to upgrade to 3.24.2 or later today, temporarily disable those two options if they cannot, and report unexpected PHP files in wp-content to the SOC.",
+     "text": "Drafts a short notice telling WordPress site owners to upgrade WP Rocket and check for planted files. Analysts save time on stakeholder communications. Review the text before sending.",
+     "title": "Site-owner patch notice",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "WordPress plugin · WP Rocket",
+   "severity": "critical",
+   "source": "SOCRadar",
+   "summary": "A path-traversal flaw in WP Rocket before 3.24.2, a caching plugin on more than 5.6 million sites, lets unauthenticated attackers make a site fetch a payload and save it as PHP. It requires CSS background LazyLoad or Host Fonts Locally to be on. The fix shipped 19 November; Patchstack saw exploitation from 25 November, with tens of thousands of attempts blocked on 26 November.",
+   "timeline": [
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "WP Rocket 3.24.2 released",
+     "source": "SOCRadar",
+     "summary": "WP Media released WP Rocket 3.24.2 with the fix.",
+     "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+     "url": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "disclosed",
+     "label": "CVE published",
+     "source": "SOCRadar",
+     "summary": "CVE-2026-125812 was published with a CVSS 3.1 score of 9.8.",
+     "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+     "url": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "exploited",
+     "label": "First attacks seen by Patchstack",
+     "source": "SecurityWeek",
+     "summary": "Patchstack recorded the first exploitation attempt at 15:27 UTC, six days after the patch.",
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "event",
+     "label": "Mass exploitation attempts",
+     "source": "SecurityWeek",
+     "summary": "Tens of thousands of exploitation attempts were blocked in a single day.",
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "reported",
+     "label": "SOCRadar analysis published",
+     "source": "SOCRadar",
+     "summary": "SOCRadar detailed affected settings and urged upgrading to 3.24.2 or later.",
+     "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+     "url": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812"
+    }
+   ],
+   "title": "WP Rocket plugin unauthenticated PHP file upload exploited (CVE-2026-125812)",
+   "url": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812"
+  }
+ ],
+ "generatedAt": "2026-12-03T07:32:08+08:00",
+ "scanDate": "2026-12-03",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
