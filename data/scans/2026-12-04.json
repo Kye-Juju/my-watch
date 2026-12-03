@@ -1,0 +1,581 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "region": "Malaysia",
+   "sector": "National threat landscape · ransomware",
+   "severity": "high",
+   "source": "RTM Berita",
+   "summary": "Threat-intelligence firm Cyble told national broadcaster RTM on 2 December that Malaysian organisations suffered 85 ransomware attacks between January and 23 November 2026, up from 40 in 2025 and 16 in 2024. Qilin and The Gentlemen account for over 40% of cases; construction, logistics, manufacturing, healthcare and government were the most hit sectors.",
+   "title": "Malaysia rekod 85 serangan ransomware setakat 23 November",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-rekod-85-serangan-ransomware-setakat-23-november/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "Corporate · phishing",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "The Rakyat Post reported on 30 November a phishing wave aimed at Malaysian employees, using fake HR notices about 2026 annual leave compliance and links disguised as spreadsheets that lead to credential-harvesting pages or info-stealers. Stolen accounts can expose saved card details. Victims are urged to report emails to Cyber999 and call the NSRC 997 hotline if scammed.",
+   "title": "Fake HR Leave Emails Steal Malaysian Workers' Passwords And Card Details",
+   "url": "https://www.therakyatpost.com/news/malaysia/2026/11/30/fake-hr-leave-emails-steal-malaysian-workers-passwords-and-card-details"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "region": "Malaysia",
+   "sector": "National security · scam syndicates",
+   "severity": "medium",
+   "source": "Bernama via Media Selangor",
+   "summary": "Foreign Minister Mohamad Hasan told the Dewan Rakyat on 3 December that about 1,798 Malaysians lured into overseas job-scam compounds have been rescued and brought home. Syndicates are now operating beyond ASEAN, with 130 Malaysians held in Pakistan and others jailed in Peru. He urged families not to pay the RM10,000 to RM20,000 ransoms scammers demand.",
+   "title": "Nearly 1,800 Malaysian victims of overseas job scams rescued",
+   "url": "https://mediaselangor.com/en/2026/12/410691"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "Individuals · fake job interview malware",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "A 27-year-old Kuala Lumpur jobseeker who applied for a software engineer post on a professional networking site on 26 November was told to download software for an interview assessment. About US$30,000 (roughly RM123,657) in cryptocurrency was then drained from his wallet. Brickfields police suspect the tool gave hackers control of his laptop and are investigating under the Computer Crimes Act.",
+   "title": "Jobseeker loses over RM120,000 in online interview",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/03/jobseeker-loses-over-rm120000-in-online-interview"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "occurredDate": "2026-11-28",
+   "region": "Ghana",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "GhanaWeb",
+   "summary": "Communications Minister Samuel Nartey George told Parliament on 3 December that six persons of interest were arrested in a joint operation over the cyberattack that disrupted Ghanaian banks from 28 November. He said Bank of Ghana systems were not compromised; most banks had restored online services, but eight had yet to meet required security thresholds under the new Operation Unified Shield.",
+   "title": "Six arrested over cyberattack on Ghana's financial sector",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Six-arrested-over-cyberattack-on-Ghana-s-financial-sector-2064319"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "occurredDate": "2026-11-27",
+   "region": "United Kingdom",
+   "sector": "Government · welfare and pensions",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "A deliberate attack on the Department for Work and Pensions on 27 November forced Britain's largest department to take online welfare and pension services offline, with no return date. On 30 November the Prime Minister told MPs the attack was AI-enabled. Payments continue, there is no evidence yet of data theft, and a cross-government review of cyber defences was ordered.",
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-11-25",
+   "region": "Canada",
+   "sector": "Government · foreign affairs & export controls",
+   "severity": "critical",
+   "source": "Al Jazeera",
+   "summary": "Foreign Minister Anita Anand said on 2 December that up to 125,000 Global Affairs Canada documents were exposed in AI-enabled intrusions that hit the NEXCOL export-permit portal and a defence recruitment platform. About 4,600 people and entities were notified; services were restored on 28 November and the issue goes to NATO ministers on 3 December.",
+   "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+   "url": "https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "occurredDate": "2026-11-01",
+   "region": "United States",
+   "sector": "Financial services · wealth management",
+   "severity": "critical",
+   "source": "SC Media",
+   "summary": "Brokerage and advisory firm Osaic Wealth is notifying more than 3.3 million people, per a Texas Attorney General filing, that intruders accessed its systems between 1 and 9 November 2026. Exposed data includes names, Social Security numbers, account numbers, phone numbers and email addresses. The firm says systems are secured; the attack method and attacker are undisclosed and no group has claimed it.",
+   "title": "Osaic Wealth reports data breach affecting millions of clients",
+   "url": "https://www.scworld.com/brief/osaic-wealth-reports-data-breach-affecting-millions-of-clients"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "occurredDate": "2026-11-28",
+   "region": "Japan",
+   "sector": "Critical infrastructure · power generation",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "JERA, which produces roughly 30% of Japan's electricity, detected unauthorised access on 28 November and later said more than 400 records were exfiltrated, possibly including email addresses and business-partner data. The company says power plants and electricity supply were unaffected and no card or financial data leaked. No group has claimed the intrusion and the entry point remains unclear.",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "region": "Thailand, Philippines & Indonesia",
+   "sector": "Government · espionage",
+   "severity": "high",
+   "source": "CybersecAsia",
+   "summary": "Researchers describe a RedOps campaign by a cluster dubbed WeaveLotus that breached Thai military, legislative and government bodies and a Philippine agency, and scanned Indonesian agencies, in South China Sea-themed spying. Entry came via unpatched open-source software such as GeoServer, default JasperReports credentials and osTicket SQL injection. The Vietnam link rests on code comments and timing, not proof.",
+   "title": "Suspected Vietnam-linked hackers target South-east Asian government systems",
+   "url": "https://cybersecasia.net/news/suspected-vietnam-linked-hackers-target-south-east-asian-government-systems/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-10-29",
+   "region": "Canada",
+   "sector": "Healthcare · hospital",
+   "severity": "high",
+   "source": "Canadian Healthcare Technology",
+   "summary": "Toronto's Sunnybrook Health Sciences Centre confirmed on 2 December that data was stolen in a cyber incident first detected on 29 October, when intruders reached part of its network. The hospital says access was contained, patient care continued uninterrupted, and it is still identifying affected people. Police and Ontario's privacy commissioner were notified; a ScarlettGroup leak-site claim remains unverified.",
+   "title": "Sunnybrook hit by cyber-attack, hospital says",
+   "url": "https://www.canhealth.com/2026/12/02/sunnybrook-hit-by-cyber-attack-hospital-says/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-11-27",
+   "occurredDate": "2026-11-26",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "The Dewan Rakyat passed the Supply Bill 2027 by voice vote on 26 November after 14 days of committee-stage debate on 28 ministries. The RM510 billion budget includes RM376.8 billion operating and RM83 billion development spending plus RM50.2 billion from GLICs and other entities. Tabled on 9 October, it now goes to the Dewan Negara and then royal assent.",
+   "title": "Budget 2027 finally passed through a voice vote",
+   "url": "https://www.thestar.com.my/news/nation/2026/11/27/budget-2027-finally-passed-through-a-voice-vote"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-03",
+   "occurredDate": "2026-12-03",
+   "sector": "Parliament · social security",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "On 3 December the Dewan Rakyat passed the Self-Employment Social Security (Amendment) Bill 2026, creating a voluntary Socso scheme for Malaysians working abroad, remote workers of foreign employers and posted staff. Coverage starts after a 12-month advance contribution and first targets about 480,000 daily commuters to Singapore, with closer claim verification arranged with Singapore.",
+   "title": "A safety net beyond borders: Dewan Rakyat passes Bill extending Socso protection to Malaysians working overseas",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/03/a-safety-net-beyond-borders-dewan-rakyat-passes-bill-extending-socso-protection-to-malaysians-working-overseas/245821"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "MACC · tax authority",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "MACC said on 2 December it has sent the Attorney General's Chambers its investigation paper, with charge recommendations, on an Inland Revenue Board section director suspected of taking about RM30 million in bribes to cut tax assessments worth RM140 million. Around RM4 million in cash, property, vehicles and watches has been seized from five people, and further arrests are possible.",
+   "title": "MACC submits RM30m LHDN graft probe papers to AGC, more arrests not ruled out",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-submits-rm30m-lhdn-graft-probe-papers-to-agc-more-arrests-not-ruled-out/245669"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "Cabinet · royal intervention",
+   "severity": "critical",
+   "source": "The Rakyat Post",
+   "summary": "Sultan Ibrahim summoned Anthony Loke on 2 December and directed him to resume as Transport Minister. Loke had announced his resignation on 10 November over Najib Razak's house-arrest arrangement under a conditional royal pardon; Anwar never accepted it, kept him on leave, and proposed his return when meeting the King on 30 November.",
+   "title": "Agong Orders Anthony Loke To Resume Duties As Transport Minister",
+   "url": "https://www.therakyatpost.com/news/2026/12/02/agong-orders-anthony-loke-to-resume-duties-as-transport-minister/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-03",
+   "milestones": [
+    {
+     "date": "2026-12-05",
+     "label": "Remand ends for teachers in SPM leak probe"
+    },
+    {
+     "date": "2026-12-08",
+     "label": "Dewan Rakyat sitting ends"
+    }
+   ],
+   "sector": "Education · Official Secrets Act probe",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Home Minister Saifuddin Nasution told the Dewan Rakyat on 3 December that leaked SPM 2026 papers were traced by barcode to an Ipoh exam vault serving 18 centres. Three teachers are remanded until 5 December under the Official Secrets Act, candidates must resit affected papers, and MPs are seeking an urgent motion and debate before the sitting ends on 8 December.",
+   "title": "SPM resits necessary owing to extent of leaks, says Saifuddin",
+   "url": "https://thestar.com.my/news/nation/2026/12/03/spm-resits-necessary-owing-to-extent-of-leaks-says-saifuddin"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-03",
+   "sector": "National security",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The National Security Council said on 3 December that Malaysia's security posture remains at its highest level and monitoring has been stepped up on the Prime Minister's directive, after Anwar warned of a sharp rise in Israeli intelligence activity in neighbouring countries. Police said they are ready to detect and address threats to sovereignty.",
+   "title": "NSC reassures Malaysians after reports of increased Mossad activity in region",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/03/nsc-reassures-malaysians-after-reports-of-increased-mossad-activity-in-region/245783"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "occurredDate": "2026-12-02",
+   "sector": "Courts · 1MDB appeal",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Court of Appeal on 2 December gave Najib Razak 90 more days, unopposed by prosecutors, to file his petition of appeal against his 1MDB conviction, citing a 247-volume record of about 50,000 pages. He was jailed 15 years and fined RM11.4 billion on 26 December 2025, and has been under house arrest for his SRC sentence since 10 November.",
+   "title": "1MDB case: Najib gets 90 more days to file appeal petition, with 50,000 pages of court records to review",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/1mdb-case-najib-gets-90-more-days-to-file-appeal-petition-with-50000-pages-of-court-records-to-review/245646"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "sector": "Elections · law reform",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Chairing the Special Cabinet Committee on National Governance on 2 December, Anwar said the government is reviewing an Election Commission study of the Election Offences Act 1954, covering use of government machinery in campaigns and caps on candidate spending, alongside the effectiveness of election-corruption probes. The review comes days before Sarawak's 12 December polls.",
+   "title": "Anwar: Election Offences Act under review over use of govt machinery during campaigns",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/anwar-election-offences-act-under-review-over-use-of-govt-machinery-during-campaigns/245679"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "date": "2026-12-03",
+   "exploited": true,
+   "fixedIn": "Acronis Backup plugin for cPanel & WHM 1.9.3.1031 (1.9.3 HF4) and Plesk extension 1.8.12.659; 1.9.4 installs have no fix yet and should downgrade to 1.9.3.",
+   "kevAdded": "2026-12-03",
+   "kevDue": "2026-12-17",
+   "milestones": [
+    {
+     "date": "2026-12-17",
+     "label": "CISA deadline to fix Acronis CVE-2026-87887"
+    }
+   ],
+   "occurredDate": "2026-12-03",
+   "response": [
+    {
+     "text": "A scheduled job runs an XQL query against the va_cves and va_endpoints datasets to list agent-covered Linux servers reporting CVE-2026-87887 or running cPanel or Plesk. It posts the host list, owners and plugin versions to a tracking incident each morning until the KEV deadline. Analysts get a burn-down of remaining exposure without manual inventory work.",
+     "title": "Daily hosting-panel exposure sweep",
+     "type": "Job"
+    },
+    {
+     "text": "For each affected host the playbook opens a patch ticket with the fixed build, or a downgrade instruction for 1.9.4, and pulls web access logs for unauthenticated requests to Acronis plugin paths. It also checks backup protection plans for unexpected changes and unknown pre or post commands. Taking a server offline or blocking access requires analyst approval.",
+     "title": "Acronis plugin remediation and hunt",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "CVE-2026-87887 is an exploited unauthenticated information-disclosure flaw in the Acronis Backup plugin for cPanel & WHM and the Plesk extension. Using our XSIAM web, endpoint and network data, draft XQL hunts for unauthenticated requests to Acronis plugin endpoints on hosting servers, large outbound transfers of backup or configuration files, and changes to backup protection plans or pre/post commands since 1 December 2026. Explain each query briefly.",
+     "text": "Asks the AI assistant for hunting logic that matches what the exploit exposes. Analysts get starting queries to tune against local log sources before running them.",
+     "title": "Draft Acronis exploitation hunts",
+     "type": "AI prompt"
+    },
+    {
+     "text": "Limiting cPanel, WHM and Plesk management ports to admin source addresses on the NGFW removes most remote exposure immediately. It buys time for servers that cannot take the fixed build yet and needs no new automation.",
+     "title": "Restrict panel access at the firewall",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Backup plugin for hosting panels · Acronis",
+   "severity": "high",
+   "source": "CISA",
+   "summary": "Acronis advisory SEC-12645, published 3 December, fixes an incorrect-authorization flaw that lets unauthenticated remote attackers read sensitive data from Linux cPanel & WHM and Plesk backup plugins. Acronis confirms limited, targeted exploitation against cPanel & WHM, and CISA added it to KEV the same day with a 17 December deadline. A related plugin flaw, CVE-2026-87886, was added in September.",
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "kind": "disclosed",
+     "label": "Acronis advisory SEC-12645 published",
+     "source": "Threadlinqs Intel",
+     "summary": "Acronis disclosed the incorrect-authorization flaw and confirmed limited targeted attacks on cPanel & WHM.",
+     "title": "CISA KEV Addition: Acronis Backup Plugin for cPanel & WHM and Extension for Plesk Incorrect Authorization Information Disclosure (CVE-2026-87887)",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7428"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "patched",
+     "label": "Fixed plugin builds available",
+     "source": "Threadlinqs Intel",
+     "summary": "Fixed builds 1.9.3.1031 for cPanel & WHM and 1.8.12.659 for Plesk were available at disclosure.",
+     "title": "CISA KEV Addition: Acronis Backup Plugin for cPanel & WHM and Extension for Plesk Incorrect Authorization Information Disclosure (CVE-2026-87887)",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7428"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added CVE-2026-87887 to the Known Exploited Vulnerabilities catalog.",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "US federal agencies must patch or stop using the affected plugins by this date.",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+   ],
+   "title": "Acronis Backup cPanel/Plesk plugin unauthenticated data exposure exploited (CVE-2026-87887)",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-01",
+   "exploited": true,
+   "fixedIn": "WP Rocket 3.24.2 (released 19 November 2026); versions 3.15 through 3.24.1 are affected when LazyLoad for CSS background images or Host Fonts Locally is enabled.",
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "Enable the WAF or NGFW vendor's signature for CVE-2026-125812 on every WordPress site and block the attacking IPs Patchstack and Wordfence publish. It protects sites immediately while owners update the plugin, without building automation.",
+     "title": "WAF virtual patch first",
+     "type": "Better alternative"
+    },
+    {
+     "text": "The playbook takes the inventory of WordPress sites, checks the WP Rocket version and whether the two vulnerable features are enabled, and opens an update ticket for each affected site. It then searches web logs since 25 November for exploit-style requests and flags new PHP files in upload or cache folders. Disabling a site or plugin requires analyst approval.",
+     "title": "WordPress plugin exposure response",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation extracts source IPs from WAF alerts matching the WP Rocket rule, enriches them through threat-intelligence integrations and tags them as an indicator group. Analysts get one view of who is scanning and can push confirmed IPs to the NGFW block list after review.",
+     "title": "Enrich WP Rocket attack IPs",
+     "type": "Automation"
+    }
+   ],
+   "sector": "WordPress caching plugin · WP Rocket",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "A 9.8-rated flaw in WP Rocket, used on about 5.5 million WordPress sites, allows unauthenticated remote code execution when LazyLoad for CSS backgrounds or Host Fonts Locally is on. Version 3.24.2 fixed it on 19 November; Patchstack saw the first attack on 25 November and tens of thousands of attempts on 26 November. The Hacker News reported the campaign on 1 December.",
+   "timeline": [
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "WP Rocket 3.24.2 released",
+     "source": "SecurityWeek",
+     "summary": "The vendor shipped version 3.24.2 fixing the unauthenticated code execution flaw.",
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "exploited",
+     "label": "First attack seen by Patchstack",
+     "source": "The Hacker News",
+     "summary": "Patchstack recorded the first in-the-wild exploitation attempt six days after the patch.",
+     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "event",
+     "label": "Mass exploitation attempts",
+     "source": "SecurityWeek",
+     "summary": "Patchstack blocked tens of thousands of attempts in one day, half from ten IP addresses.",
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "reported",
+     "label": "Campaign reported by The Hacker News",
+     "source": "The Hacker News",
+     "summary": "The Hacker News reported active attacks, citing Patchstack and Wordfence telemetry.",
+     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    }
+   ],
+   "title": "WP Rocket WordPress plugin unauthenticated RCE exploited (CVE-2026-125812)",
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-127148"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-03",
+   "exploited": false,
+   "fixedIn": "CODESYS 3.5.22.50 for Control RTE/Win, Runtime Toolkit, Gateway, HMI and Development System 3 (available now); 4.24.0.0 for Linux, ARM, Raspberry Pi, PFC, PLCnext, WAGO and Edge Gateway runtimes is planned for December 2026.",
+   "response": [
+    {
+     "prompt": "CODESYS CVE-2026-127148 (PLC2SHELL, CVSS 9.8) affects CODESYS Control runtimes, Gateway and HMI below 3.5.22.50 and Linux/PLC runtimes below 4.24.0.0, including WAGO PFC and PLCnext. From our asset inventory and XSIAM network data, help us list devices and hosts likely running CODESYS, the ports they expose, and which IT networks can reach them. Suggest XQL queries and a prioritised remediation order.",
+     "text": "Asks the AI assistant to turn product lists into concrete exposure queries for the OT estate. Analysts get a prioritised list to confirm with plant engineers before any change.",
+     "title": "Map CODESYS exposure in OT",
+     "type": "AI prompt"
+    },
+    {
+     "text": "Block CODESYS runtime and gateway ports from IT and internet zones on the OT boundary firewall and allow only engineering workstations. This cuts remote reachability right away, which matters where fixed firmware is not yet released.",
+     "title": "Segment controllers from IT",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job runs an XQL query for new connections to CODESYS ports from hosts outside the approved engineering list and raises an alert when one appears. Analysts get early warning of scanning or misuse while patches roll out, and any blocking stays with OT owners.",
+     "title": "Watch for CODESYS traffic changes",
+     "type": "Job"
+    }
+   ],
+   "sector": "PLC runtime for OT controllers · CODESYS",
+   "severity": "medium",
+   "source": "The Hacker News",
+   "summary": "CODESYS disclosed through CERT@VDE a 9.8-rated out-of-bounds write, dubbed PLC2SHELL, affecting 26 runtime products used in PLCs from many vendors. Researchers showed code execution on Windows, Linux, VxWorks and a Schneider Modicon M241 without a password. There is no known exploitation or public proof of concept, and some Linux-based fixes only arrive later in December.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "event",
+     "label": "PLC2SHELL research made public",
+     "source": "The Hacker News",
+     "summary": "Limes Security published its PLC2SHELL research after CODESYS disclosed the flaw via CERT@VDE.",
+     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "reported",
+     "label": "Flaw reported by The Hacker News",
+     "source": "The Hacker News",
+     "summary": "Coverage detailed 26 affected products, fixed versions and no known exploitation so far.",
+     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    }
+   ],
+   "title": "CODESYS runtime PLC2SHELL out-of-bounds write in industrial controllers (CVE-2026-127148)",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-03",
+   "exploited": false,
+   "fixedIn": "TeamCity On-Premises 2026.1.7, 2026.2.3 or 2026.3; a security patch plugin covers 2021.2 and later. TeamCity Cloud needs no action.",
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "The playbook queries asset inventory for TeamCity servers, checks the version against the fixed releases and opens patch tickets, marking internet-facing servers as urgent. It also reviews recent agent registrations and build configuration changes for unknown sources. Restricting external access needs analyst and DevOps approval.",
+     "title": "TeamCity patch and exposure check",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation parses TeamCity audit logs ingested into XSIAM and raises an alert when a build agent registers from an unexpected IP or hostname. Analysts get a focused signal for the hijack technique this flaw enables.",
+     "title": "Flag new build-agent registrations",
+     "type": "Automation"
+    },
+    {
+     "text": "Removing direct internet access to TeamCity and placing it behind the corporate VPN or an identity-aware proxy shrinks exposure immediately. It also protects against future TeamCity flaws without extra automation.",
+     "title": "Put TeamCity behind VPN or SSO",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "CI/CD server · JetBrains TeamCity",
+   "severity": "medium",
+   "source": "The Hacker News",
+   "summary": "JetBrains disclosed on 2 December a 9.1-rated flaw affecting all TeamCity On-Premises versions that lets unauthenticated attackers hijack build agents. Fixes are in 2026.1.7, 2026.2.3 and 2026.3, with a patch plugin for older servers. No exploitation is known yet, but TeamCity flaws have been exploited quickly in the past, so internet-facing servers deserve urgent patching.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "JetBrains advisory published",
+     "source": "The Hacker News",
+     "summary": "JetBrains disclosed the build-agent hijack flaw reported by researcher Jiawei Guo on 24 November.",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Fixed releases and plugin",
+     "source": "The Hacker News",
+     "summary": "Versions 2026.1.7, 2026.2.3 and 2026.3 shipped alongside a security patch plugin.",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "reported",
+     "label": "Flaw reported by The Hacker News",
+     "source": "The Hacker News",
+     "summary": "Coverage noted no evidence of exploitation yet and urged on-premises users to update.",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    }
+   ],
+   "title": "JetBrains TeamCity build-agent hijack without authentication (CVE-2026-136858)",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-124827"
+   ],
+   "cvss": 9,
+   "date": "2026-12-02",
+   "exploited": false,
+   "fixedIn": "Django 6.1.4, 6.0.11 and 5.2.20.",
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "A scheduled job runs an XQL query on the va_cves dataset and package inventory for hosts with Django below 6.1.4, 6.0.11 or 5.2.20. It updates a tracking incident with owners each day until the count reaches zero. Developers get a clear list without a manual survey.",
+     "title": "Find vulnerable Django installs",
+     "type": "Job"
+    },
+    {
+     "prompt": "Django CVE-2026-124827 (Django4Shell, CVSS 9.0) allows remote code execution through GeoDjango form validation and bypasses the fixes for CVE-2026-87890 and CVE-2026-15307. Explain in plain terms which of our applications are at risk (those using django.contrib.gis forms), what log or process evidence exploitation would leave on a Linux web server, and draft XQL queries for XSIAM to hunt for Python web processes spawning shells.",
+     "text": "Asks the AI assistant to explain which apps are really exposed and what to hunt for. Analysts and developers get a shared starting point before patch planning.",
+     "title": "Scope Django4Shell risk",
+     "type": "AI prompt"
+    },
+    {
+     "text": "The Vulnerability & Exposure Management emerging vulnerabilities view shows affected agent-covered hosts as soon as the CVE is published. It avoids building a separate inventory search and can drive the issue work plan for remediation.",
+     "title": "Use XSIAM emerging vulnerabilities view",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Python web framework · Django",
+   "severity": "medium",
+   "source": "The Hacker News",
+   "summary": "Django's 2 December security release fixes Django4Shell, a 9.0-rated remote code execution flaw in GeoDjango form validation. It is an incomplete fix for CVE-2026-87890, itself an incomplete patch for CVE-2026-15307, so sites that applied earlier updates remain exposed. No exploitation or public proof of concept is reported, but the attack mechanics are described in detail.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "Django security advisory",
+     "source": "The Hacker News",
+     "summary": "Django disclosed the GeoDjango form validation flaw as a bypass of two earlier fixes.",
+     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Django 6.1.4, 6.0.11, 5.2.20",
+     "source": "The Hacker News",
+     "summary": "Fixed releases shipped for all supported Django branches on the same day.",
+     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    }
+   ],
+   "title": "Django4Shell GeoDjango form validation RCE (CVE-2026-124827)",
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+  }
+ ],
+ "generatedAt": "2026-12-04T07:38:58+08:00",
+ "scanDate": "2026-12-04",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
