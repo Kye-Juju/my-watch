@@ -1,0 +1,570 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "region": "Malaysia",
+   "sector": "National threat landscape · ransomware",
+   "severity": "high",
+   "source": "RTM Berita",
+   "summary": "Threat-intelligence firm Cyble told national broadcaster RTM on 2 December that Malaysian organisations suffered 85 ransomware attacks between January and 23 November 2026, up from 40 in 2025 and 16 in 2024. Qilin and The Gentlemen account for over 40% of cases; construction, logistics, manufacturing, healthcare and government were the most hit sectors.",
+   "title": "Malaysia rekod 85 serangan ransomware setakat 23 November",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-rekod-85-serangan-ransomware-setakat-23-november/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "region": "Malaysia",
+   "sector": "National security · scam syndicates",
+   "severity": "medium",
+   "source": "Bernama via Media Selangor",
+   "summary": "Foreign Minister Mohamad Hasan told the Dewan Rakyat on 3 December that about 1,798 Malaysians lured into overseas job-scam compounds have been rescued and brought home. Syndicates are now operating beyond ASEAN, with 130 Malaysians held in Pakistan and others jailed in Peru. He urged families not to pay the RM10,000 to RM20,000 ransoms scammers demand.",
+   "title": "Nearly 1,800 Malaysian victims of overseas job scams rescued",
+   "url": "https://mediaselangor.com/en/2026/12/410691"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "Individuals · fake job interview malware",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "A 27-year-old Kuala Lumpur jobseeker who applied for a software engineer post on a professional networking site on 26 November was told to download software for an interview assessment. About US$30,000 (roughly RM123,657) in cryptocurrency was then drained from his wallet. Brickfields police suspect the tool gave hackers control of his laptop and are investigating under the Computer Crimes Act.",
+   "title": "Jobseeker loses over RM120,000 in online interview",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/03/jobseeker-loses-over-rm120000-in-online-interview"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "Corporate · phishing",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "The Rakyat Post reported on 30 November a phishing wave aimed at Malaysian employees, using fake HR notices about 2026 annual leave compliance and links disguised as spreadsheets that lead to credential-harvesting pages or info-stealers. Stolen accounts can expose saved card details. Victims are urged to report emails to Cyber999 and call the NSRC 997 hotline if scammed.",
+   "title": "Fake HR Leave Emails Steal Malaysian Workers' Passwords And Card Details",
+   "url": "https://www.therakyatpost.com/news/malaysia/2026/11/30/fake-hr-leave-emails-steal-malaysian-workers-passwords-and-card-details"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-04",
+   "region": "Thailand",
+   "sector": "Government · PM's Office & consular affairs",
+   "severity": "high",
+   "source": "Thailand Business News",
+   "summary": "Thailand's government confirmed on 4 December a security incident affecting Prime Minister's Office systems and data linked to the Department of Consular Affairs, after leak claims surfaced online on 3 December. The National Cyber Security Agency was ordered to investigate and contain disclosures, and the National Security Council says the affected system is secured. The volume and type of data remain undisclosed.",
+   "title": "Thailand Confirms Cyberattack Targeting Prime Minister's Office and Consular Data",
+   "url": "https://www.thailand-business-news.com/tech/343840-thailand-confirms-cyberattack-targeting-prime-ministers-office-and-consular-data"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "occurredDate": "2026-11-25",
+   "region": "Canada",
+   "sector": "Government · foreign affairs & export controls",
+   "severity": "critical",
+   "source": "Al Jazeera",
+   "summary": "Foreign Minister Anita Anand said on 2 December that up to 125,000 Global Affairs Canada documents were exposed in AI-enabled intrusions that hit the NEXCOL export-permit portal and a defence recruitment platform. About 4,600 people and entities were notified; services were restored on 28 November and the issue goes to NATO ministers on 3 December.",
+   "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+   "url": "https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-01",
+   "occurredDate": "2026-11-27",
+   "region": "United Kingdom",
+   "sector": "Government · welfare and pensions",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "A deliberate attack on the Department for Work and Pensions on 27 November forced Britain's largest department to take online welfare and pension services offline, with no return date. On 30 November the Prime Minister told MPs the attack was AI-enabled. Payments continue, there is no evidence yet of data theft, and a cross-government review of cyber defences was ordered.",
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "occurredDate": "2026-12-02",
+   "sector": "Courts · 1MDB appeal",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Court of Appeal on 2 December gave Najib Razak 90 more days, unopposed by prosecutors, to file his petition of appeal against his 1MDB conviction, citing a 247-volume record of about 50,000 pages. He was jailed 15 years and fined RM11.4 billion on 26 December 2025, and has been under house arrest for his SRC sentence since 10 November.",
+   "title": "1MDB case: Najib gets 90 more days to file appeal petition, with 50,000 pages of court records to review",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/1mdb-case-najib-gets-90-more-days-to-file-appeal-petition-with-50000-pages-of-court-records-to-review/245646"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "MACC · tax authority",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "MACC said on 2 December it has sent the Attorney General's Chambers its investigation paper, with charge recommendations, on an Inland Revenue Board section director suspected of taking about RM30 million in bribes to cut tax assessments worth RM140 million. Around RM4 million in cash, property, vehicles and watches has been seized from five people, and further arrests are possible.",
+   "title": "MACC submits RM30m LHDN graft probe papers to AGC, more arrests not ruled out",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-submits-rm30m-lhdn-graft-probe-papers-to-agc-more-arrests-not-ruled-out/245669"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-04",
+   "region": "Australia",
+   "sector": "Retail · loyalty programme",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Woolworths Group confirmed on 4 December that attackers reached a customer database holding about 14 million Australian Everyday Rewards and customer records, exposing names, birth dates, addresses, emails, phone numbers and rewards card numbers. Card, bank and password data were not affected. The Everyday Rewards app and site were restricted, and the ACSC and privacy regulator were notified.",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "occurredDate": "2026-12-01",
+   "region": "France",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "BRED Banque Populaire confirmed a breach that exposed identity data and IBANs of under 3% of its 1.7 million customers. The bank shut its online platform and app and suspended some transfers while restoring service; card payments kept working. It follows November attacks on Crédit Mutuel Arkéa and Banque Delubac, with no confirmed link between the three.",
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "url": "https://therecord.media/france-cyberattack-bred-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "region": "Netherlands",
+   "sector": "Critical infrastructure · port",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Europe's largest port said a recent cyberattack let hackers steal employee names, job titles, phone numbers and email addresses. The Port of Rotterdam Authority stated shipping traffic was not affected and it saw no sign that customer, supplier or other port-area data was accessed. Outside specialists are investigating, and no group has claimed the attack.",
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "region": "United States & United Kingdom",
+   "sector": "Critical infrastructure · water & energy OT",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "Unit 42 reports the IRGC-linked group it tracks as TGR-STA-1128 (Cyber Av3ngers) is reaching internet-exposed PLCs at US and UK water, wastewater and energy operators over legitimate industrial protocols, pulling project files and altering logic and HMI values. The group now uses multi-vendor ICS tooling and AI assistance, and earlier tampered with French supermarket refrigeration controllers.",
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "sector": "Cabinet · royal decree",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "After the 4 December Cabinet meeting, government spokesman Fahmi Fadzil said Transport Minister Anthony Loke remains on leave with no return date, despite Sultan Ibrahim's decree on 1 December that he resume duties. Loke had announced his resignation on 10 November after a High Court allowed Najib Razak to serve his sentence under house arrest.",
+   "title": "Anthony Loke still on leave, no date set for return to ministerial duties following King's decree, Fahmi says",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/04/anthony-loke-still-on-leave-no-date-set-for-return-to-ministerial-duties-following-kings-decree-fahmi-says/245951"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "occurredDate": "2026-12-03",
+   "sector": "Pardons & courts",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "The Kuala Lumpur High Court acquitted former prime minister Muhyiddin Yassin of a 2024 sedition charge over remarks about the previous Agong, after the Sultan of Pahang pardoned him. Prosecutors had withdrawn the case seeking a discharge not amounting to acquittal, but the judge granted a full acquittal. His separate graft trial continues.",
+   "title": "Muhyiddin acquitted of sedition",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/04/muhyiddin-acquitted-of-sedition"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "milestones": [
+    {
+     "date": "2027-02-19",
+     "label": "Ismail Sabri asset-declaration case mention"
+    }
+   ],
+   "sector": "MACC case",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Former prime minister Ismail Sabri Yaakob will likely apply to the High Court to strike out his charge of failing to declare assets, including RM14.77 million in cash, foreign currency and gold, his lawyer told the Sessions Court on 4 December. The charge under the MACC Act carries up to five years' jail. Parties return on 19 February 2027.",
+   "title": "Ex-PM Ismail Sabri to challenge asset declaration charge at High Court, case back in court Feb 19 next year",
+   "url": "https://www.malaymail.com/amp/news/malaysia/2026/12/04/ex-pm-ismail-sabri-to-challenge-asset-declaration-charge-at-high-court-case-back-in-court-feb-19-next-year/245904"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "milestones": [
+    {
+     "date": "2026-12-07",
+     "label": "Education minister's SPM leak statement in Dewan Rakyat"
+    },
+    {
+     "date": "2027-01-11",
+     "label": "Scheduled start of SPM resit papers"
+    }
+   ],
+   "sector": "Government directive · exams",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Anwar Ibrahim asked on 4 December for resits of five leaked SPM papers to be brought forward from the planned 11 to 21 January 2027 window. Police have arrested three teachers linked to a Perak exam strongroom, over 400,000 candidates are affected, and the Education Ministry is weighing a delayed 2027 Form One intake.",
+   "title": "'Let's expedite it': PM Anwar urges earlier SPM resits, appeals for patience from students and families",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/04/lets-expedite-it-pm-anwar-urges-earlier-spm-resits-appeals-for-patience-from-students-and-families/245922"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-03",
+   "sector": "Parliament · legislation",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Dewan Rakyat passed the Self-Employment Social Security (Amendment) Bill 2026 on 3 December, creating a voluntary Socso scheme for Malaysians working abroad or remotely for foreign employers. Cover starts once a 12-month advance contribution is paid, includes all eight existing benefits, and initially targets about 480,000 workers commuting to Singapore.",
+   "title": "A safety net beyond borders: Dewan Rakyat passes Bill extending Socso protection to Malaysians working overseas",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/03/a-safety-net-beyond-borders-dewan-rakyat-passes-bill-extending-socso-protection-to-malaysians-working-overseas/245821"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "milestones": [
+    {
+     "date": "2027-03-24",
+     "label": "Court of Appeal decision on Sabah 40% entitlement"
+    }
+   ],
+   "sector": "Courts · federal-state",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Court of Appeal fixed 24 March 2027 to decide the Federal Government's appeal against the October 2025 High Court ruling that its failure to review Sabah's 40% revenue entitlement since 1974 was unconstitutional. The date was set on 1 December after submissions closed; the earlier order requiring a review is stayed pending the appeal.",
+   "title": "Sabah's 40pc entitlement: Court of Appeal to deliver decision on March 24 next year",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/sabahs-40pc-entitlement-court-of-appeal-to-deliver-decision-on-march-24-next-year/245576"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "Microsoft fixed the platform on 19 November 2026 with no customer patch needed (gateway builds 31936+ on 0.52 and 31938+ on 0.53), but all secrets on Classic-tier instances must be rotated.",
+   "kevAdded": "2026-12-04",
+   "kevDue": "2026-12-07",
+   "milestones": [
+    {
+     "date": "2026-12-07",
+     "label": "CISA deadline to fix Azure API Management CVE-2026-139934"
+    }
+   ],
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "Enumerates Azure API Management instances on Classic tiers through the Azure integration and opens a task per instance to rotate named values, subscription keys, backend credentials and OIDC client secrets. Analysts get one tracked incident with a checklist per instance. Rotation steps that would break callers wait for owner approval before the old key is revoked.",
+     "title": "APIM secret rotation playbook",
+     "type": "Playbook"
+    },
+    {
+     "text": "Runs an XQL query over Azure activity and gateway logs for API keys or service principals from affected instances used from unfamiliar IPs since mid-November. Hits are enriched with indicator reputation and attached to the incident. Analysts confirm suspicious use before any account is disabled.",
+     "title": "Hunt use of rotated credentials",
+     "type": "Automation"
+    },
+    {
+     "text": "The v2 and Consumption tiers were not affected, so moving critical APIs off Classic removes this exposure class. Combine with Key Vault references and conditional access on management-plane identities. This is a change-board decision rather than SOC automation.",
+     "title": "Migrate to APIM v2 tier",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are a SOC analyst. Write a concise notice to application owners using Azure API Management Classic tier. Explain CVE-2026-139934 (unauthenticated admin access, secrets exposed, fixed by Microsoft on 19 Nov 2026, CISA deadline 7 Dec 2026), that stolen secrets stay valid until rotated, and list what to rotate: named values, subscription keys, backend credentials, OIDC secrets. Ask them to confirm completion. Under 180 words.",
+     "text": "Generates a short notice for application owners explaining why their APIM secrets must be rotated and by when. Analysts review and send it through the ticketing integration.",
+     "title": "Draft owner notification",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Cloud API gateway · Microsoft Azure API Management",
+   "severity": "critical",
+   "source": "Hol.org",
+   "summary": "An incorrect-authorization flaw in Azure API Management Classic tiers let unauthenticated attackers run admin operations and read stored secrets. Microsoft fixed it server-side on 19 November after Norway's NSM saw attackers harvesting tokens and named values at energy firms including Equinor. The CVE was published on 3 December and CISA added it to KEV on 4 December; stolen credentials remain valid until rotated.",
+   "timeline": [
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "Microsoft deploys platform fix",
+     "source": "BleepingComputer",
+     "summary": "Microsoft closed the unauthorized access path in APIM Classic a day after identifying it.",
+     "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "exploited",
+     "label": "Norwegian energy firms targeted",
+     "source": "BleepingComputer",
+     "summary": "Reports linked the flaw to secret harvesting at Norwegian energy companies flagged by NSM.",
+     "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "disclosed",
+     "label": "CVE published by Microsoft",
+     "source": "Hol.org",
+     "summary": "Microsoft's Security Update Guide published CVE-2026-139934 with a CVSS score of 9.8.",
+     "title": "Microsoft fixed Azure API Management two weeks ago. Secrets read before the fix still work today (CVE-2026-139934).",
+     "url": "https://hol.org/blog/cve-2026-139934-azure-api-management-secrets"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the flaw as exploited alongside two PingIDM bugs.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies must complete mitigations, including secret rotation, by this date.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Azure API Management Classic unauthenticated admin access exploited to steal secrets (CVE-2026-139934)",
+   "url": "https://hol.org/blog/cve-2026-139934-azure-api-management-secrets"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "cvss": 9.3,
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "PingIDM 8.1.2, 8.0.3 and 7.5.4 (with a required configuration update) per advisory PingIDM-SECADV202607; older 7.x branches have no named fix for CVE-2026-80326.",
+   "kevAdded": "2026-12-04",
+   "kevDue": "2026-12-07",
+   "milestones": [
+    {
+     "date": "2026-12-07",
+     "label": "CISA deadline to fix PingIDM CVE-2026-80325 and CVE-2026-80326"
+    }
+   ],
+   "occurredDate": "2026-12-01",
+   "response": [
+    {
+     "text": "A scheduled job runs an XQL query against the va_cves and va_endpoints datasets for hosts reporting either CVE, and lists PingIDM servers by version. New hits open an incident for the identity team. The job closes items automatically once a fixed version is reported.",
+     "title": "Daily PingIDM exposure check",
+     "type": "Job"
+    },
+    {
+     "text": "Collects IDM audit logs for policy-validation and managed-object copy calls, script changes and new admin grants since 1 December, then enriches the users involved through the IdP integration. Analysts get a timeline of suspicious IDM activity per account. Disabling accounts or isolating the server requires analyst approval.",
+     "title": "PingIDM compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "Until upgraded, limit access to PingIDM REST and admin endpoints to admin jump hosts using NGFW rules, and review which accounts hold policy-edit rights. This shrinks the authenticated attack surface faster than any automation. Log blocked attempts to XSIAM for hunting.",
+     "title": "Restrict IDM admin endpoints",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Act as a threat hunter. PingIDM CVE-2026-80325 lets an authenticated user execute scripts via policy object validation; CVE-2026-80326 bypasses field-level access via managed object copying. Both are exploited (CISA KEV 4 Dec 2026). Give 6 hunting hypotheses, the PingIDM and OS logs to check for each, and indicators of privilege escalation or persistence. Keep it to a numbered list.",
+     "text": "Asks the AI assistant for hunting hypotheses and log sources to check on PingIDM servers. Analysts turn the useful ones into XQL queries.",
+     "title": "Hunt hypothesis builder",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Identity management · Ping Identity PingIDM",
+   "severity": "critical",
+   "source": "Rescana",
+   "summary": "Two PingIDM flaws went public on 1 December: one lets an authenticated user run arbitrary scripts on the IDM server via policy validation, the other lets a low-privileged user bypass field-level access controls. CISA flagged active exploitation and added both to KEV on 4 December with an unusually short 7 December deadline and a forensic-triage requirement.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "Ping advisory and CVEs public",
+     "source": "Rescana",
+     "summary": "Ping Identity published both CVE records under advisory PingIDM-SECADV202607.",
+     "title": "PingIDM CVE-2026-80325 and CVE-2026-80326 Script Execution and Access Control Bypass Exploited: Update Now",
+     "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "exploited",
+     "label": "CISA marks exploitation active",
+     "source": "Rescana",
+     "summary": "CISA's SSVC entry on the CVE records rated exploitation as active.",
+     "title": "PingIDM CVE-2026-80325 and CVE-2026-80326 Script Execution and Access Control Bypass Exploited: Update Now",
+     "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "Both PingIDM flaws joined KEV with forensic triage required.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Three-day deadline for federal agencies to patch or disconnect PingIDM.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "PingIDM authenticated script execution and access-control bypass exploited (CVE-2026-80325, CVE-2026-80326)",
+   "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "cvss": 7.5,
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "Hotfixed in Acronis Backup plugin for cPanel/WHM 1.9.3.1031 and Plesk extension 1.8.12.659 (advisory SEC-12645); 1.9.4 users must downgrade to 1.9.3 to apply the hotfix until a fixed build ships.",
+   "kevAdded": "2026-12-03",
+   "kevDue": "2026-12-17",
+   "milestones": [
+    {
+     "date": "2026-12-17",
+     "label": "CISA deadline to fix Acronis CVE-2026-87887"
+    }
+   ],
+   "response": [
+    {
+     "text": "Pulls Acronis protection-plan configurations from hosting servers and flags plans with pre/post commands or changes since late November. Results attach to an incident with a diff per server. Analysts verify with the hosting team before reverting any plan.",
+     "title": "Backup plan tamper check",
+     "type": "Automation"
+    },
+    {
+     "text": "A scheduled XQL query over agent inventory lists cPanel/WHM and Plesk hosts and their Acronis plugin build. Hosts below 1.9.3.1031 or 1.8.12.659 open tickets through the ticketing integration. It reruns daily until the CISA 17 December deadline.",
+     "title": "Plugin version sweep",
+     "type": "Job"
+    },
+    {
+     "text": "XSIAM's Vulnerability & Exposure Management Emerging Vulnerabilities view and issue Work Plan can track this KEV item across assets without custom code. Assign owners and due dates there. Reserve playbooks for hosts showing tampering.",
+     "title": "Use Emerging Vulnerabilities view",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Backup plugin · Acronis",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "Acronis says an incorrect-authorization flaw in its Backup plugin for cPanel/WHM and Plesk is being exploited in limited, targeted attacks that expose sensitive data. CISA added it to KEV on 3 December with a 17 December deadline. New reporting on 4 December urges hosts to check backup plans for unexpected changes and unknown pre/post commands, a likely persistence route.",
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added the Acronis plugin flaw to KEV citing active exploitation.",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "reported",
+     "label": "Exploitation campaign detailed",
+     "source": "The Hacker News",
+     "summary": "Acronis confirmed limited targeted attacks and published compromise checks for backup plans.",
+     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "The Hacker News",
+     "summary": "Federal agencies must apply the Acronis hotfix by this date.",
+     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    }
+   ],
+   "title": "Acronis Backup cPanel/WHM plugin authorization flaw under active attack (CVE-2026-87887)",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-127148"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-03",
+   "exploited": false,
+   "fixedIn": "CODESYS 3.5.22.50 for 13 v3.5 products; 4.24.0.0 for Linux/ARM/PLCnext/WAGO and other SL runtimes is planned for December 2026, and OEM firmware updates are needed for embedded runtimes.",
+   "occurredDate": "2026-11-30",
+   "response": [
+    {
+     "text": "Takes the asset list from the OT inventory or NGFW zones, checks which CODESYS runtimes accept online-service traffic from IT or internet segments, and opens tasks for the OT owner. Analysts get a ranked list of reachable controllers. No blocking happens without OT engineering approval, to avoid process disruption.",
+     "title": "OT exposure triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "Restrict CODESYS online-service ports to engineering workstations via firewall rules and require VPN with MFA for remote access, as the advisory recommends. This protects the 13 products still without a fix. Log denied attempts to XSIAM.",
+     "title": "Segment controllers at the NGFW",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "CODESYS CVE-2026-127148 (CVSS 9.8, unauthenticated out-of-bounds write, disclosed 30 Nov 2026) affects runtimes embedded in OEM PLC firmware. Version 3.5.22.50 fixes v3.5 products; 4.24.0.0 for Linux SL runtimes is due in December 2026. Draft a checklist for an OT team to identify affected controllers, questions to send OEM vendors, and interim mitigations. Keep under 200 words.",
+     "text": "Uses the AI assistant to list OEMs that embed CODESYS runtimes and what to ask each vendor. Analysts verify answers against vendor advisories before acting.",
+     "title": "Vendor firmware tracker",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "PLC runtime · CODESYS",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "CERT@VDE disclosed on 30 November a 9.8-rated out-of-bounds write in CODESYS online-service handling that lets an unauthenticated network attacker take over PLC runtimes. Researchers demonstrated code execution on Windows, Linux, VxWorks and a Schneider Modicon M241. No exploitation is known, but half the affected products await fixes, so OT segmentation is the main defence.",
+   "timeline": [
+    {
+     "date": "2026-11-30",
+     "kind": "disclosed",
+     "label": "CERT@VDE advisories published",
+     "source": "SecurityOnline",
+     "summary": "CODESYS disclosed nine flaws, led by the 9.8-rated CVE-2026-127148.",
+     "title": "CODESYS Control Vulnerabilities CVE-2026-127148",
+     "url": "https://securityonline.info/codesys-control-vulnerabilities-cve-2026-127148/"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "patched",
+     "label": "3.5.22.50 fix available",
+     "source": "SecurityOnline",
+     "summary": "Version 3.5.22.50 fixed the flaw for 13 v3.5 products.",
+     "title": "CODESYS Control Vulnerabilities CVE-2026-127148",
+     "url": "https://securityonline.info/codesys-control-vulnerabilities-cve-2026-127148/"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "event",
+     "label": "Lab takeover of PLCs shown",
+     "source": "The Hacker News",
+     "summary": "Limes Security showed code execution on several runtimes including a Modicon M241.",
+     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    }
+   ],
+   "title": "CODESYS Control runtime unauthenticated out-of-bounds write 'PLC2SHELL' (CVE-2026-127148)",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+  }
+ ],
+ "generatedAt": "2026-12-05T07:28:25+08:00",
+ "scanDate": "2026-12-05",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
