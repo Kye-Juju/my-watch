@@ -1,0 +1,602 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-04",
+   "region": "Malaysia",
+   "sector": "National threat landscape · online fraud",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "Deputy Communications Minister Teo Nie Ching said on 4 December that Malaysians lost RM1.7 billion across 61,876 online crime cases up to November 2026, led by bogus investment schemes at over RM672 million. MCMC sent 208,658 scam takedown requests by 15 November, double all of 2025, with TikTok overtaking Facebook as the platform scammers use most.",
+   "title": "Scam takedown requests double to 208,658 as TikTok tops the list, with RM1.7b lost so far",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/04/scam-takedown-requests-double-to-208658-as-tiktok-tops-the-list-with-rm17b-lost-so-far/245900"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-02",
+   "region": "Malaysia",
+   "sector": "National threat landscape · ransomware",
+   "severity": "high",
+   "source": "RTM Berita",
+   "summary": "Threat-intelligence firm Cyble told national broadcaster RTM on 2 December that Malaysian organisations suffered 85 ransomware attacks between January and 23 November 2026, up from 40 in 2025 and 16 in 2024. Qilin and The Gentlemen account for over 40% of cases; construction, logistics, manufacturing, healthcare and government were the most hit sectors.",
+   "title": "Malaysia rekod 85 serangan ransomware setakat 23 November",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-rekod-85-serangan-ransomware-setakat-23-november/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "occurredDate": "2026-11-26",
+   "region": "Malaysia",
+   "sector": "Individuals · fake job interview malware",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "A 27-year-old Kuala Lumpur jobseeker who applied for a software engineer post on a professional networking site on 26 November was told to download software for an interview assessment. About US$30,000 (roughly RM123,657) in cryptocurrency was then drained from his wallet. Brickfields police suspect the tool gave hackers control of his laptop and are investigating under the Computer Crimes Act.",
+   "title": "Jobseeker loses over RM120,000 in online interview",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/03/jobseeker-loses-over-rm120000-in-online-interview"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "region": "Malaysia",
+   "sector": "National security · scam syndicates",
+   "severity": "medium",
+   "source": "Bernama via Media Selangor",
+   "summary": "Foreign Minister Mohamad Hasan told the Dewan Rakyat on 3 December that about 1,798 Malaysians lured into overseas job-scam compounds have been rescued and brought home. Syndicates are now operating beyond ASEAN, with 130 Malaysians held in Pakistan and others jailed in Peru. He urged families not to pay the RM10,000 to RM20,000 ransoms scammers demand.",
+   "title": "Nearly 1,800 Malaysian victims of overseas job scams rescued",
+   "url": "https://mediaselangor.com/en/2026/12/410691"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Defence Minister Adly Zahari told the Dewan Rakyat on 30 November that RM57 million is planned in 2027 for the armed forces' cyber defence capabilities. Structure, doctrine and recruitment for the new Cyber Force come first, followed in 2028 to 2030 by threat intelligence, network defence, digital forensics and AI before integration with the other three services.",
+   "title": "Malaysian Armed Forces eyes RM57m in cyber defence funding for 2027 as it plans new Cyber Force",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysian-armed-forces-eyes-rm57m-in-cyber-defence-funding-for-2027-as-it-plans-new-cyber-force/245409"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "region": "Malaysia",
+   "sector": "Corporate · phishing",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "The Rakyat Post reported on 30 November a phishing wave aimed at Malaysian employees, using fake HR notices about 2026 annual leave compliance and links disguised as spreadsheets that lead to credential-harvesting pages or info-stealers. Stolen accounts can expose saved card details. Victims are urged to report emails to Cyber999 and call the NSRC 997 hotline if scammed.",
+   "title": "Fake HR Leave Emails Steal Malaysian Workers' Passwords And Card Details",
+   "url": "https://www.therakyatpost.com/news/malaysia/2026/11/30/fake-hr-leave-emails-steal-malaysian-workers-passwords-and-card-details"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-05",
+   "occurredDate": "2026-12-05",
+   "region": "Greece",
+   "sector": "Government · tax services",
+   "severity": "critical",
+   "source": "Crete Tip",
+   "summary": "A cyberattack on Greece's General Secretariat for Information Systems led authorities to take some government online services offline on 5 December, including the myAADE tax portal from about 12:45 to 15:30. Investigators are checking whether attackers kept access and what was copied; local reports conflict on whether taxpayer credentials were stolen, and no attacker has been officially named.",
+   "title": "Cyberattack prompts temporary shutdown of Greece's myAADE tax portal",
+   "url": "https://www.cretetip.com/cyberattack-prompts-temporary-shutdown-of-greeces-myaade-tax-portal/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-05",
+   "region": "Canada",
+   "sector": "Government · defence export permits",
+   "severity": "high",
+   "source": "CP24",
+   "summary": "Global Affairs Canada says an AI-enabled intrusion by an unidentified actor hit NEXCOL, the portal companies use to apply for military export permits, stealing data on about 4,600 people or businesses and accessing 125,000 documents. Disclosed earlier this week, the attack was contained and the portal is back online, but defence firms told CP24 on 5 December they feel exposed.",
+   "title": "Why some defence companies feel exposed after the AI Cyberattack on Canada",
+   "url": "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-05",
+   "occurredDate": "2026-11-16",
+   "region": "United States",
+   "sector": "Government · correctional facilities",
+   "severity": "high",
+   "source": "Gulf News",
+   "summary": "Detention facilities in Texas, Iowa and Oklahoma confirmed threatening messages appeared on inmates' tablets after a breach reported to jail authorities on 16 November. The Iran-linked Handala group gave Reuters about 130GB of alleged stolen inmate data and communications, revealed on 4 December; the full extent is unverified and the FBI is reportedly investigating.",
+   "title": "From FBI chief to US jails: How Iran-linked hackers are opening a new front in the war",
+   "url": "https://gulfnews.com/world/mena/from-fbi-chief-to-us-jails-how-iran-linked-hackers-are-opening-a-new-front-in-the-war-1.500771871"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-04",
+   "region": "Singapore",
+   "sector": "Banking · brokerage & asset management",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Monetary Authority of Singapore said on 3 December it is following up with UOB Kay Hian and Azalea Investment Management after attackers gained unauthorised access and exfiltrated customers' personal data. Both firms say client assets are safe and no unauthorised transactions were found. MAS linked the incidents to AI-assisted attacks and is pushing sector-wide resilience measures.",
+   "title": "Singapore ramps up cyber monitoring after customer data breaches at two financial firms",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/04/singapore-ramps-up-cyber-monitoring-after-customer-data-breaches-at-two-financial-firms/245962"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-03",
+   "region": "Netherlands",
+   "sector": "Critical infrastructure · seaport",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Europe's largest seaport said in a statement on 30 November that a cyberattack gave hackers access to employee names, job titles, phone numbers and email addresses. The Port of Rotterdam Authority says shipping traffic is unaffected and it has no sign that customer, supplier or other port-area data was accessed. No group has claimed the attack.",
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-11-30",
+   "occurredDate": "2026-11-29",
+   "region": "Japan",
+   "sector": "Critical infrastructure · power generation",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "JERA, Japan's largest power generator, disclosed on 29 November that an outside party accessed 428 items, and on 30 November said email addresses and some business partner information may be involved. It has not confirmed any financial data leak or any effect on electricity supply or plant operations. No ransomware or extortion demand has been mentioned.",
+   "title": "Japan's JERA power company says it was hacked",
+   "url": "https://therecord.media/japan-jera-cyberattack-energy"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-05",
+   "sector": "Government · national exams",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Perak police said on 5 December the investigation paper on the leaked 2026 SPM papers has gone to the Attorney-General's Chambers, with 23 statements recorded and a remand extension sought for three suspects detained on 2 December. Police are probing possible sale of papers shared on Threads under the Official Secrets Act, Penal Code and Communications and Multimedia Act.",
+   "title": "SPM leak probe enters next phase as papers referred to AGC",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-probe-enters-next-phase-as-papers-referred-to-agc/245999"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-05",
+   "milestones": [
+    {
+     "date": "2027-02-19",
+     "label": "Ismail Sabri asset declaration case back in Sessions Court"
+    }
+   ],
+   "sector": "Courts · MACC",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Former prime minister Ismail Sabri Yaakob will ask the High Court to strike out his charge of failing to properly declare about RM14.7 million in assets under Section 36(2) of the MACC Act, after receiving case documents from the prosecution. The offence allegedly occurred at MACC headquarters on 7 February 2025. The Sessions Court will hear an update on 19 February 2027.",
+   "title": "Ex-PM seeks to strike out charge",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/05/ex-pm-seeks-to-strike-out-charge"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-05",
+   "sector": "Foreign relations · sovereignty",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "At the 13th Malaysia-Singapore Leaders' Retreat in Ipoh on 5 December, Prime Minister Anwar Ibrahim said Malaysia will defend its interests on contentious border issues while pursuing negotiated solutions. He and Lawrence Wong cited progress on Tuas, with maritime delimitation west of Tuas and around Pedra Branca still under talks. Both sides updated agreed boundary coordinates to a modern mapping system.",
+   "title": "Anwar: Malaysia will stand firm on Singapore border issues, but talks must stay productive",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-will-stand-firm-on-singapore-border-issues-but-talks-must-stay-productive/246030"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "sector": "Cabinet · royal decree",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "After the 4 December Cabinet meeting, government spokesman Fahmi Fadzil said Transport Minister Anthony Loke remains on leave with no return date, despite Sultan Ibrahim's decree on 1 December that he resume duties. Loke had announced his resignation on 10 November after a High Court allowed Najib Razak to serve his sentence under house arrest.",
+   "title": "Anthony Loke still on leave, no date set for return to ministerial duties following King's decree, Fahmi says",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/04/anthony-loke-still-on-leave-no-date-set-for-return-to-ministerial-duties-following-kings-decree-fahmi-says/245951"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "occurredDate": "2026-12-03",
+   "sector": "Pardons & courts",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "The Kuala Lumpur High Court acquitted former prime minister Muhyiddin Yassin of a 2024 sedition charge over remarks about the previous Agong, after the Sultan of Pahang pardoned him. Prosecutors had withdrawn the case seeking a discharge not amounting to acquittal, but the judge granted a full acquittal. His separate graft trial continues.",
+   "title": "Muhyiddin acquitted of sedition",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/04/muhyiddin-acquitted-of-sedition"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-04",
+   "sector": "Legislation · cybercrime",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "The Cybercrimes Bill 2026, passed by the Dewan Rakyat on 1 July and Dewan Negara on 4 August, will replace the Computer Crimes Act 1997 with enforcement expected in early 2027. It adds penalties of up to 40 years for attacks on national critical information infrastructure, MyDigital ID misuse offences, compelled password disclosure, interception powers and a NACSA-run information system.",
+   "title": "Malaysia's new Cybercrimes Bill: What it means for your privacy, digital identity and online security",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/04/malaysias-new-cybercrimes-bill-what-it-means-for-your-privacy-digital-identity-and-online-security/245258"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-01",
+   "sector": "Courts · constitutional jurisdiction",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "A unanimous Court of Appeal panel on 1 December dismissed appeals by the Perak government and state Islamic council, upholding that a 27-year-old man wrongly recorded as Muslim on his MyKad never professed Islam. Applying the Federal Court's 2021 Rosliza ruling, it held civil courts may decide 'never a Muslim' cases while renunciation stays with shariah courts.",
+   "title": "Court of Appeal affirms civil jurisdiction over faith of Hindu man mistakenly labelled Muslim",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/01/court-of-appeal-affirms-civil-jurisdiction-over-faith-of-hindu-man-mistakenly-labelled-muslim/245517"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "milestones": [
+    {
+     "date": "2027-03-24",
+     "label": "Court of Appeal decision on Sabah 40% entitlement"
+    }
+   ],
+   "sector": "Courts · federal-state finances",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Court of Appeal fixed 24 March 2027 to rule on the federal government's appeal against the October 2025 High Court decision that Putrajaya's failure to review Sabah's 40 per cent revenue entitlement since 1974 was unconstitutional. The date was set on 1 December after submissions closed; a stay on the review order has applied since April 2026.",
+   "title": "Sabah's 40pc entitlement: Court of Appeal to deliver decision on March 24 next year",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/sabahs-40pc-entitlement-court-of-appeal-to-deliver-decision-on-march-24-next-year/245576"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "cvss": 9.5,
+   "date": "2026-12-05",
+   "exploited": true,
+   "fixedIn": "Upgrade VSPC to build 9.3.0.35057 or later (Veeam KB4893); all version 9 builds up to 9.2.1.33875 are affected.",
+   "occurredDate": "2026-08-04",
+   "response": [
+    {
+     "text": "Run an XQL query against the va_endpoints and va_cves datasets, or the host inventory, to list every server running Veeam Service Provider Console below 9.3.0.35057. Tag those assets in a list and open one issue per host with its owner. Hosts without an agent need a manual confirmation from the backup team.",
+     "title": "VSPC version exposure check",
+     "type": "Automation"
+    },
+    {
+     "text": "Triggered per vulnerable host, the playbook queries endpoint telemetry for w3wp.exe or Veeam.VSPortal.exe spawning cmd.exe or powershell.exe and for new scripts in IIS directories since 4 August. Hits raise severity and attach process trees for the analyst. Isolation of the backup console requires analyst approval because it can break managed backups.",
+     "title": "VSPC compromise hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "Limit TCP 9999 to known agent networks and the web portal and gateway ports to management subnets with a firewall rule while patching is scheduled. This removes most exposure faster than any automation. Confirm the change with the backup team so remote agents keep reporting.",
+     "title": "Restrict VSPC ports at NGFW",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Write a 150-word briefing for our backup team about Veeam Service Provider Console CVE-2026-58072 (file write to RCE) and CVE-2026-58073 (unauthenticated agent impersonation), exploited since late November 2026. Fixed in build 9.3.0.35057. Include: who is affected, the upgrade step, restricting TCP 9999, reviewing VSPC logs since 4 August for unexpected 'Saving file' entries, and rotating stored credentials and re-enrolling agents if compromise is suspected.",
+     "text": "Generates a short, plain-language briefing for backup and MSP teams on why these flaws matter and what to check. Analysts paste the output into the change ticket. Review facts before sending.",
+     "title": "Brief for backup owners",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Backup management console · Veeam Service Provider Console",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "Two critical VSPC flaws patched on 4 August are now exploited: CVE-2026-58073 (CVSS 9.5) lets unauthenticated attackers impersonate a managed agent and take its credentials, and CVE-2026-58072 (9.0) allows file writes leading to code execution. Canada's Cyber Centre confirmed exploitation on 2 December; neither flaw is in CISA KEV yet. Backup consoles are prime ransomware targets.",
+   "timeline": [
+    {
+     "date": "2026-08-04",
+     "kind": "disclosed",
+     "label": "Veeam KB4893 advisory",
+     "source": "Rescana",
+     "summary": "Veeam published KB4893 describing both critical VSPC flaws.",
+     "title": "Veeam Service Provider Console CVE-2026-58072 and CVE-2026-58073 Reported Exploited: Update Now",
+     "url": "https://www.rescana.com/post/veeam-service-provider-console-cve-2026-58072-and-cve-2026-58073-reported-exploited-update-now"
+    },
+    {
+     "date": "2026-08-04",
+     "kind": "patched",
+     "label": "VSPC 9.3.0.35057 released",
+     "source": "Field Effect",
+     "summary": "Fixed build 9.3.0.35057 shipped together with the advisory.",
+     "title": "Threat actors exploit Veeam Service Provider Console vulnerabilities",
+     "url": "https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities"
+    },
+    {
+     "date": "2026-08-25",
+     "kind": "event",
+     "label": "Public exploit repository indexed",
+     "source": "Field Effect",
+     "summary": "A public exploit repository for CVE-2026-58073 appeared online.",
+     "title": "Threat actors exploit Veeam Service Provider Console vulnerabilities",
+     "url": "https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "exploited",
+     "label": "ENISA EUVD flags exploitation",
+     "source": "Field Effect",
+     "summary": "ENISA's vulnerability database listed the flaws as exploited since 23 November.",
+     "title": "Threat actors exploit Veeam Service Provider Console vulnerabilities",
+     "url": "https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "event",
+     "label": "Canada Cyber Centre alert update",
+     "source": "Rescana",
+     "summary": "Advisory AV26-777 Update 1 confirmed in-the-wild exploitation of both CVEs.",
+     "title": "Veeam Service Provider Console CVE-2026-58072 and CVE-2026-58073 Reported Exploited: Update Now",
+     "url": "https://www.rescana.com/post/veeam-service-provider-console-cve-2026-58072-and-cve-2026-58073-reported-exploited-update-now"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "reported",
+     "label": "BleepingComputer reports attacks",
+     "source": "BleepingComputer",
+     "summary": "Major outlet coverage urged admins to upgrade VSPC immediately.",
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+    }
+   ],
+   "title": "Veeam Service Provider Console file-write RCE and agent impersonation flaws exploited (CVE-2026-58072, CVE-2026-58073)",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-24849",
+    "CVE-2026-124469",
+    "CVE-2026-124450",
+    "CVE-2026-124490",
+    "CVE-2026-124446",
+    "CVE-2026-32238",
+    "CVE-2026-126443",
+    "CVE-2026-124488"
+   ],
+   "cvss": 9.9,
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "OpenEMR 8.5.0 (released 26 October 2026) fixes all eight exploited flaws; five were already fixed in 8.3.0.",
+   "occurredDate": "2026-11-08",
+   "response": [
+    {
+     "text": "A scheduled job queries the asset inventory and XQL web-server data for hosts serving OpenEMR and compares the version to 8.5.0. Outdated instances open an issue for the application owner with the CVE list attached. Re-runs daily until no outdated host remains.",
+     "title": "Daily OpenEMR exposure job",
+     "type": "Job"
+    },
+    {
+     "text": "For each exposed OpenEMR host, the playbook searches web logs and endpoint data for requests to fee sheet and Patient Finder endpoints, new PHP files in the web root and new SSH authorized_keys entries. Findings are attached to the incident with a timeline. Containment, such as blocking the host at the NGFW, waits for analyst approval because clinical services may depend on it.",
+     "title": "OpenEMR web shell triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "Place OpenEMR behind VPN or IP allow-lists and add WAF rules for SQL injection and path traversal on its endpoints. This cuts internet exposure immediately while the hospital IT team schedules the upgrade. Keep the rules until 8.5.0 is confirmed.",
+     "title": "WAF virtual patch and access limit",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are a SOC analyst. Summarise these OpenEMR web server log lines in under 120 words: identify any exploitation of OpenEMR CVE-2026-124469 (fee sheet SQL injection), CVE-2026-24849 (file read) or CVE-2026-126443 (Patient Finder auth bypass), list attacker IPs, files written, and whether credentials or web shells appear to be involved. Recommend containment steps. Logs: <paste>",
+     "text": "Turns raw web log hits into a short narrative for the incident ticket. The analyst pastes log lines and receives a summary of attacker actions and next steps. Check the output against the logs.",
+     "title": "Summarise OpenEMR hits",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Electronic health records · OpenEMR",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "VulnCheck honeypots recorded over 1,000 attacks on eight OpenEMR flaws since 9 November, one day after five received CVE IDs on 8 November. Attackers stole database credentials, dropped web shells and installed an SSH backdoor implant, sometimes within four minutes. The worst is an arbitrary file read rated CVSS 9.9. None are in CISA KEV yet; hospitals and clinics should patch.",
+   "timeline": [
+    {
+     "date": "2026-10-26",
+     "kind": "patched",
+     "label": "OpenEMR 8.5.0 released",
+     "source": "The Hacker News",
+     "summary": "Version 8.5.0 shipped with fixes covering all eight later-exploited flaws.",
+     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+     "date": "2026-11-08",
+     "kind": "disclosed",
+     "label": "Five CVE IDs published",
+     "source": "BleepingComputer",
+     "summary": "Five of the eight flaws received CVE identifiers and public details.",
+     "title": "OpenEMR healthcare software bugs exploited for credential theft",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+     "date": "2026-11-09",
+     "kind": "exploited",
+     "label": "VulnCheck honeypots hit",
+     "source": "BleepingComputer",
+     "summary": "Exploitation attempts began one day after the CVEs were issued.",
+     "title": "OpenEMR healthcare software bugs exploited for credential theft",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "reported",
+     "label": "Exploitation publicly reported",
+     "source": "BleepingComputer",
+     "summary": "VulnCheck findings published: credential theft, web shells and an SSH backdoor implant.",
+     "title": "OpenEMR healthcare software bugs exploited for credential theft",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    }
+   ],
+   "title": "OpenEMR SQL injection, file read/write and command injection flaws exploited within a day of disclosure (CVE-2026-24849, CVE-2026-124469 and six more)",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "Install N-central 2026.4 Hotfix 3 (build 2026.4.1.39) or Hotfix 4 (2026.4.1.40), which remove the Legacy API; Hotfix 2 does not fix this flaw.",
+   "kevAdded": "2026-11-18",
+   "occurredDate": "2026-11-06",
+   "response": [
+    {
+     "text": "Run against each N-central server, the playbook checks build number, looks for a java_update.service unit, XMRig processes, outbound TLS to unknown pools on port 443 and new root cron or systemd entries. Results land in one incident with evidence per host. Isolation of the RMM server needs analyst and MSP approval since it controls customer endpoints.",
+     "title": "RMM server compromise sweep",
+     "type": "Playbook"
+    },
+    {
+     "text": "An XQL query looks across endpoints for N-central agent processes launching PowerShell, cmd or curl with unusual arguments in the last 30 days. It returns a ranked list of suspicious executions for review. A sudden spike across many hosts should be escalated as possible supply-chain abuse.",
+     "title": "Hunt for RMM-pushed scripts",
+     "type": "Automation"
+    },
+    {
+     "text": "Restrict the N-central web and API interfaces to VPN or allow-listed IPs and confirm the Legacy API is gone after Hotfix 3 or 4. Removing exposure is faster and more reliable than detection alone. Coordinate with your MSP if they host the server.",
+     "title": "Take N-central off the internet",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Draft six concise questions for our managed service provider about N-able N-central CVE-2026-90436 (4EverAble2Shell), exploited since 12 November 2026 and in CISA KEV since 18 November. Ask: current N-central build and whether Hotfix 3 or 4 is installed, whether the server is internet-exposed, whether they found miners, implants or credential searches, which of our assets the server manages, and what credentials they rotated.",
+     "text": "Drafts a short questionnaire to send to any MSP that manages your endpoints with N-central. The analyst sends it through the vendor-risk channel. Edit for your contract terms.",
+     "title": "Third-party MSP questionnaire",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Remote monitoring and management · N-able N-central",
+   "severity": "critical",
+   "source": "Cyber Security News",
+   "summary": "The bundled Apache Axis flaw in N-central's Legacy API, chained with a local privilege escalation, gives attackers root on RMM servers. Exploitation began 12 November, hours after a public PoC, and Huntback reported on 4 December that operators have since pushed a Linux remote-control implant and credential searches. CISA added the CVE to KEV on 18 November. MSP compromise reaches every managed endpoint.",
+   "timeline": [
+    {
+     "date": "2026-11-06",
+     "kind": "disclosed",
+     "label": "Apache discloses Axis flaw",
+     "source": "Hive Pro",
+     "summary": "Apache disclosed CVE-2026-90436 in end-of-life Axis 1.x, with only a source fix.",
+     "title": "N-able N-central Exploit Chains Give Attackers Root and SYSTEM Access",
+     "url": "https://www.hivepro.com/threat-advisory/n-able-n-central-exploit-chains-give-attackers-root-and-system-access"
+    },
+    {
+     "date": "2026-11-12",
+     "kind": "exploited",
+     "label": "Exploited hours after PoC",
+     "source": "BleepingComputer",
+     "summary": "A PoC was released and attackers installed miners on 21 N-central servers.",
+     "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+     "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/"
+    },
+    {
+     "date": "2026-11-16",
+     "kind": "patched",
+     "label": "Hotfix 3 removes Legacy API",
+     "source": "Cyber Security News",
+     "summary": "N-able shipped 2026.4 Hotfix 3, permanently blocking the legacy APIs.",
+     "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+     "url": "https://cybersecuritynews.com/4everable2shell-flaw"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Cyber Security News",
+     "summary": "CISA listed CVE-2026-90436 as a known exploited vulnerability.",
+     "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+     "url": "https://cybersecuritynews.com/4everable2shell-flaw"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "event",
+     "label": "Linux remote-control implant pushed",
+     "source": "Cyber Security News",
+     "summary": "An operator delivered a 64-bit Linux implant designed for remote control.",
+     "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+     "url": "https://cybersecuritynews.com/4everable2shell-flaw"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "reported",
+     "label": "Follow-on campaign activity reported",
+     "source": "Cyber Security News",
+     "summary": "Huntback detailed three weeks of miners, credential hunting and implant attempts.",
+     "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+     "url": "https://cybersecuritynews.com/4everable2shell-flaw"
+    }
+   ],
+   "title": "N-able N-central '4EverAble2Shell' Apache Axis flaw exploited for root on MSP servers (CVE-2026-90436)",
+   "url": "https://cybersecuritynews.com/4everable2shell-flaw"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "cvss": 9.8,
+   "date": "2026-11-30",
+   "exploited": true,
+   "fixedIn": "Update WP Rocket to 3.24.2 or later; until then disable 'LazyLoad for CSS background images' and 'Host Fonts Locally' in Page Optimization.",
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "A scheduled job pulls plugin inventories from managed WordPress hosts or a web scanner integration and flags any WP Rocket below 3.24.2. Each finding opens a ticket for the site owner with the interim mitigation. The job closes tickets automatically once the version is confirmed.",
+     "title": "WordPress plugin version sweep",
+     "type": "Job"
+    },
+    {
+     "text": "An endpoint script or XQL query lists PHP files created in wp-content since 19 November on WordPress servers and correlates them with outbound connections to nip.io, trycloudflare.com or bare IPs. Matches are attached to an incident for review. Analysts confirm before deleting any file, since cache plugins also write files.",
+     "title": "Hunt for dropped PHP files",
+     "type": "Automation"
+    },
+    {
+     "text": "Turn off the two affected WP Rocket options and add a WAF rule blocking abuse of the plugin's public AJAX endpoint. This stops new exploitation within minutes for sites that cannot update today. Still update and hunt for planted files afterwards.",
+     "title": "WAF rule plus option disable",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "WordPress caching plugin · WP Rocket",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "WP Rocket, used on over 5.6 million sites, has a CVSS 9.8 flaw letting unauthenticated attackers make the site download and save a PHP file that then runs. Versions 3.15 to 3.24.1 are vulnerable when two non-default options are enabled. A fix shipped on 19 November; Patchstack saw attacks from 25 November and over 25,000 blocked requests. Updating does not remove planted files.",
+   "timeline": [
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "WP Rocket 3.24.2 released",
+     "source": "BleepingComputer",
+     "summary": "WP Media released the fixed version 3.24.2.",
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "exploited",
+     "label": "First attacks seen by Patchstack",
+     "source": "Patchstack",
+     "summary": "Patchstack logged the first manual exploitation attempt at 15:27 UTC.",
+     "title": "Critical WP Rocket RCE CVE-2026-125812 under active attack",
+     "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "event",
+     "label": "Automated mass exploitation begins",
+     "source": "Daily CyberSecurity",
+     "summary": "Several operators automated attacks, with tens of thousands of attempts blocked in a day.",
+     "title": "WP Rocket RCE CVE-2026-125812 exploited",
+     "url": "https://securityonline.info/wp-rocket-rce-cve-2026-125812-exploited/"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "reported",
+     "label": "Patchstack active-attack advisory",
+     "source": "Patchstack",
+     "summary": "Patchstack published its exploitation report and indicators.",
+     "title": "Critical WP Rocket RCE CVE-2026-125812 under active attack",
+     "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "reported",
+     "label": "BleepingComputer reports breaches",
+     "source": "BleepingComputer",
+     "summary": "Major outlet coverage confirmed over 25,000 malicious requests from multiple attackers.",
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+    }
+   ],
+   "title": "WordPress WP Rocket plugin unauthenticated remote code execution under mass attack (CVE-2026-125812)",
+   "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+  }
+ ],
+ "generatedAt": "2026-12-06T07:34:29+08:00",
+ "scanDate": "2026-12-06",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
