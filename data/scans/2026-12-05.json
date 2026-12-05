@@ -70,51 +70,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-02",
-   "occurredDate": "2026-11-25",
-   "region": "Canada",
-   "sector": "Government · foreign affairs & export controls",
-   "severity": "critical",
-   "source": "Al Jazeera",
-   "summary": "Foreign Minister Anita Anand said on 2 December that up to 125,000 Global Affairs Canada documents were exposed in AI-enabled intrusions that hit the NEXCOL export-permit portal and a defence recruitment platform. About 4,600 people and entities were notified; services were restored on 28 November and the issue goes to NATO ministers on 3 December.",
-   "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-   "url": "https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-01",
-   "occurredDate": "2026-11-27",
-   "region": "United Kingdom",
-   "sector": "Government · welfare and pensions",
-   "severity": "critical",
-   "source": "The Record",
-   "summary": "A deliberate attack on the Department for Work and Pensions on 27 November forced Britain's largest department to take online welfare and pension services offline, with no return date. On 30 November the Prime Minister told MPs the attack was AI-enabled. Payments continue, there is no evidence yet of data theft, and a cross-government review of cyber defences was ordered.",
-   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
-   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-02",
-   "occurredDate": "2026-12-02",
-   "sector": "Courts · 1MDB appeal",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "The Court of Appeal on 2 December gave Najib Razak 90 more days, unopposed by prosecutors, to file his petition of appeal against his 1MDB conviction, citing a 247-volume record of about 50,000 pages. He was jailed 15 years and fined RM11.4 billion on 26 December 2025, and has been under house arrest for his SRC sentence since 10 November.",
-   "title": "1MDB case: Najib gets 90 more days to file appeal petition, with 50,000 pages of court records to review",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/1mdb-case-najib-gets-90-more-days-to-file-appeal-petition-with-50000-pages-of-court-records-to-review/245646"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-02",
-   "sector": "MACC · tax authority",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "MACC said on 2 December it has sent the Attorney General's Chambers its investigation paper, with charge recommendations, on an Inland Revenue Board section director suspected of taking about RM30 million in bribes to cut tax assessments worth RM140 million. Around RM4 million in cash, property, vehicles and watches has been seized from five people, and further arrests are possible.",
-   "title": "MACC submits RM30m LHDN graft probe papers to AGC, more arrests not ruled out",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-submits-rm30m-lhdn-graft-probe-papers-to-agc-more-arrests-not-ruled-out/245669"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-04",
    "region": "Australia",
    "sector": "Retail · loyalty programme",
@@ -139,17 +94,6 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-03",
-   "region": "Netherlands",
-   "sector": "Critical infrastructure · port",
-   "severity": "high",
-   "source": "The Record",
-   "summary": "Europe's largest port said a recent cyberattack let hackers steal employee names, job titles, phone numbers and email addresses. The Port of Rotterdam Authority stated shipping traffic was not affected and it saw no sign that customer, supplier or other port-area data was accessed. Outside specialists are investigating, and no group has claimed the attack.",
-   "title": "Port of Rotterdam investigating theft of employee data",
-   "url": "https://therecord.media/rotterdam-port-cyberattack-data"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-03",
    "region": "United States & United Kingdom",
    "sector": "Critical infrastructure · water & energy OT",
    "severity": "high",
@@ -157,6 +101,27 @@
    "summary": "Unit 42 reports the IRGC-linked group it tracks as TGR-STA-1128 (Cyber Av3ngers) is reaching internet-exposed PLCs at US and UK water, wastewater and energy operators over legitimate industrial protocols, pulling project files and altering logic and HMI values. The group now uses multi-vendor ICS tooling and AI assistance, and earlier tampered with French supermarket refrigeration controllers.",
    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "occurredDate": "2026-12-02",
+   "sector": "Courts · 1MDB appeal",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Court of Appeal on 2 December gave Najib Razak 90 more days, unopposed by prosecutors, to file his petition of appeal against his 1MDB conviction, citing a 247-volume record of about 50,000 pages. He was jailed 15 years and fined RM11.4 billion on 26 December 2025, and has been under house arrest for his SRC sentence since 10 November.",
+   "title": "1MDB case: Najib gets 90 more days to file appeal petition, with 50,000 pages of court records to review",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/1mdb-case-najib-gets-90-more-days-to-file-appeal-petition-with-50000-pages-of-court-records-to-review/245646"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-02",
+   "sector": "MACC · tax authority",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "MACC said on 2 December it has sent the Attorney General's Chambers its investigation paper, with charge recommendations, on an Inland Revenue Board section director suspected of taking about RM30 million in bribes to cut tax assessments worth RM140 million. Around RM4 million in cash, property, vehicles and watches has been seized from five people, and further arrests are possible.",
+   "title": "MACC submits RM30m LHDN graft probe papers to AGC, more arrests not ruled out",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-submits-rm30m-lhdn-graft-probe-papers-to-agc-more-arrests-not-ruled-out/245669"
   },
   {
    "category": "Law & Government",
@@ -178,22 +143,6 @@
    "summary": "The Kuala Lumpur High Court acquitted former prime minister Muhyiddin Yassin of a 2024 sedition charge over remarks about the previous Agong, after the Sultan of Pahang pardoned him. Prosecutors had withdrawn the case seeking a discharge not amounting to acquittal, but the judge granted a full acquittal. His separate graft trial continues.",
    "title": "Muhyiddin acquitted of sedition",
    "url": "https://www.thestar.com.my/news/nation/2026/12/04/muhyiddin-acquitted-of-sedition"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-04",
-   "milestones": [
-    {
-     "date": "2027-02-19",
-     "label": "Ismail Sabri asset-declaration case mention"
-    }
-   ],
-   "sector": "MACC case",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "Former prime minister Ismail Sabri Yaakob will likely apply to the High Court to strike out his charge of failing to declare assets, including RM14.77 million in cash, foreign currency and gold, his lawyer told the Sessions Court on 4 December. The charge under the MACC Act carries up to five years' jail. Parties return on 19 February 2027.",
-   "title": "Ex-PM Ismail Sabri to challenge asset declaration charge at High Court, case back in court Feb 19 next year",
-   "url": "https://www.malaymail.com/amp/news/malaysia/2026/12/04/ex-pm-ismail-sabri-to-challenge-asset-declaration-charge-at-high-court-case-back-in-court-feb-19-next-year/245904"
   },
   {
    "category": "Law & Government",
@@ -226,20 +175,66 @@
    "url": "https://www.malaymail.com/news/malaysia/2026/12/03/a-safety-net-beyond-borders-dewan-rakyat-passes-bill-extending-socso-protection-to-malaysians-working-overseas/245821"
   },
   {
-   "category": "Law & Government",
+   "category": "Cyberattacks",
+   "date": "2026-12-04",
+   "occurredDate": "2026-12-02",
+   "region": "United States",
+   "sector": "Government · environmental regulator",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "The Texas Commission on Environmental Quality confirmed on 3 December a cyberattack that knocked out its website and phone lines the previous morning. Staff were told not to connect to office WiFi or wired networks while Texas Cyber Command helps investigate. Permit and enforcement work continues with workarounds, and officials have not said whether ransomware is involved.",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-04",
+   "occurredDate": "2026-11-30",
+   "region": "Poland",
+   "sector": "Healthcare · public health agency",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Poland's National Institute of Public Health, which reports to the health ministry, detected a cyber incident on 30 November and on 4 December said it had restricted internal IT access and cut links to partner institutions. A criminal complaint was filed and the data regulator notified. The digital affairs minister said patient care is not at risk; data theft is unconfirmed.",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption"
+  },
+  {
+   "category": "Cyberattacks",
    "date": "2026-12-02",
+   "occurredDate": "2026-11-25",
+   "region": "Germany",
+   "sector": "Critical infrastructure · transport ticketing (third-party vendor)",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "A security incident at INIT Cloud Solutions, a ticketing platform supplier, has disrupted mobile ticketing since late November for transit operators in Berlin-Brandenburg, Bielefeld, Dresden, Mainz and smaller networks, including the Deutschlandticket app. INIT spotted irregularities on 25 November and isolated systems, with no restoration date. Whether passenger data was taken or ransomware was used is still unknown.",
+   "title": "German public transportation apps disrupted for week after suspected cyberattack",
+   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-05",
    "milestones": [
     {
-     "date": "2027-03-24",
-     "label": "Court of Appeal decision on Sabah 40% entitlement"
+     "date": "2027-02-19",
+     "label": "Ismail Sabri asset declaration case back in Sessions Court"
     }
    ],
-   "sector": "Courts · federal-state",
+   "sector": "Courts · MACC",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Former prime minister Ismail Sabri Yaakob will ask the High Court to strike out his charge of failing to properly declare about RM14.7 million in assets under Section 36(2) of the MACC Act, after receiving case documents from the prosecution. The offence allegedly occurred at MACC headquarters on 7 February 2025. The Sessions Court will hear an update on 19 February 2027.",
+   "title": "Ex-PM seeks to strike out charge",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/05/ex-pm-seeks-to-strike-out-charge"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-05",
+   "sector": "Foreign relations · sovereignty",
    "severity": "high",
    "source": "Malay Mail",
-   "summary": "The Court of Appeal fixed 24 March 2027 to decide the Federal Government's appeal against the October 2025 High Court ruling that its failure to review Sabah's 40% revenue entitlement since 1974 was unconstitutional. The date was set on 1 December after submissions closed; the earlier order requiring a review is stayed pending the appeal.",
-   "title": "Sabah's 40pc entitlement: Court of Appeal to deliver decision on March 24 next year",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/02/sabahs-40pc-entitlement-court-of-appeal-to-deliver-decision-on-march-24-next-year/245576"
+   "summary": "At the 13th Malaysia-Singapore Leaders' Retreat in Ipoh on 5 December, Prime Minister Anwar Ibrahim said Malaysia will defend its interests on contentious border issues while pursuing negotiated solutions. He and Lawrence Wong cited progress on Tuas, with maritime delimitation west of Tuas and around Pedra Branca still under talks. Both sides updated agreed boundary coordinates to a modern mapping system.",
+   "title": "Anwar: Malaysia will stand firm on Singapore border issues, but talks must stay productive",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-will-stand-firm-on-singapore-border-issues-but-talks-must-stay-productive/246030"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -285,7 +280,7 @@
    "sector": "Cloud API gateway · Microsoft Azure API Management",
    "severity": "critical",
    "source": "Hol.org",
-   "summary": "An incorrect-authorization flaw in Azure API Management Classic tiers let unauthenticated attackers run admin operations and read stored secrets. Microsoft fixed it server-side on 19 November after Norway's NSM saw attackers harvesting tokens and named values at energy firms including Equinor. The CVE was published on 3 December and CISA added it to KEV on 4 December; stolen credentials remain valid until rotated.",
+   "summary": "An incorrect-authorization flaw in Azure API Management Classic tiers let unauthenticated attackers run admin operations and read stored secrets. Microsoft fixed it server-side on 19 November after Norway's NSM saw energy firms targeted. CISA added it to KEV on 4 December with a 7 December deadline; secrets read before the fix stay valid until rotated, so rotation is the real remediation.",
    "timeline": [
     {
      "date": "2026-11-19",
@@ -322,6 +317,15 @@
      "summary": "CISA listed the flaw as exploited alongside two PingIDM bugs.",
      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-05",
+     "kind": "reported",
+     "label": "Exploitation and rotation advice reported",
+     "source": "The Hacker News",
+     "summary": "Coverage stressed rotating APIM and linked Key Vault secrets, since the fix leaves stolen credentials valid.",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     },
     {
      "date": "2026-12-07",
@@ -381,7 +385,7 @@
    "sector": "Identity management · Ping Identity PingIDM",
    "severity": "critical",
    "source": "Rescana",
-   "summary": "Two PingIDM flaws went public on 1 December: one lets an authenticated user run arbitrary scripts on the IDM server via policy validation, the other lets a low-privileged user bypass field-level access controls. CISA flagged active exploitation and added both to KEV on 4 December with an unusually short 7 December deadline and a forensic-triage requirement.",
+   "summary": "Two PingIDM flaws (CVSS 9.3) went public on 1 December: one lets an authenticated user run arbitrary scripts on the IDM server via policy validation, the other lets a low-privileged user bypass field-level access controls. CISA added both to KEV on 4 December with a 7 December deadline. No indicators or attribution have been released, so log review matters.",
    "timeline": [
     {
      "date": "2026-12-01",
@@ -411,6 +415,15 @@
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
     {
+     "date": "2026-12-05",
+     "kind": "reported",
+     "label": "Researcher credited, no IoCs yet",
+     "source": "The Hacker News",
+     "summary": "Ethiack's Bruno Mendes was credited; no IoCs or attribution have been released for PingIDM attacks.",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
      "date": "2026-12-07",
      "kind": "due",
      "label": "KEV remediation deadline",
@@ -422,6 +435,84 @@
    ],
    "title": "PingIDM authenticated script execution and access-control bypass exploited (CVE-2026-80325, CVE-2026-80326)",
    "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "TeamCity On-Premises 2026.1.7, 2026.2.3 and 2026.3; a security patch plugin fixes 2021.2 and later without a restart, and TeamCity Cloud is already patched.",
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "A scheduled job runs an XQL query over the va_cves and va_endpoints datasets and asset inventory to list TeamCity servers and their versions. Servers below 2026.1.7, 2026.2.3 or 2026.3 without the patch plugin open tickets for the DevOps owner. It reruns daily and closes tickets once a fixed build is reported.",
+     "title": "Daily TeamCity exposure sweep",
+     "type": "Job"
+    },
+    {
+     "text": "Ingests teamcity-server.log, searches for agent registrations reusing an existing agent ID with a different authorization token, and maps each hit to source IP, agent and builds run around that time. Analysts get a per-agent timeline plus the secrets those builds received. Credential rotation and quarantining artifacts are proposed as tasks that need analyst approval.",
+     "title": "Build agent takeover triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "Allow /app/agents and its subpaths only from known build agent IPs on the reverse proxy, WAF or NGFW, as JetBrains recommends. This blocks impersonation even before patching. Send denied requests to XSIAM for hunting.",
+     "title": "Restrict /app/agents at proxy",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "TeamCity CVE-2026-136858 (CVSS 9.1, disclosed 2 Dec 2026, exploitation attempts seen 3-4 Dec) lets attackers impersonate build agents and receive jobs, credentials and parameters. For a SOC, list the secret types a TeamCity build commonly receives (VCS tokens, cloud keys, registry and signing credentials), how to prioritise rotation, and how to verify artifacts built since 2 Dec are untampered. Numbered list, under 180 words.",
+     "text": "Asks the AI assistant to list which credentials typical TeamCity builds expose and how to rotate them. Analysts adapt the output to the real build configurations before acting.",
+     "title": "Secrets blast-radius review",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "CI/CD server · JetBrains TeamCity",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "JetBrains disclosed on 2 December an authentication bypass in TeamCity On-Premises that lets an unauthenticated attacker impersonate a build agent by guessing its ID, receive its jobs and steal credentials passed to builds or tamper with artifacts. watchTowr saw in-the-wild exploitation attempts about a day later. Patch, restrict /app/agents to known agent IPs and check server logs for token mismatches.",
+   "timeline": [
+    {
+     "date": "2026-11-24",
+     "kind": "event",
+     "label": "Flaw privately reported",
+     "source": "Help Net Security",
+     "summary": "Researcher Jiawei Guo reported the agent authentication bypass to JetBrains.",
+     "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "JetBrains bulletin published",
+     "source": "SecurityWeek",
+     "summary": "JetBrains disclosed the CVSS 9.1 authentication bypass in TeamCity On-Premises.",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Fixed builds and patch plugin",
+     "source": "SecurityWeek",
+     "summary": "Versions 2026.1.7, 2026.2.3, 2026.3 and a patch plugin for 2021.2+ shipped.",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "exploited",
+     "label": "watchTowr reports exploitation attempts",
+     "source": "BleepingComputer",
+     "summary": "Honeypots caught in-the-wild exploitation attempts about one day after disclosure.",
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    }
+   ],
+   "title": "JetBrains TeamCity build agent authentication bypass exploited within a day (CVE-2026-136858)",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -473,6 +564,15 @@
     },
     {
      "date": "2026-12-04",
+     "kind": "event",
+     "label": "1.9.4 branch still unpatched",
+     "source": "SecurityWeek",
+     "summary": "Acronis said 1.9.4 builds lack a fix and advised downgrading to 1.9.3.",
+     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-04",
      "kind": "reported",
      "label": "Exploitation campaign detailed",
      "source": "The Hacker News",
@@ -496,69 +596,68 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-127148"
+    "CVE-2026-137330"
    ],
    "cvss": 9.8,
    "date": "2026-12-03",
    "exploited": false,
-   "fixedIn": "CODESYS 3.5.22.50 for 13 v3.5 products; 4.24.0.0 for Linux/ARM/PLCnext/WAGO and other SL runtimes is planned for December 2026, and OEM firmware updates are needed for embedded runtimes.",
-   "occurredDate": "2026-11-30",
+   "fixedIn": "vBulletin 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1.",
+   "occurredDate": "2026-11-19",
    "response": [
     {
-     "text": "Takes the asset list from the OT inventory or NGFW zones, checks which CODESYS runtimes accept online-service traffic from IT or internet segments, and opens tasks for the OT owner. Analysts get a ranked list of reachable controllers. No blocking happens without OT engineering approval, to avoid process disruption.",
-     "title": "OT exposure triage",
-     "type": "Playbook"
+     "text": "Queries web asset inventory, va_cves results and HTTP logs for vBulletin footprints and reads the reported version. Analysts get a list of forums with owner and patch level. Hosts below Patch Level 1 are flagged for the web team.",
+     "title": "Find vBulletin instances",
+     "type": "Automation"
     },
     {
-     "text": "Restrict CODESYS online-service ports to engineering workstations via firewall rules and require VPN with MFA for remote access, as the advisory recommends. This protects the 13 products still without a fix. Log denied attempts to XSIAM.",
-     "title": "Segment controllers at the NGFW",
+     "text": "Apply a WAF or NGFW threat-prevention signature for CVE-2026-137330 in front of any forum that cannot be patched immediately. This cuts exposure faster than building automation. Keep logging blocked attempts to XSIAM to spot scanning.",
+     "title": "WAF virtual patch",
      "type": "Better alternative"
     },
     {
-     "prompt": "CODESYS CVE-2026-127148 (CVSS 9.8, unauthenticated out-of-bounds write, disclosed 30 Nov 2026) affects runtimes embedded in OEM PLC firmware. Version 3.5.22.50 fixes v3.5 products; 4.24.0.0 for Linux SL runtimes is due in December 2026. Draft a checklist for an OT team to identify affected controllers, questions to send OEM vendors, and interim mitigations. Keep under 200 words.",
-     "text": "Uses the AI assistant to list OEMs that embed CODESYS runtimes and what to ask each vendor. Analysts verify answers against vendor advisories before acting.",
-     "title": "Vendor firmware tracker",
-     "type": "AI prompt"
+     "text": "For each vBulletin server, collects new or modified PHP files and child processes of the web server since 1 December from the agent and correlates them with inbound requests. Analysts get suspicious files and process trees in one incident. Isolating a server requires analyst approval because it takes the site offline.",
+     "title": "Web shell hunt on forums",
+     "type": "Playbook"
     }
    ],
-   "sector": "PLC runtime · CODESYS",
+   "sector": "Forum software · vBulletin",
    "severity": "high",
    "source": "The Hacker News",
-   "summary": "CERT@VDE disclosed on 30 November a 9.8-rated out-of-bounds write in CODESYS online-service handling that lets an unauthenticated network attacker take over PLC runtimes. Researchers demonstrated code execution on Windows, Linux, VxWorks and a Schneider Modicon M241. No exploitation is known, but half the affected products await fixes, so OT segmentation is the main defence.",
+   "summary": "vBulletin quietly fixed a 9.8-rated flaw in its 19 November patch releases without mentioning code execution. A researcher published a working proof of concept on 1 December showing unauthenticated remote command execution, and outlets reported it on 3 December. No attacks are confirmed and it is not in KEV, but forum software has a history of rapid mass exploitation.",
    "timeline": [
     {
-     "date": "2026-11-30",
-     "kind": "disclosed",
-     "label": "CERT@VDE advisories published",
-     "source": "SecurityOnline",
-     "summary": "CODESYS disclosed nine flaws, led by the 9.8-rated CVE-2026-127148.",
-     "title": "CODESYS Control Vulnerabilities CVE-2026-127148",
-     "url": "https://securityonline.info/codesys-control-vulnerabilities-cve-2026-127148/"
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "Patch levels released",
+     "source": "The Hacker News",
+     "summary": "vBulletin shipped Patch Level 1 for 6.2.2, 6.2.3 and 6.2.4 without flagging RCE.",
+     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
     },
     {
-     "date": "2026-11-30",
-     "kind": "patched",
-     "label": "3.5.22.50 fix available",
-     "source": "SecurityOnline",
-     "summary": "Version 3.5.22.50 fixed the flaw for 13 v3.5 products.",
-     "title": "CODESYS Control Vulnerabilities CVE-2026-127148",
-     "url": "https://securityonline.info/codesys-control-vulnerabilities-cve-2026-127148/"
+     "date": "2026-12-01",
+     "kind": "event",
+     "label": "Proof of concept published",
+     "source": "The Hacker News",
+     "summary": "Researcher Duarte Santos released a working unauthenticated RCE exploit.",
+     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
     },
     {
      "date": "2026-12-03",
-     "kind": "event",
-     "label": "Lab takeover of PLCs shown",
+     "kind": "reported",
+     "label": "Public exploit widely reported",
      "source": "The Hacker News",
-     "summary": "Limes Security showed code execution on several runtimes including a Modicon M241.",
-     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+     "summary": "Coverage noted CVSS 9.8 from VulnCheck and no confirmed attacks yet.",
+     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
     }
    ],
-   "title": "CODESYS Control runtime unauthenticated out-of-bounds write 'PLC2SHELL' (CVE-2026-127148)",
-   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+   "title": "vBulletin unauthenticated remote code execution 'vBulletin2Shell' with public exploit (CVE-2026-137330)",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
   }
  ],
- "generatedAt": "2026-12-05T07:28:25+08:00",
+ "generatedAt": "2026-12-05T20:27:31+08:00",
  "scanDate": "2026-12-05",
  "threatLevel": {
   "level": "Medium",
