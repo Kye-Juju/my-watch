@@ -3,6 +3,17 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-07",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "BusinessToday Malaysia",
+   "summary": "Standard Chartered's digital banking was still down in Malaysia on 7 December after access returned in Singapore. The bank says it detected unusual but limited activity on retail online banking and suspended internet and mobile services in several markets to contain it. Bloomberg described the incident as a cyberattack on 8 December, with restoration continuing gradually.",
+   "title": "Standard Chartered Restores Services In Singapore, Malaysia Still Down",
+   "url": "https://www.businesstoday.com.my/2026/12/07/standard-chartered-restores-services-in-singapore-malaysia-still-down/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-07",
    "occurredDate": "2026-12-07",
    "region": "Malaysia",
    "sector": "National threat landscape · government",
@@ -14,26 +25,60 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-02",
-   "region": "Malaysia",
-   "sector": "National threat landscape · ransomware",
-   "severity": "high",
-   "source": "RTM Berita",
-   "summary": "Threat-intelligence firm Cyble told national broadcaster RTM on 2 December that Malaysian organisations suffered 85 ransomware attacks between January and 23 November 2026, up from 40 in 2025 and 16 in 2024. Qilin and The Gentlemen account for over 40% of cases; construction, logistics, manufacturing, healthcare and government were the most hit sectors.",
-   "title": "Malaysia rekod 85 serangan ransomware setakat 23 November",
-   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-rekod-85-serangan-ransomware-setakat-23-november/"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-08",
    "occurredDate": "2026-12-06",
    "region": "South Korea",
    "sector": "Manufacturing · batteries",
    "severity": "critical",
-   "source": "Seoul Economic Daily",
-   "summary": "Ten of LG Energy Solution's 15 battery plants were running again by late 6 December after a suspected ransomware attack that day halted all of them. Five South Korean sites, including Ochang, had no restart date, according to the 8 December report. Police, the science ministry and KISA are investigating; the attacker and the extent of damage remain unknown.",
-   "title": "Hack Halts 15 Plants: Can LG Energy Solution Keep Winning Orders?",
-   "url": "https://en.sedaily.com/economy/2026/12/08/hack-halts-15-plants-can-lg-energy-solution-keep-winning"
+   "source": "The Korea Herald",
+   "summary": "LG Energy Solution had restarted 13 of its 15 battery plants by 8am on 8 December, two days after a network attack halted them all. The remaining two, in China and Indonesia, could resume from 9 December after safety checks. Ransomware is suspected but unconfirmed. Affiliate LG CNS separately reported a suspected intrusion into cloud PCs.",
+   "title": "LG Energy resumes operations at 13 plants after cyberattack",
+   "url": "https://www.koreaherald.com/article/10962001"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "region": "Australia & New Zealand",
+   "sector": "Retail · food supply",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Woolworths took its website, online shopping and rewards services offline across Australia and New Zealand after a second cyber incident, reported on 8 December. Stores stay open. Last week it disclosed a breach of a database covering up to 14 million customers. A forum seller's claim to hold data on over 10 million people remains unverified.",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "region": "Australia",
+   "sector": "Postal services",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Australia Post says attackers stole names, addresses and emails of about 5 million customers, according to an 8 December report. Records of 335,000 current and former employees were also taken, including birth dates and salary information. No banking or identity documents were exposed, operations are unaffected, and customers are being warned about phishing.",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "region": "United States",
+   "sector": "Government · diplomatic payments",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "The US State Department confirmed a cyberattack on SHIFTS, which embassies use to distribute funds for pay, housing and transport. NBC reported the system was taken offline two weeks ago. The 8 December report says the exploited vulnerability is patched and a workaround keeps payments moving. Officials have not identified who was responsible.",
+   "title": "State Department confirms cyberattack on diplomat payment system",
+   "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-07",
+   "region": "India",
+   "sector": "Healthcare · pharmaceuticals",
+   "severity": "high",
+   "source": "Free Press Journal",
+   "summary": "Indian drugmaker Wockhardt told stock exchanges it detected a ransomware attack on 7 December and activated its response procedures. External specialists are investigating while the company works to contain the attack and restore systems. The 8 December report says it has not disclosed the extent of the attack, its operational impact or whether data was taken.",
+   "title": "Wockhardt Reports Ransomware Attack, Initiates Cybersecurity Measures To Secure IT Systems",
+   "url": "https://www.freepressjournal.in/tech/wockhardt-reports-ransomware-attack-initiates-cybersecurity-measures-to-secure-it-systems"
   },
   {
    "category": "Cyberattacks",
@@ -72,40 +117,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-07",
-   "region": "Australia",
-   "sector": "Retail · loyalty programme",
-   "severity": "critical",
-   "source": "ABC News",
-   "summary": "A seller on 7 December advertised alleged data on 10.3 million Woolworths customers for US$100,000 to US$200,000. The Australian retailer disclosed on 4 December that its database of 14 million customers had been breached. It has not verified the listing, though a forensics specialist called it apparently legitimate. Payment details and passwords were reportedly unaffected.",
-   "title": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web",
-   "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-07",
-   "region": "Bangladesh & African countries",
-   "sector": "Humanitarian · refugee health data",
-   "severity": "high",
-   "source": "The Record",
-   "summary": "The UN refugee agency says attackers exploited a vulnerability in its refugee health information system, exposing personal data of 660,000 people across at least 11 countries, including Bangladesh. About 140,000 had sensitive healthcare information exposed. The 7 December report says UNHCR has not stated when the attack happened or who was responsible, and no group has claimed it.",
-   "title": "UN Refugee Agency says 660,000 impacted by data breach",
-   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-07",
-   "occurredDate": "2026-12-02",
-   "region": "United States",
-   "sector": "Financial services · insurance and retirement",
-   "severity": "critical",
-   "source": "DysruptionHub",
-   "summary": "US insurance and retirement group Principal is still restoring services after shutting down its systems over suspicious activity detected late on 2 December. The website, portals, mobile app and call centres were affected. The company says the activity is contained and it has found no impact on customer data or accounts, but the 7 December report gives no full restoration date.",
-   "title": "Principal Financial Group takes systems offline after cybersecurity incident",
-   "url": "https://dysruptionhub.com/principal-financial-group-cybersecurity-incident-account-outage/"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-06",
    "region": "Thailand",
    "sector": "Healthcare · private hospitals",
@@ -128,112 +139,102 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-07",
-   "milestones": [
-    {
-     "date": "2026-12-12",
-     "label": "Remand ends for 12 RMAF drug case suspects"
-    }
-   ],
-   "occurredDate": "2026-12-07",
-   "sector": "Law enforcement · armed forces integrity",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-08",
+   "sector": "Parliament · institutional reform",
    "severity": "high",
-   "source": "Malay Mail",
-   "summary": "Police said on 7 December that 26 people, including nine air force personnel, two prison staff and a customs officer, were arrested over drug smuggling that used military assets to reach Sabah. About 1,136kg of drugs worth RM56.88 million was seized. The case followed a 17 November inspection at Subang Air Base; eight people have been charged.",
-   "title": "IGP: Drugs worth RM56.8m seized after police bust syndicate that exploited RMAF flights; 26 arrested",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-drugs-worth-rm568m-seized-after-police-bust-syndicate-that-exploited-rmaf-flights-26-arrested/246340"
+   "source": "Malaysiakini",
+   "summary": "The Dewan Rakyat ended its final sitting of the year on 8 December without passing the bill to separate the attorney-general's and public prosecutor's roles. First tabled on 23 February, it went to a select committee, which sought revisions in October. Pakatan Harapan has promised the reform since 2018, and opposition MPs sought it under their support agreement.",
+   "title": "AG-PP separation bill stalls again as Parliament sitting ends for the year",
+   "url": "https://www.malaysiakini.com/news/890759-ag-pp-separation-bill-stalls-again-as-parliament-sitting-ends-for-the-year"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-07",
-   "milestones": [
-    {
-     "date": "2027-01-11",
-     "label": "SPM resit exams begin"
-    },
-    {
-     "date": "2027-01-27",
-     "label": "SPM paper leak case mention in Ipoh"
-    }
-   ],
-   "occurredDate": "2026-12-07",
-   "sector": "Parliament · exam leak",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "Education Minister Fadhlina Sidek apologised in the Dewan Rakyat on 7 December over the 2026 SPM paper leaks, which will force more than 400,000 candidates to resit affected papers. The Examinations Syndicate received 189 complaints, and the ministry said resits were needed to protect the assessment's validity. Three teachers charged the same day pleaded not guilty and were denied bail.",
-   "title": "Fadhlina apologises in Parliament over SPM leaks",
-   "url": "https://thestar.com.my/news/nation/2026/12/07/fadhlina-apologises-in-parliament-over-spm-leaks"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-07",
-   "milestones": [
-    {
-     "date": "2027-01-25",
-     "label": "Ruling on whether Muhyiddin must enter defence"
-    }
-   ],
-   "occurredDate": "2026-12-07",
-   "sector": "Courts · graft",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "The High Court will decide on 25 January 2027 whether former prime minister Muhyiddin Yassin must enter his defence on three counts of abusing his position to obtain RM25.3 million for Bersatu, linked to the Jana Wibawa programme. Justice Noor Ruwena Md Nurdin fixed the date on 7 December after both sides finished submissions. He faces up to 20 years' jail.",
-   "title": "Decision on Muhyiddin's defence in Jana Wibawa case set for Jan 25",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/07/decision-on-muhyiddin039s-defence-in-jana-wibawa-case-set-for-jan-25"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-07",
-   "occurredDate": "2026-12-07",
-   "sector": "Government directive · anti-corruption",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "Prime Minister Anwar Ibrahim on 7 December ordered the chief secretary to table a report at next week's Cabinet meeting on tightening governance and stopping corruption. He told ministry and agency heads to strengthen monitoring immediately, calling graft systemic and citing the drug-smuggling cases linked to air force assets and the SPM exam paper leak.",
-   "title": "Don’t wait for MACC to come knocking, Anwar tells civil service heads to plug leakages",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/07/dont-wait-for-macc-to-come-knocking-anwar-tells-civil-service-heads-to-plug-leakages/246290"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "milestones": [
     {
      "date": "2026-12-12",
      "label": "Sarawak state election polling day"
     }
    ],
+   "occurredDate": "2026-12-08",
    "sector": "Elections",
    "severity": "high",
-   "source": "The Star",
-   "summary": "Early voting in the 13th Sarawak state election takes place on 8 December, with 17,647 military and police personnel eligible, Election Commission figures show. Preparations at the General Operations Force headquarters near Kuching, where 831 people will vote, were going smoothly on 7 December. Twenty-nine seats were won unopposed on nomination day; main polling is on 12 December.",
-   "title": "Sarawak polls: Preparations going smoothly for early voting on Tuesday",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/07/sarawak-polls-preparations-going-smoothly-for-early-voting-on-tuesday"
+   "source": "Utusan Sarawak",
+   "summary": "Early voting in the 13th Sarawak state election closed at 5pm on 8 December with 93.26% turnout: 16,457 of 17,647 registered military and police personnel and spouses. Police and General Operations Force turnout was 93.97%, and military turnout 92.72%. The general electorate votes on 12 December.",
+   "title": "Undi awal PRN Sarawak ke-13 catat kehadiran 93.26 peratus",
+   "url": "https://utusansarawak.com.my/undi-awal-prn-sarawak-ke-13-catat-kehadiran-93-26-peratus/"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "milestones": [
     {
-     "date": "2027-02-17",
-     "label": "Hearing on Albert Tei bid to set aside MCMC order"
+     "date": "2027-01-05",
+     "label": "Case management in Na'imah's MACC Act challenge"
     }
    ],
-   "occurredDate": "2026-12-07",
-   "sector": "Courts · online speech",
-   "severity": "medium",
+   "occurredDate": "2026-12-08",
+   "sector": "Federal Court · MACC Act",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Prosecutors want the Federal Court to send back two constitutional questions from Na'imah Abdul Khalid, widow of former minister Daim Zainuddin. She is challenging provisions under which she was charged over an asset declaration notice. The 8 December hearing was postponed because her lead counsel is on medical leave; case management is on 5 January.",
+   "title": "Prosecution raises preliminary objection to Na'imah's constitutional questions",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/08/prosecution-raises-preliminary-objection-to-naimah039s-constitutional-questions"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-08",
+   "sector": "Parliament · courts",
+   "severity": "high",
    "source": "Malay Mail",
-   "summary": "The Shah Alam High Court on 7 December partly granted the communications regulator an interim order stopping businessman Albert Tei from republishing listed posts about Prime Minister Anwar Ibrahim and other leaders. The order does not cover new posts without that content, and the court said it must not become a general ban on political criticism. A set-aside hearing is fixed for 17 February.",
-   "title": "High Court grants MCMC interim injunction barring Albert Tei from republishing disputed social media content",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/07/high-court-grants-mcmc-interim-injunction-barring-albert-tei-from-republishing-disputed-social-media-content/246373"
+   "summary": "The Dewan Rakyat passed the Courts of Judicature (Amendment) Bill 2026 by voice vote on 8 December. It aligns the High Court's civil jurisdiction with this year's cross-border insolvency, international mediation and admiralty legislation. Admiralty cases would be able to rely on Malaysian written law instead of United Kingdom legislation.",
+   "title": "Dewan Rakyat passes Bill to streamline High Court’s jurisdiction over cross-border insolvency, maritime cases",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/08/dewan-rakyat-passes-bill-to-streamline-high-courts-jurisdiction-over-cross-border-insolvency-maritime-cases/246495"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-08",
+   "sector": "Armed forces · drug smuggling",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sabah Umno said on 8 December that Devid Udin, whom police name as the alleged mastermind of a drug ring using air force transport, has left the party. He and two alleged coordinators are believed to have fled abroad. Police have arrested 26 people, including nine air force personnel, and eight have been charged.",
+   "title": "Sabah Umno: Alleged RMAF drug syndicate mastermind no longer a member",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/08/sabah-umno-alleged-rmaf-drug-syndicate-mastermind-no-longer-a-member/246428"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-08",
+   "milestones": [
+    {
+     "date": "2027-01-21",
+     "label": "Tabung Haji hibah case mention"
+    },
+    {
+     "date": "2027-09-09",
+     "label": "Tabung Haji hibah trial begins"
+    }
+   ],
+   "occurredDate": "2026-12-08",
+   "sector": "Courts · Tabung Haji",
+   "severity": "high",
+   "source": "Bernama via The Sun",
+   "summary": "The Sessions Court on 8 December fixed trial dates in September and October 2027 for former Tabung Haji chief executive Johan Abdullah and finance chief Rozaida Omar. They are accused of deceiving the pilgrim fund's board into approving a property revaluation that enabled about RM3.3 billion in depositor payouts for 2017. A mention is set for 21 January.",
+   "title": "RM3.3 billion hibah case: Ex-TH CEO, CFO trial set for 2027",
+   "url": "https://thesun.my/news/rm3-3-billion-hibah-ex-th-ceo-cfo-trial-set-2027/"
   },
   {
    "category": "Law & Government",
    "date": "2026-12-07",
-   "sector": "Cyber law · digital identity",
-   "severity": "medium",
-   "source": "Biometric Update",
-   "summary": "A 7 December report outlines digital identity offences in the Cybercrimes Bill 2026, which Parliament passed in August and is expected to take effect in early 2027, replacing the Computer Crimes Act 1997. Sharing MyDigital ID access or handling another person's credentials for crime carries up to RM100,000 and three years' jail, rising to RM300,000 and five years for repeat offences.",
-   "title": "Malaysia’s cybercrime bill sets penalties for MyDigital ID misuse",
-   "url": "https://www.biometricupdate.com/202612/malaysias-cybercrime-bill-sets-penalties-for-mydigital-id-misuse"
+   "occurredDate": "2026-12-07",
+   "sector": "Parliament · education",
+   "severity": "high",
+   "source": "Bernama via The Sun",
+   "summary": "The Dewan Rakyat on 7 December passed the Education Act (Amendment) Bill 2026, letting parents choose earlier Year One entry for their children. The voluntary option runs as a two-year trial from 2027; making it mandatory would need another amendment. About 73,509 children have applied for the 2027 intake, and planned contract teacher recruitment was cut to 3,150.",
+   "title": "Dewan Rakyat passes Education Act (Amendment) Bill 2026 allowing six-year-olds into Year One",
+   "url": "https://thesun.my/news/malaysia-news/dewan-rakyat-passes-education-act-amendment-bill-2026-allowing-six-year-olds-into-year-one/"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -278,8 +279,8 @@
    ],
    "sector": "On-premises email server · Microsoft Exchange Server",
    "severity": "high",
-   "source": "Windows Forum",
-   "summary": "CISA added this exploited Outlook on the web flaw to its KEV catalog on 7 December, giving US agencies until 10 December. Microsoft disclosed it on 6 December and still has no patch. A crafted email can run script in a victim's webmail session on on-premises Exchange. Verify mitigation M2 is applied: it may have been removed after July's fix for an earlier flaw.",
+   "source": "BleepingComputer",
+   "summary": "US agencies have until 10 December to mitigate this exploited Outlook on the web flaw, which CISA added to KEV on 7 December. A crafted email can run script in a victim's webmail session on on-premises Exchange. There is still no patch. An 8 December report counted about 212,000 webmail sites online; verify the mitigation is applied on yours.",
    "timeline": [
     {
      "date": "2026-12-06",
@@ -321,278 +322,298 @@
      "date": "2026-12-07",
      "kind": "kev",
      "label": "Added to CISA KEV",
-     "source": "Windows Forum",
+     "source": "BleepingComputer",
      "summary": "CISA listed the Exchange flaw as known exploited with a three-day deadline.",
-     "title": "CISA Sets Federal Deadline for CVE-2026-145693: Verify Exchange M2 Mitigation and Avoid IE Mode",
-     "url": "https://windowsforum.com/news/cisa-sets-federal-deadline-for-cve-2026-145693-verify-exchange-m2-mitigation-and-avoid-ie-mode.455800/"
+     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "event",
+     "label": "212,000 webmail sites counted",
+     "source": "Cyber Security News",
+     "summary": "Internet scanning found about 211,794 Outlook on the web sites; not all are confirmed vulnerable.",
+     "title": "212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks",
+     "url": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/"
     },
     {
      "date": "2026-12-10",
      "kind": "due",
      "label": "KEV remediation deadline",
-     "source": "Windows Forum",
+     "source": "BleepingComputer",
      "summary": "US federal agencies must apply mitigations by this date.",
-     "title": "CISA Sets Federal Deadline for CVE-2026-145693: Verify Exchange M2 Mitigation and Avoid IE Mode",
-     "url": "https://windowsforum.com/news/cisa-sets-federal-deadline-for-cve-2026-145693-verify-exchange-m2-mitigation-and-avoid-ie-mode.455800/"
+     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
     }
    ],
-   "title": "Microsoft Exchange Server OWA zero-day added to CISA KEV, still no patch (CVE-2026-145693)",
-   "url": "https://windowsforum.com/news/cisa-sets-federal-deadline-for-cve-2026-145693-verify-exchange-m2-mitigation-and-avoid-ie-mode.455800/"
+   "title": "Microsoft Exchange Server OWA zero-day under CISA deadline, still no patch (CVE-2026-145693)",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-80325",
-    "CVE-2026-80326"
+    "CVE-2026-136858"
    ],
-   "cvss": 9.9,
+   "cvss": 9.1,
    "date": "2026-12-04",
    "exploited": true,
-   "fixedIn": "For CVE-2026-80325, upgrade to 8.1.2, 8.0.3 or 7.5.4 and apply the configuration update in advisory PingIDM-SECADV202607; confirm the CVE-2026-80326 fix with Ping.",
-   "kevAdded": "2026-12-04",
-   "kevDue": "2026-12-07",
-   "occurredDate": "2026-12-01",
+   "fixedIn": "Upgrade TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3, or install JetBrains' security patch plugin (2021.2 and later); TeamCity Cloud is already fixed.",
+   "occurredDate": "2026-12-02",
    "response": [
     {
-     "text": "The playbook pulls new privileged accounts and group grants from the directory and IdP since 1 December and compares them with approved access tickets. Analysts get a list of unexplained changes with the account that made them. Disabling accounts or rotating connector credentials waits for analyst approval and a confirmed clean server.",
-     "title": "Rogue provisioning review",
+     "text": "An automation combines endpoint inventory, va_endpoints data and attack-surface results to list TeamCity servers, their versions and whether they are internet-facing. It opens an issue per unpatched server with the owner. Servers handling production credentials are marked top priority.",
+     "title": "Find exposed TeamCity servers",
+     "type": "Automation"
+    },
+    {
+     "text": "For each vulnerable server, the playbook collects web access logs for /app/agents requests, new or re-registered agents and unexpected build configuration changes since 2 December, and checks JetBrains' published indicators. Hits trigger secret rotation tasks for affected projects. Disabling agents or pipelines requires engineering approval.",
+     "title": "Build pipeline compromise check",
      "type": "Playbook"
     },
     {
-     "text": "A scheduled job searches ingested PingIDM audit logs for policy object changes, unexpected script content and managed object copies by low-privileged users. Matches open an issue with the user, source address and time. If these logs are not ingested, the job should report that gap rather than a clean result.",
-     "title": "Daily PingIDM audit check",
-     "type": "Job"
-    },
-    {
-     "text": "Limit the PingIDM REST and admin endpoints to management networks at the NGFW while upgrades and configuration changes are scheduled. This cuts exposure faster than detection work, especially for 7.4 and earlier, which have no public fix. Agree the change with the identity team because self-service may stop.",
-     "title": "Restrict IDM admin endpoints",
+     "text": "Allow requests to /app/agents and its subpaths only from known build agent IPs using a WAF or NGFW rule, as JetBrains recommends. This blocks the attack path immediately while upgrades are scheduled. Confirm with DevOps that cloud agents are covered by the allow-list.",
+     "title": "Restrict /app/agents at the edge",
      "type": "Better alternative"
     },
     {
-     "prompt": "Draft a 120-word message asking our identity team whether we run PingIDM or ForgeRock IDM. If yes, request the exact version, whether the configuration update in PingIDM-SECADV202607 is applied, confirmation from Ping that CVE-2026-80326 is fixed, and audit logs since 1 December 2026. Explain that both flaws are exploited and upgrading alone does not fix them. Ask for a reply today.",
-     "text": "Drafts a confirmation request for the identity team. Check the details against Ping's customer advisory before sending.",
-     "title": "Identity team request",
+     "prompt": "Our TeamCity On-Premises server may have been exposed to CVE-2026-136858 (build agent impersonation, exploited since 3 December 2026). Create a prioritised checklist of secrets and tokens to rotate (VCS, cloud, registry, signing keys, deployment credentials), artifacts to rebuild and verify, and logs to review. Keep it under 200 words and note which steps need DevOps approval.",
+     "text": "Generates a checklist of the secrets the DevOps team should rotate if a TeamCity server was exposed. The analyst attaches it to the incident. Adjust it to the actual projects and vaults in use.",
+     "title": "Secrets rotation checklist",
      "type": "AI prompt"
     }
    ],
-   "sector": "Identity management · Ping Identity PingIDM",
-   "severity": "high",
-   "source": "Rescana",
-   "summary": "CISA added two PingIDM (formerly ForgeRock) flaws to KEV on 4 December, three days after disclosure. A low-privileged user can run scripts on the identity server or bypass access controls, potentially creating privileged accounts across connected systems. Upgrading alone is not enough: a configuration update is also required. The US deadline passed on 7 December, and no indicators of compromise are public.",
+   "sector": "CI/CD server · JetBrains TeamCity",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "An authentication bypass in TeamCity On-Premises lets attackers impersonate build agents by guessing IDs, steal build secrets and tamper with software. JetBrains patched it on 2 December and watchTowr saw attempts against its honeypots a day later, although JetBrains says it has observed none. Check teamcity-server.log for existing agents presenting a different authorization token.",
    "timeline": [
     {
-     "date": "2026-12-01",
+     "date": "2026-11-24",
+     "kind": "event",
+     "label": "Researcher reports flaw",
+     "source": "Daily Security Review",
+     "summary": "Researcher Jiawei Guo privately reported the flaw to JetBrains.",
+     "title": "JetBrains Patches Critical TeamCity Flaw CVE-2026-136858 (CVSS 9.1)",
+     "url": "https://dailysecurityreview.com/?p=46640"
+    },
+    {
+     "date": "2026-12-02",
      "kind": "disclosed",
-     "label": "PingIDM flaws disclosed",
-     "source": "Rescana",
-     "summary": "Both flaws became public, according to their CVE records.",
-     "title": "PingIDM CVE-2026-80325 and CVE-2026-80326 Script Execution and Access Control Bypass Exploited: Update Now",
-     "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+     "label": "JetBrains advisory published",
+     "source": "Daily Security Review",
+     "summary": "JetBrains alerted customers and published indicators of compromise.",
+     "title": "JetBrains Patches Critical TeamCity Flaw CVE-2026-136858 (CVSS 9.1)",
+     "url": "https://dailysecurityreview.com/?p=46640"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Fixed versions and plugin released",
+     "source": "Daily Security Review",
+     "summary": "Versions 2026.1.7, 2026.2.3, 2026.3 and a hot-patch plugin shipped.",
+     "title": "JetBrains Patches Critical TeamCity Flaw CVE-2026-136858 (CVSS 9.1)",
+     "url": "https://dailysecurityreview.com/?p=46640"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "exploited",
+     "label": "watchTowr sees exploitation attempts",
+     "source": "SecurityWeek",
+     "summary": "Honeypots recorded attackers guessing build agent IDs to hijack agents.",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "date": "2026-12-05",
+     "kind": "reported",
+     "label": "Build agent hijacking reported",
+     "source": "Cyber Security News",
+     "summary": "Further coverage confirmed active attempts and urged patching internet-facing servers.",
+     "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+     "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited"
+    }
+   ],
+   "title": "JetBrains TeamCity build agent authentication bypass exploited a day after disclosure (CVE-2026-136858)",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-04",
+   "exploited": true,
+   "fixedIn": "Microsoft fixed the service on 19 November 2026 with no customer update; affected APIM Classic customers must still rotate APIM-stored secrets, Key Vault secrets it references and subscription keys.",
+   "kevAdded": "2026-12-04",
+   "kevDue": "2026-12-07",
+   "occurredDate": "2026-11-19",
+   "response": [
+    {
+     "text": "For each APIM Classic instance in your Azure subscriptions, the playbook opens a remediation task to rotate named values, IdP client secrets, subscription keys and referenced Key Vault secrets, assigning owners from the CMDB. Analysts get a single incident showing rotation status per instance. Closure requires owner confirmation that dependent apps still work.",
+     "title": "APIM secret rotation tracker",
+     "type": "Playbook"
+    },
+    {
+     "text": "An XQL query over ingested Azure activity and APIM diagnostic logs lists management-plane operations, secret reads and new subscriptions since 1 November from unfamiliar IPs or identities. Results are attached to the incident with the caller and timestamp. Treat gaps in log coverage as a finding, since legacy API calls may not be logged.",
+     "title": "Hunt APIM management activity",
+     "type": "Automation"
+    },
+    {
+     "text": "Moving critical APIs to APIM v2 tiers, which were not affected, and limiting the management endpoint to private networks removes this exposure class. Conditional access on admin identities adds a second barrier. Plan the migration through change control with application owners.",
+     "title": "Migrate exposed tiers, restrict management",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Using the list of Azure API Management named values, backends and identity provider settings I paste below, identify every downstream system or account an attacker could reach with these secrets after CVE-2026-139934. Group them by criticality, say which to rotate first, and list log sources to review for misuse since 1 November 2026. Output a table plus five prioritised actions.",
+     "text": "Produces a plain summary of which back-end systems could be reached with secrets stored in APIM. The analyst pastes in an exported list of named values and backends. Verify against the real configuration before acting.",
+     "title": "Credential blast-radius summary",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "API gateway (cloud) · Microsoft Azure API Management",
+   "severity": "critical",
+   "source": "Rescana",
+   "summary": "CISA's deadline for this exploited flaw passed on 7 December. It let unauthenticated attackers run admin operations and read secrets in Azure API Management Classic tiers. Microsoft fixed the service on 19 November, but credentials stolen earlier work until customers rotate them. Check Service Health notice MZK9-GH0 for affected instances; v2 and Consumption tiers are not affected.",
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "kind": "exploited",
+     "label": "Equinor discloses ongoing attack",
+     "source": "BleepingComputer",
+     "summary": "Norwegian energy firm Equinor disclosed an ongoing cyberattack later tied to the APIM flaw.",
+     "title": "Microsoft Azure flaw exploited to steal customers API credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "Microsoft closes access path",
+     "source": "The Hacker News",
+     "summary": "Microsoft deployed a service-side fix one day after identifying the issue.",
+     "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
+     "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"
+    },
+    {
+     "date": "2026-11-20",
+     "kind": "event",
+     "label": "Norway NSM issues warning",
+     "source": "OT Ecosystem",
+     "summary": "Norway's security authority linked the incidents to APIM and urged secret rotation.",
+     "title": "Azure API Management Flaw Exploited Against Norwegian Energy Firms: What CVE-2026-139934 Means and What to Rotate Now",
+     "url": "https://otecosystem.com/azure-api-management-flaw-cve-2026-139934-norway-energy/"
+    },
+    {
+     "date": "2026-11-21",
+     "kind": "event",
+     "label": "Credential rotation guidance issued",
+     "source": "The Hacker News",
+     "summary": "Microsoft published guidance to find and rotate potentially exposed credentials.",
+     "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
+     "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"
     },
     {
      "date": "2026-12-04",
      "kind": "kev",
      "label": "Added to CISA KEV",
-     "source": "Rescana",
-     "summary": "CISA listed both flaws as exploited and required forensic triage.",
-     "title": "PingIDM CVE-2026-80325 and CVE-2026-80326 Script Execution and Access Control Bypass Exploited: Update Now",
-     "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+     "source": "The Hacker News",
+     "summary": "CISA listed CVE-2026-139934 as known exploited, citing attacks on energy firms.",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     },
     {
      "date": "2026-12-07",
      "kind": "due",
      "label": "KEV remediation deadline",
-     "source": "Cloud Security Alliance",
-     "summary": "US federal agencies had to complete mitigations by this date.",
-     "title": "PingIDM Under Active Exploitation: Identity Governance as Attack Path",
-     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-pingidm-cve-2026-80325-identity-governance/"
+     "source": "The Hacker News",
+     "summary": "US federal agencies must complete mitigations by this date.",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     }
    ],
-   "title": "PingIDM script execution and access control bypass exploited (CVE-2026-80325, CVE-2026-80326)",
-   "url": "https://www.rescana.com/post/pingidm-cve-2026-80325-and-cve-2026-80326-script-execution-and-access-control-bypass-exploited-update-now"
+   "title": "Azure API Management Classic authorization flaw exploited to steal secrets (CVE-2026-139934)",
+   "url": "https://www.rescana.com/post/azure-api-management-cve-2026-139934-incorrect-authorization-exploited-rotate-credentials-now"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-124469",
-    "CVE-2026-124450",
-    "CVE-2026-124490",
-    "CVE-2026-124446",
-    "CVE-2026-24849",
-    "CVE-2026-126443",
-    "CVE-2026-32238",
-    "CVE-2026-124488"
+    "CVE-2026-125690"
    ],
-   "cvss": 9.9,
-   "date": "2026-12-04",
-   "exploited": true,
-   "fixedIn": "Upgrade to OpenEMR 8.5.0, which fixes all eight flaws, and remove direct internet access until patched.",
-   "occurredDate": "2026-11-08",
+   "cvss": 10,
+   "date": "2026-12-07",
+   "exploited": false,
+   "fixedIn": "Update current clients to 15.84.7 (15.64.12 on Windows 7/8; older branches have their own fixed builds), or stop and disable TeamViewer until patched.",
+   "occurredDate": "2026-12-07",
    "response": [
     {
-     "text": "An automation searches attack-surface results and the host inventory for OpenEMR and records the version and internet exposure. Analysts get a short list of systems below 8.5.0 with owners. Third-party clinics that share data with you need a manual check.",
-     "title": "Find OpenEMR servers",
+     "text": "An automation queries endpoint software inventory, using the va_endpoints and va_cves datasets where agents are deployed, for TeamViewer below the fixed builds. Analysts get hosts with owners and versions, with servers and unapproved installs listed first. Portable copies may not appear, so add a check for TeamViewer processes.",
+     "title": "Find outdated TeamViewer clients",
      "type": "Automation"
     },
     {
-     "text": "For each server found, the playbook looks for unexpected PHP files under the OpenEMR interface, sites/default and /tmp folders, new cron or systemd entries and unknown keys in root authorized_keys. Hits raise the severity and attach the evidence. Endpoint isolation needs approval from the analyst and the clinical owner, as patient care may depend on the system.",
-     "title": "OpenEMR web shell hunt",
+     "text": "For each affected host, the playbook opens an update ticket and rechecks the version after the deadline. If the host is still outdated, it proposes stopping and disabling the TeamViewer service. An analyst and the system owner approve that step, since remote support or plant access may depend on it.",
+     "title": "Patch or disable TeamViewer",
      "type": "Playbook"
     },
     {
-     "text": "Remove direct internet access and require VPN until 8.5.0 is installed. This stops opportunistic scanning without any custom detection. Confirm with clinic staff that remote users can still connect.",
-     "title": "Put OpenEMR behind VPN",
+     "text": "Use NGFW application control to allow TeamViewer only from approved support hosts and block it elsewhere. This covers unmanaged and portable copies that inventory misses. Check vendor support contracts first so maintenance access is not cut unexpectedly.",
+     "title": "Block unapproved remote tools",
      "type": "Better alternative"
     },
     {
-     "prompt": "Write a 150-word checklist for a clinic administrator whose OpenEMR server was internet-facing since 9 November 2026 and below version 8.5.0. Cover preserving logs, finding unexpected PHP files, checking cron, systemd and SSH authorized_keys, rotating database and admin passwords, upgrading to 8.5.0, and when to escalate a possible patient data breach. Use plain language.",
-     "text": "Produces a short checklist for a healthcare administrator. Review it with the system owner before use.",
-     "title": "Compromise check plan",
+     "prompt": "Draft a polite 100-word email to vendors who use TeamViewer to support our systems. Explain that CVE-2026-125690, a CVSS 10.0 flaw patched on 7 December 2026, may allow code execution without login. Ask them to confirm client versions on both sides, update to 15.84.7 or the fixed build for their branch, or disable TeamViewer until updated. Request a reply within one working day.",
+     "text": "Drafts a message to third parties that use TeamViewer to reach your systems. Review it and send it through the vendor manager.",
+     "title": "Vendor access query",
      "type": "AI prompt"
     }
    ],
-   "sector": "Medical records software · OpenEMR",
-   "severity": "high",
-   "source": "BleepingComputer",
-   "summary": "VulnCheck reported on 4 December that attackers are exploiting eight OpenEMR flaws, with 1,053 attacks on its decoy systems between 9 and 27 November. They stole credentials, planted PHP web shells and in some cases installed SSH backdoors. Version 8.5.0 fixes all eight but does not remove planted files. Clinics running internet-facing OpenEMR should check for compromise.",
+   "sector": "Remote access software · TeamViewer",
+   "severity": "medium",
+   "source": "ComputingForGeeks",
+   "summary": "TeamViewer on 7 December patched a maximum-severity chain that could let attackers run code on Remote, Tensor and ONE clients without logging in. No exploitation or public exploit code was known at disclosure. A server-side control now limits unpatched devices to previously connected partners, but does not replace updating. Unmanaged copies and vendor-installed support tools need checking too.",
    "timeline": [
-    {
-     "date": "2026-08-18",
-     "kind": "patched",
-     "label": "OpenEMR 8.3.0 fixes five",
-     "source": "Rescana",
-     "summary": "OpenEMR 8.3.0 shipped with five security advisories.",
-     "title": "OpenEMR Eight CVEs Exploited, VulnCheck Reports: Update to 8.5.0",
-     "url": "https://www.rescana.com/post/openemr-eight-cves-exploited-vulncheck-reports-update-to-8-5-0"
-    },
-    {
-     "date": "2026-10-27",
-     "kind": "patched",
-     "label": "OpenEMR 8.5.0 fixes all",
-     "source": "Rescana",
-     "summary": "Version 8.5.0 was released and includes fixes for all eight flaws.",
-     "title": "OpenEMR Eight CVEs Exploited, VulnCheck Reports: Update to 8.5.0",
-     "url": "https://www.rescana.com/post/openemr-eight-cves-exploited-vulncheck-reports-update-to-8-5-0"
-    },
-    {
-     "date": "2026-11-08",
-     "kind": "disclosed",
-     "label": "CVE records published",
-     "source": "Rescana",
-     "summary": "CVE records were published for five of the eight flaws.",
-     "title": "OpenEMR Eight CVEs Exploited, VulnCheck Reports: Update to 8.5.0",
-     "url": "https://www.rescana.com/post/openemr-eight-cves-exploited-vulncheck-reports-update-to-8-5-0"
-    },
-    {
-     "date": "2026-11-09",
-     "kind": "exploited",
-     "label": "First attacks on decoys",
-     "source": "BleepingComputer",
-     "summary": "VulnCheck decoys recorded attacks a day after the CVE records appeared.",
-     "title": "OpenEMR healthcare software bugs exploited for credential theft",
-     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-    },
     {
      "date": "2026-12-04",
-     "kind": "reported",
-     "label": "VulnCheck reports exploitation",
-     "source": "BleepingComputer",
-     "summary": "VulnCheck findings on 1,053 attacks were made public.",
-     "title": "OpenEMR healthcare software bugs exploited for credential theft",
-     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-    }
-   ],
-   "title": "OpenEMR healthcare software flaws exploited for credential theft and web shells (CVE-2026-124469 and seven others)",
-   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-87887"
-   ],
-   "cvss": 7.5,
-   "date": "2026-12-03",
-   "exploited": true,
-   "fixedIn": "cPanel and WHM: build 1.9.3.1031, with 1.9.4 users downgrading to it; Plesk: build 1.8.12-659.",
-   "kevAdded": "2026-12-03",
-   "kevDue": "2026-12-17",
-   "milestones": [
-    {
-     "date": "2026-12-17",
-     "label": "CISA deadline to fix Acronis CVE-2026-87887"
-    }
-   ],
-   "occurredDate": "2026-12-03",
-   "response": [
-    {
-     "text": "An automation runs an approved read-only command on Linux hosting servers to read the acronis-backup-cpanel package or Plesk extension version. Analysts get a list of vulnerable hosts, with 1.9.4 marked for downgrade. Servers without an agent go to the hosting team as tickets.",
-     "title": "Check plugin versions",
-     "type": "Automation"
+     "kind": "event",
+     "label": "Researcher reports flaw",
+     "source": "Mallory",
+     "summary": "A researcher reported the chain through the TeamViewer bug bounty programme.",
+     "title": "TeamViewer Patches Critical Unauthenticated RCE Chain in Remote Access Clients",
+     "url": "https://mallory.ai/stories/01a250e0-29de-744d-a950-9ac710d99819"
     },
     {
-     "text": "For each vulnerable server, the playbook asks the backup owner to review unknown protection plans, changed destinations or retention, and unfamiliar pre or post commands. Findings are recorded in one incident and raise its severity. Credential rotation and backup changes need owner approval, since a read-only attack may leave no trace.",
-     "title": "Backup tampering triage",
-     "type": "Playbook"
-    },
-    {
-     "text": "Allow cPanel, WHM and Plesk management ports only from administrator networks with an NGFW rule. This reduces exposure while a downgrade is planned. Shared hosting customers may need an exception, so check with the provider first.",
-     "title": "Limit hosting panel access",
-     "type": "Better alternative"
-    },
-    {
-     "prompt": "Write a polite 100-word email to our web hosting provider about CVE-2026-87887 in the Acronis Backup plugin for cPanel and WHM and Plesk, exploited since early December 2026. Ask whether they use it, which build is installed, whether 1.9.4 servers were downgraded to 1.9.3.1031, and whether any unknown backup plans or pre/post commands were found. Request a reply within two days.",
-     "text": "Drafts a question for external web hosts, where most exposure is likely to sit. Send it through the vendor manager.",
-     "title": "Hosting provider query",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "Web hosting backup plugin · Acronis Backup",
-   "severity": "high",
-   "source": "The Hacker News",
-   "summary": "Acronis disclosed on 3 December that limited, targeted attacks are exploiting an authorization flaw in its backup plugin for cPanel and WHM, and CISA added it to KEV the same day with a 17 December deadline. Unauthenticated attackers can obtain sensitive information. Servers on the newer 1.9.4 line have no fix and must downgrade to 1.9.3.1031.",
-   "timeline": [
-    {
-     "date": "2026-12-03",
+     "date": "2026-12-07",
      "kind": "disclosed",
-     "label": "Acronis advisory SEC-12645",
-     "source": "HOL",
-     "summary": "Acronis disclosed the incorrect authorization flaw in its hosting plugins.",
-     "title": "Attackers are exploiting Acronis Backup, and the newest build is the one you have to leave",
-     "url": "https://hol.org/blog/cve-2026-87887-acronis-backup-kev"
+     "label": "TeamViewer bulletin TV-2026-1017",
+     "source": "ComputingForGeeks",
+     "summary": "TeamViewer disclosed the flaw with a CVSS score of 10.0, withholding exploit details.",
+     "title": "TeamViewer CVE-2026-125690: Check and Update on Linux and Windows",
+     "url": "https://computingforgeeks.com/teamviewer-cve-2026-125690/"
     },
     {
-     "date": "2026-12-03",
-     "kind": "exploited",
-     "label": "Targeted attacks confirmed",
-     "source": "The Hacker News",
-     "summary": "Acronis reported limited, targeted attacks on cPanel and WHM deployments.",
-     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+     "date": "2026-12-07",
+     "kind": "patched",
+     "label": "Fixed clients released",
+     "source": "ComputingForGeeks",
+     "summary": "Updates shipped for all supported platforms, including client build 15.84.7.",
+     "title": "TeamViewer CVE-2026-125690: Check and Update on Linux and Windows",
+     "url": "https://computingforgeeks.com/teamviewer-cve-2026-125690/"
     },
     {
-     "date": "2026-12-03",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "The Hacker News",
-     "summary": "CISA added the flaw to its catalog, citing active exploitation.",
-     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-    },
-    {
-     "date": "2026-12-17",
-     "kind": "due",
-     "label": "KEV remediation deadline",
-     "source": "The Hacker News",
-     "summary": "US federal agencies must apply fixes by this date.",
-     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+     "date": "2026-12-07",
+     "kind": "event",
+     "label": "Server-side protection deployed",
+     "source": "Mallory",
+     "summary": "TeamViewer restricted affected clients to previously connected or approved partners.",
+     "title": "TeamViewer Patches Critical Unauthenticated RCE Chain in Remote Access Clients",
+     "url": "https://mallory.ai/stories/01a250e0-29de-744d-a950-9ac710d99819"
     }
    ],
-   "title": "Acronis Backup plugin for cPanel and Plesk exploited to expose data (CVE-2026-87887)",
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+   "title": "TeamViewer unauthenticated remote code execution chain patched (CVE-2026-125690)",
+   "url": "https://computingforgeeks.com/teamviewer-cve-2026-125690/"
   }
  ],
- "generatedAt": "2026-12-08T07:31:59+08:00",
+ "generatedAt": "2026-12-08T20:37:57+08:00",
  "scanDate": "2026-12-08",
  "threatLevel": {
   "level": "Medium",
