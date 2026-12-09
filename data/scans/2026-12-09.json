@@ -14,25 +14,25 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-07",
-   "occurredDate": "2026-12-07",
    "region": "Malaysia",
-   "sector": "National threat landscape · government",
+   "sector": "National security",
    "severity": "high",
-   "source": "The Star",
-   "summary": "Minister Mustapha Sakmud told the Dewan Negara on 7 December that NACSA's coordination centre logged 5,918 incidents from January to 17 November 2026, already above 5,837 for all of 2025. Potential attacks accounted for 3,777 and attempted intrusions 1,163. Vulnerability assessments and penetration tests are planned across 2,007 federal agencies.",
-   "title": "Nearly 6,000 cybersecurity incidents recorded in 2026",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/07/nearly-6000-cybersecurity-incidents-recorded-in-2026"
+   "source": "The Edge Malaysia",
+   "summary": "The government told Parliament on 7 December that Malaysia logged 5,918 cybersecurity incidents between January and 17 November 2026, already above the 5,837 recorded in all of 2025. Potential attacks made up 3,777 cases and attempted intrusions 1,163. Critical information infrastructure operators must be audited at least every two years, and penetration tests are planned for 2,007 federal agencies.",
+   "title": "Nearly 6,000 cybersecurity incidents recorded nationwide since January",
+   "url": "https://theedgemalaysia.com/node/828745"
   },
   {
    "category": "Cyberattacks",
    "date": "2026-12-09",
+   "occurredDate": "2026-12-08",
    "region": "Australia & New Zealand",
    "sector": "Retail · food supply",
    "severity": "critical",
-   "source": "SBS News",
-   "summary": "Woolworths online shopping was still suspended on 9 December after a second attack within days, affecting its supermarkets and Big W in Australia and New Zealand. It told the stock exchange that potential unauthorised criminal activity was found and affected systems isolated. Stores remain open. Customer data was stolen in an earlier breach last week.",
-   "title": "Australia Post and Woolworths reeling from cyber hacks | Morning News Bulletin 9 December 2026",
-   "url": "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4"
+   "source": "The Star (Reuters/Bloomberg)",
+   "summary": "Australia's largest supermarket chain paused online shopping for Woolworths, BIG W and its New Zealand arm while it investigates a second cyber incident in under a week. Days earlier, attackers reached a database of about 14 million customer records, and a sample appeared online on 7 December. Stores remain open; the company is working with the Australian Signals Directorate.",
+   "title": "Woolworths shuts online shopping after second cyberattack",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/woolworths-shuts-online-shopping-after-second-cyberattack"
   },
   {
    "category": "Cyberattacks",
@@ -47,38 +47,39 @@
   },
   {
    "category": "Cyberattacks",
+   "date": "2026-12-09",
+   "occurredDate": "2026-11-29",
+   "region": "South Korea",
+   "sector": "Cloud provider · national AI data centre",
+   "severity": "critical",
+   "source": "SBS News",
+   "summary": "Attackers breached the state-funded Gwangju-Jeonnam National AI Data Center run by NHN Cloud from 29 November, exploiting an NVIDIA GPU driver flaw patched on 25 November but not yet applied. Data on over 6 million NHN Payco users, including some resident registration and bank account numbers, was taken on 5 December. Other tenants of the data centre may also be affected.",
+   "title": "National Data Center Breached, Exposing Personal Info of 6 Million Payco Users",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883941"
+  },
+  {
+   "category": "Cyberattacks",
    "date": "2026-12-08",
    "occurredDate": "2026-12-06",
    "region": "South Korea",
-   "sector": "Manufacturing · batteries",
+   "sector": "Manufacturing · battery plants (OT)",
+   "severity": "high",
+   "source": "The Korea Herald (Yonhap)",
+   "summary": "LG Energy Solution restarted 13 of its 15 battery plants by 8 December after an external network attack detected early on 6 December forced a global production halt. Its plants span South Korea, Indonesia, Poland, Canada, China and the United States. The firm reportedly notified KISA over suspected ransomware but has not confirmed it; affiliate LG CNS also reported a suspected cloud PC breach.",
+   "title": "LG Energy resumes operations at 13 plants after cyberattack",
+   "url": "https://www.koreaherald.com/article/10962001"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-06",
+   "occurredDate": "2026-12-04",
+   "region": "South Africa",
+   "sector": "Critical infrastructure · ports (OT)",
    "severity": "critical",
-   "source": "Seoul Economic Daily",
-   "summary": "The 6 December cyberattack that stopped all 15 LG Energy Solution battery plants is estimated to have cost more than 200 billion won in revenue. Thirteen plants were running again on 8 December, with Karawang in Indonesia and a Nanjing site expected back on 9 December. Analysts suspect ransomware, but that is unconfirmed.",
-   "title": "Three-Day Shutdown Costs LG Energy Solution 200 Billion Won",
-   "url": "https://en.sedaily.com/economy/2026/12/08/three-day-shutdown-costs-lg-energy-solution-200-billion-won"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-05",
-   "region": "United States",
-   "sector": "Software supply chain · DevOps",
-   "severity": "high",
-   "source": "SecurityWeek",
-   "summary": "HashiCorp restricted releases after detecting malicious activity in its build systems on 5 December. Researchers say hijacked bot accounts planted credential-stealing code in 12 repositories, exposing secrets tied to Vault, Packer and Terraform providers. No tampered release has been found. The 8 December report says users should pause automated upgrades and pin Terraform dependencies.",
-   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "region": "France",
-   "sector": "Healthcare · hospitals",
-   "severity": "high",
-   "source": "The Record",
-   "summary": "Clinique Bizet, a private Paris clinic, cancelled all surgery on 7 and 8 December after an overnight attack hit clinical software and telephones. Prosecutors confirmed a cyberattack and are investigating; French media report a ransom demand. Urgent patients are being transferred, and it is unclear whether backups can be used or patient data was taken.",
-   "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations"
+   "source": "Eyewitness News",
+   "summary": "South Africa's state port operator found malware on its network and shut down its Navis terminal operating system as a precaution, disrupting five container terminals. Transnet Port Terminals declared force majeure on 6 December. It says the threat is contained, systems are being restored with outside specialists, refrigerated cargo is prioritised, and no company data appears compromised.",
+   "title": "Transnet declares force majeure after cyberattack disrupts five container terminals",
+   "url": "https://www.ewn.co.za/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals/"
   },
   {
    "category": "Cyberattacks",
@@ -90,17 +91,6 @@
    "summary": "The US State Department confirmed a cyberattack on SHIFTS, which embassies use to distribute funds for pay, housing and transport. NBC reported the system was taken offline two weeks ago. The 8 December report says the exploited vulnerability is patched and a workaround keeps payments moving. Officials have not identified who was responsible.",
    "title": "State Department confirms cyberattack on diplomat payment system",
    "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "region": "United States",
-   "sector": "Government · unemployment benefits",
-   "severity": "high",
-   "source": "BleepingComputer",
-   "summary": "Texas has kept its unemployment benefits and employer tax portals offline since last week, citing emergency maintenance. The outage began shortly after residents reported overnight takeovers in which bank details, PINs and multi-factor settings were changed. As of 8 December the agency had not explained the cause, and a link between the two is unconfirmed.",
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
   },
   {
    "category": "Cyberattacks",
@@ -117,36 +107,92 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-08",
-   "region": "Switzerland",
-   "sector": "Food manufacturing",
-   "severity": "medium",
-   "source": "BleepingComputer",
-   "summary": "Nestlé is investigating a possible incident and reports no operational impact, after two groups alleged they stole its data. Emperador demanded US$80 million and claims 51 GB of files, while The Cabal claims 987,400 Entra ID directory records. The 8 December report found matching records in both samples; Nestlé has not confirmed any theft.",
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "occurredDate": "2026-11-15",
-   "region": "United States",
-   "sector": "Manufacturing · agricultural technology",
-   "severity": "medium",
-   "source": "BleepingComputer",
-   "summary": "Farm machinery maker AGCO disclosed that on 15 November it detected intruders in business and manufacturing systems at its PTx precision agriculture unit. Some facilities became unavailable and orders were delayed, with a likely material effect on 2026 results. The 8 December report says the attack appears contained to PTx and no group has claimed it.",
-   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+   "region": "France",
+   "sector": "Healthcare · hospitals",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Clinique Bizet, a private Paris clinic, cancelled all surgery on 7 and 8 December after an overnight attack hit clinical software and telephones. Prosecutors confirmed a cyberattack and are investigating; French media report a ransom demand. Urgent patients are being transferred, and it is unclear whether backups can be used or patient data was taken.",
+   "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-08",
-   "sector": "Cabinet & royal decree",
+   "date": "2026-12-09",
+   "occurredDate": "2026-12-02",
+   "sector": "Cabinet · royal decree",
    "severity": "critical",
-   "source": "Bernama",
-   "summary": "DAP deputy chairman Nga Kor Ming on 8 December defended the party leadership's unanimous decision that Anthony Loke resume as Transport Minister, following the King's decree announced on 2 December. Loke had announced his resignation on 10 November over a High Court decision allowing Najib Razak house arrest. He will donate his ministerial pay to education.",
-   "title": "Loke Continuing Duties A Prudent Move, Respects Rukun Negara - Nga",
-   "url": "https://www.bernama.com/en/general/news.php?id=2645433"
+   "source": "The Star",
+   "summary": "Anthony Loke returned to the Transport Ministry on 9 December after attending Cabinet, following the King's 2 December decree that he resume his duties. Loke had resigned with immediate effect on 10 November after a High Court decision on Najib Razak's house-arrest bid. The Prime Minister said the decree came during Loke's audience with the King at Istana Bukit Tunku.",
+   "title": "Loke arrives at Transport Ministry after Cabinet meeting",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/09/loke-arrives-at-transport-ministry-after-cabinet-meeting"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "Bernama via Media Selangor",
+   "summary": "The Senate approved the Supply Bill 2027 by majority voice vote after seven days of debate, Bernama reported on 9 December, completing its passage through Parliament. The Dewan Rakyat passed it on 26 November. Government allocations total RM459.8 billion; with GLIC, public-private and statutory body spending, the overall package reaches RM510 billion. Royal assent is the remaining step.",
+   "title": "Dewan Negara passes Budget 2027",
+   "url": "https://mediaselangor.com/en/2026/12/411893"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "milestones": [
+    {
+     "date": "2026-12-11",
+     "label": "Amir Hamzah's last day as Second Finance Minister"
+    }
+   ],
+   "sector": "Cabinet · finance ministry",
+   "severity": "high",
+   "source": "AsiaOne (Reuters)",
+   "summary": "Government spokesman Fahmi Fadzil said on 9 December that Amir Hamzah Azizan will leave the Cabinet on 11 December, when his Senate term expires. Ministers who are not MPs serve as senators for three-year terms. It is unclear whether Prime Minister Anwar Ibrahim, also Finance Minister, will reshuffle the Cabinet or name a successor; Treasury chief Johan Merican has been tipped.",
+   "title": "Malaysia says Dec 11 will be final working day for Second Finance Minister Amir Hamzah",
+   "url": "https://www.asiaone.com/malaysia/malaysia-says-dec-11-will-be-final-working-day-second-finance-minister-amir-hamzah"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "milestones": [
+    {
+     "date": "2026-12-28",
+     "label": "Case management in deforestation suit against the government"
+    }
+   ],
+   "sector": "Courts · environment",
+   "severity": "high",
+   "source": "Malay Mail (AFP)",
+   "summary": "The High Court on 9 December granted six young activists leave to pursue a suit accusing the government of failing its 1992 pledge to keep at least half of Malaysia under forest. The government says forest cover is 54% and that forestry policy is not for the courts. A case management hearing on 28 December will fix trial dates.",
+   "title": "High Court green-lights landmark deforestation case over Malaysia's 50pc forest cover pledge",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/09/high-court-green-lights-landmark-deforestation-case-over-malaysias-50pc-forest-cover-pledge/246547"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Cabinet · governance",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "Chief Secretary Shamsul Azri Abu Bakar presented a report on monitoring, governance and anti-corruption measures across ministries, requested by the Prime Minister, at this week's Cabinet meeting. Spokesman Fahmi Fadzil said on 9 December that Cabinet also discussed proposed amendments to sections 13 and 30 of the Security Offences (Special Measures) Act 2012, without disclosing any decision.",
+   "title": "Cabinet receives report on ministries' anti-corruption measures after Anwar's directive",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/09/cabinet-receives-report-on-ministries-anti-corruption-measures-after-anwars-directive/246611"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-07",
+   "milestones": [
+    {
+     "date": "2027-01-25",
+     "label": "Ruling on whether Muhyiddin must enter defence"
+    }
+   ],
+   "sector": "Courts · MACC case",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The High Court will decide on 25 January 2027 whether former prime minister Muhyiddin Yassin must enter his defence on three charges of using his position to obtain RM25.3 million in gratification for Bersatu over Jana Wibawa projects. Both sides closed submissions on 7 December. Each charge carries up to 20 years in prison and a heavy fine.",
+   "title": "Muhyiddin to learn next month if he must enter defence in RM25.3m Jana Wibawa graft case",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/07/muhyiddin-to-learn-next-month-if-he-must-enter-defence-in-rm253m-jana-wibawa-graft-case/246310"
   },
   {
    "category": "Law & Government",
@@ -157,17 +203,6 @@
    "summary": "The King has assented to six laws passed at the June to July sitting, including the Cybercrimes Act 2026, the Dewan Rakyat was told on 8 December. The others cover competition law, the Competition Commission, statistics, padi and rice control, and the social work profession. The report gives no dates for the laws taking effect.",
    "title": "King grants royal assent to six Bills passed by Parliament",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/08/king-grants-royal-assent-to-six-bills-passed-by-parliament/246433"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-08",
-   "sector": "Parliament · budget",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "The Dewan Rakyat adjourned on 8 December after a 37-day meeting that began on 5 October. Speaker Johari Abdul said it passed 12 Bills, including Budget 2027, and five ministry motions. The proposed separation of the attorney-general's and public prosecutor's roles was not among the reforms completed before the year's final sitting ended.",
-   "title": "Dewan Rakyat adjourns after passing 12 Bills, Budget 2027",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/08/dewan-rakyat-adjourns-after-passing-12-bills-budget-2027"
   },
   {
    "category": "Law & Government",
@@ -187,53 +222,100 @@
    "url": "https://www.malaysiakini.com/news/890761-federal-court-postpones-hearing-on-naimahs-macc-act-challenge"
   },
   {
-   "category": "Law & Government",
-   "date": "2026-12-08",
-   "milestones": [
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-09",
+   "exploited": true,
+   "fixedIn": "Install the 8 December 2026 .NET Framework security update for each Windows and .NET version and restart; Azure WAF and Akamai rules are interim mitigations only.",
+   "occurredDate": "2026-12-08",
+   "response": [
     {
-     "date": "2026-12-12",
-     "label": "Sarawak state election polling day"
+     "text": "Check XSIAM's Vulnerability & Exposure Management emerging vulnerabilities view and vulnerability intelligence for CVE-2026-142748 instead of building a new hunt. Analysts get affected agent-covered hosts and can add them to the issue's work plan. Servers without an agent still need a scan from the infrastructure team.",
+     "title": "Use Emerging Vulnerabilities view",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job runs an XQL query over the vulnerability assessment datasets for hosts still exposed to CVE-2026-142748 and joins them with internet-facing asset tags. Analysts get a twice-daily list of unpatched or not-yet-restarted IIS servers with owners. The job opens or updates a ticket rather than rebooting anything itself.",
+     "title": "IIS patch and restart tracker",
+     "type": "Job"
+    },
+    {
+     "text": "Triggered by alerts on w3wp.exe spawning cmd, PowerShell or unexpected child processes, the playbook pulls process trees, new files under web roots and recent IIS log entries, then enriches the indicators. The analyst gets one view of whether the server was compromised. Endpoint isolation runs only after analyst approval because these hosts serve production traffic.",
+     "title": "IIS web shell triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Using the attached list of IIS servers, write a 150-word summary for our change advisory board about CVE-2026-142748 (NemesIIS), a 9.8 unauthenticated code execution flaw in ASP.NET on .NET Framework exploited since 8 December 2026. Group servers by internet exposure and business owner, state that patching requires a restart, and recommend an emergency change window within 24 hours for internet-facing hosts.",
+     "text": "Turns the exposure list into a short risk summary for the change board. Check host counts against the job output before sending.",
+     "title": "Summarise IIS exposure",
+     "type": "AI prompt"
     }
    ],
-   "occurredDate": "2026-12-08",
-   "sector": "Elections",
-   "severity": "high",
-   "source": "New Straits Times",
-   "summary": "The Election Commission said on 8 December that two alleged offences in the Sarawak state election were referred to the MACC, without giving details. It had received 221 reports, 38 of them passed to police and most others about campaign materials. With 29 seats won unopposed by GPS, 53 of 82 seats are contested on 12 December.",
-   "title": "Sarawak polls: Two election offence cases referred to MACC",
-   "url": "https://www.nst.com.my/news/nation/2026/12/1594687/sarawak-polls-two-election-offence-cases-referred-macc"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-08",
-   "sector": "Parliament · courts",
-   "severity": "high",
-   "source": "Bernama",
-   "summary": "The Dewan Rakyat on 8 December passed Malaysia's first dedicated admiralty jurisdiction bill, ending reliance on United Kingdom provisions used since 1964. It sets out the High Court's powers over ship ownership, mortgages, collisions and carriage by sea. A select committee scrutinised it beforehand, and further legislative steps remain before it takes effect.",
-   "title": "Dewan Rakyat Passes Landmark Admiralty Jurisdiction Bill 2026",
-   "url": "https://www.bernama.com/en/general/news.php?id=2645657"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-09",
-   "sector": "Parliament · institutional reform",
-   "severity": "medium",
-   "source": "Bernama",
-   "summary": "The new Parliamentary Service Council was due to hold its first meeting on 9 December, Bernama reported a day earlier. It was created under the Parliamentary Services Act 2025, in force since 1 October, which restores Parliament's administrative independence after 33 years under the Prime Minister's Department. The two presiding officers jointly chair it.",
-   "title": "Parliamentary Service Council To Hold First Meeting Tomorrow",
-   "url": "https://www.bernama.com/en/general/news.php?id=2645615"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-08",
-   "sector": "Public accounts · healthcare",
-   "severity": "medium",
-   "source": "The Star",
-   "summary": "Parliament's Public Accounts Committee wants the Auditor-General to examine a 2022 Health Ministry contract under which only 115 of 590 ambulances arrived, before deciding its next step, according to an 8 December report. The minister disclosed the shortfall on 17 November and said the contract would not continue. The supplier has not been officially named.",
-   "title": "PAC urges ambulance probe",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/08/pac-urges-ambulance-probe"
+   "sector": "Web server runtime · Microsoft IIS and .NET Framework",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "A single unauthenticated HTTP request can run code on IIS servers hosting classic ASP.NET on .NET Framework 3.5 and 4.6.2 to 4.8.1. Microsoft fixed it on 8 December; GreyNoise and watchTowr saw exploitation within hours as public exploits appeared. ASP.NET Core and .NET 5+ are unaffected. Patch and restart internet-facing IIS servers first; WAF rules only buy time.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "event",
+     "label": "Reported to Microsoft",
+     "source": "Precursor Security",
+     "summary": "Searchlight Cyber and OpenAI privately reported the flaw to Microsoft.",
+     "title": "NemesIIS (CVE-2026-142748): Live IIS RCE Updates",
+     "url": "https://www.precursorsecurity.com/blog/nemesiis-critical-iis-rce-vulnerability"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "disclosed",
+     "label": "Microsoft publishes advisory",
+     "source": "The Hacker News",
+     "summary": "Microsoft disclosed the 9.8-rated ASP.NET code injection flaw on Patch Tuesday.",
+     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "patched",
+     "label": ".NET Framework updates released",
+     "source": "Precursor Security",
+     "summary": "Fixed .NET Framework builds shipped; servers need a restart to be protected.",
+     "title": "NemesIIS (CVE-2026-142748): Live IIS RCE Updates",
+     "url": "https://www.precursorsecurity.com/blog/nemesiis-critical-iis-rce-vulnerability"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "event",
+     "label": "Public proof of concept released",
+     "source": "Precursor Security",
+     "summary": "VulnCheck published a lab exploit and detections; WAF vendors shipped rules.",
+     "title": "NemesIIS (CVE-2026-142748): Live IIS RCE Updates",
+     "url": "https://www.precursorsecurity.com/blog/nemesiis-critical-iis-rce-vulnerability"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "exploited",
+     "label": "GreyNoise sees exploitation",
+     "source": "SecurityWeek",
+     "summary": "Attackers began exploiting the flaw within hours of the advisory.",
+     "title": "Microsoft 'NemesIIS' Vulnerability Exploited in the Wild",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "reported",
+     "label": "watchTowr honeypots hit",
+     "source": "SecurityWeek",
+     "summary": "watchTowr confirmed in-the-wild exploitation; Searchlight published its full write-up.",
+     "title": "Microsoft 'NemesIIS' Vulnerability Exploited in the Wild",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+    }
+   ],
+   "title": "Microsoft IIS / ASP.NET \"NemesIIS\" pre-auth remote code execution exploited (CVE-2026-142748)",
+   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -241,7 +323,7 @@
     "CVE-2026-145693"
    ],
    "cvss": 9.3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "exploited": true,
    "fixedIn": "No patch yet; confirm the emergency mitigation is applied through the Emergency Mitigation Service or EOMT. KB5133455 does not fix this flaw.",
    "kevAdded": "2026-12-07",
@@ -270,16 +352,16 @@
      "type": "Better alternative"
     },
     {
-     "prompt": "Draft a 120-word note to our Exchange administrators about CVE-2026-145693, an exploited OWA flaw with a CISA deadline of 10 December 2026. Stress that the December update KB5133455 fixes four other critical flaws but not this one. Ask them to install KB5133455 through change control, confirm the emergency mitigation is still applied on every server, and reply with build numbers today. Note that Exchange 2016 and 2019 will not get a fix.",
-     "text": "Drafts an urgent note telling Exchange administrators that patching this month is not enough. Compare it with Microsoft's post before sending.",
+     "prompt": "Draft a 120-word note to our Exchange administrators about CVE-2026-145693, an exploited OWA flaw still without a patch, with a CISA deadline of 10 December 2026. Explain that December's Exchange update fixes other flaws but not this one. Ask them to confirm the emergency mitigation is applied and not blocked on every server, and reply with server names and build numbers today. Note that Exchange 2016 and 2019 will not get a fix.",
+     "text": "Drafts an urgent note telling Exchange administrators the mitigation must be verified before the CISA deadline. Compare it with Microsoft's post before sending.",
      "title": "Notify messaging team",
      "type": "AI prompt"
     }
    ],
    "sector": "On-premises email server · Microsoft Exchange Server",
    "severity": "high",
-   "source": "IT-Connect",
-   "summary": "Microsoft's 8 December updates did not fix this exploited Outlook on the web flaw, so the emergency mitigation remains the only protection. A crafted email can run script in a victim's webmail session on on-premises Exchange. CISA's deadline is 10 December. Installing this month's Exchange update, KB5133455, fixes four other critical flaws but not this one.",
+   "source": "Cyber Security Agency of Singapore",
+   "summary": "Singapore's Cyber Security Agency urged immediate mitigation on 9 December for this exploited Outlook on the web flaw, which lets a crafted email run script in a victim's webmail session. Microsoft's 8 December updates did not fix it, so the emergency mitigation remains the only protection. CISA's deadline is 10 December. Exchange 2016 and 2019 will not receive a fix.",
    "timeline": [
     {
      "date": "2026-12-06",
@@ -310,15 +392,6 @@
     },
     {
      "date": "2026-12-07",
-     "kind": "reported",
-     "label": "SecurityWeek details impact",
-     "source": "SecurityWeek",
-     "summary": "Coverage gave a CVSS score of 9.3 and confirmed no patch exists.",
-     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-    },
-    {
-     "date": "2026-12-07",
      "kind": "kev",
      "label": "Added to CISA KEV",
      "source": "BleepingComputer",
@@ -336,6 +409,15 @@
      "url": "https://www.it-connect.tech/december-2026-patch-tuesday-1327-flaws-fixed-but-exchanges-zero-day-is-still-unpatched/"
     },
     {
+     "date": "2026-12-09",
+     "kind": "event",
+     "label": "Singapore CSA alert",
+     "source": "Cyber Security Agency of Singapore",
+     "summary": "CSA urged immediate mitigation and credential rotation for Exchange and Azure APIM users.",
+     "title": "Active Exploitation of Critical Vulnerabilities in Azure API Management and Microsoft Exchange Server",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
+    },
+    {
      "date": "2026-12-10",
      "kind": "due",
      "label": "KEV remediation deadline",
@@ -345,240 +427,179 @@
      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
     }
    ],
-   "title": "Microsoft Exchange Server OWA zero-day left unpatched by December updates (CVE-2026-145693)",
-   "url": "https://www.it-connect.tech/december-2026-patch-tuesday-1327-flaws-fixed-but-exchanges-zero-day-is-still-unpatched/"
+   "title": "Microsoft Exchange Server OWA zero-day still unpatched, Singapore CSA alert issued (CVE-2026-145693)",
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-80325",
-    "CVE-2026-80326"
+    "CVE-2026-139934"
    ],
-   "cvss": 9.3,
-   "date": "2026-12-04",
+   "cvss": 9.8,
+   "date": "2026-12-09",
    "exploited": true,
-   "fixedIn": "Upgrade to PingIDM 8.1.2, 8.0.3 or 7.5.4 and apply the configuration change in advisory PingIDM-SECADV202607; only fresh installs are safe by default.",
+   "fixedIn": "Microsoft fixed the service on 19 November 2026; customers must rotate APIM secrets, named values and referenced Key Vault secrets and disable the legacy Management REST API.",
    "kevAdded": "2026-12-04",
    "kevDue": "2026-12-07",
-   "occurredDate": "2026-12-01",
+   "occurredDate": "2026-11-19",
    "response": [
     {
-     "text": "For each PingIDM node, the playbook collects audit logs since 1 December and lists policy changes, managed-object copies, new admin roles and unusual script or child-process activity. Analysts get one timeline of identity changes to review with the IAM team. Account disabling and node isolation need analyst and IAM owner approval, since provisioning may stop.",
-     "title": "PingIDM compromise triage",
+     "text": "The playbook lists every APIM instance on a Classic tier, opens a rotation task for its subscription keys, named values and referenced Key Vault secrets, and tracks each to closure. Analysts get one incident showing which secrets are rotated and which remain exposed. Rotation itself stays with the cloud team after their approval, to avoid breaking production APIs.",
+     "title": "APIM secret rotation tracker",
      "type": "Playbook"
     },
     {
-     "text": "An automation compares privileged roles and group memberships in the directory with approved change tickets since 1 December. Analysts get the unexplained grants made through PingIDM, with the account that made each one. It only reads data, so reversals stay with the IAM team.",
-     "title": "Privilege change reconciliation",
+     "text": "An automation runs XQL over ingested Azure activity and APIM gateway logs for management API calls, key listings and backend calls from unfamiliar IP addresses since November. The analyst gets a ranked list of suspicious sources and affected APIs. Matches are added as indicators for enrichment, not blocked automatically.",
+     "title": "Hunt for stolen key use",
      "type": "Automation"
     },
     {
-     "text": "Limit PingIDM administration and REST endpoints to management networks with the NGFW, and require MFA for every account that can reach them. Both flaws need some existing access, so this shrinks the attack path while the upgrade is tested.",
-     "title": "Restrict the admin interface",
+     "text": "Setting Enable Management REST API to No on each instance closes the old access path more reliably than any detection. Azure Policy can then flag instances where it is turned back on. Pair it with secret rotation, because the platform fix does not invalidate secrets already taken.",
+     "title": "Disable legacy management API",
      "type": "Better alternative"
     },
     {
-     "prompt": "Create a checklist of up to 10 steps for our IAM team to verify remediation of PingIDM CVE-2026-80325 and CVE-2026-80326. Cover the running version on every node (8.1.2, 8.0.3 or 7.5.4), the configuration change required by advisory PingIDM-SECADV202607, role tests with a low-privileged account, log preservation, and review of privilege changes since 1 December 2026. State the evidence to attach for each step.",
-     "text": "Produces a checklist to prove the fix is really active, because upgraded systems also need a configuration change. Check it against the vendor advisory before use.",
-     "title": "Upgrade verification checklist",
+     "prompt": "Write a 120-word message to our API owners about CVE-2026-139934, an exploited Azure API Management flaw that let attackers read secrets before Microsoft's 19 November 2026 fix. Explain that the fix does not revoke stolen secrets, ask them to confirm by Friday that backend credentials, subscription keys and Key Vault secrets used by their APIs were rotated, and to report any unexpected backend activity since November.",
+     "text": "Drafts a plain-language request to API owners to confirm rotation of downstream credentials. Review the instance list before sending.",
+     "title": "Brief API owners",
      "type": "AI prompt"
     }
    ],
-   "sector": "Identity management · Ping Identity PingIDM",
-   "severity": "high",
-   "source": "SecurityWeek",
-   "summary": "CISA added two exploited PingIDM flaws to KEV on 4 December with a 7 December deadline. One lets an authenticated user run scripts on the identity server; the other bypasses field-level access controls to gain privileges. Upgrading alone is not enough for existing installations, which also need a configuration change. CISA also asked agencies to check for earlier compromise.",
+   "sector": "API gateway · Microsoft Azure API Management",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "Attackers exploited a 9.8-rated authorization flaw in Azure API Management Classic tiers to run admin operations and pull secrets, hitting Norwegian energy firms including Equinor. Microsoft fixed the platform on 19 November and disclosed it on 3 December; CISA listed it on 4 December. Singapore's CSA issued an alert on 9 December. The fix does not revoke stolen secrets, so rotation is essential.",
    "timeline": [
     {
-     "date": "2026-12-01",
-     "kind": "disclosed",
-     "label": "Ping Identity discloses flaws",
-     "source": "Faciotech",
-     "summary": "Ping Identity publicly disclosed both PingIDM vulnerabilities.",
-     "title": "PingIDM security alert: Check your version and access rules after upgrading",
-     "url": "https://blog.faciotech.com/pingidm-security-upgrade"
+     "date": "2026-11-19",
+     "kind": "patched",
+     "label": "Microsoft fixes platform silently",
+     "source": "SecurityWeek",
+     "summary": "Microsoft patched the service and privately notified customers through Azure Service Health.",
+     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
     },
     {
-     "date": "2026-12-04",
-     "kind": "exploited",
-     "label": "Exploitation confirmed by CISA",
+     "date": "2026-12-03",
+     "kind": "disclosed",
+     "label": "CVE and advisory published",
      "source": "SecurityWeek",
-     "summary": "CISA said attackers were exploiting both flaws; no attack details were published.",
-     "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-     "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+     "summary": "Microsoft publicly assigned the CVE and published its advisory.",
+     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
     },
     {
      "date": "2026-12-04",
      "kind": "kev",
      "label": "Added to CISA KEV",
-     "source": "CSO Online",
-     "summary": "CISA listed both PingIDM flaws alongside an Azure API Management bug.",
-     "title": "CISA sounds the alarm on exploited Azure and PingIDM flaws",
-     "url": "https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html"
+     "source": "isMalicious",
+     "summary": "CISA listed the flaw as known exploited with a three-day deadline.",
+     "title": "CISA KEV Additions in December 2026",
+     "url": "https://ismalicious.com/cve/kev/2026-12"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "reported",
+     "label": "Norwegian energy victims named",
+     "source": "SecurityWeek",
+     "summary": "Coverage said attackers used it to steal secrets from Equinor and Skagerak Energi.",
+     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
     },
     {
      "date": "2026-12-07",
      "kind": "due",
      "label": "KEV remediation deadline",
-     "source": "CSO Online",
-     "summary": "US federal agencies had to remediate both flaws by this date.",
-     "title": "CISA sounds the alarm on exploited Azure and PingIDM flaws",
-     "url": "https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html"
+     "source": "isMalicious",
+     "summary": "US federal agencies had to apply mitigations and hunt for compromise by this date.",
+     "title": "CISA KEV Additions in December 2026",
+     "url": "https://ismalicious.com/cve/kev/2026-12"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "event",
+     "label": "Singapore CSA alert",
+     "source": "Cyber Security Agency of Singapore",
+     "summary": "CSA urged immediate remediation, including rotating potentially exposed credentials.",
+     "title": "Active Exploitation of Critical Vulnerabilities in Azure API Management and Microsoft Exchange Server",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
     }
    ],
-   "title": "PingIDM identity server script execution and privilege escalation flaws exploited (CVE-2026-80325, CVE-2026-80326)",
-   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+   "title": "Azure API Management unauthenticated admin access exploited to steal secrets (CVE-2026-139934)",
+   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-130196",
-    "CVE-2026-136562"
+    "CVE-2026-87887"
    ],
-   "cvss": 9.8,
-   "date": "2026-12-08",
-   "exploited": false,
-   "fixedIn": "Install the December 2026 SharePoint Server security updates, plus the December .NET Framework update on the underlying Windows server.",
-   "occurredDate": "2026-12-08",
-   "response": [
-    {
-     "text": "A scheduled job queries the va_cves and va_endpoints datasets for servers still showing either CVE and updates one tracking ticket. Analysts get a shrinking list of unpatched servers, internet-facing ones first. Confirm missing hosts manually, because only agent-covered endpoints appear.",
-     "title": "Daily SharePoint patch check",
-     "type": "Job"
-    },
-    {
-     "text": "When the SharePoint worker process spawns a command shell or writes a new web page file, the playbook gathers the process tree, recent files and matching web requests. Analysts get a ready verdict pack, with a reminder to rotate machine keys if compromise is confirmed. Server isolation waits for analyst approval.",
-     "title": "SharePoint web shell triage",
-     "type": "Playbook"
-    },
-    {
-     "text": "Check XSIAM's Emerging Vulnerabilities view for these CVEs before building anything, as it already groups affected assets and active issues. If SharePoint does not need to be public, placing it behind VPN removes the unauthenticated path until patching is done.",
-     "title": "Use Emerging Vulnerabilities view",
-     "type": "Better alternative"
-    },
-    {
-     "prompt": "Write a 150-word emergency change request to patch on-premises SharePoint for CVE-2026-130196 and CVE-2026-136562 (CVSS 9.8, unauthenticated remote code execution, patched 8 December 2026, not yet reported exploited). Include business risk, scope, the December SharePoint and .NET Framework updates, test steps, rollback, expected downtime placeholder and approvers. Use plain language for a change board.",
-     "text": "Drafts the change request needed to patch SharePoint outside the normal window. Add your server names and confirm the rollback plan with the platform team.",
-     "title": "Emergency change request",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "Collaboration server · Microsoft SharePoint",
-   "severity": "medium",
-   "source": "Zero Day Initiative",
-   "summary": "Microsoft on 8 December patched two SharePoint Server flaws scored 9.8 that let attackers run code over the network without logging in. Neither is reported as exploited, but both are rated more likely to be. SharePoint flaws have been attacked before, so patch internet-facing servers first and include the .NET Framework update, which fixes the related CVE-2026-142748.",
-   "timeline": [
-    {
-     "date": "2026-12-08",
-     "kind": "disclosed",
-     "label": "Microsoft discloses flaws",
-     "source": "Zero Day Initiative",
-     "summary": "Microsoft disclosed two unauthenticated SharePoint code execution flaws, both scored 9.8.",
-     "title": "The December 2026 Security Update Review",
-     "url": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review"
-    },
-    {
-     "date": "2026-12-08",
-     "kind": "patched",
-     "label": "December updates released",
-     "source": "Zero Day Initiative",
-     "summary": "Fixes shipped with Patch Tuesday; no exploitation was reported.",
-     "title": "The December 2026 Security Update Review",
-     "url": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review"
-    },
-    {
-     "date": "2026-12-08",
-     "kind": "reported",
-     "label": "Exploitation rated more likely",
-     "source": "Tenable via Security Boulevard",
-     "summary": "Tenable highlighted both flaws as more likely to be exploited.",
-     "title": "Microsoft's December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
-     "url": "https://securityboulevard.com/2026/12/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693/"
-    }
-   ],
-   "title": "Microsoft SharePoint Server unauthenticated remote code execution flaws patched (CVE-2026-130196, CVE-2026-136562)",
-   "url": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-137330"
-   ],
-   "cvss": 9.8,
+   "cvss": 7.5,
    "date": "2026-12-04",
-   "exploited": false,
-   "fixedIn": "Apply Patch Level 1 for vBulletin 6.2.2, 6.2.3 or 6.2.4; older versions should upgrade to 6.2.4 Patch Level 1.",
-   "occurredDate": "2026-11-19",
+   "exploited": true,
+   "fixedIn": "cPanel & WHM plugin 1.9.3 build 1.9.3.1031 (1.9.4 users should downgrade to the hotfixed 1.9.3) and Plesk plugin build 1.8.12-659.",
+   "kevAdded": "2026-12-03",
+   "kevDue": "2026-12-17",
+   "milestones": [
+    {
+     "date": "2026-12-17",
+     "label": "CISA deadline to fix Acronis Backup CVE-2026-87887"
+    }
+   ],
    "response": [
     {
-     "text": "An automation fetches the home page of each web property your organisation owns and reads the generator tag for vBulletin and its version. Analysts get a list of forums with owners and likely patch status. Scan only approved domains, and treat a hidden tag as unknown rather than safe.",
-     "title": "Find vBulletin sites",
+     "text": "An automation queries the asset inventory and agent software lists for cPanel, WHM and Plesk servers running the Acronis Backup add-on and records the build. Analysts get a list of vulnerable 1.9.3, 1.9.4 and Plesk builds with owners. Hosting teams receive tickets; nothing is changed on the servers.",
+     "title": "Find Acronis plugin hosts",
      "type": "Automation"
     },
     {
-     "text": "Block the affected editor route at the WAF, including when it appears in a query string or request body, until Patch Level 1 is installed. If the forum is little used, taking it offline is the safer and cheaper choice.",
-     "title": "WAF block or retire forum",
-     "type": "Better alternative"
-    },
-    {
-     "text": "For each unpatched forum, the playbook looks for shell commands started by the web server account, new PHP files and unusual outbound connections since 1 December. Analysts get a short evidence summary per server. Isolation needs approval from the analyst and the site owner.",
-     "title": "Forum server compromise check",
+     "text": "For each vulnerable host, the playbook pulls web and plugin access logs for unauthenticated requests to the backup add-on, enriches source IP addresses and checks for follow-on logins. The analyst gets a verdict on whether backup data or credentials were read. Credential resets for hosted accounts need analyst approval.",
+     "title": "Backup server access review",
      "type": "Playbook"
     },
     {
-     "prompt": "Review the web server log lines I paste below from a self-hosted vBulletin 6 forum. Identify requests that may be attempts at CVE-2026-137330, an unauthenticated PHP object injection through BBCode attachment settings. Return a table of time, source IP, path, why it is suspicious and confidence, then list follow-up checks on the host. Say clearly if the logs lack request bodies needed to decide.",
-     "text": "Helps an analyst sort web log lines for possible exploit attempts. Remove personal data before pasting, and confirm any hit on the server itself.",
-     "title": "Review suspicious requests",
-     "type": "AI prompt"
+     "text": "Limiting cPanel, WHM and Plesk admin ports to a VPN or management network removes most of the exposure faster than waiting for the 1.9.4 fix. An NGFW rule can enforce this today. Keep the downgrade or upgrade as the permanent fix.",
+     "title": "Restrict panel access",
+     "type": "Better alternative"
     }
    ],
-   "sector": "Web forum platform · vBulletin",
+   "sector": "Backup plugin · Acronis Backup",
    "severity": "high",
-   "source": "watchTowr",
-   "summary": "A public exploit lets anyone run commands on an unpatched vBulletin forum with a single request and no login. The fix shipped quietly on 19 November, without mentioning code execution, so administrators may have skipped it. No attacks were confirmed in the 3 and 4 December reports. Cloud-hosted forums are patched automatically; self-hosted ones need action.",
+   "source": "Help Net Security",
+   "summary": "Acronis says attackers exploited an incorrect authorization flaw in its Backup add-ons for cPanel & WHM and Plesk in limited, targeted attacks, letting unauthenticated users read sensitive information remotely. CISA listed it on 3 December with a 17 December deadline. Version 1.9.3 users need build 1.9.3.1031; 1.9.4 has no fix yet, so Acronis advises downgrading.",
    "timeline": [
     {
-     "date": "2026-11-19",
-     "kind": "patched",
-     "label": "vBulletin releases patch",
-     "source": "The Hacker News",
-     "summary": "Patch Level 1 shipped without saying it fixed code execution.",
-     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-    },
-    {
-     "date": "2026-12-02",
-     "kind": "disclosed",
-     "label": "CVE record published",
-     "source": "watchTowr",
-     "summary": "VulnCheck published the CVE record with a 9.8 score.",
-     "title": "vBulletin2Shell (CVE-2026-137330) FAQ: vBulletin RCE",
-     "url": "https://watchtowr.com/intelligence/vbulletin2shell-vbulletin-cve-2026-137330-faq/"
-    },
-    {
      "date": "2026-12-03",
-     "kind": "reported",
-     "label": "Public exploit reported",
-     "source": "The Hacker News",
-     "summary": "Coverage described a public exploit needing one unauthenticated request; no attacks were confirmed.",
-     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "isMalicious",
+     "summary": "CISA listed the Acronis Backup flaw with a two-week deadline.",
+     "title": "CISA KEV Additions in December 2026",
+     "url": "https://ismalicious.com/cve/kev/2026-12"
     },
     {
      "date": "2026-12-04",
-     "kind": "event",
-     "label": "CISA notes public exploit",
-     "source": "watchTowr",
-     "summary": "watchTowr's update said CISA reports a public proof of concept.",
-     "title": "vBulletin2Shell (CVE-2026-137330) FAQ: vBulletin RCE",
-     "url": "https://watchtowr.com/intelligence/vbulletin2shell-vbulletin-cve-2026-137330-faq/"
+     "kind": "exploited",
+     "label": "Acronis confirms targeted attacks",
+     "source": "Help Net Security",
+     "summary": "Acronis said exploitation was detected in limited, targeted attacks on cPanel & WHM.",
+     "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "isMalicious",
+     "summary": "US federal agencies must apply fixes or mitigations by this date.",
+     "title": "CISA KEV Additions in December 2026",
+     "url": "https://ismalicious.com/cve/kev/2026-12"
     }
    ],
-   "title": "vBulletin forum unauthenticated remote code execution, exploit public (CVE-2026-137330)",
-   "url": "https://watchtowr.com/intelligence/vbulletin2shell-vbulletin-cve-2026-137330-faq/"
+   "title": "Acronis Backup plugin for cPanel & WHM and Plesk exploited for unauthenticated data access (CVE-2026-87887)",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
   }
  ],
- "generatedAt": "2026-12-09T07:36:59+08:00",
+ "generatedAt": "2026-12-09T20:29:53+08:00",
  "scanDate": "2026-12-09",
  "threatLevel": {
   "level": "Medium",
