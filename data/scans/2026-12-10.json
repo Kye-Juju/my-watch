@@ -2,6 +2,17 @@
  "articles": [
   {
    "category": "Cyberattacks",
+   "date": "2026-12-09",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Media Selangor (Bernama)",
+   "summary": "In a written parliamentary reply on 9 December, the Defence Ministry said the Armed Forces Cyber Defence Operations Centre blocked more than 200,000 cyberattack attempts on defence systems between January and October 2026 and handled 180 incidents within 24 hours. It shares intelligence with NACSA, CyberSecurity Malaysia and MCMC, and plans a Cyber Force branch by 2030.",
+   "title": "CDOC, MAF foil over 200,000 cyberattack attempts since January",
+   "url": "https://mediaselangor.com/en/2026/12/411929"
+  },
+  {
+   "category": "Cyberattacks",
    "date": "2026-12-08",
    "occurredDate": "2026-12-05",
    "region": "Malaysia",
@@ -11,17 +22,6 @@
    "summary": "Standard Chartered was still restoring retail online and mobile banking on 8 December after suspending it across several markets from 5 December, citing \"unusual but limited activity\". Singapore and Hong Kong were prioritised, while Malaysian customers were still affected as of 7 December. The bank has not explained the activity, and Singapore's MAS is following up on the cause.",
    "title": "StanChart works to restore online banking after cyberattack",
    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/stanchart-works-to-restore-online-banking-after-cyberattack"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-09",
-   "region": "Malaysia",
-   "sector": "National security · defence",
-   "severity": "medium",
-   "source": "Media Selangor (Bernama)",
-   "summary": "In a written parliamentary reply on 9 December, the Defence Ministry said the Armed Forces Cyber Defence Operations Centre blocked more than 200,000 cyberattack attempts on defence systems between January and October 2026 and handled 180 incidents within 24 hours. It shares intelligence with NACSA, CyberSecurity Malaysia and MCMC, and plans a Cyber Force branch by 2030.",
-   "title": "CDOC, MAF foil over 200,000 cyberattack attempts since January",
-   "url": "https://mediaselangor.com/en/2026/12/411929"
   },
   {
    "category": "Cyberattacks",
@@ -36,48 +36,49 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
+   "region": "Singapore",
+   "sector": "Critical infrastructure · airport",
+   "severity": "critical",
+   "source": "The Star (Bernama)",
+   "summary": "Changi Airport Group said on 10 December that attackers gained unauthorised access to a cloud environment hosting its support systems and exfiltrated personal data, including passport details tied to flight bookings, of about 1.7 million passengers. The intrusion occurred last Sunday. Flight operations and critical airport systems were unaffected, no card data was taken, and authorities have been informed.",
+   "title": "Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/changi-airport-group-probing-cyberattack-passport-information-of-17-million-passengers-exposed"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "United States",
+   "sector": "Government · unemployment benefits",
+   "severity": "critical",
+   "source": "Malay Mail (AFP)",
+   "summary": "Unemployment insurance services in at least 17 US states were targeted by a major cyberattack, the Washington Post reported on 9 December. At least seven states, including Texas, New Jersey, Kansas, Wisconsin and Maryland, took worker filing portals offline. Maryland Governor Wes Moore confirmed outages, and the Department of Labor has opened an investigation; no vendor or attacker has been named.",
+   "title": "US unemployment benefit systems hit by major cyberattack across 17 states, reports say",
+   "url": "https://www.malaymail.com/news/world/2026/12/10/us-unemployment-benefit-systems-hit-by-major-cyberattack-across-17-states-reports-say/246740"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "occurredDate": "2026-07-28",
    "region": "United States",
    "sector": "Critical infrastructure · water (OT)",
-   "severity": "critical",
-   "source": "NPR",
-   "summary": "Dragos disclosed on 9 December that simple, likely AI-assisted Python malware it calls Turntag altered more than 300 internet-exposed Rockwell PLCs at over 100 US water utilities in at least nine states during July attacks. One plant went fully offline and a Georgia utility issued a boil-water notice. Experts widely suspect Iran, though Washington has not formally attributed it.",
-   "title": "Hacks on water facilities more widespread than previously thought, new research finds",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+   "severity": "high",
+   "source": "The Star (Reuters)",
+   "summary": "Dragos reported on 9 December that a newly tracked group it calls STRUVITE tampered with more than 2,000 programmable logic controllers at over 100 US water utilities, locking operators out, using automated malware dubbed TURNTAG that needs no exploits or credentials. The second wave ran 26 to 31 July. Related targeting hit water, oil, gas and electric sectors in over two dozen countries.",
+   "title": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says"
   },
   {
    "category": "Cyberattacks",
    "date": "2026-12-09",
-   "region": "United Kingdom",
-   "sector": "National security · industrial devices (OT)",
-   "severity": "high",
-   "source": "The Star (Reuters)",
-   "summary": "UK Security Minister Dan Jarvis said on 9 December that Iranian state actors were highly likely behind a July 2026 campaign against industrial devices worldwide that disrupted an unnamed British company. He declined to name the victim; earlier reports linked Iran-aligned hackers to a four-day shutdown of a small UK power generator. Iran has rejected past similar accusations.",
-   "title": "Britain says Iran highly likely behind cyberattack on UK company",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/britain-says-iran-highly-likely-behind-cyberattack-on-uk-company"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-07",
-   "region": "Germany",
-   "sector": "Financial services · reinsurance",
-   "severity": "high",
-   "source": "Business Insurance (Reuters)",
-   "summary": "German reinsurer Munich Re said on 7 December it had begun a staged, controlled restart after detecting cyberattacks on several group entities the previous week, which forced it to take internet-facing systems offline worldwide, including at ERGO and MEAG. The company warned full restoration may take considerable time and is working with authorities.",
-   "title": "Munich Re bringing services online after cyberattack",
-   "url": "https://www.businessinsurance.com/munich-re-bringing-services-online-after-cyberattack/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-05",
-   "region": "United States",
-   "sector": "Software supply chain · CI/CD",
-   "severity": "high",
-   "source": "CyberScoop",
-   "summary": "HashiCorp restricted new releases after detecting malicious activity in its CI systems on 5 December. Two compromised automation accounts pushed probe branches that read build secrets from repositories including Vault, Packer and the AWS, Azure and Google Cloud Terraform providers. HashiCorp says published releases show no compromise but advises pinning dependencies and pausing automated upgrades.",
-   "title": "HashiCorp restricts new software releases after credential theft in its build systems",
-   "url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/"
+   "occurredDate": "2026-12-09",
+   "region": "Australia",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "ABC News",
+   "summary": "National Australia Bank said a distributed denial-of-service attack knocked out its internet and app banking on the afternoon of 9 December before services were progressively restored, with no evidence of customer data compromise. Two other big four banks reportedly repelled similar attacks that day. On 10 December regulators called banks, insurers and super funds to an emergency ASD briefing.",
+   "title": "Cyber attack behind NAB online banking outage as two other major banks fend off attacks",
+   "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
   },
   {
    "category": "Cyberattacks",
@@ -93,26 +94,42 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "region": "Switzerland",
-   "sector": "Food manufacturing",
-   "severity": "medium",
-   "source": "The Star (Reuters)",
-   "summary": "Nestle said on 8 December it is investigating a potential cyberattack that has had no operational impact so far, after two groups alleged they hold employee and partner records and one demanded US$80 million by 26 December. The data-theft claims are alleged and have not been confirmed by the company.",
-   "title": "Nestle probing possible cyberattack after hackers demand US$80mil",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/nestle-probing-possible-cyberattack-after-hackers-demand-us80mil"
+   "date": "2026-12-07",
+   "region": "Greece",
+   "sector": "Government · digital services",
+   "severity": "high",
+   "source": "Proto Thema",
+   "summary": "Greek officials said on 7 December that the secretariat running gov.gr and the ministries' data interoperability hub had fought an intrusion for four days, during which taxpayer Taxisnet credentials were reportedly stolen. Citizen portals stayed online, myAADE went offline briefly for upgrades, and one-time-password authentication is being extended. Officials say the unidentified attackers used AI tools to find vulnerabilities.",
+   "title": "Four days of cyberwar at the General Secretariat for Information Systems: 'An unprecedented attack, but we're still standing'",
+   "url": "https://en.protothema.gr/2026/12/07/four-days-of-cyberwar-at-the-general-secretariat-for-information-systems-an-unprecedented-attack-but-were-still-standing-say-officials-battling-the-hackers/"
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-09",
-   "occurredDate": "2026-12-04",
-   "region": "Australia & New Zealand",
-   "sector": "Retail · food supply",
-   "severity": "critical",
-   "source": "The Star (Reuters)",
-   "summary": "Australia's largest supermarket chain suspended online shopping across several brands on 8 December after further suspicious activity, days after disclosing on 4 December that attackers accessed a customer database of about 14 million records. The disruption hits the Christmas trading period, and the company has warned customers about follow-on scams.",
-   "title": "Woolworths shuts online shopping after second cyberattack",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/woolworths-shuts-online-shopping-after-second-cyberattack"
+   "date": "2026-12-04",
+   "occurredDate": "2026-12-03",
+   "region": "Thailand",
+   "sector": "Government · Prime Minister's Office",
+   "severity": "high",
+   "source": "Thailand Business News",
+   "summary": "Thailand's government confirmed on 4 December a cybersecurity incident affecting Prime Minister's Office systems and Department of Consular Affairs data, after leak claims surfaced online on 3 December. The National Security Council said the affected system was secured, and an urgent inquiry led by the National Cyber Security Agency is checking which documents were taken. The volume of data is not yet known.",
+   "title": "Thailand Confirms Cyberattack Targeting Prime Minister's Office and Consular Data",
+   "url": "https://thailand-business-news.com/tech/343840-thailand-confirms-cyberattack-targeting-prime-ministers-office-and-consular-data"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-10",
+   "milestones": [
+    {
+     "date": "2027-01-11",
+     "label": "SPM resit of six leaked papers begins"
+    }
+   ],
+   "sector": "Government directive · education",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "Prime Minister Anwar Ibrahim said on 10 December the government rejects using SPM trial results instead of resitting papers leaked from an Ipoh school strongroom. About 420,000 candidates will resit six subjects from 11 to 18 January 2027, and the date cannot move because of printing and security needs. Three teachers were charged under the Official Secrets Act on 7 December.",
+   "title": "Anwar dismisses proposal to use SPM trial exam results",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/anwar-dismisses-proposal-to-use-spm-trial-exam-results"
   },
   {
    "category": "Law & Government",
@@ -173,23 +190,13 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-08",
-   "sector": "Parliament · public accounts",
-   "severity": "medium",
-   "source": "Malay Mail (Bernama)",
-   "summary": "Public Accounts Committee chair Mas Ermieyati Samsudin said on 8 December the PAC found five recurring weaknesses in 2026, including poor contract management, breaches of financial rules and conflict-of-interest gaps. Inquiries continue into Tabung Haji, the Sabah Pan Borneo Highway and the Navy's Littoral Combat Ship project, with MACC already taking some cases to court.",
-   "title": "PAC flags five systemic weaknesses in govt procurement and spending, warns of further financial losses",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/08/pac-flags-five-systemic-weaknesses-in-govt-procurement-and-spending-warns-of-further-financial-losses/246484"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-08",
-   "sector": "Courts · legislation",
-   "severity": "medium",
-   "source": "Malay Mail",
-   "summary": "The Dewan Rakyat passed the Courts of Judicature (Amendment) Bill 2026 on 8 December, streamlining the High Court's jurisdiction over cross-border insolvency and maritime cases, alongside a new Admiralty Jurisdiction Bill. The changes aim to make Malaysian courts a clearer, more predictable venue for maritime and restructuring disputes involving foreign parties.",
-   "title": "Dewan Rakyat passes Bill to streamline High Court's jurisdiction over cross-border insolvency, maritime cases",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/08/dewan-rakyat-passes-bill-to-streamline-high-courts-jurisdiction-over-cross-border-insolvency-maritime-cases/246495"
+   "date": "2026-12-09",
+   "sector": "Cyber legislation",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said in a written Senate reply on 9 December that the Cybercrimes Bill 2026, already passed by Parliament, is being prepared for royal assent and should be gazetted in the first quarter of 2027, with the minister setting the start date. NACSA and police are preparing staff, training and digital-evidence procedures. Online fraud losses reached RM1.57 billion by October.",
+   "title": "Cybercrimes Bill 2026 Expected To Be Gazetted In Q1 Next Year - Zahid",
+   "url": "https://www.bernama.com/en/general/news.php?id=2646071"
   },
   {
    "category": "Law & Government",
@@ -200,6 +207,162 @@
    "summary": "Former prime minister Muhyiddin Yassin was acquitted on 3 December after the Attorney General's Chambers dropped the sedition charge over his 2024 Nenggiri by-election remarks about the royal appointment of a prime minister. He still faces the separate RM25.3 million Jana Wibawa graft case, where a decision on calling his defence is due next month.",
    "title": "Court acquits Muhyiddin after AGC drops sedition case over royal appointment remarks",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/03/court-acquits-muhyiddin-after-agc-drops-sedition-case-over-royal-appointment-remarks/245735"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "cvss": 9.6,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Upgrade FortiManager / FortiAnalyzer (including Cloud) to 8.0.3 or 7.6.9 or later; as a workaround allow the HTTP/HTTPS interface only from admin IPs or disable it.",
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "Triggered on demand or by a new Fortinet advisory indicator, the playbook blocks the four published IPs on the NGFW after analyst approval and searches firewall and proxy logs for past connections to FortiManager. The analyst gets a hit list per device with timestamps.",
+     "title": "FortiManager IOC sweep",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation queries each FortiManager and FortiAnalyzer through its integration or SSH to return the firmware version and whether /tmp/a_auth_keys.bak exists. Devices below 8.0.3 or 7.6.9 are flagged in the issue for the network team.",
+     "title": "Version check via integration",
+     "type": "Automation"
+    },
+    {
+     "prompt": "Create a compromise assessment checklist for a FortiManager exposed to CVE-2026-147577 (exploited, disclosed 9 Dec 2026). Cover checking /tmp/a_auth_keys.bak, admin accounts, recent policy packages pushed to managed FortiGates, connections from IOC IPs 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246, and credential rotation steps.",
+     "text": "Asks the approved LLM to build a step-by-step compromise assessment for exposed FortiManager units. It covers managed firewalls too, since FortiManager pushes configuration to them.",
+     "title": "Compromise review checklist",
+     "type": "AI prompt"
+    },
+    {
+     "text": "Restrict the FortiManager HTTP/HTTPS interface to admin jump-host IPs on the NGFW today. It is the vendor workaround and closes the remote path faster than any automation while upgrades are scheduled.",
+     "title": "Lock down management access",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Firewall management · Fortinet FortiManager",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "An improper-authentication flaw lets unauthenticated attackers run code on FortiManager and FortiAnalyzer through crafted HTTP or HTTPS requests. Fixed builds 8.0.3 and 7.6.9 shipped on 30 November, and Fortinet disclosed the bug on 9 December, confirming exploitation in the wild and publishing indicators including four IP addresses and the file /tmp/a_auth_keys.bak.",
+   "timeline": [
+    {
+     "date": "2026-11-30",
+     "kind": "patched",
+     "label": "Fixed 8.0.3 / 7.6.9 released",
+     "source": "Rescana",
+     "summary": "FortiManager and FortiAnalyzer 8.0.3 and 7.6.9 were released before the advisory.",
+     "title": "Fortinet FortiManager Flaw Exploited to Run Commands Without Logging In: Upgrade Now",
+     "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "Fortinet advisory FG-IR-26-290",
+     "source": "Rescana",
+     "summary": "Fortinet published the advisory and the CVE record went live.",
+     "title": "Fortinet FortiManager Flaw Exploited to Run Commands Without Logging In: Upgrade Now",
+     "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "exploited",
+     "label": "Exploitation confirmed by Fortinet",
+     "source": "SecurityWeek",
+     "summary": "Fortinet said the flaw was exploited in the wild on FortiManager and shared IOCs.",
+     "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+     "url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "reported",
+     "label": "SecurityWeek coverage",
+     "source": "SecurityWeek",
+     "summary": "SecurityWeek reported the exploited flaw, its 9.6 score and workarounds.",
+     "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+     "url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability"
+    }
+   ],
+   "title": "Fortinet FortiManager and FortiAnalyzer authentication bypass exploited for remote code execution (CVE-2026-147577)",
+   "url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "cvss": 8.3,
+   "date": "2026-12-10",
+   "exploited": false,
+   "fixedIn": "Upgrade to fixed PAN-OS hotfixes such as 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8 or 10.2.18-h16 (more builds due 16 December); meanwhile replace active SAML profiles with non-SAML authentication.",
+   "milestones": [
+    {
+     "date": "2026-12-16",
+     "label": "Remaining PAN-OS hotfixes for CVE-2026-0342 expected"
+    }
+   ],
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "An automation uses the PAN-OS integration to list each firewall and Panorama with its software version and any SAML authentication profiles in use. The analyst gets a ranked list of devices that are both SAML-enabled and unpatched.",
+     "title": "SAML exposure inventory",
+     "type": "Automation"
+    },
+    {
+     "text": "Triggered by firewall high-availability failover, unexpected reboot or maintenance-mode alerts, the playbook pulls system logs, recent SAML authentication events and source IPs. It escalates to the network on-call and recommends a non-SAML fallback, which the analyst approves before any change.",
+     "title": "Unexpected reboot investigation",
+     "type": "Playbook"
+    },
+    {
+     "text": "Apply content update 9183-10399 or later and confirm signatures 510056, 510059 and 510060 are blocking where SSL decryption covers the traffic. Combined with switching SAML profiles to another method, this is quicker than custom automation until hotfixes land.",
+     "title": "Enable Threat Prevention IDs",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Firewall · Palo Alto Networks PAN-OS",
+   "severity": "high",
+   "source": "Cyber Security News",
+   "summary": "Improper verification of SAML signatures in PAN-OS lets an unauthenticated attacker force firewalls and Panorama into reboot or maintenance mode, or make them send requests to internal services, when a SAML profile is in use. Palo Alto disclosed it on 9 December at its highest urgency and has observed exploitation attempts; success is unconfirmed and some hotfixes arrive 16 December.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "Palo Alto advisory published",
+     "source": "Cyber Security News",
+     "summary": "Palo Alto disclosed the SAML flaw alongside a separate admin root-execution bug.",
+     "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+     "url": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "patched",
+     "label": "First hotfixes released",
+     "source": "Cyber Security News",
+     "summary": "Fixed hotfixes shipped for several branches, with others scheduled for 16 December.",
+     "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+     "url": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "event",
+     "label": "Exploit attempts observed",
+     "source": "Cyber Security News",
+     "summary": "Palo Alto said it saw attempts against unpatched devices without mitigations.",
+     "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+     "url": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "reported",
+     "label": "Exploit-attempt warning covered",
+     "source": "Cyber Security News",
+     "summary": "Coverage listed fixed builds and the non-SAML interim mitigation.",
+     "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+     "url": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls"
+    }
+   ],
+   "title": "Palo Alto Networks PAN-OS SAML signature flaw under exploit attempts can crash firewalls (CVE-2026-0342)",
+   "url": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -308,320 +471,174 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-131530"
+    "CVE-2026-145693"
    ],
-   "cvss": 6.5,
-   "date": "2026-12-09",
+   "cvss": 9.3,
+   "date": "2026-12-08",
    "exploited": true,
-   "fixedIn": "Update the Anti-Spam engine to 3.13.3-118 or later (no AsyncOS upgrade or restart needed); Secure Email Cloud Gateway needs no action.",
-   "kevAdded": "2026-12-09",
-   "kevDue": "2026-12-12",
-   "milestones": [
-    {
-     "date": "2026-12-12",
-     "label": "CISA deadline to fix Cisco Secure Email Gateway CVE-2026-131530"
-    }
-   ],
-   "occurredDate": "2026-12-09",
+   "fixedIn": "No security update yet; keep the Exchange Emergency Mitigation Service mitigation (CVE-2026-42897 rule) applied, or run EOMT manually on servers that cannot use it. Exchange 2016/2019 will get no fix.",
+   "kevAdded": "2026-12-07",
+   "kevDue": "2026-12-10",
+   "occurredDate": "2026-12-06",
    "response": [
     {
-     "text": "An automation queries each Secure Email Gateway through its integration or API for the anti-spam engine version and flags any below 3.13.3-118. Analysts get a pass/fail table per appliance attached to the incident.",
-     "title": "Anti-spam engine version check",
-     "type": "Automation"
-    },
-    {
-     "text": "Collects recent system and mail logs from each gateway, searches for the log messages Cisco lists as indicators, and checks outbound connections from gateway IPs in firewall logs. The analyst reviews the evidence and approves any change, such as taking an appliance out of the mail path.",
-     "title": "Gateway compromise triage",
-     "type": "Playbook"
-    },
-    {
-     "text": "Because the fix is an engine update with no restart, using the gateway's own update service is faster than building automation. Track completion in the ticketing integration and reserve playbooks for the forensic triage CISA requests.",
-     "title": "Push vendor update centrally",
-     "type": "Better alternative"
-    }
-   ],
-   "sector": "Email security gateway · Cisco Secure Email Gateway",
-   "severity": "critical",
-   "source": "Rescana",
-   "summary": "An eval-injection flaw in the anti-spam engine of Cisco Secure Email Gateway lets an unauthenticated attacker run commands as root by sending a crafted email, regardless of configuration. Cisco published its advisory on 9 December after learning of active exploitation, and CISA added it to KEV the same day with a 12 December deadline and a call for forensic triage.",
-   "timeline": [
-    {
-     "date": "2026-12-09",
-     "kind": "disclosed",
-     "label": "Cisco advisory published",
-     "source": "Rescana",
-     "summary": "Cisco published advisory cisco-sa-esa-code-inj-8zUTerfW for the anti-spam engine flaw.",
-     "title": "Cisco Secure Email Gateway Flaw Exploited for Root Access: Update Anti-Spam Engine Now",
-     "url": "https://www.rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "patched",
-     "label": "Anti-spam engine 3.13.3-118 released",
-     "source": "Rescana",
-     "summary": "A fixed anti-spam engine shipped that installs without restart.",
-     "title": "Cisco Secure Email Gateway Flaw Exploited for Root Access: Update Anti-Spam Engine Now",
-     "url": "https://www.rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "exploited",
-     "label": "Cisco PSIRT confirms exploitation",
-     "source": "Pasquale Pillitteri",
-     "summary": "Cisco said it was aware of active exploitation in December 2026.",
-     "title": "Critical Cisco Secure Email Gateway Flaw CVE-2026-131530 Exploited in Attacks",
-     "url": "https://pasqualepillitteri.it/en/news/41246/cisco-secure-email-gateway-flaw-cve-2026-131530-exploited"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "Rescana",
-     "summary": "CISA listed the flaw as known exploited and required forensic triage.",
-     "title": "Cisco Secure Email Gateway Flaw Exploited for Root Access: Update Anti-Spam Engine Now",
-     "url": "https://www.rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"
-    },
-    {
-     "date": "2026-12-12",
-     "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "Rescana",
-     "summary": "US federal agencies must update affected gateways by this date.",
-     "title": "Cisco Secure Email Gateway Flaw Exploited for Root Access: Update Anti-Spam Engine Now",
-     "url": "https://www.rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"
-    }
-   ],
-   "title": "Cisco Secure Email Gateway anti-spam engine code injection exploited for root access (CVE-2026-131530)",
-   "url": "https://www.rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-145717"
-   ],
-   "cvss": 9.8,
-   "date": "2026-12-09",
-   "exploited": true,
-   "fixedIn": "Apply the F5 engineering hotfixes 21.1.0.4.0.48.3-EHF, 17.5.1.11.0.177.12-EHF or 17.1.3.7.0.57.4-EHF (advisory K000163963), or the iRule mitigation from F5 support.",
-   "kevAdded": "2026-12-09",
-   "kevDue": "2026-12-12",
-   "milestones": [
-    {
-     "date": "2026-12-12",
-     "label": "CISA deadline to fix F5 BIG-IP APM CVE-2026-145717"
-    }
-   ],
-   "occurredDate": "2026-12-09",
-   "response": [
-    {
-     "text": "A scheduled job pulls version and module data from BIG-IP devices through the F5 integration or asset inventory and flags APM instances with VDI profiles on unfixed builds. The output becomes a tracked issue per device owner until hotfixes are confirmed.",
-     "title": "BIG-IP APM VDI inventory",
+     "text": "A scheduled job runs the Exchange PowerShell integration on every on-premises Exchange server to read MitigationsApplied and MitigationsBlocked. Servers without the CVE-2026-42897 rule open an issue for the messaging team, so analysts see exposure at a glance.",
+     "title": "EEMS mitigation status check",
      "type": "Job"
     },
     {
-     "text": "Gathers BIG-IP audit and APM logs, checks for new admin accounts or config changes since 1 December, and correlates gateway IPs with unusual outbound traffic in firewall logs. Any credential reset or device isolation waits for analyst approval.",
-     "title": "Post-exploitation check on F5",
+     "text": "Triggered by phishing or email-security alerts that land in OWA users' mailboxes, the playbook extracts script and HTML indicators, searches for the same message across mailboxes and checks the recipient's recent mailbox rules and sent items. Deleting messages or revoking sessions waits for analyst approval.",
+     "title": "Suspicious OWA email triage",
      "type": "Playbook"
     },
     {
-     "prompt": "Using the attached BIG-IP inventory table, write a 150-word briefing for IT leadership on exposure to F5 BIG-IP APM CVE-2026-145717 (exploited, CISA KEV deadline 12 Dec 2026). State how many devices run APM with a VDI profile, which lack the December hotfix, the iRule interim option, and the owner and due date for each action.",
-     "text": "Uses the approved LLM to turn the inventory results into a short brief for IT leadership. The analyst checks the numbers before sending.",
-     "title": "Executive exposure summary",
+     "prompt": "Draft Cortex XSIAM XQL hunting ideas for Exchange OWA abuse linked to CVE-2026-145693 since 6 Dec 2026: unusual OWA requests in IIS logs, new inbox forwarding rules, mail sent shortly after a user opened an external message, and access from new IPs. Explain each query, required data sources and likely false positives.",
+     "text": "Asks the team's Cortex AI assistant to draft hunting queries for OWA session abuse after 6 December. Analysts validate the logic against IIS and mailbox audit logs before saving it.",
+     "title": "OWA abuse hunt draft",
      "type": "AI prompt"
-    }
-   ],
-   "sector": "Remote access gateway · F5 BIG-IP APM",
-   "severity": "critical",
-   "source": "Pasquale Pillitteri",
-   "summary": "F5 confirmed on 9 December that attackers are exploiting an eval-injection flaw in BIG-IP Access Policy Manager when APM runs with a VDI profile, allowing unauthenticated remote code execution. Canada's Cyber Centre issued alert AV26-1249 and CISA added it to KEV the same day, setting a 12 December deadline and asking for forensic checks of affected devices.",
-   "timeline": [
-    {
-     "date": "2026-12-09",
-     "kind": "disclosed",
-     "label": "F5 advisory K000163963",
-     "source": "Pasquale Pillitteri",
-     "summary": "F5 disclosed the APM VDI eval-injection flaw reported by Mandiant.",
-     "title": "F5 BIG-IP APM flaw already exploited, patch by December 12",
-     "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
     },
     {
-     "date": "2026-12-09",
-     "kind": "patched",
-     "label": "Engineering hotfixes released",
-     "source": "Pasquale Pillitteri",
-     "summary": "Hotfixes shipped for the 21.1.0, 17.5.x and 17.1.x branches.",
-     "title": "F5 BIG-IP APM flaw already exploited, patch by December 12",
-     "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "exploited",
-     "label": "F5 confirms exploitation",
-     "source": "Rescana",
-     "summary": "F5 said it is aware of exploitation; no public indicators released.",
-     "title": "F5 BIG-IP APM Flaw Exploited for Remote Code Execution: Install the Hotfix Now",
-     "url": "https://www.rescana.com/post/f5-big-ip-apm-cve-2026-145717-flaw-exploited-for-remote-code-execution-install-hotfix-now"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "event",
-     "label": "Canadian Cyber Centre alert AV26-1249",
-     "source": "Pasquale Pillitteri",
-     "summary": "Canada's Cyber Centre published an advisory confirming exploitation.",
-     "title": "F5 BIG-IP APM flaw already exploited, patch by December 12",
-     "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "Pasquale Pillitteri",
-     "summary": "CISA added the flaw to KEV and asked for forensic analysis.",
-     "title": "F5 BIG-IP APM flaw already exploited, patch by December 12",
-     "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
-    },
-    {
-     "date": "2026-12-12",
-     "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "Pasquale Pillitteri",
-     "summary": "US federal agencies must patch or mitigate by this date.",
-     "title": "F5 BIG-IP APM flaw already exploited, patch by December 12",
-     "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
-    }
-   ],
-   "title": "F5 BIG-IP APM eval injection exploited for unauthenticated remote code execution (CVE-2026-145717)",
-   "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-126124"
-   ],
-   "cvss": 10,
-   "date": "2026-12-09",
-   "exploited": false,
-   "fixedIn": "Upgrade to ITSM 2026.3.1.3, or apply the November 2026 security update for on-premises versions 2025.3, 2025.4, 2026.1 and 2026.2.",
-   "occurredDate": "2026-12-08",
-   "response": [
-    {
-     "text": "Check the platform's vulnerability and exposure management or emerging-vulnerability view for any Ivanti ITSM assets instead of building a custom job. Add a work plan item with an owner and due date for each internet-facing instance.",
-     "title": "Use exposure management view",
+     "text": "Until a patch ships, restrict OWA to VPN or conditional-access users, or steer staff to the Outlook desktop client and Exchange Online. This shrinks the attack surface faster than building automation and also covers Exchange 2016/2019, which will never be patched.",
+     "title": "Shift users off OWA",
      "type": "Better alternative"
-    },
-    {
-     "text": "Triggered by PowerShell or outbound connection alerts on ITSM servers, the playbook enriches the destination, collects the command line and recent web logs, and checks the build version. The analyst decides whether to isolate, since the service desk is business critical.",
-     "title": "ITSM server suspicious PowerShell",
-     "type": "Playbook"
-    },
-    {
-     "text": "A daily job checks the CISA KEV feed indicators for CVE-2026-126124 and raises the incident severity automatically if it is added. Analysts are notified so patch deadlines can be tightened.",
-     "title": "Watch for KEV listing",
-     "type": "Job"
     }
    ],
-   "sector": "Service desk platform · Ivanti ITSM",
-   "severity": "high",
-   "source": "SecurityWeek",
-   "summary": "Ivanti disclosed a CVSS 10 insecure-deserialization flaw in IT Service Management on 8 December allowing unauthenticated remote code execution. On 9 December, Previdian honeypots recorded PowerShell-based exploitation attempts, though it could not tell whether this CVE or two September flaws were targeted. Ivanti says it has no evidence of in-the-wild exploitation and the flaw is not in KEV.",
-   "timeline": [
-    {
-     "date": "2026-12-08",
-     "kind": "disclosed",
-     "label": "Ivanti December advisory",
-     "source": "BleepingComputer",
-     "summary": "Ivanti disclosed the unauthenticated deserialization RCE in its December updates.",
-     "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-    },
-    {
-     "date": "2026-12-08",
-     "kind": "patched",
-     "label": "Fixed ITSM builds available",
-     "source": "SecurityWeek",
-     "summary": "Fixes available in ITSM 2026.3.1.3 and the November on-premises update.",
-     "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-     "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "event",
-     "label": "Honeypot exploitation attempts",
-     "source": "SecurityWeek",
-     "summary": "Previdian saw PowerShell RCE test attempts against ITSM honeypots.",
-     "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-     "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-    }
-   ],
-   "title": "Ivanti IT Service Management max-severity deserialization RCE probed a day after disclosure (CVE-2026-126124)",
-   "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-136858"
-   ],
-   "cvss": 9.1,
-   "date": "2026-12-04",
-   "exploited": true,
-   "fixedIn": "Upgrade to TeamCity 2026.1.7, 2026.2.3 or 2026.3, or install the security patch plugin for 2021.2 and later; TeamCity Cloud is already fixed.",
-   "occurredDate": "2026-12-02",
-   "response": [
-    {
-     "text": "An automation lists secrets referenced by TeamCity build configurations and opens rotation tasks in the secrets manager or ticketing integration. Each rotation requires owner sign-off so builds are not broken unexpectedly.",
-     "title": "Rotate secrets exposed to agents",
-     "type": "Automation"
-    },
-    {
-     "text": "Triggered by web or proxy logs showing requests to /app/agents from untrusted IPs, the playbook enriches the source, checks it against the known agent list and blocks it at the NGFW after analyst approval. The analyst gets a timeline of agent registrations.",
-     "title": "Unknown build agent triage",
-     "type": "Playbook"
-    },
-    {
-     "prompt": "Review these TeamCity server logs from 1-10 Dec 2026 for signs of CVE-2026-136858 exploitation: agent registrations or authorisations from unexpected IPs, agent IDs being guessed in sequence, and builds run on unfamiliar agents. List suspicious events with timestamps, source IPs and affected build configurations, and suggest which secrets to rotate first.",
-     "text": "Asks the Cortex AI assistant to summarise unusual agent registrations from exported TeamCity logs. Analysts verify before acting.",
-     "title": "Review agent registration logs",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "CI/CD server · JetBrains TeamCity",
+   "sector": "Mail server · Microsoft Exchange Server",
    "severity": "critical",
    "source": "BleepingComputer",
-   "summary": "An authentication bypass in all TeamCity On-Premises versions lets an unauthenticated attacker impersonate a build agent, receiving its jobs, credentials and secrets and tampering with build artifacts. JetBrains disclosed and fixed it on 2 December, and watchTowr reported exploitation attempts about a day later, with attackers guessing agent IDs. JetBrains advises restricting /app/agents to trusted IPs.",
+   "summary": "A cross-site scripting flaw in Outlook Web Access lets a crafted email run attacker JavaScript in the reader's webmail session, reading or sending mail as the victim. Microsoft disclosed it with exploitation detected on 6 December, CISA added it to KEV on 7 December with a 10 December deadline, and the 8 December Patch Tuesday did not fix it.",
    "timeline": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-06",
      "kind": "disclosed",
-     "label": "JetBrains security bulletin",
-     "source": "Daily Security Review",
-     "summary": "JetBrains disclosed the build-agent authentication bypass with indicators of compromise.",
-     "title": "JetBrains Patches Critical TeamCity Flaw CVE-2026-136858 (CVSS 9.1)",
-     "url": "https://dailysecurityreview.com/resources/jetbrains-patches-critical-teamcity-flaw-cve-2026-136858-cvss-9-1/"
+     "label": "Microsoft advisory, no patch",
+     "source": "The Hacker News",
+     "summary": "Microsoft published an advisory for the OWA flaw and re-enabled an emergency mitigation.",
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
     },
     {
-     "date": "2026-12-02",
-     "kind": "patched",
-     "label": "Fixed versions and plugin released",
-     "source": "Daily Security Review",
-     "summary": "Fixes shipped in 2026.1.7, 2026.2.3, 2026.3 and a patch plugin.",
-     "title": "JetBrains Patches Critical TeamCity Flaw CVE-2026-136858 (CVSS 9.1)",
-     "url": "https://dailysecurityreview.com/resources/jetbrains-patches-critical-teamcity-flaw-cve-2026-136858-cvss-9-1/"
+     "date": "2026-12-06",
+     "kind": "exploited",
+     "label": "Exploitation detected by Microsoft",
+     "source": "The Hacker News",
+     "summary": "Microsoft said exploitation had been detected; Proofpoint researcher credited with discovery.",
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "BleepingComputer",
+     "summary": "CISA tagged the flaw as exploited and ordered agencies to mitigate within three days.",
+     "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "reported",
+     "label": "Patch Tuesday leaves it unfixed",
+     "source": "GBHackers",
+     "summary": "December updates shipped without a fix, so the mitigation must stay in place.",
+     "title": "Microsoft December 2026 Patch Tuesday Addresses Over 1,300 Vulnerabilities, Including Four Zero-Days",
+     "url": "https://gbhackers.com/microsoft-december-2026-patch-tuesday/"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "due",
+     "label": "CISA mitigation deadline",
+     "source": "BleepingComputer",
+     "summary": "Deadline for US federal agencies to apply the Exchange mitigation.",
+     "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    }
+   ],
+   "title": "Microsoft Exchange Server OWA zero-day exploited with no patch available (CVE-2026-145693)",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "cvss": 9.9,
+   "date": "2026-12-07",
+   "exploited": true,
+   "fixedIn": "Upgrade PingIDM to 8.1.2, 8.0.3 or 7.5.4 and apply the PingIDM-SECADV202607 configuration update; older branches follow the vendor advisory.",
+   "kevAdded": "2026-12-04",
+   "kevDue": "2026-12-07",
+   "response": [
+    {
+     "text": "Triggered by PingIDM audit events showing policy or managed-object changes, the playbook compares them with approved change tickets and lists accounts whose privileges rose. Disabling accounts or rotating credentials needs analyst approval.",
+     "title": "Identity tampering review",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job pulls the last 24 hours of PingIDM policy object and managed object changes into one issue for the identity team. Unexpected script-bearing changes are highlighted so reviewers catch abuse early.",
+     "title": "Daily PingIDM change digest",
+     "type": "Job"
+    },
+    {
+     "prompt": "Suggest detection logic for Cortex XSIAM to spot exploitation of PingIDM CVE-2026-80325 and CVE-2026-80326 (exploited, KEV 4 Dec 2026): low-privileged users editing policy objects or scripts, copying managed objects, sudden role or field-level permission changes, and admin actions from unusual IPs. List required log sources and likely false positives.",
+     "text": "Asks the Cortex AI assistant to draft detection ideas for low-privileged users abusing PingIDM. Analysts confirm which log fields are actually ingested before using the output.",
+     "title": "Low-privilege abuse hunt",
+     "type": "AI prompt"
+    },
+    {
+     "text": "Limit PingIDM management endpoints to admin networks through the NGFW or conditional access while upgrades are scheduled. Because exploitation needs only a low-privileged login, this cuts exposure faster than building detections.",
+     "title": "Restrict admin interfaces",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Identity management · Ping Identity PingIDM",
+   "severity": "high",
+   "source": "Orca Security",
+   "summary": "Two PingIDM flaws let a low-privileged authenticated user run arbitrary scripts on the identity server through policy object validation (CVSS 9.9) or bypass field-level access controls to escalate privileges (CVSS 8.8). CISA added both to KEV on 4 December with a 7 December deadline after confirming exploitation; no public proof-of-concept was known as of 7 December.",
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "kind": "kev",
+     "label": "Both added to CISA KEV",
+     "source": "Skylance Security",
+     "summary": "CISA added both PingIDM flaws to KEV alongside an Azure API Management bug.",
+     "title": "Ping Identity PingIDM and Azure API Management: CISA adds three exploited flaws to KEV",
+     "url": "https://skylancesecurity.com/briefings/global-2026-12-04-pingidm-azure-apim-kev"
     },
     {
      "date": "2026-12-04",
      "kind": "exploited",
-     "label": "Exploitation reported by watchTowr",
-     "source": "BleepingComputer",
-     "summary": "watchTowr reported in-the-wild attempts roughly one day after disclosure.",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+     "label": "Exploitation confirmed by CISA",
+     "source": "Orca Security",
+     "summary": "CISA confirmed in-the-wild exploitation of both flaws.",
+     "title": "Critical PingIDM vulnerabilities actively exploited in the wild",
+     "url": "https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Orca Security",
+     "summary": "Deadline for US federal agencies to patch both PingIDM flaws.",
+     "title": "Critical PingIDM vulnerabilities actively exploited in the wild",
+     "url": "https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "reported",
+     "label": "Orca analysis published",
+     "source": "Orca Security",
+     "summary": "Orca detailed affected versions, fixes and post-compromise checks.",
+     "title": "Critical PingIDM vulnerabilities actively exploited in the wild",
+     "url": "https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/"
     }
    ],
-   "title": "JetBrains TeamCity build-agent authentication bypass exploited a day after disclosure (CVE-2026-136858)",
-   "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+   "title": "Ping Identity PingIDM permission flaws exploited for script execution and privilege escalation (CVE-2026-80325, CVE-2026-80326)",
+   "url": "https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/"
   }
  ],
- "generatedAt": "2026-12-10T07:28:30+08:00",
+ "generatedAt": "2026-12-10T20:30:33+08:00",
  "scanDate": "2026-12-10",
  "threatLevel": {
   "level": "Medium",
