@@ -1,0 +1,655 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-09",
+   "region": "Malaysia",
+   "sector": "National security · defence",
+   "severity": "medium",
+   "source": "Media Selangor (Bernama)",
+   "summary": "In a written parliamentary reply on 9 December, the Defence Ministry said the Armed Forces Cyber Defence Operations Centre blocked more than 200,000 cyberattack attempts on defence systems between January and October 2026 and handled 180 incidents within 24 hours. It shares intelligence with NACSA, CyberSecurity Malaysia and MCMC, and plans a Cyber Force branch by 2030.",
+   "title": "CDOC, MAF foil over 200,000 cyberattack attempts since January",
+   "url": "https://mediaselangor.com/en/2026/12/411929"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-05",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "Free Malaysia Today",
+   "summary": "Standard Chartered was still restoring retail online and mobile banking on 8 December after suspending it across several markets from 5 December, citing \"unusual but limited activity\". Singapore and Hong Kong were prioritised, while Malaysian customers were still affected as of 7 December. The bank has not explained the activity, and Singapore's MAS is following up on the cause.",
+   "title": "StanChart works to restore online banking after cyberattack",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/stanchart-works-to-restore-online-banking-after-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-07",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "medium",
+   "source": "The Edge Malaysia",
+   "summary": "Official figures released on 7 December show close to 6,000 cybersecurity incidents were recorded in Malaysia from January 2026, up from 5,110 reported by NACSA at end-September. The update comes a month after NACSA raised the national cyber threat level to Medium on 4 November amid attacks on banks and government-linked websites.",
+   "title": "Nearly 6,000 cybersecurity incidents recorded nationwide since January",
+   "url": "https://theedgemalaysia.com/node/828745"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "Singapore",
+   "sector": "Critical infrastructure · airport",
+   "severity": "critical",
+   "source": "The Star (Bernama)",
+   "summary": "Changi Airport Group said on 10 December that attackers gained unauthorised access to a cloud environment hosting its support systems and exfiltrated personal data, including passport details tied to flight bookings, of about 1.7 million passengers. The intrusion occurred last Sunday. Flight operations and critical airport systems were unaffected, no card data was taken, and authorities have been informed.",
+   "title": "Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/changi-airport-group-probing-cyberattack-passport-information-of-17-million-passengers-exposed"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "United States",
+   "sector": "Government · unemployment benefits",
+   "severity": "critical",
+   "source": "Malay Mail (AFP)",
+   "summary": "Unemployment insurance services in at least 17 US states were targeted by a major cyberattack, the Washington Post reported on 9 December. At least seven states, including Texas, New Jersey, Kansas, Wisconsin and Maryland, took worker filing portals offline. Maryland Governor Wes Moore confirmed outages, and the Department of Labor has opened an investigation; no vendor or attacker has been named.",
+   "title": "US unemployment benefit systems hit by major cyberattack across 17 states, reports say",
+   "url": "https://www.malaymail.com/news/world/2026/12/10/us-unemployment-benefit-systems-hit-by-major-cyberattack-across-17-states-reports-say/246740"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "United States",
+   "sector": "Government · military networks",
+   "severity": "high",
+   "source": "BreachNews (NBC News)",
+   "summary": "NBC News reported on 10 December, citing two sources, that a foreign adversary recently broke into two US Cyber Command networks and tried to reach Pentagon software platforms. The Pentagon has not confirmed the alleged intrusion and says it remains fully operational, after several software development environments were taken offline around 9 December. No country, group or entry point has been named.",
+   "title": "Foreign Adversary Reportedly Hacked Two US Cyber Command Networks, Sources Tell NBC",
+   "url": "https://breachnews.com/cyber-attacks/foreign-adversary-reportedly-hacked-two-us-cyber-command-networks-sources-tell-nbc/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "Switzerland",
+   "sector": "Food manufacturing · global brand",
+   "severity": "high",
+   "source": "Tech-ish",
+   "summary": "Nestlé confirmed on 10 December unauthorised third-party access to some employee, consumer and partner data, saying the incident is contained and operations are unaffected. The Emperador extortion group listed Nestlé around 6 December and is demanding USD 80 million with a 20-day deadline, while The Cabal claimed a staff-directory leak on 7 December. The attackers' data claims remain unverified.",
+   "title": "Hackers broke into Nestlé and want USD 80 million",
+   "url": "https://tech-ish.com/2026/12/10/nestle-cyberattack-80-million-ransom/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-05",
+   "region": "South Korea",
+   "sector": "Payments · digital wallet",
+   "severity": "critical",
+   "source": "The Star (Reuters)",
+   "summary": "NHN Payco disclosed on 8 December that attackers installed malware and accessed data of about 5.7 million users and 360,000 merchants, exposing names, phone numbers, bank account numbers and, for some, resident registration numbers and ID images. The breach was confirmed on 5 December; passwords and card data were not taken. Regulators PIPC and the Financial Supervisory Service were notified.",
+   "title": "South Korea's NHN Payco says data breach exposed personal information of about 6 million users",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/south-korea039s-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "region": "Australia & New Zealand",
+   "sector": "Retail · supermarket",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Woolworths told the ASX on 8 December it took online shopping and Everyday Rewards offline in Australia and New Zealand after detecting a second cyber incident, days after disclosing access to a database holding data on up to 14 million customers. Stores stayed open. The company is working with the Australian Signals Directorate; a forum seller's claim of a 90GB archive is unverified.",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-04",
+   "region": "South Africa",
+   "sector": "Critical infrastructure · ports (OT)",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "State-owned Transnet Port Terminals found malware on 4 December, took its NAVIS terminal operating system offline and declared force majeure on 6 December, disrupting five container terminals. By 8 December it said the threat was contained, recovery was under way with refrigerated cargo prioritised, and no data theft had been found. It is the third port cyberattack globally in recent weeks.",
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-07",
+   "occurredDate": "2026-12-06",
+   "region": "South Korea",
+   "sector": "Manufacturing · EV batteries (OT)",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "LG Energy Solution detected a cyberattack early on 6 December and shut network systems in Korea and abroad, halting production at its 15 plants worldwide. By 7 December seven US facilities had passed inspection and restarted. Local media suspect ransomware, but the company has not confirmed the attacker or entry point; LG CNS separately reported suspicious activity in VDI it runs for affiliates.",
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-10",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "Sarawak state election polling day"
+    }
+   ],
+   "sector": "Elections",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sarawak votes on Saturday 12 December in its 13th state election, with 53 of 82 seats contested after Gabungan Parti Sarawak won 29 unopposed on nomination day, 28 November. EC chairman Ramlan Harun inspected tallying and polling centres in Sri Aman on 9 December; early voting for security personnel took place on 8 December.",
+   "title": "EC chairman checks final preparations in Sri Aman ahead of 13th Sarawak state election",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/10/ec-chairman-checks-final-preparations-in-sri-aman-ahead-of-13th-sarawak-state-election/246629"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-10",
+   "sector": "Cabinet · defence",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Defence Minister Mohamed Khaled Nordin said on 10 December that any Royal Commission of Inquiry into the alleged trafficking of 96.2kg of methamphetamine via the Subang RMAF base on 17 November is for the Cabinet to decide, amid calls for his resignation. Three RMAF officers and three civilians have been charged; PKR's G. Sivamalar wants a public RCI reporting to Parliament.",
+   "title": "RMAF drug case: Call for RCI should be directed to Cabinet, says Defence Minister",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/10/rmaf-drug-case-call-for-rci-should-be-directed-to-cabinet-says-defence-minister"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-10",
+   "sector": "Cabinet",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Amir Hamzah Azizan's tenure as Second Finance Minister ends on 11 December when his Senate term expires; he attended his last Cabinet meeting on 9 December. No successor has been announced. On 10 December former MP Ong Kian Ming backed Deputy Finance Minister Liew Chin Tong, while Treasury secretary-general Johan Merican is widely tipped for the post.",
+   "title": "Ong Kian Ming proposes Liew Chin Tong to replace Amir Hamzah as Finance Minister II",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/10/ong-kian-ming-proposes-liew-chin-tong-to-replace-amir-hamzah-as-finance-minister-ii"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-10",
+   "sector": "Courts · Federal Court",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "The Federal Court on 10 December granted the government leave to appeal a February 2026 Court of Appeal ruling that Perhilitan's 2021 culling of dusky leaf monkeys in Port Dickson was unlawful and disproportionate. The three-judge bench found the government's two legal questions novel and of public importance, setting up an apex-court test of limits on wildlife enforcement powers.",
+   "title": "Govt gets leave to challenge ruling against monkey culling",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/govt-gets-leave-to-challenge-ruling-against-monkey-culling"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "milestones": [
+    {
+     "date": "2026-12-28",
+     "label": "Case management in forest-cover judicial review"
+    }
+   ],
+   "sector": "Courts · environment",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "The High Court on 9 December granted six activists leave for a judicial review seeking to compel the government to keep at least 50% forest cover, as pledged at the 1992 Rio Earth Summit, and to declare that inaction breaches Articles 5(1) and 8(1). The judge said courts can test the lawfulness of policy decisions. Case management is set for 28 December.",
+   "title": "Court allows activists' bid to compel govt to stop deforestation",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/court-allows-activists-bid-to-compel-govt-to-stop-deforestation"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-08",
+   "milestones": [
+    {
+     "date": "2027-01-05",
+     "label": "Case management for Naimah's MACC Act challenge"
+    }
+   ],
+   "sector": "Courts · MACC",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "The Federal Court said on 8 December it will fast-track Naimah Khalid's challenge to Sections 30(5) and 36(2) of the MACC Act on asset declarations, which she argues breach the rights to silence and a fair trial under Articles 5 and 8. The hearing was adjourned because her lead counsel is on leave; case management on 5 January will fix a date.",
+   "title": "Federal Court to expedite Naimah's constitutional challenge",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/08/federal-court-to-expedite-naimah-s-constitutional-challenge"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Cyber legislation",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said in a written Senate reply on 9 December that the Cybercrimes Bill 2026, already passed by Parliament, is being prepared for royal assent and should be gazetted in the first quarter of 2027, with the minister setting the start date. NACSA and police are preparing staff, training and digital-evidence procedures. Online fraud losses reached RM1.57 billion by October.",
+   "title": "Cybercrimes Bill 2026 Expected To Be Gazetted In Q1 Next Year - Zahid",
+   "url": "https://www.bernama.com/en/general/news.php?id=2646071"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Parliament · budget",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "The Dewan Rakyat adjourned sine die on 8 December after a 37-day meeting that began on 5 October, passing the Supply Bill 2027 and other bills including the Finance Bill, Courts of Judicature amendment, Admiralty Jurisdiction Bill and Tax Collection, Administration and Enforcement Measures Bill. The Malaysian Youth Parliament is due to begin sittings in 2027.",
+   "title": "Dewan Rakyat wraps up 37-day sitting after passing Budget 2027 and 11 Bills",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/09/dewan-rakyat-wraps-up-37-day-sitting-after-passing-budget-2027-and-11-bills/246507"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "cvss": 6.5,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Update the Anti-Spam engine to 3.13.3-118 or later on all supported AsyncOS releases (no reboot needed); Secure Email Cloud Gateway is already fixed by Cisco.",
+   "kevAdded": "2026-12-09",
+   "kevDue": "2026-12-12",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "CISA deadline to fix Cisco Secure Email Gateway CVE-2026-131530"
+    }
+   ],
+   "response": [
+    {
+     "text": "A playbook triggered by the KEV feed indicator queries each Secure Email Gateway through its integration or SSH automation for the Anti-Spam engine version and the 'System Security' log messages Cisco documents. Analysts get a per-appliance verdict of patched, unpatched or possible compromise. Any containment step, such as pulling an appliance from the MX path, waits for analyst approval.",
+     "title": "SEG compromise check",
+     "type": "Playbook"
+    },
+    {
+     "text": "An XQL query over firewall logs looks for unexpected outbound uploads from the gateway IPs to external addresses since early December. Results are attached to the case with destination enrichment from threat intelligence. Analysts can then decide whether to escalate to Cisco TAC.",
+     "title": "Gateway egress hunt",
+     "type": "Automation"
+    },
+    {
+     "text": "Turning on automatic engine updates on every appliance closes this flaw faster than any automation, because Cisco delivers the fix as an Anti-Spam engine update with no reboot. Verify through the gateway's update status that all appliances report 3.13.3-118 or later. Track exceptions in the case Work Plan.",
+     "title": "Auto-update the engine",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Email security gateway · Cisco Secure Email Gateway",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "Cisco warned of active exploitation of an injection flaw in Secure Email Gateway that, chained with other weaknesses, lets an attacker gain root by sending a crafted email. CISA added it to KEV on 9 December with a 12 December deadline. The fix ships as an Anti-Spam engine update; Cisco also published log checks for signs of compromise.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Threadlinqs",
+     "summary": "CISA listed the Secure Email Gateway flaw as actively exploited.",
+     "title": "CISA adds six vulnerabilities to KEV Catalog: WhatsApp, Linux Kernel BPF, Cisco Secure Email Gateway, Microsoft .NET Framework, F5 AI Guardrails/Red Team, F5 BIG-IP APM",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7842"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "exploited",
+     "label": "Cisco confirms active exploitation",
+     "source": "The Hacker News",
+     "summary": "Coverage of Cisco warning that attackers are exploiting the flaw to gain root.",
+     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Threadlinqs",
+     "summary": "Federal agencies must apply the Anti-Spam engine fix by this date.",
+     "title": "CISA adds six vulnerabilities to KEV Catalog: WhatsApp, Linux Kernel BPF, Cisco Secure Email Gateway, Microsoft .NET Framework, F5 AI Guardrails/Red Team, F5 BIG-IP APM",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7842"
+    }
+   ],
+   "title": "Cisco Secure Email Gateway zero-day exploited for root access (CVE-2026-131530)",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145717"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Apply F5 engineering hotfixes from advisory K000163963 for BIG-IP APM 21.1.0, 17.5.0-17.5.1 and 17.1.0-17.1.3 (released 9 December 2026).",
+   "kevAdded": "2026-12-09",
+   "kevDue": "2026-12-12",
+   "milestones": [
+    {
+     "date": "2026-12-12",
+     "label": "CISA deadline to fix F5 BIG-IP APM CVE-2026-145717"
+    }
+   ],
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "Use XSIAM's Vulnerability & Exposure Management Emerging Vulnerabilities and Vulnerability Intelligence pages to see which internet-facing BIG-IP assets match this CVE. This beats building custom inventory logic and shows KEV status alongside affected assets. Track hotfix rollout in the issue Work Plan.",
+     "title": "Emerging Vulnerabilities view",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled XSOAR job runs each morning until the deadline, pulling BIG-IP version and VDI-profile status through the F5 integration and comparing it with the fixed hotfix builds. It opens or updates a ticket per unpatched appliance. Analysts get a shrinking list rather than a one-off report.",
+     "title": "Daily APM exposure job",
+     "type": "Job"
+    },
+    {
+     "prompt": "You are a SOC analyst. CVE-2026-145717 is an exploited unauthenticated eval-injection flaw in F5 BIG-IP APM TMM affecting systems with a VDI profile. Using the attached APM and TMM logs from 1 December onward, list suspicious requests to VDI endpoints, unusual TMM restarts, new admin sessions or config changes, and outbound connections from the appliance. Rate each finding and propose next containment steps that need analyst approval.",
+     "text": "Summarises BIG-IP APM logs for signs of exploitation so analysts can scope a possible compromise quickly. Review its output before acting on it.",
+     "title": "APM post-exploit triage",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Remote access gateway · F5 BIG-IP APM",
+   "severity": "critical",
+   "source": "Censys",
+   "summary": "F5 disclosed on 9 December an eval-injection flaw in the BIG-IP APM traffic microkernel that lets unauthenticated attackers run code on systems with a VDI profile configured. Exploitation was reported via national CERTs and CISA added it to KEV the same day with a 12 December deadline. Censys counted about 19,000 internet-facing APM hosts on 10 December.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "F5 advisory K000163963",
+     "source": "Censys",
+     "summary": "F5 published the APM eval-injection CVE rated CVSS 9.8.",
+     "title": "Dec 10 Advisory: F5 BIG-IP APM Remote Code Execution [CVE-2026-145717]",
+     "url": "https://censys.com/advisory/cve-2026-145717/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "patched",
+     "label": "Engineering hotfixes released",
+     "source": "Censys",
+     "summary": "F5 released hotfixes for the 21.1, 17.5 and 17.1 branches.",
+     "title": "Dec 10 Advisory: F5 BIG-IP APM Remote Code Execution [CVE-2026-145717]",
+     "url": "https://censys.com/advisory/cve-2026-145717/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Threadlinqs",
+     "summary": "CISA added the flaw to KEV as actively exploited.",
+     "title": "CISA adds six vulnerabilities to KEV Catalog: WhatsApp, Linux Kernel BPF, Cisco Secure Email Gateway, Microsoft .NET Framework, F5 AI Guardrails/Red Team, F5 BIG-IP APM",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7842"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "event",
+     "label": "Censys exposure count published",
+     "source": "Censys",
+     "summary": "Censys found about 19,000 internet-facing APM hosts.",
+     "title": "Dec 10 Advisory: F5 BIG-IP APM Remote Code Execution [CVE-2026-145717]",
+     "url": "https://censys.com/advisory/cve-2026-145717/"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Threadlinqs",
+     "summary": "Federal agencies must apply the F5 hotfix by this date.",
+     "title": "CISA adds six vulnerabilities to KEV Catalog: WhatsApp, Linux Kernel BPF, Cisco Secure Email Gateway, Microsoft .NET Framework, F5 AI Guardrails/Red Team, F5 BIG-IP APM",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7842"
+    }
+   ],
+   "title": "F5 BIG-IP APM eval injection exploited for unauthenticated code execution (CVE-2026-145717)",
+   "url": "https://censys.com/advisory/cve-2026-145717/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "cvss": 8.1,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Install the 10 December 2026 out-of-band Windows updates (e.g. KB5143580 for Server 2025, KB5143584 for Server 2022) and restart; rotate ASP.NET machine keys on exposed servers.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "CISA deadline to fix Microsoft IIS CVE-2026-105519"
+    }
+   ],
+   "occurredDate": "2026-12-10",
+   "response": [
+    {
+     "text": "An XQL query on the va_cves and va_endpoints datasets lists agent-covered Windows servers running IIS that still lack the 10 December out-of-band update. The result feeds a ticket per owner with the matching KB number. Analysts see exactly which internet-facing servers are still exposed.",
+     "title": "IIS patch-gap query",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook for confirmed-vulnerable internet-facing IIS servers guides patching, restart and ASP.NET machine-key rotation, then re-checks the patch state. It hunts web logs for crafted path requests to protected folders before closing. Server isolation is offered only after analyst approval.",
+     "title": "Machine-key rotation",
+     "type": "Playbook"
+    },
+    {
+     "text": "Where servers cannot be patched before the deadline, a WAF or NGFW rule blocking unusual path encodings to protected ASP.NET paths gives faster cover than new automation. Document it as a temporary compensating control in the Work Plan. Remove it once the update is confirmed.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Web server · Microsoft IIS",
+   "severity": "critical",
+   "source": "BleepingComputer (via ZeroHour)",
+   "summary": "Microsoft shipped emergency updates on 10 December for an exploited IIS path-equivalence flaw that lets unauthenticated attackers bypass configuration-based access restrictions in ASP.NET Forms-authentication apps, with possible code execution. CISA added it to KEV the same day with a 13 December deadline. It arrives days after the NemesIIS .NET flaw; stolen machine keys can survive patching.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "kind": "patched",
+     "label": "Out-of-band updates released",
+     "source": "ZeroHour (BleepingComputer)",
+     "summary": "Microsoft released emergency Windows updates fixing the IIS bypass.",
+     "title": "Microsoft patches exploited IIS zero-day CVE-2026-105519 out of band",
+     "url": "https://zerohour.day/item/823620b4c972197b9b475846292dc9e26cdade81"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "exploited",
+     "label": "Microsoft confirms exploitation",
+     "source": "ZeroHour (BleepingComputer)",
+     "summary": "Microsoft said the flaw is under active exploitation.",
+     "title": "Microsoft patches exploited IIS zero-day CVE-2026-105519 out of band",
+     "url": "https://zerohour.day/item/823620b4c972197b9b475846292dc9e26cdade81"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Threadlinqs",
+     "summary": "CISA added the IIS flaw to KEV with a three-day deadline.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog: PAN-OS SAML, Windows IIS, TeamCity, FortiAnalyzer/FortiManager",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Threadlinqs",
+     "summary": "Federal agencies must install the out-of-band update by this date.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog: PAN-OS SAML, Windows IIS, TeamCity, FortiAnalyzer/FortiManager",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+    }
+   ],
+   "title": "Microsoft IIS path-equivalence zero-day patched out of band (CVE-2026-105519)",
+   "url": "https://zerohour.day/item/823620b4c972197b9b475846292dc9e26cdade81"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Upgrade TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3, or install the security patch plugin (2021.2 and later); TeamCity Cloud is already patched.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "CISA deadline to fix TeamCity CVE-2026-136858"
+    }
+   ],
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "A playbook pulls the TeamCity agent list through its REST API, flags agents registered since 2 December or from unfamiliar IPs, and compares them with the approved agent inventory. Suspicious agents are listed with their recent builds for review. Disabling an agent or rotating build secrets waits for analyst approval.",
+     "title": "Rogue agent review",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "You are a SOC analyst. CVE-2026-136858 lets attackers impersonate JetBrains TeamCity build agents. Given the attached list of TeamCity projects, build configurations, parameters and recent agent registrations, list which credentials, tokens and signing keys an impersonated agent could receive, which artefacts could have been tampered with since 2 December, and an ordered rotation and rebuild plan.",
+     "text": "Helps analysts quickly scope which secrets and artefacts a hijacked agent could have touched. Treat its output as a starting point for verification.",
+     "title": "Build secret blast radius",
+     "type": "AI prompt"
+    },
+    {
+     "text": "Restricting the TeamCity server to VPN or allow-listed agent IPs at the NGFW removes the unauthenticated attack path faster than any automation. Combine it with the no-restart patch plugin. Track both steps in the issue Work Plan.",
+     "title": "Take TeamCity off the internet",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "CI/CD server · JetBrains TeamCity",
+   "severity": "critical",
+   "source": "Threadlinqs",
+   "summary": "JetBrains disclosed on 2 December an authentication bypass letting unauthenticated attackers impersonate build agents, intercept builds, steal secrets and tamper with artefacts. watchTowr saw exploitation about a day later, and CISA added it to KEV on 10 December with a 13 December deadline. Agent IDs are often guessable because they start at 1.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "JetBrains security bulletin",
+     "source": "Help Net Security",
+     "summary": "JetBrains disclosed the agent-registration authentication bypass.",
+     "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Fixed TeamCity versions released",
+     "source": "Help Net Security",
+     "summary": "Versions 2026.1.7, 2026.2.3 and 2026.3 plus a patch plugin shipped.",
+     "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "exploited",
+     "label": "watchTowr reports exploitation",
+     "source": "SecurityWeek",
+     "summary": "watchTowr honeypots caught exploitation attempts about a day after disclosure.",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Threadlinqs",
+     "summary": "CISA confirmed active exploitation by adding the flaw to KEV.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog: PAN-OS SAML, Windows IIS, TeamCity, FortiAnalyzer/FortiManager",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Threadlinqs",
+     "summary": "Federal agencies must patch TeamCity by this date.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog: PAN-OS SAML, Windows IIS, TeamCity, FortiAnalyzer/FortiManager",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+    }
+   ],
+   "title": "JetBrains TeamCity build-agent authentication bypass added to CISA KEV (CVE-2026-136858)",
+   "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "cvss": 9.6,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Upgrade FortiManager / FortiAnalyzer (including Cloud) to 8.0.3 or 7.6.9 or later; as a workaround restrict HTTP/HTTPS admin access to trusted hosts via local-in policies or disable it.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "CISA deadline to fix Fortinet FortiManager CVE-2026-147577"
+    }
+   ],
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "A scheduled job queries FortiManager and FortiAnalyzer versions through the Fortinet integration and checks whether the admin interface is reachable from untrusted networks. It updates a single tracking ticket until all units reach 8.0.3 or 7.6.9. Analysts get one status view for the deadline.",
+     "title": "FortiManager exposure job",
+     "type": "Job"
+    },
+    {
+     "text": "An automation exports recent FortiManager policy and script changes since 1 December and highlights changes pushed outside approved change windows. Findings attach to the case with the admin account and source IP. Any rollback of pushed policy requires analyst approval.",
+     "title": "Managed-device config diff",
+     "type": "Automation"
+    },
+    {
+     "text": "Restricting HTTP/HTTPS admin access to trusted management hosts with local-in policies is quicker and more reliable than detection when no virtual patch exists. Confirm with an Attack Surface rule check that no management interface is exposed. Record it in the Work Plan until upgrades finish.",
+     "title": "Local-in policy lockdown",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Security management · Fortinet FortiManager",
+   "severity": "critical",
+   "source": "Threadlinqs",
+   "summary": "Update: CISA added the FortiManager and FortiAnalyzer admin-GUI authentication bypass to KEV on 10 December with a 13 December deadline, a day after Fortinet confirmed exploitation for unauthenticated command execution. Affected versions are 8.0.1-8.0.2 and 7.6.8; fixes shipped on 30 November. No virtual patch exists, so exposed management interfaces should be restricted now.",
+   "timeline": [
+    {
+     "date": "2026-11-30",
+     "kind": "patched",
+     "label": "Fixed 8.0.3 / 7.6.9 released",
+     "source": "Rescana",
+     "summary": "Fortinet shipped the fixed releases before public disclosure.",
+     "title": "Fortinet FortiManager Flaw Exploited to Run Commands Without Logging In: Upgrade Now",
+     "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "Fortinet advisory FG-IR-26-290",
+     "source": "Rescana",
+     "summary": "Fortinet published the advisory for the admin GUI bypass.",
+     "title": "Fortinet FortiManager Flaw Exploited to Run Commands Without Logging In: Upgrade Now",
+     "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "exploited",
+     "label": "Exploitation confirmed by Fortinet",
+     "source": "SecurityWeek",
+     "summary": "Fortinet said the flaw was exploited in the wild.",
+     "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+     "url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Threadlinqs",
+     "summary": "CISA added the FortiManager flaw to KEV.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog: PAN-OS SAML, Windows IIS, TeamCity, FortiAnalyzer/FortiManager",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Threadlinqs",
+     "summary": "Federal agencies must upgrade or restrict access by this date.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to KEV Catalog: PAN-OS SAML, Windows IIS, TeamCity, FortiAnalyzer/FortiManager",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+    }
+   ],
+   "title": "Fortinet FortiManager and FortiAnalyzer authentication bypass added to CISA KEV (CVE-2026-147577)",
+   "url": "https://intel.threadlinqs.com/threat/TL-2026-7978"
+  }
+ ],
+ "generatedAt": "2026-12-11T07:30:35+08:00",
+ "scanDate": "2026-12-11",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
