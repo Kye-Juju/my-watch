@@ -38,6 +38,10 @@
     --cat-law-bg: rgba(155,109,246,0.16);
     --cat-vuln: #f472b6;
     --cat-vuln-bg: rgba(244,114,182,0.15);
+    --cat-ai: #2dd4bf;
+    --cat-ai-bg: rgba(45,212,191,0.14);
+    --cat-skill: #a3e635;
+    --cat-skill-bg: rgba(163,230,53,0.14);
 
     /* Severity (semantic — kept apart from the blue accent) */
     --sev-critical: #ff5a6e;
@@ -207,7 +211,7 @@
   .sevbar-empty { margin: 0; font-size: 0.84rem; color: var(--text-dim); }
 
   /* View switch */
-  .views { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .views { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
   .view-btn {
     font: inherit;
     text-align: left;
@@ -742,6 +746,18 @@
     color: var(--text);
     cursor: pointer;
   }
+  /* ---- AI skills & tools ---- */
+  .skill-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 16px; }
+  .skills { display: grid; gap: 16px; margin-top: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
+  .tool { font-size: 0.68rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; color: var(--cat-skill); background: var(--cat-skill-bg); white-space: nowrap; }
+  .trust { font-weight: 600; }
+  .trust.official { color: var(--sev-low); }
+  .trust.verified-publisher { color: var(--cat-cyber); }
+  .trust.community { color: var(--sev-medium); }
+  .skill-why { margin: 10px 0 0; font-size: 0.86rem; color: var(--text); }
+  .skill-why b { color: var(--cat-skill); font-weight: 600; }
+  .caution { margin: 10px 0 0; font-size: 0.8rem; color: var(--text-muted); padding-left: 10px; border-left: 2px solid var(--sev-medium); }
+
   footer { margin-top: 44px; color: var(--text-dim); font-size: 0.8rem; text-align: center; }
 
   @media (max-width: 860px) { .vuln-body { grid-template-columns: 1fr; } }
@@ -753,7 +769,8 @@
     .cl-grid { --cl-label: 148px; grid-template-columns: var(--cl-label) minmax(560px, 1fr); }
     .cl-label { padding: 8px 10px 8px 12px; gap: 8px; }
   }
-  @media (max-width: 520px) { .views { grid-template-columns: 1fr; } h1 { font-size: 1.45rem; } }
+  @media (max-width: 980px) { .views { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { h1 { font-size: 1.45rem; } .view-btn { padding: 12px 14px; } .view-title { font-size: 0.92rem; } }
   @media (prefers-reduced-motion: reduce) {
     .tab, .view-btn, .row, .cl-mk .kshape { transition: none; }
     .row.flash, .card.flash { animation: none; outline: 2px solid var(--accent); }
@@ -796,6 +813,14 @@
         <span class="view-title">CVEs &amp; SOAR suggestions</span>
         <span class="view-count" id="vulnCount"></span>
       </button>
+      <button type="button" class="view-btn" id="viewAi" role="tab" aria-selected="false" aria-controls="aiSection">
+        <span class="view-title">AI developments</span>
+        <span class="view-count" id="aiCount"></span>
+      </button>
+      <button type="button" class="view-btn" id="viewSkills" role="tab" aria-selected="false" aria-controls="skillSection">
+        <span class="view-title">AI skills &amp; tools</span>
+        <span class="view-count" id="skillCount"></span>
+      </button>
     </div>
     <div class="result-line" id="resultLine" aria-live="polite"></div>
 
@@ -826,6 +851,26 @@
       <div class="vulns" id="vulns"></div>
     </section>
 
+    <section id="aiSection" role="tabpanel" aria-labelledby="viewAi" hidden>
+      <div id="aiRows"></div>
+    </section>
+
+    <section id="skillSection" role="tabpanel" aria-labelledby="viewSkills" hidden>
+      <div class="skill-bar">
+        <div class="seg-switch" role="group" aria-label="Filter by tool" id="skillTools">
+          <button type="button" data-tool="All" aria-pressed="true">All tools</button>
+          <button type="button" data-tool="Claude" aria-pressed="false">Claude</button>
+          <button type="button" data-tool="Cursor" aria-pressed="false">Cursor</button>
+          <button type="button" data-tool="VS Code" aria-pressed="false">VS Code</button>
+        </div>
+        <div class="seg-switch" role="group" aria-label="Which picks" id="skillRanges">
+          <button type="button" data-range="brief" aria-pressed="true">This brief</button>
+          <button type="button" data-range="recent" aria-pressed="false">Last 30 days</button>
+        </div>
+      </div>
+      <div class="skills" id="skills"></div>
+    </section>
+
     <div class="empty" id="emptyState" hidden>No articles match your filters.<br><button type="button" id="clearBtn">Clear filters</button></div>
     <footer id="footerNote"></footer>
   </div>
@@ -834,14 +879,25 @@
 
 <script>
   const CATEGORY_ORDER = [
-    "Cyberattacks", "Law & Government", "Critical Vulnerabilities",
+    "Cyberattacks", "Law & Government", "Critical Vulnerabilities", "AI Developments", "AI Skills & Tools",
     "Politics", "Environmental Policy", "Working Policy", "Climate Activities", "AI Technology"
   ];
   const CAT_COLOR = {
     "Cyberattacks": "var(--cat-cyber)",
     "Law & Government": "var(--cat-law)",
-    "Critical Vulnerabilities": "var(--cat-vuln)"
+    "Critical Vulnerabilities": "var(--cat-vuln)",
+    "AI Developments": "var(--cat-ai)",
+    "AI Skills & Tools": "var(--cat-skill)"
   };
+  // Which of the four views each category lives in
+  const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "AI Skills & Tools": "skills" })[c] || "news";
+  const VIEW_META = {
+    news: { btn: "viewNews", sec: "newsSection", count: "newsCount", one: "story", many: "stories" },
+    vulns: { btn: "viewVulns", sec: "vulnSection", count: "vulnCount", one: "CVE entry", many: "CVE entries" },
+    ai: { btn: "viewAi", sec: "aiSection", count: "aiCount", one: "development", many: "developments" },
+    skills: { btn: "viewSkills", sec: "skillSection", count: "skillCount", one: "pick", many: "picks" }
+  };
+  const plural = (n, m) => n + " " + (n === 1 ? m.one : m.many);
   const SEVERITIES = ["critical", "high", "medium", "low"];
   const SEVERITY_LABEL = { critical: "Critical", high: "High", medium: "Medium", low: "Low" };
   // CVE lifecycle events, in the order they usually happen
@@ -866,6 +922,8 @@
   let activeCategory = "All";
   let searchTerm = "";
   let activeView = "news";
+  let skillTool = "All";                 // skills view: tool filter
+  let skillRange = "brief";              // skills view: "brief" | "recent" (deduped across 30 days)
   let clRange = "brief";                 // "brief" | "recent" (last 30 days of briefs)
   try { if (localStorage.getItem("myWatchClRange") === "recent") clRange = "recent"; } catch (e) {}
   let lanes = [];                        // CVE entries plotted on the lifecycle chart
@@ -1066,8 +1124,7 @@
       btn.innerHTML = esc(cat) + ' <span class="count">' + count + "</span>";
       btn.onclick = () => {
         activeCategory = cat;
-        if (cat === "Critical Vulnerabilities") activeView = "vulns";
-        else if (cat !== "All") activeView = "news";
+        if (cat !== "All") activeView = VIEW_OF(cat);
         render();
       };
       tabsEl.appendChild(btn);
@@ -1080,7 +1137,7 @@
     if (searchTerm.trim()) {
       const q = searchTerm.trim().toLowerCase();
       items = items.filter(a =>
-        [a.title, a.summary, a.source, a.sector, a.region, (a.cves || []).join(" ")].some(f => (f || "").toLowerCase().includes(q)));
+        [a.title, a.summary, a.source, a.sector, a.region, a.topic, a.why, a.kind, a.useCase, (a.tools || []).join(" "), (a.cves || []).join(" ")].some(f => (f || "").toLowerCase().includes(q)));
     }
     return items;
   }
@@ -1097,19 +1154,20 @@
   }
 
   /* ---- News: one row per article ---- */
-  function renderRows(news) {
-    const host = document.getElementById("rows");
+  function renderRows(news, hostId = "rows", key = "category") {
+    const host = document.getElementById(hostId);
     host.innerHTML = "";
-    const groups = activeCategory === "All"
-      ? [...new Set(news.map(a => a.category))].sort((a, b) => orderOf(a) - orderOf(b))
+    const groupOf = a => a[key] || "Other";
+    const groups = activeCategory === "All" || key !== "category"
+      ? [...new Set(news.map(groupOf))].sort((a, b) => orderOf(a) - orderOf(b) || a.localeCompare(b))
       : [null];
     groups.forEach(cat => {
-      const list = cat ? news.filter(a => a.category === cat) : news;
+      const list = cat ? news.filter(a => groupOf(a) === cat) : news;
       if (!list.length) return;
       if (cat) {
         const h = document.createElement("h2");
         h.className = "group-head";
-        h.innerHTML = `<i style="background:${CAT_COLOR[cat] || "var(--text-muted)"}"></i>${esc(cat)} <b>${list.length}</b>`;
+        h.innerHTML = `<i style="background:${CAT_COLOR[cat] || CAT_COLOR[list[0].category] || "var(--text-muted)"}"></i>${esc(cat)} <b>${list.length}</b>`;
         host.appendChild(h);
       }
       const box = document.createElement("div");
@@ -1423,7 +1481,7 @@
     if (scan && scan !== currentData.scanDate && !currentData.articles.some(a => a.url === url)) openBrief(scan);
     const target = currentData.articles.find(a => a.url === url);
     if (target) {
-      const want = isVuln(target) ? "vulns" : "news";
+      const want = VIEW_OF(target.category);
       if (want !== activeView || !cardEls.has(url)) {
         activeView = want;
         if (activeCategory !== "All" && activeCategory !== target.category) activeCategory = "All";
@@ -1442,11 +1500,11 @@
   }
 
   /* ---- CVE cards ---- */
-  document.getElementById("vulns").addEventListener("click", e => {
+  document.addEventListener("click", e => {
     const btn = e.target.closest(".copy-btn");
     if (!btn) return;
     const pre = document.getElementById(btn.dataset.copy);
-    const done = label => { btn.textContent = label; setTimeout(() => { btn.textContent = "Copy prompt"; }, 2000); };
+    const done = label => { btn.textContent = label; setTimeout(() => { btn.textContent = btn.dataset.label || "Copy prompt"; }, 2000); };
     const selectIt = () => {
       const range = document.createRange();
       range.selectNodeContents(pre);
@@ -1518,16 +1576,87 @@
     return card;
   }
 
+  /* ---- AI skills & tools ---- */
+  // This brief's picks, or every pick from the last 30 days of briefs (newest copy of each, no duplicates)
+  function skillSource(raw) {
+    const cur = currentData.scanDate;
+    const isSkill = a => VIEW_OF(a.category) === "skills";
+    let list;
+    if (skillRange === "brief") list = currentData.articles.filter(isSkill).map(a => Object.assign({}, a, { _scan: cur }));
+    else {
+      const seen = new Map();
+      scans.filter(s => s.scanDate <= cur && s.scanDate >= addDays(cur, -29)).forEach(s =>
+        (s.articles || []).filter(isSkill).forEach(a => {
+          const k = String(a.url || a.title).toLowerCase().replace(/\/+$/, "");
+          if (!seen.has(k)) seen.set(k, Object.assign({}, a, { _scan: s.scanDate }));
+        }));
+      list = [...seen.values()];
+    }
+    if (raw) return list;
+    return filterItems(list).filter(a => skillTool === "All" || (a.tools || []).some(t => t.includes(skillTool)));
+  }
+
+  function buildSkillCard(a, n) {
+    const isNew = !seenUrls.has(a.url);
+    const card = document.createElement("article");
+    card.className = "card" + (isNew ? " is-new" : "");
+    const id = `install-${n}`;
+    const trust = String(a.trust || "");
+    const meta = [
+      `<span class="sector">${esc(a.source)}</span>`,
+      trust ? `<span class="trust ${slug(trust)}">${esc(trust)}</span>` : "",
+      isISO(a.date) ? `<span title="${esc(fmtFull(a.date))}">updated ${esc(dayAgo(a.date))}</span>` : "",
+      a._scan !== currentData.scanDate ? `<span>picked ${esc(fmtShort(a._scan))}</span>` : ""
+    ].filter(Boolean).join(" · ");
+    card.innerHTML = `
+      <div class="card-top">
+        <div class="chips">
+          ${(a.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}
+          ${a.kind ? `<span class="fact">${esc(a.kind)}</span>` : ""}
+          ${a.useCase ? `<span class="fact">${esc(a.useCase)}</span>` : ""}
+        </div>
+        ${isNew ? '<span class="new-pill">New</span>' : ""}
+      </div>
+      <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
+      <div class="src-line">${meta}</div>
+      <p class="summary">${esc(a.summary)}</p>
+      ${a.why ? `<p class="skill-why"><b>Why it helps:</b> ${esc(a.why)}</p>` : ""}
+      ${a.install ? `<div class="prompt"><pre id="${id}">${esc(a.install)}</pre><button type="button" class="copy-btn" data-copy="${id}" data-label="Copy install steps">Copy install steps</button></div>` : ""}
+      ${a.caution ? `<p class="caution">${esc(a.caution)}</p>` : ""}`;
+    card.querySelector("h3 a").addEventListener("click", () => {
+      markSeen(a.url);
+      card.classList.remove("is-new");
+      const pill = card.querySelector(".new-pill");
+      if (pill) pill.remove();
+    });
+    cardEls.set(a.url, card);
+    return card;
+  }
+
+  function renderSkills(list) {
+    document.querySelectorAll("#skillTools button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tool === skillTool)));
+    document.querySelectorAll("#skillRanges button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.range === skillRange)));
+    const host = document.getElementById("skills");
+    host.innerHTML = "";
+    list.forEach((a, n) => host.appendChild(buildSkillCard(a, n)));
+  }
+  document.getElementById("skillTools").addEventListener("click", e => {
+    const b = e.target.closest("button[data-tool]");
+    if (b) { skillTool = b.dataset.tool; render(); }
+  });
+  document.getElementById("skillRanges").addEventListener("click", e => {
+    const b = e.target.closest("button[data-range]");
+    if (b) { skillRange = b.dataset.range; render(); }
+  });
+
   /* ---- Page ---- */
   function showView(view) {
     activeView = view;
-    if (view === "news" && activeCategory === "Critical Vulnerabilities") activeCategory = "All";
-    if (view === "vulns" && (activeCategory === "Cyberattacks" || activeCategory === "Law & Government")) activeCategory = "All";
+    if (activeCategory !== "All" && VIEW_OF(activeCategory) !== view) activeCategory = "All";
     render();
   }
-  document.getElementById("viewNews").onclick = () => showView("news");
-  document.getElementById("viewVulns").onclick = () => showView("vulns");
-  document.getElementById("clearBtn").onclick = clearFilters;
+  Object.entries(VIEW_META).forEach(([v, m]) => { document.getElementById(m.btn).onclick = () => showView(v); });
+  document.getElementById("clearBtn").onclick = () => { skillTool = "All"; clearFilters(); };
 
   function render() {
     if (!currentData) return;
@@ -1538,26 +1667,22 @@
     renderTabs();
 
     const items = getFiltered();
-    const vulns = items.filter(isVuln);
-    const news = items.filter(a => !isVuln(a));
-    const showVulns = activeView === "vulns";
-    const shown = showVulns ? vulns : news;
-
-    [["viewNews", !showVulns], ["viewVulns", showVulns]].forEach(([id, on]) => {
-      const b = document.getElementById(id);
+    const inView = v => items.filter(a => VIEW_OF(a.category) === v);
+    Object.entries(VIEW_META).forEach(([v, m]) => {
+      const on = v === activeView, b = document.getElementById(m.btn);
       b.classList.toggle("active", on);
-      b.setAttribute("aria-selected", on ? "true" : "false");
+      b.setAttribute("aria-selected", String(on));
+      document.getElementById(m.sec).hidden = !on;
+      document.getElementById(m.count).textContent = plural(inView(v).length, m) + (v === "vulns" ? " · lifecycle & SOAR response" : "");
     });
-    document.getElementById("newsCount").textContent = `${news.length} ${news.length === 1 ? "story" : "stories"}`;
-    document.getElementById("vulnCount").textContent = `${vulns.length} ${vulns.length === 1 ? "CVE entry" : "CVE entries"} · lifecycle and suggested XSOAR / XSIAM response`;
-    document.getElementById("newsSection").hidden = showVulns;
-    document.getElementById("vulnSection").hidden = !showVulns;
 
-    const resultEl = document.getElementById("resultLine");
-    const filtered = activeCategory !== "All" || searchTerm.trim();
-    const all = currentData.articles.filter(a => isVuln(a) === showVulns).length;
+    const meta = VIEW_META[activeView];
+    const shown = activeView === "skills" ? skillSource() : inView(activeView);
+    const all = activeView === "skills" ? skillSource(true).length : currentData.articles.filter(a => VIEW_OF(a.category) === activeView).length;
+    const filtered = shown.length !== all;
     const newItems = shown.filter(a => !seenUrls.has(a.url));
-    resultEl.innerHTML = `<span>${filtered ? `Showing ${shown.length} of ${all}` : `${shown.length}`} ${showVulns ? "CVE entries" : "stories"}</span>`
+    const resultEl = document.getElementById("resultLine");
+    resultEl.innerHTML = `<span>${filtered ? `Showing ${shown.length} of ${all} ${esc(meta.many)}` : esc(plural(shown.length, meta))}</span>`
       + (newItems.length ? `<span class="new-count">· ${newItems.length} new</span>` : "");
     if (newItems.length) {
       const btn = document.createElement("button");
@@ -1571,13 +1696,16 @@
     cardEls.clear();
     const vulnsEl = document.getElementById("vulns");
     vulnsEl.innerHTML = "";
-    if (showVulns) {
+    if (activeView === "vulns") {
       renderLifecycle();
-      vulns.forEach((a, n) => vulnsEl.appendChild(buildCard(a, n)));
-    } else {
-      renderRows(news);
-    }
-    document.getElementById("emptyState").hidden = shown.length > 0;
+      shown.forEach((a, n) => vulnsEl.appendChild(buildCard(a, n)));
+    } else if (activeView === "ai") renderRows(shown, "aiRows", "topic");
+    else if (activeView === "skills") renderSkills(shown);
+    else renderRows(shown);
+    const emptyEl = document.getElementById("emptyState");
+    emptyEl.hidden = shown.length > 0;
+    emptyEl.firstChild.textContent = all ? "No articles match your filters." : "Nothing here in this brief. Briefs from 11 Dec 2026 onward include AI developments and skills.";
+    document.getElementById("clearBtn").hidden = !all;
 
     document.getElementById("footerNote").textContent =
       "Brief of " + fmtFull(currentData.scanDate) + " · " + currentData.articles.length + " items · updated daily around 7:45 AM and 8:45 PM Malaysia time";

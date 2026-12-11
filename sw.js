@@ -1,5 +1,5 @@
 // Network first, cache as fallback: always shows the newest brief when online, the last one seen when offline.
-const CACHE = "my-watch-v1";
+const CACHE = "my-watch-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
