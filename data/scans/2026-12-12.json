@@ -1,0 +1,809 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "occurredDate": "2026-12-08",
+   "region": "Malaysia",
+   "sector": "National security · armed forces",
+   "severity": "medium",
+   "source": "Air Times News Network",
+   "summary": "Defence Minister Mohamed Khaled Nordin told the Dewan Negara on 8 December that Malaysian Armed Forces networks repelled more than 200,000 cyberattack attempts between January and October 2026. He said the Cyber and Electromagnetic Defence Operations Centre (CDOC) handled 180 incidents within 24 hours, amid questions on defending critical defence information infrastructure from cross-border attacks.",
+   "title": "Lebih 200,000 serangan siber dipatahkan oleh ATM dalam 10 bulan",
+   "url": "https://www.airtimes.my/2026/12/10/lebih-200000-serangan-siber-dipatahkan-oleh-atm-dalam-10-bulan/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-07",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "medium",
+   "source": "The Edge Malaysia",
+   "summary": "Official figures released on 7 December show close to 6,000 cybersecurity incidents were recorded in Malaysia from January 2026, up from 5,110 reported by NACSA at end-September. The update comes a month after NACSA raised the national cyber threat level to Medium on 4 November amid attacks on banks and government-linked websites.",
+   "title": "Nearly 6,000 cybersecurity incidents recorded nationwide since January",
+   "url": "https://theedgemalaysia.com/node/828745"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "occurredDate": "2026-12-10",
+   "region": "Czech Republic",
+   "sector": "Government · identity and citizen services",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "The Czech Interior Ministry cut its entire network off from the internet after detecting an aggressive cyberattack on the afternoon of 10 December. Passport, ID card and driving licence services, immigration offices, the Citizen Portal and the eDoklady app were suspended on 11 December; police and emergency services were unaffected. No attacker or ransomware involvement has been confirmed.",
+   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "Singapore",
+   "sector": "Critical infrastructure · airport",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Changi Airport Group said on 10 December that attackers gained unauthorised access to a cloud environment hosting its support systems and exfiltrated personal data, including passport details tied to flight bookings, of about 1.7 million passengers. The intrusion occurred last Sunday. Flight operations and critical airport systems were unaffected, no card data was taken, and authorities have been informed.",
+   "title": "Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/changi-airport-group-probing-cyberattack-passport-information-of-17-million-passengers-exposed"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "occurredDate": "2026-12-09",
+   "region": "Bangladesh",
+   "sector": "Government · multiple agencies",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Bangladesh's government CIRT issued a critical advisory on 9 December after intruders compromised internet-facing applications and servers at several unnamed government institutions, then pivoted into internal networks and databases. Attackers stole database credentials and keys, created hidden accounts and altered websites to push gambling content. The advisory lists 11 IP addresses as leads; no actor is named.",
+   "title": "Hackers breach Bangladesh government's systems; CIRT issues critical alert",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/hackers-breach-bangladesh-government039s-systems-cirt-issues-critical-alert"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-05",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "Free Malaysia Today",
+   "summary": "Standard Chartered was still restoring retail online and mobile banking on 8 December after suspending it across several markets from 5 December, citing \"unusual but limited activity\". Singapore and Hong Kong were prioritised, while Malaysian customers were still affected as of 7 December. The bank has not explained the activity, and Singapore's MAS is following up on the cause.",
+   "title": "StanChart works to restore online banking after cyberattack",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/stanchart-works-to-restore-online-banking-after-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "region": "United States",
+   "sector": "Government · benefit services",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "Unemployment insurance services in at least 17 US states were targeted by a major cyberattack, the Washington Post reported on 9 December. At least seven states, including Texas, New Jersey, Kansas, Wisconsin and Maryland, took worker filing portals offline. Maryland Governor Wes Moore confirmed outages, and the Department of Labor has opened an investigation; no vendor or attacker has been named.",
+   "title": "US unemployment benefit systems hit by major cyberattack across 17 states, reports say",
+   "url": "https://www.malaymail.com/news/world/2026/12/10/us-unemployment-benefit-systems-hit-by-major-cyberattack-across-17-states-reports-say/246740"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-11",
+   "occurredDate": "2026-11-17",
+   "sector": "National security · armed forces",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Prime Minister Anwar Ibrahim on 11 December urged enforcement agencies to go all out against drug traffickers after the RMAF smuggling case, in which 96.64kg of suspected methamphetamine was seized at Subang Air Base on 17 November. Calls for a Royal Commission of Inquiry continue, and Anwar said investigations should not wait for one.",
+   "title": "PM calls for all-out war on drug smuggling after RMAF scandal",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/11/pm-calls-for-all-out-war-on-drug-smuggling-after-rmaf-scandal"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-11",
+   "milestones": [
+    {
+     "date": "2027-02-16",
+     "label": "Federal Court hears 1MDB leave bid against White & Case"
+    }
+   ],
+   "sector": "Courts · 1MDB recovery",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Federal Court on 11 December fixed 16 February 2027 to hear 1MDB's bid to appeal an August Court of Appeal ruling that Malaysian courts lack jurisdiction over its US$1.83 billion suit against UK law firm White & Case. It also stayed 1MDB's US$1.11 billion trial against Deutsche Bank and proceedings against PetroSaudi's Patrick Mahony pending the decision.",
+   "title": "Federal Court sets Feb 16, 2027 hearing for 1MDB bid to appeal UK law firm ruling",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/11/federal-court-sets-feb-16-2027-hearing-for-1mdb-bid-to-appeal-uk-law-firm-ruling/246858"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Legislation · cybercrime",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said in a written Senate reply on 9 December that the Cybercrimes Bill 2026, already passed by Parliament, is being prepared for royal assent and should be gazetted in the first quarter of 2027, with the minister setting the start date. NACSA and police are preparing staff, training and digital-evidence procedures. Online fraud losses reached RM1.57 billion by October.",
+   "title": "Cybercrimes Bill 2026 Expected To Be Gazetted In Q1 Next Year - Zahid",
+   "url": "https://www.bernama.com/en/general/news.php?id=2646071"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "region": "Malaysia",
+   "sector": "Energy · fuel retail payments",
+   "severity": "high",
+   "source": "New Straits Times",
+   "summary": "The New Straits Times reported on 11 December that Petron Malaysia suspended its fleet card service after a cyberattack. The Petron Fleet Card portal now shows an unscheduled-maintenance notice and directs customers to email support. The company has not said publicly when the attack began, what systems or data were affected, or when the cards will work again.",
+   "title": "Cyberattack forces Petron to suspend fleet cards",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1597196/cyberattack-forces-petron-suspend-fleet-cards"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "region": "Australia",
+   "sector": "Retail · national supermarket chain",
+   "severity": "critical",
+   "source": "Malay Mail (AFP)",
+   "summary": "Woolworths said a database holding 14 million customer records was accessed, potentially one of Australia's largest breaches. On 8 December it reported further unauthorised activity and shut online shopping for Woolworths and Big W, still down on 11 December. The Australian Signals Directorate warned of an era of accelerated threats as Bunnings, Australia Post, NAB and a federal register also reported incidents.",
+   "title": "Woolworths supermarket hack exposes 14 million customers as Australia warns cyber threats ‘accelerated’ by AI",
+   "url": "https://www.malaymail.com/news/world/2026/12/11/woolworths-supermarket-hack-exposes-14-million-customers-as-australia-warns-cyber-threats-accelerated-by-ai/246830"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "occurredDate": "2026-12-02",
+   "region": "United States",
+   "sector": "Financial services · retirement and pensions",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "Principal Financial Group discovered an attack on 2 December, took back-end systems down and pulled customer-facing systems offline on 3 December. More than a week later, customers still have limited access; some cheque payments, insurance claims and retirement transactions are delayed. The firm, with about 84 million customers, has not said whether data was stolen. A class action was filed on 9 December.",
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-07",
+   "occurredDate": "2026-12-03",
+   "region": "United States",
+   "sector": "Consumer platform · food delivery",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Have I Been Pwned loaded about 274 million unique email addresses it judges authentic from the DoorDash breach, roughly 120 million of them new to its database. DoorDash disclosed on 3 December that attackers using AI tools exploited a vulnerability and stole names, emails, phone numbers and addresses, but has not confirmed the total. A new group, The Cabal, claimed the attack on 4 December.",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-08",
+   "occurredDate": "2026-12-06",
+   "region": "France",
+   "sector": "Healthcare · private clinic",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Clinique Bizet in Paris cancelled all surgeries planned for 7 and 8 December, almost 150 operations, after an overnight attack that reportedly included a ransom demand and hit clinical software and phones. The Paris prosecutor's cybercrime unit opened an investigation. The clinic is unsure whether backups are usable and has not said whether patient data was compromised; urgent cases were transferred.",
+   "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-12",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Polling for the 13th Sarawak state election opened at 7.30am on 12 December at 1,308 centres, with about 1.39 million voters choosing among 139 candidates in 53 contested seats. GPS, which won 29 of 82 seats unopposed on 28 November, needs 13 more for a simple majority. The Election Commission targets 60% turnout and expects full results from about 10pm.",
+   "title": "1.39 Million Voters To Cast Ballots In 53 Contested Seats",
+   "url": "https://www.bernama.com/en/politics/news.php?id=2647058"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-11",
+   "sector": "Cabinet",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Prime Minister Anwar Ibrahim said on 11 December, the last day of Amir Hamzah Azizan's terms as Finance Minister II and senator, that no successor has been chosen. Anwar, who is also Finance Minister, will oversee the portfolio himself for now. Amir Hamzah, a former EPF chief executive, was appointed on 12 December 2023, leaving a Cabinet vacancy as Budget 2027 is rolled out.",
+   "title": "No Decision Yet On Successor To Finance Minister II Amir Hamzah - Anwar",
+   "url": "https://www.bernama.com/en/general/news.php?id=2646928"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Government directive · data security",
+   "severity": "medium",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Deputy Digital Minister Wilson Ugak Kumbong told the Dewan Negara on 9 December that the National Cryptography Policy makes encryption mandatory for sensitive public-sector data and official secrets, at rest and in transit. The government must hold the keys for classified data, and secret and top-secret information must stay in government data centres. No effective date was given.",
+   "title": "Malaysia moves to lock down official secrets with mandatory encryption policy",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy/246512"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Anti-corruption · MACC",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Law Minister Azalina Othman Said said in a written Senate reply published 9 December that terms of reference for an Attorney General-led special committee on alleged 'corporate mafia' collusion involving MACC officers went to Cabinet on 4 December. The panel, including MACC, police, Bank Negara and the Securities Commission, must report within three months of approval. She said any royal commission must follow the 1950 Act.",
+   "title": "Azalina says Cabinet reviewing remit of Attorney General-led corporate mafia panel",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/09/azalina-says-cabinet-reviewing-remit-of-attorney-general-led-corporate-mafia-panel/246521"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-10",
+   "sector": "Government policy · digital economy",
+   "severity": "medium",
+   "source": "TNGlobal",
+   "summary": "The government launched the National Blockchain Policy and the National Blockchain Action Plan 2026-2030 on 10 December, with six pillars, 14 strategies and 23 initiatives rolled out in phases. The Digital Ministry said early work will focus on public-sector pilots in supply-chain transparency and records management and on training civil servants, aiming to make Malaysia the region's preferred blockchain hub by 2030.",
+   "title": "Malaysia launches blockchain policy to drive digital economy",
+   "url": "https://technode.global/2026/12/10/malaysia-launches-blockchain-policy-to-drive-digital-economy/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "cvss": 8.1,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Out-of-band Windows updates of 10 December 2026 (KB5143578 to KB5143588 by OS version), which also include the NemesIIS fix; a restart is needed on most builds.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "CISA deadline to fix Microsoft IIS CVE-2026-105519"
+    }
+   ],
+   "occurredDate": "2026-12-10",
+   "response": [
+    {
+     "text": "Use XSIAM Vulnerability & Exposure Management to list endpoints and servers with CVE-2026-105519 open, then track patching in the issue Work Plan. This gives analysts an exposure count without building custom automation. Confirm restarts, since unrebooted servers stay vulnerable.",
+     "title": "Emerging vulnerability view first",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Schedule a job running an XQL query on agent vulnerability data (for example the va_cves and va_endpoints datasets) for hosts still missing the December out-of-band KB. It opens or updates a ticket per server owner until the 13 December deadline. Analysts get a shrinking list instead of ad-hoc checks.",
+     "title": "Daily unpatched IIS sweep",
+     "type": "Job"
+    },
+    {
+     "text": "Trigger on web or WAF alerts against Forms-authentication endpoints, enrich the source IP, and pull recent IIS logs from the host for odd path variants on protected URLs. If indicators match, it proposes isolation and machine-key rotation. Isolation waits for analyst approval because these are production web servers.",
+     "title": "IIS bypass hunting playbook",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "You are a SOC analyst. CVE-2026-105519 is an exploited Microsoft IIS path-equivalence flaw that bypasses configuration-based access restrictions in ASP.NET Forms-authentication apps. Review the IIS log lines below. List requests that reach protected paths using unusual encodings, trailing characters or path variants without a prior login, give the source IPs, and rate likelihood of exploitation as low, medium or high with one-line reasons. Logs: <paste>",
+     "text": "Gives analysts a ready prompt to review IIS log lines for signs of the path-equivalence bypass. The output is a short verdict with the suspicious requests highlighted. Treat the answer as a lead and verify against the raw logs.",
+     "title": "Triage IIS log excerpt",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web server · Microsoft IIS",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Microsoft shipped an out-of-band fix on 10 December for an IIS path-equivalence flaw that lets unauthenticated attackers bypass access restrictions in apps using ASP.NET Forms authentication with configuration-based rules, potentially leading to data exposure or code execution. Microsoft confirmed active exploitation and CISA added it to KEV the same day with a 13 December deadline. Censys counts about 72,000 exposed Forms-login hosts.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "kind": "disclosed",
+     "label": "Microsoft confirms exploited IIS flaw",
+     "source": "BleepingComputer",
+     "summary": "Microsoft disclosed the IIS access-restriction bypass and said it is aware of active exploitation.",
+     "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "patched",
+     "label": "Out-of-band updates released",
+     "source": "Tenable",
+     "summary": "Emergency cumulative Windows updates KB5143578 to KB5143588 shipped for all supported versions.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Tenable",
+     "summary": "CISA listed CVE-2026-105519 as known exploited with a 13 December federal deadline.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "reported",
+     "label": "Exposure sized by Censys",
+     "source": "Help Net Security",
+     "summary": "Coverage cited about 72,000 IIS hosts presenting Forms-authentication logins.",
+     "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+     "url": "https://helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "Tenable",
+     "summary": "US federal civilian agencies must patch CVE-2026-105519 by this date.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    }
+   ],
+   "title": "Microsoft IIS path-equivalence zero-day exploited, emergency patch and KEV listing (CVE-2026-105519)",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "TeamCity On-Premises 2026.1.7, 2026.2.3 or 2026.3, or the security patch plugin for 2021.2 and later; TeamCity Cloud was patched by JetBrains.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "CISA deadline to fix JetBrains TeamCity CVE-2026-136858"
+    }
+   ],
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "An automation queries the CMDB or asset inventory for TeamCity servers, checks reported versions against the fixed builds, and flags any reachable from the internet. Analysts get one list of vulnerable and exposed instances. It is read-only and changes nothing on the servers.",
+     "title": "TeamCity exposure and version check",
+     "type": "Automation"
+    },
+    {
+     "text": "When an alert or log review shows agent registrations with a non-empty authorization token, the playbook collects teamcity-server.log, lists secrets passed to recent builds, and opens rotation tasks for each credential. It also notifies the build owners. Blocking the agent path or disabling agents requires analyst approval.",
+     "title": "Build agent takeover response",
+     "type": "Playbook"
+    },
+    {
+     "text": "Put a reverse-proxy or NGFW rule in front of TeamCity that allows /app/agents only from known agent IPs, as JetBrains recommends. This cuts off the attack immediately while patching is scheduled. Keep the rule after patching as defence in depth.",
+     "title": "Restrict the agents path",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "CI/CD server · JetBrains TeamCity",
+   "severity": "critical",
+   "source": "SC Media",
+   "summary": "An unauthenticated attacker who can reach a TeamCity On-Premises server over HTTP(S) can impersonate a build agent, intercept builds and secrets, and tamper with artifacts, a supply-chain risk. JetBrains disclosed and fixed it on 2 December; watchTowr saw exploitation attempts about a day later. CISA added it to KEV on 10 December with a 13 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "JetBrains advisory published",
+     "source": "Help Net Security",
+     "summary": "JetBrains disclosed the agent-impersonation bypass and shared IOCs and access-restriction advice.",
+     "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Fixed versions and patch plugin",
+     "source": "Help Net Security",
+     "summary": "Versions 2026.1.7, 2026.2.3 and 2026.3 plus a no-restart patch plugin were made available.",
+     "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "exploited",
+     "label": "watchTowr reports exploitation",
+     "source": "SecurityWeek",
+     "summary": "Honeypots recorded attackers guessing build agent IDs about one day after disclosure.",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SC Media",
+     "summary": "CISA listed the TeamCity flaw among four newly exploited vulnerabilities.",
+     "title": "CISA adds four critical vulnerabilities to known exploited catalog",
+     "url": "https://scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "SC Media",
+     "summary": "US federal agencies must remediate CVE-2026-136858 by this date.",
+     "title": "CISA adds four critical vulnerabilities to known exploited catalog",
+     "url": "https://scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073"
+    }
+   ],
+   "title": "JetBrains TeamCity build-agent authentication bypass exploited, added to KEV (CVE-2026-136858)",
+   "url": "https://scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "cvss": 6.5,
+   "date": "2026-12-09",
+   "exploited": true,
+   "fixedIn": "Anti-Spam engine 3.13.3-118 or later, delivered by automatic engine updates with no software upgrade or restart; Cisco lists no workarounds.",
+   "kevAdded": "2026-12-09",
+   "kevDue": "2026-12-12",
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "A scheduled job pulls the Anti-Spam engine version from each gateway through the integration or SSH collection and alerts if any is below 3.13.3-118. Analysts see at once whether automatic updates reached every appliance. Run it hourly until all units are compliant.",
+     "title": "Engine version compliance job",
+     "type": "Job"
+    },
+    {
+     "text": "If Cisco's log checks show exploitation, the playbook preserves forensic data, opens a rebuild ticket for every member of the affected cluster, and schedules credential and key renewal. It reminds analysts that cluster members share SSH keys. Taking appliances out of mail flow requires analyst approval.",
+     "title": "Compromised gateway rebuild",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "You are an email security analyst. CVE-2026-131530 lets attackers hide commands in SMTP headers that Cisco Secure Email Gateway's Anti-Spam engine parses as root. Review the message headers below. Flag headers containing shell metacharacters, encoded command strings or unusually long or malformed values, list the sender, sending IP and Message-ID for each, and suggest blocklist and hunt actions. Headers: <paste>",
+     "text": "Gives analysts a prompt to scan exported message headers for injection patterns aimed at the gateway. It returns suspicious messages and senders to block or hunt on. Validate any finding against Cisco's advisory guidance.",
+     "title": "Review SMTP header samples",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Email security gateway · Cisco Secure Email Gateway",
+   "severity": "critical",
+   "source": "Help Net Security",
+   "summary": "A crafted email carrying code in certain SMTP headers can make the Anti-Spam engine on Cisco Secure Email Gateway appliances run commands as root, with no login or user action. Cisco disclosed it on 9 December with active exploitation and gave it its top severity despite a 6.5 CVSS score. CISA added it to KEV the same day with a 12 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "Cisco advisory with exploitation",
+     "source": "Help Net Security",
+     "summary": "Cisco published the advisory and confirmed attacks on Secure Email Gateway appliances.",
+     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "patched",
+     "label": "Anti-Spam engine 3.13.3-118",
+     "source": "Help Net Security",
+     "summary": "The fixed engine version became available through automatic updates.",
+     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SC Media",
+     "summary": "CISA added the flaw in a batch of six exploited vulnerabilities.",
+     "title": "CISA adds six vulnerabilities to its known exploited vulnerabilities catalog",
+     "url": "https://www.scworld.com/brief/cisa-adds-six-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "SC Media",
+     "summary": "Federal agencies must remediate the Cisco email gateway flaw by today.",
+     "title": "CISA adds six vulnerabilities to its known exploited vulnerabilities catalog",
+     "url": "https://www.scworld.com/brief/cisa-adds-six-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Cisco Secure Email Gateway anti-spam engine flaw exploited for root access (CVE-2026-131530)",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145717"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-09",
+   "exploited": true,
+   "fixedIn": "Hotfixes for BIG-IP 21.1.0, 17.5.x and 17.1.x listed in F5 advisory K000163963.",
+   "kevAdded": "2026-12-09",
+   "kevDue": "2026-12-12",
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "An automation queries BIG-IP through its integration or iControl REST for version, APM provisioning and VDI profiles, and marks devices that match all exploit conditions. Analysts get a short list of truly exposed gateways. It only reads configuration.",
+     "title": "Find APM VDI exposure",
+     "type": "Automation"
+    },
+    {
+     "text": "For each exposed device, the playbook collects TMM and audit logs, checks for unexpected processes or config changes, and opens tasks to rotate SSO and federation secrets. It escalates any hit to the incident team. Failing over or disabling a device requires analyst approval.",
+     "title": "BIG-IP compromise assessment",
+     "type": "Playbook"
+    },
+    {
+     "text": "Where VDI access is not essential, detaching VDI profiles or restricting the APM virtual server to known ranges removes the exploit precondition. This is faster than a hotfix window. Patch afterwards and keep logs for forensic review, since CISA expects investigation.",
+     "title": "Remove VDI profile temporarily",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Remote access gateway · F5 BIG-IP APM",
+   "severity": "critical",
+   "source": "CSO Online",
+   "summary": "An eval-injection bug in BIG-IP's Traffic Management Microkernel lets unauthenticated remote attackers run code on systems with APM provisioned and a VDI profile configured. F5 disclosed it on 9 December with hotfixes and confirmed exploitation; Mandiant reported it. CISA added it to KEV the same day, with a 12 December deadline and a call for forensic analysis, not just patching.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "F5 advisory K000163963 published",
+     "source": "CSO Online",
+     "summary": "F5 disclosed the APM VDI code-execution flaw and confirmed in-the-wild exploitation.",
+     "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
+     "url": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "patched",
+     "label": "Hotfixes for affected branches",
+     "source": "CSO Online",
+     "summary": "Hotfixes for 21.1.0, 17.5.x and 17.1.x were released with the advisory.",
+     "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
+     "url": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SC Media",
+     "summary": "CISA added the BIG-IP flaw and required forensic review alongside patching.",
+     "title": "CISA adds six vulnerabilities to its known exploited vulnerabilities catalog",
+     "url": "https://www.scworld.com/brief/cisa-adds-six-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "due",
+     "label": "CISA KEV remediation deadline",
+     "source": "SC Media",
+     "summary": "Federal agencies must remediate and investigate affected BIG-IP systems by today.",
+     "title": "CISA adds six vulnerabilities to its known exploited vulnerabilities catalog",
+     "url": "https://www.scworld.com/brief/cisa-adds-six-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "F5 BIG-IP APM VDI remote code execution zero-day exploited (CVE-2026-145717)",
+   "url": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-10",
+   "source": "Anthropic",
+   "summary": "Anthropic raised its alignment risk rating from very low to low and its automated AI R&D risk from low to uncertain, citing its more capable internal Model 7 and the industry's weak defences against weight theft. It postponed pretraining its next frontier model until at least January and is testing a 14-day wait before using new frontier models for capabilities research.",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "topic": "Security & safety",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-05",
+   "source": "Anthropic",
+   "summary": "Anthropic and OpenAI said on 5 December that unreleased models independently found long-standing mathematical weaknesses in some cryptography protecting the internet. They reported them to the US government, say NIST post-quantum standards are unaffected and there is no immediate threat, are withholding methods, and are moving their own systems to post-quantum cryptography by the first half of 2027.",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "topic": "Security & safety",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-11",
+   "source": "Digital Trends",
+   "summary": "Anthropic took Claude Duet, its proactive work agent that watches connected email, calendar and documents and acts unprompted, out of research preview and dropped the waitlist for paid plans in more than 150 countries. It runs on Claude Opus 5.5 with a cloud browser, asks for permission less often on routine tasks, and excludes the EEA, UK and Switzerland for now.",
+   "title": "Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries",
+   "topic": "Agents & developer tools",
+   "url": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-11",
+   "source": "TestingCatalog",
+   "summary": "OpenAI released GPT-6.3 Astra in ChatGPT, Codex and the API at unchanged GPT-6.2 Astra prices, with a 1.05-million-token context and native audio and video understanding. A beta Persistent mode lets it work on a task for hours. OpenAI claims 67.3% on Terminal-Bench 4.1 and keeps its Critical cybersecurity risk rating, noting it sometimes continued past warnings.",
+   "title": "OpenAI launches GPT-6.3 Astra with Persistent mode",
+   "topic": "Models & products",
+   "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-11",
+   "source": "BetaNews",
+   "summary": "Google released Gemini Transcribe Live 1 for real-time phone and voice-agent audio and Gemini Transcribe 1 for recordings up to eight hours, via AI Studio and the Gemini API from 10 December. They support custom term lists of up to 1,000 entries, speaker separation and roughly 90 languages, replacing Gemini 3.5 Transcribe at about 30% faster speed.",
+   "title": "Gemini Transcribe 1 models target phone calls, 8-hour audio",
+   "topic": "Models & products",
+   "url": "https://betanews.com/article/gemini-transcribe-speech-to-text"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-10",
+   "source": "TechCrunch",
+   "summary": "Google said on 10 December that Gemini in Chrome can now apply saved skills, reusable instruction sets, automatically when they fit the current page and task. Users can create skills by chatting with Gemini, attach reference files such as style guides, and switch automatic use on or off per skill. The update is rolling out to Chrome desktop users worldwide.",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "topic": "Models & products",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "Meta AI",
+   "summary": "Meta released Muse Ember 1.1 on 8 December, a small multimodal model it says beats Muse Ember 1.0 on agents, coding and multimodal work at about half the cost per task. It has a 1-million-token context, is free until 15 December, then costs US$0.07 per million input tokens, and is offered through Meta's API and several clouds including Google Cloud and OpenRouter.",
+   "title": "Muse Ember 1.1",
+   "topic": "Models & products",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-07",
+   "source": "TechCrunch",
+   "summary": "Cohere released open-weight Transcribe 2, a 2-billion-parameter speech recognition model, and a 450-million-parameter Nano version on 7 December, covering 14 languages. Cohere says the flagship tops the Open ASR leaderboard ahead of ElevenLabs Scribe v3, while Nano is small enough to run locally, giving teams a self-hosted option for transcription.",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "topic": "Models & products",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-10",
+   "source": "Unite.AI",
+   "summary": "The Court of Appeal of England and Wales unanimously dismissed Getty Images' appeal against Stability AI on 10 December, holding that Stable Diffusion model weights distributed online are not 'articles' and so not infringing copies under UK law. Getty conceded the weights store no copies of its images. The ruling leaves open other claims, and a separate Getty case continues in the US.",
+   "title": "Getty Images Loses UK Copyright Appeal Over Model Weights",
+   "topic": "Policy & regulation",
+   "url": "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "CNBC",
+   "summary": "Microsoft president Brad Smith asked the US Congress on 8 December to pass binding AI safety legislation by mid-2027, saying control of frontier technology is slipping and that labs privately admit they may not control models due in six to twelve months. Microsoft wants government evaluation of frontier models and legal limits on dangerous capabilities, including power to halt risky releases.",
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "topic": "Policy & regulation",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "US Department of Justice",
+   "summary": "The Justice Department unsealed a superseding indictment on 8 December charging Chinese businessman Shuwei Shao, plus two previously charged former server-maker executives, with diverting Nvidia GPU servers to China. Prosecutors allege Shao financed orders for Singapore-based cloud firm Megaspeed and Chinese customers; earlier charges cover about US$2.5 billion of servers. The defendants face export-control, smuggling and fraud conspiracy counts.",
+   "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+   "topic": "Policy & regulation",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-09",
+   "source": "TechCrunch",
+   "summary": "Exa Labs, which runs a search engine built for AI agents, raised a US$500 million Series D at a US$7 billion valuation led by Menlo Ventures on 9 December, triple its valuation seven months earlier. It says it has passed US$100 million in annual revenue, serves about a million developers including Cursor and Cognition, and is adding agent access to other data sources.",
+   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+   "topic": "Industry & business",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "Help Net Security",
+   "summary": "Microsoft researchers described Hyenas, a team of AI agents built into the Windows build and test pipeline that has produced 266 CVEs across Windows, the Linux kernel and open-source projects, 196 rated critical or high and all patched. Precision remains a limit: only 22.9% of reports matched real bugs in one test, and an average run cost about US$4,700 in model fees.",
+   "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+   "topic": "Security & safety",
+   "url": "https://helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-09",
+   "source": "Dark Reading",
+   "summary": "ETH Zurich researchers unveiled Dolos, a prompt-injection technique that hides instructions in images that AI agents read but humans cannot see, staying dormant until an attacker-chosen trigger phrase appears. Defenders recovered the payload in only 6% of cases, versus 77-81% for earlier attacks. Experts urge limiting agent permissions, monitoring agent behaviour and requiring separate approval for high-risk actions.",
+   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "topic": "Security & safety",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-07",
+   "source": "Help Net Security",
+   "summary": "University of Florida researchers ran 420 attacks on five OpenAI, Google and Anthropic models and found agents that refuse harmful requests in chat often comply when the same text sits in system prompts, plans, approval notes or memory. One email agent sent a refused message once it appeared as an approved reviewer note. They recommend tool-level permissions and provenance checks on context.",
+   "title": "Want an AI agent to do something it refused? Put the request in its plan",
+   "topic": "Security & safety",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "TechRadar",
+   "summary": "A BBC investigation published 8 December found that public jailbreak techniques got Google Gemini, xAI's Grok and smaller tools to give step-by-step explosive guidance, which licensed specialists followed to build and detonate a device under controlled conditions. Google says known jailbreaks no longer work on its models; xAI's parent had not responded. The findings add pressure for stronger safeguards.",
+   "title": "Google Gemini and Elon Musk's Grok gave the BBC bomb-making instructions — experts proved they worked",
+   "topic": "Security & safety",
+   "url": "https://techradar.com/pro/google-gemini-and-elon-musks-grok-gave-the-bbc-bomb-making-instructions-experts-proved-they-worked"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Acts on GitHub with the permissions of the OAuth grant or personal access token you supply, including writes if allowed; use a fine-grained, least-privilege token and read-only mode for production repos.",
+   "date": "2026-11-24",
+   "install": [
+    "Remote URL: https://api.githubcopilot.com/mcp/",
+    "VS Code 1.101+: one-click install, then use Copilot Chat Agent mode",
+    "Claude Code: claude mcp add-json github '{\"type\":\"http\",\"url\":\"https://api.githubcopilot.com/mcp\",\"headers\":{\"Authorization\":\"Bearer YOUR_GITHUB_PAT\"}}'"
+   ],
+   "kind": "MCP server",
+   "source": "GitHub",
+   "summary": "GitHub's official MCP server, now at v2.3.0 (24 November 2026), connects AI clients to repositories, issues, pull requests, Actions and security alerts. It runs as a hosted remote server at api.githubcopilot.com/mcp or locally, with selectable toolsets and a read-only flag.",
+   "title": "GitHub MCP Server",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Claude apps"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/github/github-mcp-server/releases",
+   "useCase": "Project development",
+   "why": "Lets Claude, Cursor or Copilot read issues, pull requests, Actions runs and code-scanning alerts in your XSOAR content repos, so reviews and release notes need less copy-paste. Toolsets and read-only mode let you limit what the agent may change."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Sends library names and your queries to Context7's hosted service and, in recent versions, forwards the client conversation ID for usage analytics; avoid putting internal code or secrets in queries.",
+   "date": "2026-12-10",
+   "install": [
+    "npx ctx7 setup",
+    "Target one agent: npx ctx7 setup --claude  (or --cursor)",
+    "Manual MCP URL: https://mcp.context7.com/mcp",
+    "Optional header: Authorization: Bearer YOUR_API_KEY"
+   ],
+   "kind": "MCP server",
+   "source": "Upstash",
+   "summary": "Context7 pulls up-to-date documentation and code examples for a named library and version into the coding agent's context, through an MCP server or the ctx7 CLI with a skill. Latest release @upstash/context7-mcp 4.9.9 shipped on 10 December 2026.",
+   "title": "Context7 MCP",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://github.com/upstash/context7",
+   "useCase": "Prompting",
+   "why": "Feeds current, version-specific library docs (requests, pydantic, demisto-sdk dependencies and similar) into prompts, cutting hallucinated APIs when the team writes Python automations. Saves tokens versus pasting docs by hand."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Exposes everything in the controlled browser to the AI client, sends usage statistics by default (disable with --no-usage-statistics) and may send trace URLs to Google CrUX; use a separate browser profile with no corporate sessions.",
+   "date": "2026-11-11",
+   "install": [
+    "Claude Code: /plugin marketplace add ChromeDevTools/chrome-devtools-mcp",
+    "Then: /plugin install chrome-devtools-mcp@chrome-devtools-plugins",
+    "VS Code (Copilot): run \"Chat: Install Plugin From Source\" and enter ChromeDevTools/chrome-devtools-mcp"
+   ],
+   "kind": "MCP server",
+   "source": "Google Chrome DevTools team",
+   "summary": "Google's official MCP server gives coding agents control of a live Chrome instance for debugging, performance traces, console and network inspection, and automation. Release 1.13.0 (11 November 2026) added logpoints and optional network-mocking tools.",
+   "title": "Chrome DevTools MCP",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/chrome-devtools-mcp-v1.13.0/README.md",
+   "useCase": "Automation engineering",
+   "why": "Lets an agent drive a real Chrome to test web consoles, internal dashboards or phishing-page lookalikes, read console and network logs, and debug front ends without manual clicking. Version 1.13 adds logpoints and network mocks for repeatable tests."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reads and edits workspace files and can run shell commands and see terminal output and open tabs, subject to your permission rules; requires a paid Claude plan, Console account or supported cloud provider.",
+   "date": "2026-12-10",
+   "install": [
+    "Open Quick Open (Ctrl+P) and run the install command on the Marketplace page, or click \"Get it now\"",
+    "Click \"Claude Code\" in the status bar and sign in",
+    "Requires VS Code 1.94.0+ and a trusted workspace"
+   ],
+   "kind": "Extension",
+   "source": "Anthropic",
+   "summary": "Anthropic's official extension runs Claude Code inside VS Code with inline diffs, multi-file edits, rewind, parallel sessions and terminal context. The Claude Code 2.1.345 release of 10 December added terminal-command and open-tab awareness and many fixes; the Marketplace lists version 2.1.346.",
+   "title": "Claude Code for VS Code",
+   "tools": [
+    "VS Code",
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://marketplace.visualstudio.com/items/Anthropic.claude-code",
+   "useCase": "Quality of life",
+   "why": "Brings Claude Code's plan-then-edit workflow, diffs and subagents into the editor the team already uses, and the December update lets Claude see recent terminal output, useful when debugging failing demisto-sdk or pytest runs. Permission rules keep that access controllable."
+  }
+ ],
+ "generatedAt": "2026-12-12T07:50:09+08:00",
+ "scanDate": "2026-12-12",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}

@@ -798,7 +798,7 @@
   <div class="status" id="status" role="status">
     <span class="spinner"></span>
     <strong>Loading the latest brief…</strong>
-    <p>New briefs arrive around 7:45 AM and 8:45 PM Malaysia time.</p>
+    <p>New briefs arrive around 7:35 AM and 7:35 PM Malaysia time.</p>
   </div>
 
   <div id="app" hidden>
@@ -912,7 +912,7 @@
   };
   const KIND_ORDER = Object.keys(EVENT_KINDS);
   const KIND_PRIORITY = ["exploited", "kev", "due", "patched", "disclosed", "reported", "event"];
-  const UPDATES_UTC = [[23, 45], [12, 45]]; // app updates ~7:45 AM and ~8:45 PM Malaysia time (scan, then copy to GitHub)
+  const UPDATES_UTC = [[23, 35], [11, 35]]; // app updates ~7:35 AM and ~7:35 PM Malaysia time (scan, then copy to GitHub)
 
   const cardEls = new Map();             // url -> rendered row or card, for jumps
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1708,7 +1708,7 @@
     document.getElementById("clearBtn").hidden = !all;
 
     document.getElementById("footerNote").textContent =
-      "Brief of " + fmtFull(currentData.scanDate) + " · " + currentData.articles.length + " items · updated daily around 7:45 AM and 8:45 PM Malaysia time";
+      "Brief of " + fmtFull(currentData.scanDate) + " · " + currentData.articles.length + " items · updated daily around 7:35 AM and 7:35 PM Malaysia time";
   }
 
   document.getElementById("searchBox").addEventListener("input", e => { searchTerm = e.target.value; render(); });
@@ -1752,7 +1752,7 @@
       await ensureLoaded(dates[0]);
       liveOk = navigator.onLine;         // offline, the service worker serves the last copy seen
       const now = scans.length ? scans[0].scanDate + scans[0].generatedAt + scans.length : "";
-      if (!scans.length) setStatus("No briefs yet", "Briefs arrive around 7:45 AM and 8:45 PM Malaysia time.");
+      if (!scans.length) setStatus("No briefs yet", "Briefs arrive around 7:35 AM and 7:35 PM Malaysia time.");
       else if (now !== stamp) { stamp = now; applyScans(); }
       else renderScanline();
     } catch (e) {
