@@ -141,25 +141,15 @@
   .spinner { width: 13px; height: 13px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.7s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
 
-  /* ---- Right pane: story details and upcoming deadlines ---- */
-  .pane {
-    position: sticky; top: 0; height: 100vh; overflow-y: auto;
-    display: flex; flex-direction: column; gap: 28px;
-    padding: 22px 22px 24px;
-    border-left: 1px solid var(--border);
-    background: var(--bg-0);
-  }
-  .pane-close { display: none; align-self: flex-end; width: 34px; height: 34px; padding: 0; place-items: center; border: 1px solid var(--border); border-radius: 8px; background: none; color: var(--text); cursor: pointer; }
-  .pane-title { margin: 0 0 10px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
-  .detail:empty { display: none; }
-  .detail-hint { margin: 0; font-size: 0.85rem; color: var(--text-dim); }
-  .detail h2 { margin: 6px 0 8px; font-size: 1.08rem; line-height: 1.4; font-weight: 650; }
-  .detail-sum { margin: 14px 0 0; font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); }
-  .detail-dates { list-style: none; margin: 16px 0 0; padding: 12px 0 0; border-top: 1px solid var(--border); display: grid; gap: 8px; font-size: 0.82rem; color: var(--text-muted); }
+  /* ---- Expanded row: summary, dates and a link to the article ---- */
+  .row-detail { display: none; padding: 2px 0 4px; cursor: auto; }
+  .row.open .row-detail { display: block; }
+  .detail-sum { margin: 10px 0 0; max-width: 80ch; font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); }
+  .detail-dates { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; font-size: 0.82rem; color: var(--text-muted); }
   .detail-dates li { display: flex; align-items: baseline; gap: 10px; }
   .detail-dates time { flex: none; min-width: 92px; color: var(--text-dim); font-variant-numeric: tabular-nums; }
   .open-link {
-    display: inline-flex; align-items: center; gap: 6px; margin-top: 18px;
+    display: inline-flex; align-items: center; gap: 6px; margin-top: 14px;
     padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
     font-size: 0.85rem; color: var(--text); text-decoration: none;
   }
@@ -181,15 +171,15 @@
   #dlMain .dl-item { grid-template-columns: 110px minmax(0, 1fr); padding: 12px 6px; }
 
   /* ---- 30-day cyberattack trend: weekly totals + mirrored bars ---- */
-  .trend { position: relative; }
+  .trend { position: relative; display: grid; grid-template-columns: 150px 150px minmax(0, 1fr); gap: 12px; margin: 16px 0 8px; }
   .trend[hidden] { display: none; }
-  .trend-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .trend-tile { padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; }
+  .trend-tile { display: flex; flex-direction: column; justify-content: center; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; }
+  .trend-chart { min-width: 0; padding: 8px 12px 6px; border: 1px solid var(--border); border-radius: 10px; }
   .trend-tile .k { display: flex; align-items: center; gap: 6px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
   .trend-tile .k i { width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
   .trend-tile .v { margin-top: 2px; font-size: 1.6rem; font-weight: 650; line-height: 1.2; font-variant-numeric: tabular-nums; }
   .trend-tile .s { font-size: 0.74rem; color: var(--text-dim); }
-  .trend-cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin: 16px 0 6px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .trend-cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin: 0 0 4px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
   .trend-legend { display: flex; gap: 12px; font-size: 0.74rem; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--text-muted); }
   .trend-legend i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; vertical-align: -1px; background: var(--c); }
   .trend svg { display: block; width: 100%; overflow: visible; touch-action: pan-y; }
@@ -206,16 +196,9 @@
   .trend th, .trend td { padding: 1px 12px 1px 0; text-align: right; }
   .trend th:first-child, .trend td:first-child { text-align: left; }
   .trend th { color: var(--text-dim); font-weight: 600; }
-  #trendMain { margin: 16px 0 6px; max-width: 520px; }
-  @media (min-width: 1280px) { #trendMain { display: none; } }
-  @media (max-width: 1279px) { #trendPane { display: none; } }
+  @media (max-width: 700px) { .trend { grid-template-columns: 1fr 1fr; } .trend-chart { grid-column: 1 / -1; } }
 
   /* ---- Labels shared by rows and cards ---- */
-  .sev { font-size: 0.7rem; font-weight: 650; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
-  .sev-critical { color: var(--sev-critical); }
-  .sev-high { color: var(--sev-high); }
-  .sev-medium { color: var(--sev-medium); }
-  .sev-low { color: var(--sev-low); }
   .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 0; font-size: 0.78rem; color: var(--text-dim); min-width: 0; }
   .meta > * { overflow-wrap: anywhere; }
   .meta > * + *::before { content: "·"; margin: 0 7px; color: var(--text-dim); font-weight: 400; }
@@ -227,7 +210,7 @@
   .rows { margin-top: 6px; }
   .row { position: relative; padding: 14px 10px 14px 18px; border-bottom: 1px solid var(--border); cursor: pointer; }
   .row:hover { background: var(--surface-2); }
-  .row.selected { background: var(--surface); }
+  .row.open { background: var(--surface-2); }
   .row::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 3px; border-radius: 2px; background: var(--unread); }
   .row.read::before { background: var(--read); }
   .row.flash { animation: flash 1.6s ease-out; }
@@ -624,22 +607,6 @@
   footer { margin-top: 36px; color: var(--text-dim); font-size: 0.76rem; }
   .empty { margin-top: 20px; text-align: center; color: var(--text-muted); padding: 40px 20px; border: 1px dashed var(--border); border-radius: 10px; }
 
-  @media (min-width: 1280px) {
-    .layout { grid-template-columns: 236px minmax(0, 1fr) 380px; }
-    .nav-dl { display: none; }
-  }
-  @media (max-width: 1279px) {
-    .pane {
-      position: fixed; top: 0; right: 0; bottom: 0; z-index: 60;
-      width: min(480px, 100vw); height: auto;
-      padding-top: calc(16px + env(safe-area-inset-top, 0px));
-      border-left: 1px solid var(--border-strong);
-      transform: translateX(100%); transition: transform 0.2s ease;
-    }
-    .pane.open { transform: none; }
-    .pane-close { display: inline-grid; }
-    .pane .deadlines { display: none; }
-  }
   @media (max-width: 860px) { .vuln-body { grid-template-columns: 1fr; } }
   @media (max-width: 899px) {
     .layout { display: block; }
@@ -658,7 +625,7 @@
     .cl-label { padding: 8px 10px 8px 12px; gap: 8px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .side, .pane, .cl-mk .kshape { transition: none; }
+    .side, .cl-mk .kshape { transition: none; }
     .row.flash, .card.flash { animation: none; outline: 2px solid var(--accent); }
   }
 </style>
@@ -741,17 +708,6 @@
     </div>
   </main>
 
-  <aside class="pane" id="pane" aria-label="Details">
-    <button type="button" class="pane-close" id="paneClose" aria-label="Close details">
-      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </button>
-    <section class="trend" id="trendPane" hidden aria-label="30-day cyberattack trend"></section>
-    <section class="detail" id="detail" aria-live="polite"></section>
-    <section class="deadlines">
-      <h2 class="pane-title">Next 14 days</h2>
-      <div class="dl-list" id="dlPane"></div>
-    </section>
-  </aside>
 </div>
 <div class="cl-pop" id="clPop" role="dialog" aria-label="Articles on this date" hidden></div>
 
@@ -902,7 +858,6 @@
       .sort((x, y) => x.date.localeCompare(y.date));
   }
   function sevColor(sev) { return SEVERITIES.includes(sev) ? `var(--sev-${sev})` : "var(--text-muted)"; }
-  function sevRank(a) { const i = SEVERITIES.indexOf(a.severity); return i === -1 ? 9 : i; }
   function orderOf(cat) { const i = CATEGORY_ORDER.indexOf(cat); return i === -1 ? 99 : i; }
   function isVuln(a) { return a.category === "Critical Vulnerabilities"; }
 
@@ -995,7 +950,7 @@
   function getFiltered() {
     // Most severe first, then most recently reported
     return filterItems(currentData.articles)
-      .sort((a, b) => sevRank(a) - sevRank(b) || (b.date || "").localeCompare(a.date || ""));
+      .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   }
 
 
@@ -1025,72 +980,57 @@
 
   function rowMeta(a) {
     return [
-      SEVERITIES.includes(a.severity) ? `<span class="sev sev-${a.severity}">${SEVERITY_LABEL[a.severity]}</span>` : "",
       a.region ? `<span>${esc(a.region)}</span>` : a.topic ? `<span>${esc(a.topic)}</span>` : "",
       `<span>${esc(a.source)}</span>`,
       `<span title="${esc(fmtFull(a.date))}">${esc(dayAgo(a.date))}</span>`
     ].filter(Boolean).join("");
   }
 
-  // One row per article: headline and a quiet meta line; the summary opens in the reading pane
+  // One row per article: headline and a quiet meta line; clicking the row shows its summary underneath
   function buildRow(a) {
     const row = document.createElement("article");
-    row.className = "row" + (seenUrls.has(a.url) ? " read" : "") + (a.url === selectedUrl ? " selected" : "");
+    row.className = "row" + (seenUrls.has(a.url) ? " read" : "");
     row.innerHTML = `
       <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
-      <div class="meta">${rowMeta(a)}</div>`;
+      <div class="meta">${rowMeta(a)}</div>
+      <div class="row-detail"></div>`;
     row.addEventListener("click", e => {
+      if (e.target.closest(".row-detail a")) return;                // "Open article"
+      if (e.target.closest(".row-detail") && getSelection().toString()) return;   // selecting summary text
       // Ctrl/Cmd/middle-click on the headline still opens the article itself
       if (e.target.closest("a") && (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1)) return;
       e.preventDefault();
-      openDetail(a);
+      toggleRow(a, row);
     });
+    if (openRows.has(a.url)) toggleRow(a, row, true);
     cardEls.set(a.url, row);
     return row;
   }
 
-  /* ---- Reading pane and deadlines ---- */
+  /* ---- Expanded rows and deadlines ---- */
   const DL = "Upcoming deadlines";               // pseudo-topic: the deadlines list in the main column
-  const pane = document.getElementById("pane");
-  const narrow = window.matchMedia("(max-width: 1279px)");
-  let selectedUrl = null;
+  const openRows = new Set();                    // rows showing their summary; kept across re-renders
 
-  function openDetail(a) {
-    selectedUrl = a.url;
-    markSeen(a.url);
-    cardEls.forEach((el, url) => {
-      el.classList.toggle("selected", url === a.url);
-      if (url === a.url) el.classList.add("read");
-    });
-    renderNav();
-    renderCounts();
-    renderDetail();
-    if (narrow.matches) togglePane(true);
-  }
-  function togglePane(open) {
-    pane.classList.toggle("open", open);
-    if (narrow.matches) scrim.hidden = !open && !side.classList.contains("open");
-  }
-  document.getElementById("paneClose").onclick = () => togglePane(false);
-
-  function renderDetail() {
-    const el = document.getElementById("detail");
-    const view = VIEW_OF(activeCategory);
-    if (activeCategory === DL || view === "vulns" || view === "skills") { el.innerHTML = ""; return; }
-    const a = currentData.articles.find(x => x.url === selectedUrl && x.category === activeCategory);
-    if (!a) { el.innerHTML = `<p class="detail-hint">Select a story to read its summary here.</p>`; return; }
+  function toggleRow(a, row, force) {
+    const open = force ?? !row.classList.contains("open");
+    row.classList.toggle("open", open);
+    if (!open) { openRows.delete(a.url); return; }
+    openRows.add(a.url);
     const dates = [
       a.occurredDate && a.occurredDate !== a.date ? { date: a.occurredDate, label: "Happened" } : null,
       ...upcoming(a)
     ].filter(Boolean);
-    el.innerHTML = `
-      <div class="meta">${rowMeta(a)}</div>
-      <h2>${esc(a.title)}</h2>
-      ${a.sector ? `<div class="meta"><span>${esc(a.sector)}</span></div>` : ""}
+    row.querySelector(".row-detail").innerHTML = `
       <p class="detail-sum">${esc(a.summary)}</p>
       ${dates.length ? `<ul class="detail-dates">${dates.map(m => `<li><time datetime="${esc(m.date)}">${esc(fmtDay(m.date))}</time><span>${esc(m.label)}${m.date >= todayISO() ? ` · ${esc(dayUntil(m.date))}` : ""}</span></li>`).join("")}</ul>` : ""}
       <a class="open-link" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Open article
         <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></a>`;
+    if (!seenUrls.has(a.url)) {
+      markSeen(a.url);
+      row.classList.add("read");
+      renderNav();
+      renderCounts();
+    }
   }
 
   // Dated milestones and CISA deadlines from the last 30 days of briefs, falling in the next `days` days
@@ -1139,7 +1079,8 @@
         if (activeCategory !== d.cat) { activeCategory = d.cat; render(); }
         focusCard(d.url, d.scan);
         const a = currentData.articles.find(x => x.url === d.url);
-        if (a && VIEW_OF(a.category) !== "vulns" && VIEW_OF(a.category) !== "skills") openDetail(a);
+        const el = cardEls.get(d.url);
+        if (a && el && el.classList.contains("row")) toggleRow(a, el, true);
       };
       host.appendChild(b);
     });
@@ -1171,37 +1112,38 @@
     if (!show) { host.innerHTML = ""; return; }
     const days = trendDays();
     if (days.length < 2) { host.innerHTML = ""; host.hidden = true; return; }
-    const cur = currentData.scanDate, weekStart = addDays(cur, -6);
+    const weekStart = addDays(currentData.scanDate, -6);
     const week = k => days.filter(r => r.d >= weekStart).reduce((n, r) => n + r[k], 0);
     host.innerHTML = `
-      <div class="trend-tiles">
-        <div class="trend-tile" style="--c:var(--trend-my)"><div class="k"><i></i>Malaysia</div><div class="v">${week("my")}</div><div class="s">new stories this week</div></div>
-        <div class="trend-tile" style="--c:var(--trend-os)"><div class="k"><i></i>Overseas</div><div class="v">${week("os")}</div><div class="s">new stories this week</div></div>
-      </div>
-      <div class="trend-cap"><span>New stories, ${days.length} days</span>
-        <span class="trend-legend"><span style="--c:var(--trend-my)"><i></i>MY</span><span style="--c:var(--trend-os)"><i></i>Overseas</span><span>solid = critical</span></span></div>`;
+      <div class="trend-tile" style="--c:var(--trend-my)"><div class="k"><i></i>Malaysia</div><div class="v">${week("my")}</div><div class="s">new stories this week</div></div>
+      <div class="trend-tile" style="--c:var(--trend-os)"><div class="k"><i></i>Overseas</div><div class="v">${week("os")}</div><div class="s">new stories this week</div></div>
+      <div class="trend-chart">
+        <div class="trend-cap"><span>New stories per day, ${days.length} days</span>
+          <span class="trend-legend"><span style="--c:var(--trend-my)"><i></i>Malaysia (above)</span><span style="--c:var(--trend-os)"><i></i>Overseas (below)</span></span></div>
+      </div>`;
+    const chart = host.querySelector(".trend-chart");
 
-    // Mirrored bars: Malaysia above the line, Overseas below; the solid part (anchored at the line) is critical
+    // Mirrored bars sized to the box: Malaysia above the line, Overseas below
     const NS = "http://www.w3.org/2000/svg";
     const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
-    const N = days.length, W = 348, L = 22, T = 4, B = 18, H = 170, mid = (H - B + T) / 2, half = mid - T - 2;
+    const N = days.length, W = Math.max(260, Math.round(chart.clientWidth - 24) || 600), L = 22, T = 2, B = 16, H = 104;
+    const mid = (H - B + T) / 2, half = mid - T - 2;
     const top = Math.max(1, ...days.map(r => Math.max(r.my, r.os))), bw = (W - L) / N, h = v => v / top * half;
-    const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `New cyberattack stories per day for ${N} days, Malaysia above the line and overseas below; critical stories solid` }, host);
+    const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `New cyberattack stories per day for ${N} days, Malaysia above the line and overseas below` }, chart);
     mk("text", { x: 0, y: T + 9 }, svg).textContent = "MY";
     mk("text", { x: 0, y: H - B - 2 }, svg).textContent = "OS";
     const si = days.findIndex(r => r.d === TREND_SWITCH);
     if (si > 0) mk("line", { x1: L + si * bw, x2: L + si * bw, y1: T, y2: H - B, stroke: "var(--border-strong)", "stroke-dasharray": "3 3" }, svg);
+    const gap = bw > 8 ? 2 : 1;
     const cols = days.map((r, i) => {
-      const g = mk("g", {}, svg), x = L + i * bw + 1, w = Math.max(1, bw - 2);
-      mk("rect", { x, y: mid - h(r.my) - 1, width: w, height: h(r.my), rx: 1.5, fill: "var(--trend-my)", opacity: 0.38 }, g);
-      if (r.myCrit) mk("rect", { x, y: mid - h(r.myCrit) - 1, width: w, height: h(r.myCrit), rx: 1.5, fill: "var(--trend-my)" }, g);
-      mk("rect", { x, y: mid + 1, width: w, height: h(r.os), rx: 1.5, fill: "var(--trend-os)", opacity: 0.38 }, g);
-      if (r.osCrit) mk("rect", { x, y: mid + 1, width: w, height: h(r.osCrit), rx: 1.5, fill: "var(--trend-os)" }, g);
+      const g = mk("g", {}, svg), x = L + i * bw + gap / 2, w = Math.max(1, bw - gap);
+      mk("rect", { x, y: mid - h(r.my) - 1, width: w, height: h(r.my), rx: 1.5, fill: "var(--trend-my)" }, g);
+      mk("rect", { x, y: mid + 1, width: w, height: h(r.os), rx: 1.5, fill: "var(--trend-os)" }, g);
       return g;
     });
     mk("line", { x1: L, x2: W, y1: mid, y2: mid, stroke: "var(--border-strong)" }, svg);
-    [0, Math.floor(N / 2), N - 1].forEach((i, k) =>
-      mk("text", { x: L + (i + 0.5) * bw, y: H - 4, "text-anchor": ["start", "middle", "end"][k] }, svg).textContent = fmtShort(days[i].d));
+    const ticks = W > 520 ? [0, 7, 14, 21, N - 1].filter(i => i < N) : [0, Math.floor(N / 2), N - 1];
+    ticks.forEach((i, k) => mk("text", { x: L + (i + 0.5) * bw, y: H - 3, "text-anchor": k === 0 ? "start" : k === ticks.length - 1 ? "end" : "middle" }, svg).textContent = fmtShort(days[i].d));
 
     // Hover / tap: highlight the day and show its numbers
     const tip = document.createElement("div");
@@ -1211,17 +1153,16 @@
     const show1 = e => {
       const pt = e.touches ? e.touches[0] : e, r = svg.getBoundingClientRect();
       const i = Math.max(0, Math.min(N - 1, Math.floor(((pt.clientX - r.left) * W / r.width - L) / bw)));
-      const d = days[i];
-      cols.forEach((g, k) => g.setAttribute("opacity", k === i ? 1 : 0.45));
-      tip.innerHTML = `<b>${esc(fmtDay(d.d))}</b>`
-        + `<div class="r"><span>Malaysia</span><b>${d.my} new${d.myCrit ? ` · ${d.myCrit} critical` : ""}</b></div>`
-        + `<div class="r"><span>Overseas</span><b>${d.os} new${d.osCrit ? ` · ${d.osCrit} critical` : ""}</b></div>`;
+      cols.forEach((g, k) => g.setAttribute("opacity", k === i ? 1 : 0.4));
+      tip.innerHTML = `<b>${esc(fmtDay(days[i].d))}</b>`
+        + `<div class="r"><span>Malaysia</span><b>${days[i].my} new</b></div>`
+        + `<div class="r"><span>Overseas</span><b>${days[i].os} new</b></div>`;
       tip.hidden = false;
       const hr = host.getBoundingClientRect();
       let left = pt.clientX - hr.left + 12;
       if (left + tip.offsetWidth > hr.width) left -= tip.offsetWidth + 24;
       tip.style.left = Math.max(0, left) + "px";
-      tip.style.top = (svg.getBoundingClientRect().top - hr.top + 4) + "px";
+      tip.style.top = (r.top - hr.top - 4) + "px";
     };
     const hide1 = () => { tip.hidden = true; cols.forEach(g => g.setAttribute("opacity", 1)); };
     svg.addEventListener("mousemove", show1);
@@ -1231,15 +1172,18 @@
 
     const det = document.createElement("details");
     det.innerHTML = `<summary>Show as table</summary><table><tr><th>Day</th><th>Malaysia</th><th>Overseas</th></tr>`
-      + days.slice().reverse().map(r => `<tr><td>${esc(fmtShort(r.d))}</td><td>${r.my}${r.myCrit ? ` (${r.myCrit} crit.)` : ""}</td><td>${r.os}${r.osCrit ? ` (${r.osCrit} crit.)` : ""}</td></tr>`).join("") + `</table>`;
-    host.appendChild(det);
+      + days.slice().reverse().map(r => `<tr><td>${esc(fmtShort(r.d))}</td><td>${r.my}</td><td>${r.os}</td></tr>`).join("") + `</table>`;
+    chart.appendChild(det);
   }
+  // Redraw at the new width when the window is resized
+  let trendTimer = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(trendTimer);
+    trendTimer = setTimeout(() => { if (currentData && activeCategory === "Cyberattacks") renderTrend(document.getElementById("trendMain")); }, 150);
+  });
 
   function renderPane() {
-    renderTrend(document.getElementById("trendPane"));
     renderTrend(document.getElementById("trendMain"));
-    renderDetail();
-    renderDeadlines(document.getElementById("dlPane"));
   }
 
   /* ---- CVE lifecycle ---- */
@@ -1308,7 +1252,7 @@
     lanes = filterItems(laneSource())
       .map(a => Object.assign(a, { _events: cveEvents(a) }))
       .filter(a => a._events.length)
-      .sort((p, q) => sevRank(p) - sevRank(q) || (q.kevAdded || q.date || "").localeCompare(p.kevAdded || p.date || ""));
+      .sort((p, q) => (q.kevAdded || q.date || "").localeCompare(p.kevAdded || p.date || ""));
 
     const head = `<div class="cl-hlabel">CVE · product</div>`;
     if (!lanes.length) {
@@ -1372,7 +1316,7 @@
 
     let html = head + `<div class="cl-axis">${axis}</div>`;
     lanes.forEach((a, li) => {
-      const c = sevColor(a.severity);
+      const c = "var(--cat-vuln)";
       // One marker per date; several events on a date share it
       const byDate = new Map();
       a._events.forEach(e => { if (!byDate.has(e.date)) byDate.set(e.date, []); byDate.get(e.date).push(e); });
@@ -1561,7 +1505,6 @@
       <div class="card-top">
         <div class="chips">
           <span class="badge critical-vulnerabilities">CVE</span>
-          ${SEVERITIES.includes(a.severity) ? `<span class="sev sev-${a.severity}">${SEVERITY_LABEL[a.severity]}</span>` : ""}
         </div>
       </div>
       <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
@@ -1665,17 +1608,16 @@
   const side = document.getElementById("side"), scrim = document.getElementById("scrim"), menuBtn = document.getElementById("menuBtn");
   function toggleSide(open) {
     side.classList.toggle("open", open);
-    scrim.hidden = !open && !pane.classList.contains("open");
+    scrim.hidden = !open;
     menuBtn.setAttribute("aria-expanded", String(open));
   }
   menuBtn.onclick = () => toggleSide(!side.classList.contains("open"));
-  scrim.onclick = () => { toggleSide(false); togglePane(false); };
+  scrim.onclick = () => toggleSide(false);
 
   function setTopic(cat) {
     activeCategory = cat;
     try { localStorage.setItem("myWatchTopic", cat); } catch (e) {}
     toggleSide(false);
-    togglePane(false);
     render();
     window.scrollTo(0, 0);
   }
@@ -1714,7 +1656,6 @@
     document.getElementById("topicTitle").textContent = activeCategory;
     ["newsSection", "vulnSection", "aiSection", "skillSection", "dlSection"].forEach(id =>
       document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection", deadlines: "dlSection" }[view]);
-    if (!currentData.articles.some(a => a.url === selectedUrl && a.category === activeCategory)) selectedUrl = null;
     if (isDl) {
       const n = renderDeadlines(document.getElementById("dlMain"));
       lastShown = null;
