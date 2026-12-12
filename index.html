@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="MY Watch">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Rubik:wght@400;600&family=Varela+Round&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -40,6 +40,8 @@
     --trend-my: #338ced;            /* Malaysia series (validated against the dark surface) */
     --trend-os: #e76624;            /* Overseas series */
     --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-headline: "Rubik", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;     /* story headlines */
+    --font-summary: "Varela Round", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; /* story summaries */
     --radius: 14px;
 
     /* Greeting band: sky by time of day (dark) */
@@ -187,7 +189,7 @@
     .rail-fold[open] .fold-hint .open, .rail-fold:not([open]) .fold-hint .close,
     .trend-chart[open] .fold-hint .open, .trend-chart:not([open]) .fold-hint .close { display: none; }
   }
-  .rail-item b { display: block; font-size: 0.88rem; line-height: 1.4; font-weight: 600; color: var(--text); }
+  .rail-item b { display: block; font-family: var(--font-headline); font-size: 0.9rem; line-height: 1.38; font-weight: 600; color: var(--text); }
   .rail-item:hover b { text-decoration: underline; text-underline-offset: 3px; }
   .rail-item .meta { margin-top: 4px; }
   .tag-breaking { display: inline-block; margin-bottom: 3px; font-size: 0.74rem; font-weight: 650; color: var(--unread); }
@@ -293,12 +295,12 @@
     background: var(--surface);
   }
   .story.read { border-left-color: var(--read); }
-  .story h3 { margin: 0; font-size: 0.95rem; line-height: 1.4; font-weight: 600; }
+  .story h3 { margin: 0; font-family: var(--font-headline); font-size: 0.98rem; line-height: 1.38; font-weight: 600; }
   .story h3 a { color: var(--text); text-decoration: none; }
   .story h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .story.read h3 { font-weight: 400; }
   .story.read h3 a { color: var(--text-muted); }
-  .story-sum { margin: 2px 0 0; font-size: 0.86rem; line-height: 1.55; color: var(--text-muted); }
+  .story-sum { margin: 2px 0 0; font-family: var(--font-summary); font-size: 0.86rem; line-height: 1.6; color: var(--text-muted); }
   .story-sum.clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .more-btn {
     align-self: flex-start; display: inline-flex; align-items: center; min-height: 24px; padding: 0;
@@ -591,12 +593,12 @@
   @keyframes cardflash { 0%, 35% { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,123,255,0.35); } }
   .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .card h3 { font-size: 1.04rem; margin: 0 0 8px; line-height: 1.36; text-wrap: balance; }
+  .card h3 { font-family: var(--font-headline); font-size: 1.04rem; font-weight: 600; margin: 0 0 8px; line-height: 1.36; text-wrap: balance; }
   .card h3 a { color: var(--text); text-decoration: none; }
   .card h3 a:hover { color: var(--accent); text-decoration: underline; }
   .src-line { font-size: 0.8rem; color: var(--text-dim); margin-bottom: 10px; display: flex; align-items: center; gap: 4px 6px; flex-wrap: wrap; }
   .src-line .sector { color: var(--text-muted); }
-  .card p.summary { margin: 0; font-size: 0.92rem; color: var(--text-muted); }
+  .card p.summary { margin: 0; font-family: var(--font-summary); font-size: 0.9rem; line-height: 1.6; color: var(--text-muted); }
   .vuln-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 18px 28px; margin-top: 2px; }
   .vuln-info, .vuln-actions { min-width: 0; }
   .vuln-facts { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
