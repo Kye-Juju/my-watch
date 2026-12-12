@@ -117,7 +117,7 @@
   .flag { color: var(--sev-medium); }
   .scrim { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,0.55); }
 
-  .main { min-width: 0; max-width: 1040px; padding: 22px max(24px, env(safe-area-inset-right, 0px)) 64px max(24px, env(safe-area-inset-left, 0px)); }
+  .main { min-width: 0; padding: 22px max(24px, env(safe-area-inset-right, 0px)) 64px max(24px, env(safe-area-inset-left, 0px)); }
   .head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; min-height: 38px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
   .head h1 { margin: 0; font-size: 1.2rem; font-weight: 650; letter-spacing: -0.01em; }
   .menu-btn {
@@ -139,6 +139,45 @@
   .spinner { width: 13px; height: 13px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.7s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
 
+  /* ---- Right pane: story details and upcoming deadlines ---- */
+  .pane {
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    display: flex; flex-direction: column; gap: 28px;
+    padding: 22px 22px 24px;
+    border-left: 1px solid var(--border);
+    background: var(--bg-0);
+  }
+  .pane-close { display: none; align-self: flex-end; width: 34px; height: 34px; padding: 0; place-items: center; border: 1px solid var(--border); border-radius: 8px; background: none; color: var(--text); cursor: pointer; }
+  .pane-title { margin: 0 0 10px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .detail:empty { display: none; }
+  .detail-hint { margin: 0; font-size: 0.85rem; color: var(--text-dim); }
+  .detail h2 { margin: 6px 0 8px; font-size: 1.08rem; line-height: 1.4; font-weight: 650; }
+  .detail-sum { margin: 14px 0 0; font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); }
+  .detail-dates { list-style: none; margin: 16px 0 0; padding: 12px 0 0; border-top: 1px solid var(--border); display: grid; gap: 8px; font-size: 0.82rem; color: var(--text-muted); }
+  .detail-dates li { display: flex; align-items: baseline; gap: 10px; }
+  .detail-dates time { flex: none; min-width: 92px; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+  .open-link {
+    display: inline-flex; align-items: center; gap: 6px; margin-top: 18px;
+    padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+    font-size: 0.85rem; color: var(--text); text-decoration: none;
+  }
+  .open-link:hover { border-color: var(--accent); }
+  .dl-list { display: flex; flex-direction: column; }
+  .dl-item {
+    font: inherit; text-align: left; cursor: pointer;
+    display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px;
+    padding: 10px 6px; border: 0; border-bottom: 1px solid var(--border); background: none; color: inherit;
+  }
+  .dl-item:hover { background: var(--surface-2); }
+  .dl-when { display: flex; flex-direction: column; font-size: 0.78rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+  .dl-when b { color: var(--text); font-weight: 600; }
+  .dl-when.soon b { color: var(--sev-high); }
+  .dl-what { display: flex; gap: 8px; align-items: baseline; font-size: 0.85rem; color: var(--text-muted); line-height: 1.4; }
+  .dl-what .swatch { flex: none; width: 7px; height: 7px; border-radius: 2px; background: var(--c); transform: translateY(-1px); }
+  .dl-empty { margin: 0; font-size: 0.85rem; color: var(--text-dim); }
+  .nav-dl { margin-top: 10px; }
+  #dlMain .dl-item { grid-template-columns: 110px minmax(0, 1fr); padding: 12px 6px; }
+
   /* ---- Labels shared by rows and cards ---- */
   .sev { font-size: 0.7rem; font-weight: 650; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
   .sev-critical { color: var(--sev-critical); }
@@ -154,22 +193,18 @@
   .group-head { margin: 26px 0 2px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
   .group-head b { margin-left: 6px; font-weight: 400; }
   .rows { margin-top: 6px; }
-  .row { position: relative; padding: 14px 4px 14px 18px; border-bottom: 1px solid var(--border); }
+  .row { position: relative; padding: 14px 10px 14px 18px; border-bottom: 1px solid var(--border); cursor: pointer; }
+  .row:hover { background: var(--surface-2); }
+  .row.selected { background: var(--surface); }
   .row::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 3px; border-radius: 2px; background: var(--unread); }
   .row.read::before { background: var(--read); }
   .row.flash { animation: flash 1.6s ease-out; }
   @keyframes flash { 0%, 35% { background: var(--accent-soft); } }
   .row h3 { margin: 0 0 4px; font-size: 0.97rem; line-height: 1.4; font-weight: 600; }
   .row h3 a { color: var(--text); text-decoration: none; }
+  .row h3 a:focus-visible { outline-offset: 4px; }
   .row h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .row.read h3 { font-weight: 500; }
-  .row-sum {
-    margin: 6px 0 0; font-size: 0.87rem; color: var(--text-muted);
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer;
-  }
-  .row-sum.open { display: block; }
-  .row-next { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 6px 0 0; font-size: 0.78rem; color: var(--text-muted); }
-  .row-next time { color: var(--text-dim); font-variant-numeric: tabular-nums; }
 
   /* ---- CVE lifecycle timeline ---- */
   .cl {
@@ -557,6 +592,22 @@
   footer { margin-top: 36px; color: var(--text-dim); font-size: 0.76rem; }
   .empty { margin-top: 20px; text-align: center; color: var(--text-muted); padding: 40px 20px; border: 1px dashed var(--border); border-radius: 10px; }
 
+  @media (min-width: 1280px) {
+    .layout { grid-template-columns: 236px minmax(0, 1fr) 380px; }
+    .nav-dl { display: none; }
+  }
+  @media (max-width: 1279px) {
+    .pane {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 60;
+      width: min(480px, 100vw); height: auto;
+      padding-top: calc(16px + env(safe-area-inset-top, 0px));
+      border-left: 1px solid var(--border-strong);
+      transform: translateX(100%); transition: transform 0.2s ease;
+    }
+    .pane.open { transform: none; }
+    .pane-close { display: inline-grid; }
+    .pane .deadlines { display: none; }
+  }
   @media (max-width: 860px) { .vuln-body { grid-template-columns: 1fr; } }
   @media (max-width: 899px) {
     .layout { display: block; }
@@ -575,7 +626,7 @@
     .cl-label { padding: 8px 10px 8px 12px; gap: 8px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .side, .cl-mk .kshape { transition: none; }
+    .side, .pane, .cl-mk .kshape { transition: none; }
     .row.flash, .card.flash { animation: none; outline: 2px solid var(--accent); }
   }
 </style>
@@ -635,6 +686,7 @@
     </section>
 
     <section id="aiSection" hidden><div id="aiRows"></div></section>
+      <section id="dlSection" hidden><div class="dl-list" id="dlMain"></div></section>
 
     <section id="skillSection" hidden>
       <div class="skill-bar">
@@ -656,6 +708,17 @@
       <footer id="footerNote"></footer>
     </div>
   </main>
+
+  <aside class="pane" id="pane" aria-label="Details">
+    <button type="button" class="pane-close" id="paneClose" aria-label="Close details">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <section class="detail" id="detail" aria-live="polite"></section>
+    <section class="deadlines">
+      <h2 class="pane-title">Next 14 days</h2>
+      <div class="dl-list" id="dlPane"></div>
+    </section>
+  </aside>
 </div>
 <div class="cl-pop" id="clPop" role="dialog" aria-label="Articles on this date" hidden></div>
 
@@ -861,7 +924,7 @@
   function renderNav() {
     const nav = document.getElementById("nav");
     const cats = [...new Set(currentData.articles.map(a => a.category))].sort((a, b) => orderOf(a) - orderOf(b));
-    if (!cats.includes(activeCategory)) activeCategory = cats[0] || "Cyberattacks";
+    if (activeCategory !== DL && !cats.includes(activeCategory)) activeCategory = cats[0] || "Cyberattacks";
     nav.innerHTML = "";
     cats.forEach(cat => {
       const list = currentData.articles.filter(a => a.category === cat);
@@ -876,6 +939,14 @@
       b.onclick = () => setTopic(cat);
       nav.appendChild(b);
     });
+    const dl = document.createElement("button");
+    dl.type = "button";
+    dl.className = "nav-item nav-dl";
+    if (activeCategory === DL) dl.setAttribute("aria-current", "page");
+    dl.style.setProperty("--c", "var(--text-muted)");
+    dl.innerHTML = `<i class="swatch"></i><span class="name">${DL}</span><span class="num">${upcomingDeadlines().length}</span>`;
+    dl.onclick = () => setTopic(DL);
+    nav.appendChild(dl);
   }
 
   function filterItems(list) {
@@ -919,28 +990,132 @@
     });
   }
 
-  function buildRow(a) {
-    const row = document.createElement("article");
-    row.className = "row" + (seenUrls.has(a.url) ? " read" : "");
-    const next = upcoming(a)[0];
-    const meta = [
+  function rowMeta(a) {
+    return [
       SEVERITIES.includes(a.severity) ? `<span class="sev sev-${a.severity}">${SEVERITY_LABEL[a.severity]}</span>` : "",
-      a.region ? `<span>${esc(a.region)}</span>` : "",
+      a.region ? `<span>${esc(a.region)}</span>` : a.topic ? `<span>${esc(a.topic)}</span>` : "",
       `<span>${esc(a.source)}</span>`,
       `<span title="${esc(fmtFull(a.date))}">${esc(dayAgo(a.date))}</span>`
     ].filter(Boolean).join("");
+  }
+
+  // One row per article: headline and a quiet meta line; the summary opens in the reading pane
+  function buildRow(a) {
+    const row = document.createElement("article");
+    row.className = "row" + (seenUrls.has(a.url) ? " read" : "") + (a.url === selectedUrl ? " selected" : "");
     row.innerHTML = `
       <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
-      <div class="meta">${meta}</div>
-      <p class="row-sum" tabindex="0" role="button" aria-expanded="false" title="Show the full summary">${esc(a.summary)}</p>
-      ${next ? `<p class="row-next"><span class="shape-next"></span><span>Next: ${esc(next.label)}</span><time datetime="${esc(next.date)}">${esc(fmtDay(next.date))} · ${dayUntil(next.date)}</time></p>` : ""}`;
-    const sum = row.querySelector(".row-sum");
-    const toggle = () => sum.setAttribute("aria-expanded", String(sum.classList.toggle("open")));
-    sum.addEventListener("click", toggle);
-    sum.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
-    row.querySelector("h3 a").addEventListener("click", () => { markSeen(a.url); row.classList.add("read"); renderNav(); renderCounts(); });
+      <div class="meta">${rowMeta(a)}</div>`;
+    row.addEventListener("click", e => {
+      // Ctrl/Cmd/middle-click on the headline still opens the article itself
+      if (e.target.closest("a") && (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1)) return;
+      e.preventDefault();
+      openDetail(a);
+    });
     cardEls.set(a.url, row);
     return row;
+  }
+
+  /* ---- Reading pane and deadlines ---- */
+  const DL = "Upcoming deadlines";               // pseudo-topic: the deadlines list in the main column
+  const pane = document.getElementById("pane");
+  const narrow = window.matchMedia("(max-width: 1279px)");
+  let selectedUrl = null;
+
+  function openDetail(a) {
+    selectedUrl = a.url;
+    markSeen(a.url);
+    cardEls.forEach((el, url) => {
+      el.classList.toggle("selected", url === a.url);
+      if (url === a.url) el.classList.add("read");
+    });
+    renderNav();
+    renderCounts();
+    renderDetail();
+    if (narrow.matches) togglePane(true);
+  }
+  function togglePane(open) {
+    pane.classList.toggle("open", open);
+    if (narrow.matches) scrim.hidden = !open && !side.classList.contains("open");
+  }
+  document.getElementById("paneClose").onclick = () => togglePane(false);
+
+  function renderDetail() {
+    const el = document.getElementById("detail");
+    const view = VIEW_OF(activeCategory);
+    if (activeCategory === DL || view === "vulns" || view === "skills") { el.innerHTML = ""; return; }
+    const a = currentData.articles.find(x => x.url === selectedUrl && x.category === activeCategory);
+    if (!a) { el.innerHTML = `<p class="detail-hint">Select a story to read its summary here.</p>`; return; }
+    const dates = [
+      a.occurredDate && a.occurredDate !== a.date ? { date: a.occurredDate, label: "Happened" } : null,
+      ...upcoming(a)
+    ].filter(Boolean);
+    el.innerHTML = `
+      <div class="meta">${rowMeta(a)}</div>
+      <h2>${esc(a.title)}</h2>
+      ${a.sector ? `<div class="meta"><span>${esc(a.sector)}</span></div>` : ""}
+      <p class="detail-sum">${esc(a.summary)}</p>
+      ${dates.length ? `<ul class="detail-dates">${dates.map(m => `<li><time datetime="${esc(m.date)}">${esc(fmtDay(m.date))}</time><span>${esc(m.label)}${m.date >= todayISO() ? ` · ${esc(dayUntil(m.date))}` : ""}</span></li>`).join("")}</ul>` : ""}
+      <a class="open-link" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Open article
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></a>`;
+  }
+
+  // Dated milestones and CISA deadlines from the last 30 days of briefs, falling in the next `days` days
+  function upcomingDeadlines(days = 14) {
+    const today = todayISO(), until = addDays(today, days), seen = new Map();
+    scans.filter(s => s.scanDate >= addDays(today, -30)).forEach(s => (s.articles || []).forEach(a => {
+      const ms = [...(a.milestones || [])];
+      if (isISO(a.kevDue)) ms.push({ date: a.kevDue, label: `CISA deadline: ${(a.cves || []).join(", ") || a.title}` });
+      ms.forEach(m => {
+        if (!isISO(m.date) || m.date < today || m.date > until || !m.label) return;
+        const key = m.date + "|" + String(m.label).toLowerCase().replace(/\W+/g, " ").trim();
+        if (!seen.has(key) || seen.get(key).scan < s.scanDate) seen.set(key, { date: m.date, label: m.label, cat: a.category, url: a.url, scan: s.scanDate });
+      });
+    }));
+    // Briefs word the same event differently ("Sarawak polling day" vs "Sarawak state election polling day"),
+    // and a KEV deadline often also appears as a milestone: on the same date, keep one entry per CVE and
+    // one per set of overlapping words, preferring the newest brief's wording
+    const STOP = new Set(["the", "and", "for", "with", "from", "into", "over", "after", "before", "deadline", "day"]);
+    const words = l => new Set((String(l).toLowerCase().match(/[a-z0-9-]{3,}/g) || []).filter(w => !STOP.has(w)));
+    const same = (x, y) => {
+      const cx = (x.label.match(/CVE-\d{4}-\d+/i) || [""])[0], cy = (y.label.match(/CVE-\d{4}-\d+/i) || [""])[0];
+      if (cx || cy) return cx.toLowerCase() === cy.toLowerCase();
+      const a = words(x.label), b = words(y.label);
+      const shared = [...a].filter(w => b.has(w)).length;
+      const small = Math.min(a.size, b.size);
+      return x.cat === y.cat && small > 0 && shared >= Math.min(3, small) && shared / small >= 0.5;
+    };
+    const out = [];
+    [...seen.values()].sort((x, y) => x.date.localeCompare(y.date) || y.scan.localeCompare(x.scan)).forEach(d => {
+      if (!out.some(k => k.date === d.date && same(k, d))) out.push(d);
+    });
+    return out;
+  }
+
+  function renderDeadlines(host) {
+    const list = upcomingDeadlines();
+    host.innerHTML = list.length ? "" : `<p class="dl-empty">Nothing due in the next 14 days.</p>`;
+    list.forEach(d => {
+      const days = dayDiff(todayISO(), d.date);
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "dl-item";
+      b.innerHTML = `<span class="dl-when${days <= 2 ? " soon" : ""}"><b>${esc(fmtShort(d.date))}</b><span>${esc(dayUntil(d.date))}</span></span>`
+        + `<span class="dl-what"><i class="swatch" style="--c:${CAT_COLOR[d.cat] || "var(--text-muted)"}"></i><span>${esc(d.label)}</span></span>`;
+      b.onclick = () => {
+        if (activeCategory !== d.cat) { activeCategory = d.cat; render(); }
+        focusCard(d.url, d.scan);
+        const a = currentData.articles.find(x => x.url === d.url);
+        if (a && VIEW_OF(a.category) !== "vulns" && VIEW_OF(a.category) !== "skills") openDetail(a);
+      };
+      host.appendChild(b);
+    });
+    return list.length;
+  }
+
+  function renderPane() {
+    renderDetail();
+    renderDeadlines(document.getElementById("dlPane"));
   }
 
   /* ---- CVE lifecycle ---- */
@@ -1366,16 +1541,17 @@
   const side = document.getElementById("side"), scrim = document.getElementById("scrim"), menuBtn = document.getElementById("menuBtn");
   function toggleSide(open) {
     side.classList.toggle("open", open);
-    scrim.hidden = !open;
+    scrim.hidden = !open && !pane.classList.contains("open");
     menuBtn.setAttribute("aria-expanded", String(open));
   }
   menuBtn.onclick = () => toggleSide(!side.classList.contains("open"));
-  scrim.onclick = () => toggleSide(false);
+  scrim.onclick = () => { toggleSide(false); togglePane(false); };
 
   function setTopic(cat) {
     activeCategory = cat;
     try { localStorage.setItem("myWatchTopic", cat); } catch (e) {}
     toggleSide(false);
+    togglePane(false);
     render();
     window.scrollTo(0, 0);
   }
@@ -1409,11 +1585,21 @@
     renderThreat();
     renderNav();
 
-    const view = VIEW_OF(activeCategory);
-    const [one, many] = LABEL[view];
+    const isDl = activeCategory === DL;
+    const view = isDl ? "deadlines" : VIEW_OF(activeCategory);
     document.getElementById("topicTitle").textContent = activeCategory;
-    ["newsSection", "vulnSection", "aiSection", "skillSection"].forEach(id =>
-      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection" }[view]);
+    ["newsSection", "vulnSection", "aiSection", "skillSection", "dlSection"].forEach(id =>
+      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection", deadlines: "dlSection" }[view]);
+    if (!currentData.articles.some(a => a.url === selectedUrl && a.category === activeCategory)) selectedUrl = null;
+    if (isDl) {
+      const n = renderDeadlines(document.getElementById("dlMain"));
+      lastShown = null;
+      document.getElementById("resultLine").textContent = `${n} in the next 14 days`;
+      document.getElementById("emptyState").hidden = true;
+      renderPane();
+      return;
+    }
+    const [one, many] = LABEL[view];
 
     const shown = view === "skills" ? skillSource() : getFiltered();
     const all = view === "skills" ? skillSource(true).length : shown.length;
@@ -1430,6 +1616,7 @@
     else if (view === "skills") renderSkills(shown);
     else renderRows(shown, "rows", "region-group");
     document.getElementById("emptyState").hidden = shown.length > 0;
+    renderPane();
 
     document.getElementById("footerNote").textContent =
       "Brief of " + fmtFull(currentData.scanDate) + " · updated around 7:35 AM and 7:35 PM Malaysia time";
