@@ -9,6 +9,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="MY Watch">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -36,6 +39,14 @@
     --read: #48d597;                /* read article marker */
     --trend-my: #338ced;            /* Malaysia series (validated against the dark surface) */
     --trend-os: #e76624;            /* Overseas series */
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --radius: 14px;
+
+    /* Greeting band: sky by time of day (dark) */
+    --sky-morning-1: #2a2f5e; --sky-morning-2: #5a3f62; --sky-morning-glow: #f2a66e;
+    --sky-day-1: #1d3561; --sky-day-2: #2b4f80; --sky-day-glow: #ffd27a;
+    --sky-evening-1: #141a3c; --sky-evening-2: #3a2a55; --sky-evening-glow: #f3e3b5;
+    --skyline: #0c1129; --skyline-2: #161d3d; --window: #ffcf7a;
 
     /* Topics */
     --cat-cyber: #38bdf8;
@@ -87,6 +98,10 @@
       --sev-medium-bg: rgba(138, 101, 0, 0.10); --sev-low-bg: rgba(23, 128, 61, 0.10);
       --k-disclosed: #4f46e5; --k-patched: #17803d; --k-exploited: #c8283d; --k-kev: #b4530b;
       --k-reported: #0369a1; --k-due: #8a6500; --k-event: #6d28d9;
+      --sky-morning-1: #fde3cf; --sky-morning-2: #e6e3f7; --sky-morning-glow: #f39a5b;
+      --sky-day-1: #dcebfb; --sky-day-2: #eef3fc; --sky-day-glow: #f7b733;
+      --sky-evening-1: #d9d4f2; --sky-evening-2: #f6d9d3; --sky-evening-glow: #8f86c9;
+      --skyline: #4b5578; --skyline-2: #8b94b4; --window: #ffe2a6;
     }
   }
   * { box-sizing: border-box; }
@@ -149,11 +164,11 @@
   .content { min-width: 0; }
   .rail {
     align-self: start; position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow-y: auto;
-    margin-top: 16px; padding: 14px 16px 4px;
-    border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2);
+    margin-top: 16px; padding: 16px 18px 6px;
+    border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-2);
   }
   .rail[hidden] { display: none; }
-  .rail h2 { margin: 0 0 4px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .rail h2 { margin: 0 0 4px; font-family: var(--font-display); font-size: 1.02rem; font-weight: 600; font-variation-settings: "SOFT" 100; color: var(--text); }
   .rail-item {
     font: inherit; display: block; width: 100%; padding: 11px 0; text-align: left;
     border: 0; border-top: 1px solid var(--border); background: none; color: inherit; cursor: pointer;
@@ -175,11 +190,39 @@
   .rail-item b { display: block; font-size: 0.88rem; line-height: 1.4; font-weight: 600; color: var(--text); }
   .rail-item:hover b { text-decoration: underline; text-underline-offset: 3px; }
   .rail-item .meta { margin-top: 4px; }
-  .tag-breaking { display: inline-block; margin-bottom: 3px; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--unread); }
+  .tag-breaking { display: inline-block; margin-bottom: 3px; font-size: 0.74rem; font-weight: 650; color: var(--unread); }
 
   .main { min-width: 0; padding: 20px max(24px, env(safe-area-inset-right, 0px)) 64px max(24px, env(safe-area-inset-left, 0px)); }
   .head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; min-height: 38px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
-  .head h1 { margin: 0; font-size: 1.2rem; font-weight: 650; letter-spacing: -0.01em; }
+  .head h1 { margin: 0; font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; letter-spacing: 0; font-variation-settings: "SOFT" 100; }
+
+  /* ---- Greeting band with a Kuala Lumpur skyline; the sky follows the time of day ---- */
+  .hero {
+    --s1: var(--sky-day-1); --s2: var(--sky-day-2); --glow: var(--sky-day-glow);
+    position: relative; overflow: hidden; display: flex; align-items: center; gap: 16px;
+    min-height: 128px; margin: 0 0 18px; padding: 20px 24px; border-radius: 18px;
+    background: linear-gradient(115deg, var(--s1) 0%, var(--s2) 100%);
+  }
+  .hero.morning { --s1: var(--sky-morning-1); --s2: var(--sky-morning-2); --glow: var(--sky-morning-glow); }
+  .hero.evening { --s1: var(--sky-evening-1); --s2: var(--sky-evening-2); --glow: var(--sky-evening-glow); }
+  .hero-text { position: relative; z-index: 1; max-width: 60ch; }
+  .hero-greet { margin: 0; font-family: var(--font-display); font-size: 1.75rem; line-height: 1.15; font-weight: 600; font-variation-settings: "SOFT" 100, "opsz" 72; color: var(--text); }
+  .hero-sub { margin: 6px 0 0; font-size: 0.92rem; line-height: 1.5; color: var(--text-muted); }
+  .hero-sub .short { display: none; }
+  .hero-art { position: absolute; right: 0; bottom: 0; width: min(46%, 420px); height: 100%; pointer-events: none; }
+  .hero-art svg { position: absolute; right: 0; bottom: 0; width: 100%; height: 100%; }
+  .hero .moon, .hero .stars, .hero .windows { display: none; }
+  .hero.evening .moon, .hero.evening .stars, .hero.evening .windows { display: inline; }
+  .hero.evening .sun { display: none; }
+  @media (max-width: 899px) {
+    .hero { min-height: 96px; padding: 16px 18px; border-radius: 16px; align-items: flex-start; }
+    .hero-sub .long { display: none; }
+    .hero-sub .short { display: inline; }
+    .hero-greet { font-size: 1.4rem; }
+    .hero-sub { font-size: 0.86rem; max-width: 62%; }
+    .hero-art { width: 52%; opacity: 0.85; }
+  }
+  .caught-up { display: inline-flex; align-items: center; gap: 6px; color: var(--read); }
   .result-line { margin-left: auto; display: flex; align-items: center; gap: 14px; font-size: 0.8rem; color: var(--text-dim); }
   .result-line .new-count { color: var(--unread); }
   .mark-read-btn {
@@ -208,13 +251,13 @@
   /* ---- 30-day cyberattack trend: weekly totals + mirrored bars ---- */
   .trend { position: relative; display: grid; grid-template-columns: 150px 150px minmax(0, 1fr); gap: 12px; margin: 16px 0 8px; }
   .trend[hidden] { display: none; }
-  .trend-tile { display: flex; flex-direction: column; justify-content: center; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; }
-  .trend-chart { min-width: 0; padding: 8px 12px 6px; border: 1px solid var(--border); border-radius: 10px; }
-  .trend-tile .k { display: flex; align-items: center; gap: 6px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .trend-tile { display: flex; flex-direction: column; justify-content: center; padding: 10px 14px; border: 1px solid var(--border); border-radius: var(--radius); }
+  .trend-chart { min-width: 0; padding: 8px 12px 6px; border: 1px solid var(--border); border-radius: var(--radius); }
+  .trend-tile .k { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
   .trend-tile .k i { width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
-  .trend-tile .v { margin-top: 2px; font-size: 1.6rem; font-weight: 650; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .trend-tile .v { margin-top: 2px; font-family: var(--font-display); font-size: 1.8rem; font-weight: 600; line-height: 1.15; font-variation-settings: "SOFT" 100; font-variant-numeric: lining-nums tabular-nums; }
   .trend-tile .s { font-size: 0.74rem; color: var(--text-dim); }
-  .trend-cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin: 0 0 4px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .trend-cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin: 0 0 4px; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
   .trend-legend { display: flex; gap: 12px; font-size: 0.74rem; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--text-muted); }
   .trend-legend i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; vertical-align: -1px; background: var(--c); }
   .trend svg { display: block; width: 100%; overflow: visible; touch-action: pan-y; }
@@ -240,13 +283,13 @@
   .shape-next { display: inline-block; flex: none; width: 7px; height: 7px; border: 1.5px solid var(--text-muted); border-radius: 1px; transform: rotate(45deg); }
 
   /* ---- Story boxes, three columns; the left edge is red until the article is opened, then green ---- */
-  .group-head { display: flex; align-items: center; gap: 8px; margin: 26px 0 0; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
-  .group-head i { width: 8px; height: 8px; border-radius: 2px; }
-  .group-head b { font-weight: 400; }
+  .group-head { display: flex; align-items: baseline; gap: 8px; margin: 30px 0 2px; font-family: var(--font-display); font-size: 1.08rem; font-weight: 600; font-variation-settings: "SOFT" 100; color: var(--text); }
+  .group-head i { width: 9px; height: 9px; border-radius: 50%; transform: translateY(-1px); }
+  .group-head b { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 0.78rem; font-weight: 400; color: var(--text-dim); }
   .stories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
   .story {
     display: flex; flex-direction: column; gap: 8px; min-width: 0;
-    padding: 14px 16px; border: 1px solid var(--border); border-left: 3px solid var(--unread); border-radius: 10px;
+    padding: 15px 17px; border: 1px solid var(--border); border-left: 3px solid var(--unread); border-radius: var(--radius);
     background: var(--surface);
   }
   .story.read { border-left-color: var(--read); }
@@ -538,7 +581,7 @@
     background: var(--surface);
     border: 1px solid var(--border);
     border-left: 3px solid var(--unread);
-    border-radius: 10px;
+    border-radius: var(--radius);
     padding: 16px 18px;
   }
   .card.read { border-left-color: var(--read); }
@@ -708,6 +751,49 @@
 
 <div class="layout">
   <main class="main">
+    <section class="hero" id="hero" aria-label="Today's brief">
+      <div class="hero-text">
+        <p class="hero-greet" id="heroGreet">Selamat datang</p>
+        <p class="hero-sub" id="heroSub">Loading the latest brief.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 128" preserveAspectRatio="xMaxYMax meet">
+          <defs>
+            <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="var(--glow)" stop-opacity="0.55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+            <mask id="crescent"><rect width="420" height="128" fill="#fff"/><circle cx="214" cy="34" r="13" fill="#000"/></mask>
+          </defs>
+          <circle class="sky-glow" cx="206" cy="40" r="46" fill="url(#glow)"/>
+          <circle class="sun" cx="206" cy="40" r="15" fill="var(--glow)"/>
+          <circle class="moon" cx="206" cy="40" r="14" fill="var(--glow)" mask="url(#crescent)"/>
+          <g class="stars" fill="var(--glow)">
+            <circle cx="120" cy="22" r="1.3"/><circle cx="160" cy="58" r="1"/><circle cx="262" cy="16" r="1.2"/>
+            <circle cx="330" cy="30" r="1"/><circle cx="380" cy="12" r="1.4"/><circle cx="96" cy="64" r="0.9"/>
+          </g>
+          <path d="M0 128 C 60 96, 120 104, 170 98 C 230 90, 300 102, 420 92 L420 128 Z" fill="var(--skyline-2)" opacity="0.7"/>
+          <g fill="var(--skyline)">
+            <rect x="150" y="96" width="18" height="32" rx="1.5"/><rect x="170" y="86" width="14" height="42" rx="1.5"/>
+            <rect x="186" y="100" width="20" height="28" rx="1.5"/><rect x="292" y="92" width="16" height="36" rx="1.5"/>
+            <rect x="372" y="98" width="24" height="30" rx="1.5"/><rect x="398" y="88" width="22" height="40" rx="1.5"/>
+            <!-- Petronas Twin Towers -->
+            <path d="M220 128 V58 L222 52 V44 L224 40 V34 L226 31 V20 L227 6 L228 20 V31 L230 34 V40 L232 44 V52 L234 58 V128 Z"/>
+            <path d="M246 128 V58 L248 52 V44 L250 40 V34 L252 31 V20 L253 6 L254 20 V31 L256 34 V40 L258 44 V52 L260 58 V128 Z"/>
+            <rect x="233" y="74" width="14" height="3" rx="1"/>
+            <path d="M236 77 L240 84 L244 77" fill="none" stroke="var(--skyline)" stroke-width="1.6"/>
+            <!-- KL Tower -->
+            <rect x="333" y="56" width="5" height="72" rx="1"/>
+            <ellipse cx="335.5" cy="52" rx="9" ry="6"/>
+            <rect x="334.6" y="24" width="1.8" height="24"/>
+          </g>
+          <g class="windows" fill="var(--window)">
+            <rect x="223" y="64" width="1.6" height="2.2"/><rect x="229" y="82" width="1.6" height="2.2"/><rect x="226" y="98" width="1.6" height="2.2"/>
+            <rect x="249" y="70" width="1.6" height="2.2"/><rect x="255" y="90" width="1.6" height="2.2"/><rect x="252" y="108" width="1.6" height="2.2"/>
+            <rect x="174" y="96" width="2" height="2.4"/><rect x="178" y="108" width="2" height="2.4"/><rect x="298" y="102" width="2" height="2.4"/>
+            <rect x="404" y="98" width="2" height="2.4"/><rect x="410" y="112" width="2" height="2.4"/><rect x="190" y="110" width="2" height="2.4"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
     <header class="head">
       <h1 id="topicTitle">MY Watch</h1>
       <div class="seg-switch view-toggle" id="viewToggle" role="group" aria-label="Layout" hidden>
@@ -1058,8 +1144,8 @@
 
 
   /* ---- Story boxes ---- */
-  const NEWS_GROUPS = ["Cyberattacks · Malaysia", "Cyberattacks · Overseas", "Law & Government"];
-  const newsGroup = a => a.category !== "Cyberattacks" ? a.category : a.region === "Malaysia" ? NEWS_GROUPS[0] : NEWS_GROUPS[1];
+  const NEWS_GROUPS = ["Cyberattacks in Malaysia", "Cyberattacks overseas", "Law & government"];
+  const newsGroup = a => a.category === "Law & Government" ? NEWS_GROUPS[2] : a.category !== "Cyberattacks" ? a.category : a.region === "Malaysia" ? NEWS_GROUPS[0] : NEWS_GROUPS[1];
   function renderRows(list, hostId, groupOf, order = []) {
     const host = document.getElementById(hostId);
     host.innerHTML = "";
@@ -1700,7 +1786,8 @@
     const unread = shown.filter(a => !seenUrls.has(a.url));
     const resultEl = document.getElementById("resultLine");
     resultEl.innerHTML = `<span>${shown.length === all ? "" : `${shown.length} of `}${all} ${all === 1 ? one : many}`
-      + (unread.length ? ` · <span class="new-count">${unread.length} unread</span>` : "") + `</span>`;
+      + (unread.length ? ` · <span class="new-count">${unread.length} unread</span>` : "") + `</span>`
+      + (!unread.length && all ? `<span class="caught-up"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>All caught up</span>` : "");
     if (unread.length) {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -1711,6 +1798,27 @@
     }
   }
 
+  // Greeting band: a Malay greeting for the time of day and a one-line summary of the brief
+  function renderHero() {
+    const h = new Date().getHours(), hero = document.getElementById("hero");
+    const [greet, part, sky] = h < 5 ? ["Selamat malam", "late-night", "evening"] : h < 12 ? ["Selamat pagi", "morning", "morning"]
+      : h < 15 ? ["Selamat tengah hari", "midday", "day"] : h < 19 ? ["Selamat petang", "afternoon", "day"] : ["Selamat malam", "evening", "evening"];
+    hero.className = "hero " + sky;
+    document.getElementById("heroGreet").textContent = greet;
+    const count = c => currentData.articles.filter(a => a.category === c).length;
+    const unread = currentData.articles.filter(a => !seenUrls.has(a.url)).length;
+    const latest = currentData === scans[0];
+    const day = parseISO(currentData.scanDate).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" });
+    const parts = [[count("Cyberattacks"), "cyberattack stories"], [count("Law & Government"), "on law and government"], [count("Critical Vulnerabilities"), "CVEs to watch"], [count("AI Developments"), "AI developments"]]
+      .filter(([n]) => n).map(([n, w]) => `${n} ${w}`);
+    const list = parts.length > 1 ? parts.slice(0, -1).join(", ") + " and " + parts[parts.length - 1] : parts.join("");
+    const long = (latest ? `Your ${part} brief for ${day} has ${list}.` : `You're reading the brief from ${day}: ${list}.`)
+      + (unread ? ` ${unread} still unread.` : " You've read everything.");
+    const short = (latest ? `${part[0].toUpperCase() + part.slice(1)} brief` : `Brief from ${parseISO(currentData.scanDate).toLocaleDateString(undefined, { day: "numeric", month: "short" })}`)
+      + (unread ? `, ${unread} unread` : ", all read");
+    document.getElementById("heroSub").innerHTML = `<span class="long">${esc(long)}</span><span class="short">${esc(short)}</span>`;
+  }
+
   function render() {
     if (!currentData) return;
     hidePop();
@@ -1718,6 +1826,7 @@
     renderScanline();
     renderThreat();
     renderNav();
+    renderHero();
 
     const view = VIEW_OF(activeCategory);
     document.getElementById("topicTitle").textContent = activeCategory;
