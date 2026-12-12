@@ -29,7 +29,9 @@
     --text-dim: #64708f;
     --accent: #2f7bff;
     --accent-soft: rgba(47,123,255,0.16);
-    --shadow: 0 2px 4px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.28);
+    --shadow: none;
+    --unread: #ff5a6e;              /* unread article marker */
+    --read: #48d597;                /* read article marker */
 
     /* Topics */
     --cat-cyber: #38bdf8;
@@ -66,314 +68,108 @@
   [hidden] { display: none !important; }
   body {
     margin: 0;
-    font-size: 16px;
-    background-color: var(--bg-0);
+    font-size: 15px;
+    background: var(--bg-0);
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.45;
-    background:
-      radial-gradient(1200px 600px at 50% -260px, var(--bg-glow) 0%, rgba(28,58,138,0) 60%),
-      linear-gradient(180deg, #0b1330 0%, var(--bg-0) 340px);
-    background-attachment: fixed;
-    min-height: 100%;
+    line-height: 1.5;
   }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .wrap {
-    padding: 28px max(16px, env(safe-area-inset-right, 0px)) 72px max(16px, env(safe-area-inset-left, 0px));
+  select {
+    font: inherit; font-size: 0.84rem; width: 100%;
+    padding: 7px 10px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
   }
 
-  /* Top bar: search, date and topic filters */
-  .topbar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px 16px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid var(--border);
+  /* ---- Layout: topic sidebar + content ---- */
+  .layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+  .side {
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    display: flex; flex-direction: column; gap: 22px;
+    padding: 22px 12px 18px;
+    border-right: 1px solid var(--border);
+    background: var(--bg-0);
   }
-  .brand { display: flex; align-items: center; gap: 10px; margin-right: 8px; }
-  .brand .dot {
-    width: 26px; height: 26px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, #3b82f6, #1e40af);
-    box-shadow: 0 0 18px rgba(47,123,255,0.6);
+  .brand { display: flex; align-items: center; gap: 10px; padding: 0 10px; }
+  .brand .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+  .brand-name { font-weight: 650; font-size: 0.95rem; letter-spacing: 0.02em; }
+  .nav { display: flex; flex-direction: column; gap: 2px; }
+  .nav-item {
+    font: inherit; font-size: 0.9rem;
+    display: flex; align-items: center; gap: 10px;
+    width: 100%; padding: 9px 10px;
+    border: 0; border-radius: 8px; background: none;
+    color: var(--text-muted); text-align: left; cursor: pointer;
   }
-  .brand-name { font-weight: 700; font-size: 1.05rem; letter-spacing: 0.02em; }
-  select, input[type="search"] {
-    font: inherit;
-    padding: 10px 14px;
-    border-radius: 10px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text);
-    outline: none;
-  }
-  select:focus, input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-  input[type="search"]::placeholder { color: var(--text-dim); }
-  .topbar input[type="search"] { flex: 1 1 280px; min-width: 0; }
-  .topbar select { flex: 0 1 auto; max-width: 100%; }
-  .topbar input:disabled, .topbar select:disabled { opacity: 0.5; }
-
-  .tabs { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
-  .tabs:empty { display: none; }
-  .tab {
-    font: inherit;
-    font-size: 0.86rem;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    padding: 8px 15px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text-muted);
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease;
-  }
-  .tab:hover { background: var(--surface-hover); color: var(--text); }
-  .tab .count { color: var(--text-dim); font-variant-numeric: tabular-nums; font-size: 0.8rem; }
-  .tab.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; box-shadow: 0 4px 14px rgba(47,123,255,0.4); }
-  .tab.active .count { color: rgba(255,255,255,0.8); }
-
-  /* Header */
-  .page-head { margin-top: 26px; }
-  h1 { font-size: 1.7rem; margin: 0 0 6px; letter-spacing: -0.01em; text-wrap: balance; }
-  .subtitle { margin: 0; color: var(--text-muted); font-size: 0.94rem; max-width: 70ch; }
-  .scanline {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 14px;
-    margin-top: 12px;
-    font-size: 0.84rem;
-    color: var(--text-muted);
-  }
+  .nav-item:hover { background: var(--surface); color: var(--text); }
+  .nav-item[aria-current="page"] { background: var(--surface); color: var(--text); font-weight: 600; }
+  .nav-item .swatch { flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
+  .nav-item .name { flex: 1; min-width: 0; }
+  .nav-item .num { font-size: 0.78rem; color: var(--text-dim); font-weight: 400; font-variant-numeric: tabular-nums; }
+  .nav-item .num.has-unread { color: var(--unread); }
+  .side-foot { margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding: 0 10px; font-size: 0.76rem; color: var(--text-dim); }
+  .side-foot b { color: var(--text-muted); font-weight: 600; }
+  .side-foot a { color: inherit; }
+  .scanline { display: flex; flex-direction: column; gap: 3px; }
   .scanline:empty { display: none; }
-  .scanline .item { display: inline-flex; align-items: center; gap: 7px; }
-  .scanline b { color: var(--text); font-weight: 600; }
-  .scanline .rel { color: var(--text-dim); }
-  .scanline .live { width: 8px; height: 8px; border-radius: 50%; background: var(--sev-low); box-shadow: 0 0 0 3px var(--sev-low-bg); }
-  .scanline .live.stale { background: var(--sev-medium); box-shadow: 0 0 0 3px var(--sev-medium-bg); }
-  .flag {
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 2px 9px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    color: var(--text-muted);
-    background: var(--surface-2);
-  }
-  .flag.warn { color: var(--sev-medium); border-color: transparent; background: var(--sev-medium-bg); }
-  .scanline a { color: var(--accent); }
+  .scanline .live { display: inline-block; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; background: var(--read); vertical-align: 1px; }
+  .scanline .live.stale { background: var(--sev-medium); }
+  .flag { color: var(--sev-medium); }
+  .scrim { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,0.55); }
 
-  .status {
-    margin-top: 26px;
-    padding: 48px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    text-align: center;
-    color: var(--text-muted);
-    background: var(--surface);
-    border: 1px dashed var(--border);
-    border-radius: 16px;
+  .main { min-width: 0; max-width: 1040px; padding: 22px max(24px, env(safe-area-inset-right, 0px)) 64px max(24px, env(safe-area-inset-left, 0px)); }
+  .head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; min-height: 38px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .head h1 { margin: 0; font-size: 1.2rem; font-weight: 650; letter-spacing: -0.01em; }
+  .menu-btn {
+    display: none; flex: none; place-items: center;
+    width: 36px; height: 36px; padding: 0;
+    border: 1px solid var(--border); border-radius: 8px; background: none; color: var(--text); cursor: pointer;
   }
-  .status strong { color: var(--text); font-size: 1rem; }
-  .status p { margin: 0; max-width: 46ch; font-size: 0.9rem; }
-  .spinner {
-    width: 13px; height: 13px;
-    border: 2px solid var(--border);
-    border-top-color: var(--accent);
-    border-radius: 50%;
-    animation: spin 0.7s linear infinite;
+  .result-line { margin-left: auto; display: flex; align-items: center; gap: 14px; font-size: 0.8rem; color: var(--text-dim); }
+  .result-line .new-count { color: var(--unread); }
+  .mark-read-btn {
+    font: inherit; font-size: 0.8rem; padding: 0; border: 0; background: none;
+    color: var(--text-muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
   }
+  .mark-read-btn:hover { color: var(--text); }
+
+  .status { margin-top: 28px; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; color: var(--text-muted); }
+  .status strong { color: var(--text); font-weight: 600; }
+  .status p { margin: 0; max-width: 46ch; font-size: 0.88rem; }
+  .spinner { width: 13px; height: 13px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.7s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
 
-  /* Severity bar */
-  .sevbar { margin-top: 22px; }
-  .sevbar-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 8px; }
-  .sevbar-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
-  .sevbar-label b { margin-left: 8px; color: var(--text); font-variant-numeric: tabular-nums; }
-  .sev-threat { font-size: 0.8rem; color: var(--text-muted); text-decoration: none; }
-  a.sev-threat:hover { text-decoration: underline; }
-  .sevbar-track { display: flex; gap: 3px; height: 24px; border-radius: 7px; overflow: hidden; }
-  .sevbar-track .seg {
-    display: flex; align-items: center; justify-content: center;
-    min-width: 30px;
-    font-size: 0.76rem; font-weight: 800;
-    color: var(--bg-0);
-    font-variant-numeric: tabular-nums;
-  }
-  .sevbar-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; font-size: 0.78rem; color: var(--text-muted); }
-  .sevbar-legend span { display: inline-flex; align-items: center; gap: 6px; }
-  .sevbar-legend i { width: 8px; height: 8px; border-radius: 50%; }
-  .sevbar-empty { margin: 0; font-size: 0.84rem; color: var(--text-dim); }
+  /* ---- Labels shared by rows and cards ---- */
+  .sev { font-size: 0.7rem; font-weight: 650; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
+  .sev-critical { color: var(--sev-critical); }
+  .sev-high { color: var(--sev-high); }
+  .sev-medium { color: var(--sev-medium); }
+  .sev-low { color: var(--sev-low); }
+  .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 0; font-size: 0.78rem; color: var(--text-dim); min-width: 0; }
+  .meta > * { overflow-wrap: anywhere; }
+  .meta > * + *::before { content: "·"; margin: 0 7px; color: var(--text-dim); font-weight: 400; }
+  .shape-next { display: inline-block; flex: none; width: 7px; height: 7px; border: 1.5px solid var(--text-muted); border-radius: 1px; transform: rotate(45deg); }
 
-  /* View switch */
-  .views { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
-  .view-btn {
-    font: inherit;
-    text-align: left;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding: 14px 18px;
-    border-radius: 14px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text-muted);
-    cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease;
-  }
-  .view-btn:hover { background: var(--surface-hover); border-color: var(--border-strong); }
-  .view-title { font-size: 1rem; font-weight: 700; color: var(--text); }
-  .view-count { font-size: 0.8rem; }
-  .view-btn.active { background: var(--accent); border-color: var(--accent); color: rgba(255,255,255,0.85); box-shadow: 0 4px 14px rgba(47,123,255,0.4); }
-  .view-btn.active .view-title { color: #fff; }
-
-  .result-line {
-    margin: 18px 0 0;
-    font-size: 0.82rem;
-    color: var(--text-dim);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 26px;
-  }
-  .result-line .new-count { color: var(--accent); font-weight: 600; }
-  .mark-read-btn {
-    font: inherit;
-    font-size: 0.78rem;
-    margin-left: auto;
-    padding: 5px 12px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text-muted);
-    cursor: pointer;
-  }
-  .mark-read-btn:hover { color: var(--text); border-color: var(--accent); }
-
-  /* Chips shared by rows and cards */
-  .badge, .sev {
-    font-size: 0.66rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    padding: 3px 9px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-  .badge.critical-vulnerabilities { color: var(--cat-vuln); background: var(--cat-vuln-bg); }
-  .sev { display: inline-flex; align-items: center; gap: 5px; }
-  .sev::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-  .sev-critical { color: var(--sev-critical); background: var(--sev-critical-bg); }
-  .sev-high { color: var(--sev-high); background: var(--sev-high-bg); }
-  .sev-medium { color: var(--sev-medium); background: var(--sev-medium-bg); }
-  .sev-low { color: var(--sev-low); background: var(--sev-low-bg); }
-  .region {
-    font-size: 0.68rem;
-    font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    color: var(--text-muted);
-    white-space: nowrap;
-  }
-  .region.overseas { color: var(--text); border-color: var(--border-strong); background: var(--surface-2); }
-  .new-pill {
-    font-size: 0.6rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #fff;
-    background: var(--accent);
-    padding: 2px 8px;
-    border-radius: 999px;
-    box-shadow: 0 2px 8px rgba(47,123,255,0.45);
-  }
-  .shape-next {
-    display: inline-block; flex: none;
-    width: 8px; height: 8px;
-    border: 2px solid var(--text-muted);
-    border-radius: 1px;
-    transform: rotate(45deg);
-  }
-
-  /* ---- News: one row per article ---- */
-  .group-head {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    margin: 22px 0 10px;
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-muted);
-  }
-  .group-head i { width: 9px; height: 9px; border-radius: 50%; }
-  .group-head b { color: var(--text-dim); font-weight: 600; }
-  .rows {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    box-shadow: var(--shadow);
-    overflow: hidden;
-  }
-  .row {
-    position: relative;
-    display: grid;
-    grid-template-columns: 132px minmax(0, 1fr) clamp(150px, 16vw, 220px);
-    gap: 6px 24px;
-    padding: 14px 20px 14px 24px;
-    border-top: 1px solid var(--border);
-    transition: background 0.15s ease;
-  }
-  .row:first-child { border-top: 0; }
-  .row::before {
-    content: "";
-    position: absolute;
-    left: 0; top: 0; bottom: 0;
-    width: 3px;
-    background: var(--c);
-  }
-  .row:hover { background: var(--surface-hover); }
+  /* ---- Rows: one per article; the left bar is red until read, then green ---- */
+  .group-head { margin: 26px 0 2px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .group-head b { margin-left: 6px; font-weight: 400; }
+  .rows { margin-top: 6px; }
+  .row { position: relative; padding: 14px 4px 14px 18px; border-bottom: 1px solid var(--border); }
+  .row::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 3px; border-radius: 2px; background: var(--unread); }
+  .row.read::before { background: var(--read); }
   .row.flash { animation: flash 1.6s ease-out; }
   @keyframes flash { 0%, 35% { background: var(--accent-soft); } }
-  .row-tags { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 2px; }
-  .row-main { min-width: 0; }
-  .row h3 { margin: 0 0 4px; font-size: 0.98rem; line-height: 1.38; font-weight: 600; }
-  .row.is-new h3 { font-weight: 700; }
+  .row h3 { margin: 0 0 4px; font-size: 0.97rem; line-height: 1.4; font-weight: 600; }
   .row h3 a { color: var(--text); text-decoration: none; }
-  .row h3 a:hover { color: var(--accent); text-decoration: underline; }
+  .row h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .row.read h3 { font-weight: 500; }
   .row-sum {
-    margin: 0;
-    font-size: 0.87rem;
-    color: var(--text-muted);
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    cursor: pointer;
+    margin: 6px 0 0; font-size: 0.87rem; color: var(--text-muted);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer;
   }
   .row-sum.open { display: block; }
-  .row-next { display: flex; align-items: center; gap: 8px; margin: 6px 0 0; font-size: 0.78rem; color: var(--text-muted); }
+  .row-next { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 6px 0 0; font-size: 0.78rem; color: var(--text-muted); }
   .row-next time { color: var(--text-dim); font-variant-numeric: tabular-nums; }
-  .row-side {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 2px;
-    text-align: right;
-    font-size: 0.78rem;
-    color: var(--text-dim);
-    font-variant-numeric: tabular-nums;
-    min-width: 0;
-  }
-  .row-side .src { color: var(--text-muted); font-weight: 600; }
-  .row-side span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
   /* ---- CVE lifecycle timeline ---- */
   .cl {
@@ -639,13 +435,13 @@
     position: relative;
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 18px 20px;
-    box-shadow: var(--shadow);
+    border-left: 3px solid var(--unread);
+    border-radius: 10px;
+    padding: 16px 18px;
   }
-  .card.is-new { border-color: rgba(47,123,255,0.5); }
+  .card.read { border-left-color: var(--read); }
   .card.flash { animation: cardflash 1.6s ease-out; }
-  @keyframes cardflash { 0%, 35% { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,123,255,0.35), var(--shadow); } }
+  @keyframes cardflash { 0%, 35% { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,123,255,0.35); } }
   .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .card h3 { font-size: 1.04rem; margin: 0 0 8px; line-height: 1.36; text-wrap: balance; }
@@ -758,77 +554,64 @@
   .skill-why b { color: var(--cat-skill); font-weight: 600; }
   .caution { margin: 10px 0 0; font-size: 0.8rem; color: var(--text-muted); padding-left: 10px; border-left: 2px solid var(--sev-medium); }
 
-  footer { margin-top: 44px; color: var(--text-dim); font-size: 0.8rem; text-align: center; }
+  footer { margin-top: 36px; color: var(--text-dim); font-size: 0.76rem; }
+  .empty { margin-top: 20px; text-align: center; color: var(--text-muted); padding: 40px 20px; border: 1px dashed var(--border); border-radius: 10px; }
 
   @media (max-width: 860px) { .vuln-body { grid-template-columns: 1fr; } }
-  @media (max-width: 760px) {
-    .wrap { padding-top: 20px; }
-    .row { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 14px 16px 14px 20px; }
-    .row-tags { flex-direction: row; flex-wrap: wrap; align-items: center; }
-    .row-side { flex-direction: row; flex-wrap: wrap; align-items: center; text-align: left; gap: 2px 12px; }
+  @media (max-width: 899px) {
+    .layout { display: block; }
+    .side {
+      position: fixed; inset: 0 auto 0 0; z-index: 50;
+      width: min(280px, 84vw); height: auto;
+      padding-top: calc(22px + env(safe-area-inset-top, 0px));
+      transform: translateX(-100%); transition: transform 0.2s ease;
+    }
+    .side.open { transform: none; }
+    .menu-btn { display: inline-grid; }
+    .main { padding: 0 16px 56px; }
+    .head { position: sticky; top: 0; z-index: 20; background: var(--bg-0); padding: 12px 0; }
+    .result-line { margin-left: 0; width: 100%; }
     .cl-grid { --cl-label: 148px; grid-template-columns: var(--cl-label) minmax(560px, 1fr); }
     .cl-label { padding: 8px 10px 8px 12px; gap: 8px; }
   }
-  @media (max-width: 980px) { .views { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 520px) { h1 { font-size: 1.45rem; } .view-btn { padding: 12px 14px; } .view-title { font-size: 0.92rem; } }
   @media (prefers-reduced-motion: reduce) {
-    .tab, .view-btn, .row, .cl-mk .kshape { transition: none; }
+    .side, .cl-mk .kshape { transition: none; }
     .row.flash, .card.flash { animation: none; outline: 2px solid var(--accent); }
   }
 </style>
 
 </head><body>
-<div class="wrap">
-  <div class="topbar">
-    <div class="brand">
-      <div class="dot"></div>
-      <span class="brand-name">MY Watch</span>
+<div class="layout">
+  <aside class="side" id="side" aria-label="Topics">
+    <div class="brand"><div class="dot"></div><span class="brand-name">MY Watch</span></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <select id="dateSelect" aria-label="Brief date" disabled></select>
+      <div class="scanline" id="scanline" aria-live="polite"></div>
+      <div id="threat"></div>
     </div>
-    <input type="search" id="searchBox" placeholder="Search headlines, CVEs, sectors and summaries…" aria-label="Search articles" disabled>
-    <select id="dateSelect" aria-label="Select brief date" disabled></select>
-  </div>
-  <div class="tabs" id="tabs" role="tablist" aria-label="Filter by topic"></div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
 
-  <header class="page-head">
-    <h1>Malaysia Cyber &amp; Governance Watch</h1>
-    <p class="subtitle">Daily brief on cyberattacks in Malaysia and overseas, critical Malaysian law &amp; government developments, and exploited vulnerabilities with suggested XSOAR/XSIAM response.</p>
-    <div class="scanline" id="scanline" aria-live="polite"></div>
-  </header>
+  <main class="main">
+    <header class="head">
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Show topics" aria-expanded="false" aria-controls="side">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4.5h14M2 9h14M2 13.5h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <h1 id="topicTitle">MY Watch</h1>
+      <div class="result-line" id="resultLine" aria-live="polite"></div>
+    </header>
 
-  <div class="status" id="status" role="status">
-    <span class="spinner"></span>
-    <strong>Loading the latest brief…</strong>
-    <p>New briefs arrive around 7:35 AM and 7:35 PM Malaysia time.</p>
-  </div>
-
-  <div id="app" hidden>
-    <div class="sevbar" id="sevbar"></div>
-
-    <div class="views" role="tablist" aria-label="Choose which articles to show">
-      <button type="button" class="view-btn active" id="viewNews" role="tab" aria-selected="true" aria-controls="newsSection">
-        <span class="view-title">Cyberattacks &amp; government news</span>
-        <span class="view-count" id="newsCount"></span>
-      </button>
-      <button type="button" class="view-btn" id="viewVulns" role="tab" aria-selected="false" aria-controls="vulnSection">
-        <span class="view-title">CVEs &amp; SOAR suggestions</span>
-        <span class="view-count" id="vulnCount"></span>
-      </button>
-      <button type="button" class="view-btn" id="viewAi" role="tab" aria-selected="false" aria-controls="aiSection">
-        <span class="view-title">AI developments</span>
-        <span class="view-count" id="aiCount"></span>
-      </button>
-      <button type="button" class="view-btn" id="viewSkills" role="tab" aria-selected="false" aria-controls="skillSection">
-        <span class="view-title">AI skills &amp; tools</span>
-        <span class="view-count" id="skillCount"></span>
-      </button>
+    <div class="status" id="status" role="status">
+      <span class="spinner"></span>
+      <strong>Loading the latest brief…</strong>
+      <p>New briefs arrive around 7:35 AM and 7:35 PM Malaysia time.</p>
     </div>
-    <div class="result-line" id="resultLine" aria-live="polite"></div>
 
-    <section id="newsSection" role="tabpanel" aria-labelledby="viewNews">
-      <div id="rows"></div>
-    </section>
+    <div id="app" hidden>
+      <section id="newsSection"><div id="rows"></div></section>
 
-    <section id="vulnSection" role="tabpanel" aria-labelledby="viewVulns" hidden>
+    <section id="vulnSection" hidden>
       <section class="cl" aria-labelledby="clTitle">
         <div class="cl-head">
           <div>
@@ -851,11 +634,9 @@
       <div class="vulns" id="vulns"></div>
     </section>
 
-    <section id="aiSection" role="tabpanel" aria-labelledby="viewAi" hidden>
-      <div id="aiRows"></div>
-    </section>
+    <section id="aiSection" hidden><div id="aiRows"></div></section>
 
-    <section id="skillSection" role="tabpanel" aria-labelledby="viewSkills" hidden>
+    <section id="skillSection" hidden>
       <div class="skill-bar">
         <div class="seg-switch" role="group" aria-label="Filter by tool" id="skillTools">
           <button type="button" data-tool="All" aria-pressed="true">All tools</button>
@@ -871,9 +652,10 @@
       <div class="skills" id="skills"></div>
     </section>
 
-    <div class="empty" id="emptyState" hidden>No articles match your filters.<br><button type="button" id="clearBtn">Clear filters</button></div>
-    <footer id="footerNote"></footer>
-  </div>
+    <div class="empty" id="emptyState" hidden>Nothing here in this brief.</div>
+      <footer id="footerNote"></footer>
+    </div>
+  </main>
 </div>
 <div class="cl-pop" id="clPop" role="dialog" aria-label="Articles on this date" hidden></div>
 
@@ -891,13 +673,6 @@
   };
   // Which of the four views each category lives in
   const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "AI Skills & Tools": "skills" })[c] || "news";
-  const VIEW_META = {
-    news: { btn: "viewNews", sec: "newsSection", count: "newsCount", one: "story", many: "stories" },
-    vulns: { btn: "viewVulns", sec: "vulnSection", count: "vulnCount", one: "CVE entry", many: "CVE entries" },
-    ai: { btn: "viewAi", sec: "aiSection", count: "aiCount", one: "development", many: "developments" },
-    skills: { btn: "viewSkills", sec: "skillSection", count: "skillCount", one: "pick", many: "picks" }
-  };
-  const plural = (n, m) => n + " " + (n === 1 ? m.one : m.many);
   const SEVERITIES = ["critical", "high", "medium", "low"];
   const SEVERITY_LABEL = { critical: "Critical", high: "High", medium: "Medium", low: "Low" };
   // CVE lifecycle events, in the order they usually happen
@@ -919,9 +694,9 @@
   let scans = [];                        // loaded briefs, newest first
   let selectedDate = null;               // null = follow the newest brief
   let currentData = null;
-  let activeCategory = "All";
-  let searchTerm = "";
-  let activeView = "news";
+  let activeCategory = "Cyberattacks";  // the topic chosen in the sidebar
+  try { activeCategory = localStorage.getItem("myWatchTopic") || activeCategory; } catch (e) {}
+  const searchTerm = "";                 // search was removed; kept so the filter helper stays simple
   let skillTool = "All";                 // skills view: tool filter
   let skillRange = "brief";              // skills view: "brief" | "recent" (deduped across 30 days)
   let clRange = "brief";                 // "brief" | "recent" (last 30 days of briefs)
@@ -1061,16 +836,13 @@
     if (!currentData) { el.innerHTML = ""; return; }
     let gen = new Date(currentData.generatedAt);
     if (isNaN(gen)) gen = null;
-    else if (gen > new Date()) gen = new Date();      // a clock slip in the scan should never read as "in the future"
+    else if (gen > new Date()) gen = new Date();
     const latest = currentData === scans[0];
-    let html = `<span class="item"><i class="live${liveOk ? "" : " stale"}" title="${liveOk ? "Live: new briefs appear automatically" : "Offline copy, may be out of date"}"></i>`
-      + `Last scan <b>${gen ? esc(fmtStamp(gen)) : esc(fmtFull(currentData.scanDate))}</b>`
-      + (gen ? ` <span class="rel">· ${esc(timeAgo(gen))}</span>` : "") + `</span>`;
-    if (!latest) html += `<span class="flag">Viewing the brief of ${esc(fmtFull(currentData.scanDate))}</span>`;
-    html += `<span class="item">Next update <b>${esc(fmtStamp(nextScan()))}</b></span>`;
-    if (currentData.searchOnly) html += `<span class="flag warn" title="The scan could not open article pages, so details come from search results">Search-only scan</span>`;
-    if (currentData.backfilled) html += `<span class="flag">Backfilled later</span>`;
-    if (!liveOk && scans.length) html += `<span class="flag warn">Offline copy · <a href="#" id="reloadLink">reload</a></span>`;
+    let html = `<span><i class="live${liveOk ? "" : " stale"}" title="${liveOk ? "Live" : "Offline copy"}"></i>Updated <b>${gen ? esc(timeAgo(gen)) : esc(fmtFull(currentData.scanDate))}</b></span>`
+      + `<span>Next ${esc(fmtStamp(nextScan()))}</span>`;
+    if (!latest) html += `<span class="flag">Viewing an older brief</span>`;
+    if (currentData.searchOnly) html += `<span class="flag" title="The scan could not open article pages">Search-only scan</span>`;
+    if (!liveOk && scans.length) html += `<span class="flag">Offline copy · <a href="#" id="reloadLink">reload</a></span>`;
     el.innerHTML = html;
     const r = document.getElementById("reloadLink");
     if (r) r.onclick = e => { e.preventDefault(); location.reload(); };
@@ -1078,56 +850,31 @@
   setInterval(renderScanline, 60000);
 
   // One severity bar for cyber incidents and/or CVEs; follows the topic filter
-  function renderStats() {
-    const scope = activeCategory === "Cyberattacks" ? ["Cyberattacks"]
-      : activeCategory === "Critical Vulnerabilities" ? ["Critical Vulnerabilities"]
-      : ["Cyberattacks", "Critical Vulnerabilities"];
-    const name = scope.length === 2 ? "Cyber incidents & CVEs" : scope[0] === "Cyberattacks" ? "Cyber incidents" : "CVEs";
-    const arts = currentData.articles.filter(a => scope.includes(a.category));
-    const counts = SEVERITIES.map(s => [s, arts.filter(a => a.severity === s).length]).filter(([, n]) => n);
-    const total = counts.reduce((sum, [, n]) => sum + n, 0);
-
-    const t = currentData.threatLevel;
-    let threat = "";
-    if (t) {
-      const inner = `NACSA threat level <b style="color:${sevColor(String(t.level).toLowerCase())}">${esc(t.level)}</b>`
-        + (t.since ? ` · since ${esc(fmtShort(t.since))}` : "");
-      threat = t.url
-        ? `<a class="sev-threat" href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener noreferrer">${inner}</a>`
-        : `<span class="sev-threat">${inner}</span>`;
-    }
-    let html = `<div class="sevbar-head"><span class="sevbar-label">Severity · ${esc(name)}<b>${total}</b></span>${threat}</div>`;
-    if (!total) {
-      html += `<p class="sevbar-empty">No ${scope.length === 2 ? "cyber incidents or CVEs" : esc(name.toLowerCase())} in this brief.</p>`;
-    } else {
-      html += `<div class="sevbar-track" role="img" aria-label="${esc(counts.map(([s, n]) => n + " " + s).join(", "))}">`
-        + counts.map(([s, n]) => `<span class="seg" style="flex:${n};background:${sevColor(s)}" title="${n} ${s}">${n}</span>`).join("")
-        + `</div><div class="sevbar-legend">`
-        + counts.map(([s, n]) => `<span><i style="background:${sevColor(s)}"></i>${n} ${s}</span>`).join("")
-        + `</div>`;
-    }
-    document.getElementById("sevbar").innerHTML = html;
+  function renderThreat() {
+    const t = currentData.threatLevel, el = document.getElementById("threat");
+    if (!t) { el.innerHTML = ""; return; }
+    const inner = `NACSA threat level <b style="color:${sevColor(String(t.level).toLowerCase())}">${esc(t.level)}</b>`;
+    el.innerHTML = t.url ? `<a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener noreferrer">${inner}</a>` : inner;
   }
 
-  function renderTabs() {
-    const tabsEl = document.getElementById("tabs");
+  // Sidebar: one entry per topic in this brief, with a count that turns red while anything is unread
+  function renderNav() {
+    const nav = document.getElementById("nav");
     const cats = [...new Set(currentData.articles.map(a => a.category))].sort((a, b) => orderOf(a) - orderOf(b));
-    if (activeCategory !== "All" && !cats.includes(activeCategory)) activeCategory = "All";
-    tabsEl.innerHTML = "";
-    ["All", ...cats].forEach(cat => {
-      const count = cat === "All" ? currentData.articles.length : currentData.articles.filter(a => a.category === cat).length;
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "tab" + (cat === activeCategory ? " active" : "");
-      btn.setAttribute("role", "tab");
-      btn.setAttribute("aria-selected", cat === activeCategory ? "true" : "false");
-      btn.innerHTML = esc(cat) + ' <span class="count">' + count + "</span>";
-      btn.onclick = () => {
-        activeCategory = cat;
-        if (cat !== "All") activeView = VIEW_OF(cat);
-        render();
-      };
-      tabsEl.appendChild(btn);
+    if (!cats.includes(activeCategory)) activeCategory = cats[0] || "Cyberattacks";
+    nav.innerHTML = "";
+    cats.forEach(cat => {
+      const list = currentData.articles.filter(a => a.category === cat);
+      const unread = list.filter(a => !seenUrls.has(a.url)).length;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "nav-item";
+      if (cat === activeCategory) b.setAttribute("aria-current", "page");
+      b.style.setProperty("--c", CAT_COLOR[cat] || "var(--text-muted)");
+      b.innerHTML = `<i class="swatch"></i><span class="name">${esc(cat)}</span>`
+        + `<span class="num${unread ? " has-unread" : ""}" title="${unread ? unread + " unread" : "All read"}">${unread || list.length}</span>`;
+      b.onclick = () => setTopic(cat);
+      nav.appendChild(b);
     });
   }
 
@@ -1146,25 +893,20 @@
     return filterItems(currentData.articles)
       .sort((a, b) => sevRank(a) - sevRank(b) || (b.date || "").localeCompare(a.date || ""));
   }
-  function clearFilters() {
-    activeCategory = "All";
-    searchTerm = "";
-    document.getElementById("searchBox").value = "";
-    render();
-  }
+
 
   /* ---- News: one row per article ---- */
   function renderRows(news, hostId = "rows", key = "category") {
     const host = document.getElementById(hostId);
     host.innerHTML = "";
-    const groupOf = a => a[key] || "Other";
-    const groups = activeCategory === "All" || key !== "category"
+    const groupOf = key === "region-group" ? (a => !a.region ? "" : a.region === "Malaysia" ? "Malaysia" : "Overseas") : (a => a[key] || "Other");
+    const groups = news.some(groupOf)
       ? [...new Set(news.map(groupOf))].sort((a, b) => orderOf(a) - orderOf(b) || a.localeCompare(b))
       : [null];
     groups.forEach(cat => {
       const list = cat ? news.filter(a => groupOf(a) === cat) : news;
       if (!list.length) return;
-      if (cat) {
+      if (cat && groups.length > 1) {
         const h = document.createElement("h2");
         h.className = "group-head";
         h.innerHTML = `<i style="background:${CAT_COLOR[cat] || CAT_COLOR[list[0].category] || "var(--text-muted)"}"></i>${esc(cat)} <b>${list.length}</b>`;
@@ -1178,45 +920,25 @@
   }
 
   function buildRow(a) {
-    const isNew = !seenUrls.has(a.url);
     const row = document.createElement("article");
-    row.className = "row" + (isNew ? " is-new" : "");
-    row.style.setProperty("--c", sevColor(a.severity));
-    const region = a.region
-      ? `<span class="region${a.region === "Malaysia" ? "" : " overseas"}">${a.region === "Malaysia" ? "Malaysia" : esc(a.region)}</span>`
-      : "";
+    row.className = "row" + (seenUrls.has(a.url) ? " read" : "");
     const next = upcoming(a)[0];
-    const occurred = a.occurredDate && a.occurredDate !== a.date ? `<span>occurred ${esc(fmtShort(a.occurredDate))}</span>` : "";
+    const meta = [
+      SEVERITIES.includes(a.severity) ? `<span class="sev sev-${a.severity}">${SEVERITY_LABEL[a.severity]}</span>` : "",
+      a.region ? `<span>${esc(a.region)}</span>` : "",
+      `<span>${esc(a.source)}</span>`,
+      `<span title="${esc(fmtFull(a.date))}">${esc(dayAgo(a.date))}</span>`
+    ].filter(Boolean).join("");
     row.innerHTML = `
-      <div class="row-tags">
-        ${SEVERITIES.includes(a.severity) ? `<span class="sev sev-${a.severity}">${SEVERITY_LABEL[a.severity]}</span>` : ""}
-        ${region}
-        ${isNew ? '<span class="new-pill">New</span>' : ""}
-      </div>
-      <div class="row-main">
-        <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
-        <p class="row-sum" tabindex="0" role="button" aria-expanded="false" title="Show the full summary">${esc(a.summary)}</p>
-        ${next ? `<p class="row-next"><span class="shape-next"></span><span>Next: ${esc(next.label)}</span><time datetime="${esc(next.date)}">${esc(fmtDay(next.date))} · ${dayUntil(next.date)}</time></p>` : ""}
-      </div>
-      <div class="row-side">
-        <span class="src">${esc(a.source)}</span>
-        ${a.sector ? `<span title="${esc(a.sector)}">${esc(a.sector)}</span>` : ""}
-        <span title="${esc(fmtFull(a.date))}">reported ${esc(dayAgo(a.date))}</span>
-        ${occurred}
-      </div>`;
+      <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
+      <div class="meta">${meta}</div>
+      <p class="row-sum" tabindex="0" role="button" aria-expanded="false" title="Show the full summary">${esc(a.summary)}</p>
+      ${next ? `<p class="row-next"><span class="shape-next"></span><span>Next: ${esc(next.label)}</span><time datetime="${esc(next.date)}">${esc(fmtDay(next.date))} · ${dayUntil(next.date)}</time></p>` : ""}`;
     const sum = row.querySelector(".row-sum");
-    const toggle = () => {
-      const open = sum.classList.toggle("open");
-      sum.setAttribute("aria-expanded", String(open));
-    };
+    const toggle = () => sum.setAttribute("aria-expanded", String(sum.classList.toggle("open")));
     sum.addEventListener("click", toggle);
     sum.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
-    row.querySelector("h3 a").addEventListener("click", () => {
-      markSeen(a.url);
-      row.classList.remove("is-new");
-      const pill = row.querySelector(".new-pill");
-      if (pill) pill.remove();
-    });
+    row.querySelector("h3 a").addEventListener("click", () => { markSeen(a.url); row.classList.add("read"); renderNav(); renderCounts(); });
     cardEls.set(a.url, row);
     return row;
   }
@@ -1481,14 +1203,7 @@
     if (scan && scan !== currentData.scanDate && !currentData.articles.some(a => a.url === url)) openBrief(scan);
     const target = currentData.articles.find(a => a.url === url);
     if (target) {
-      const want = VIEW_OF(target.category);
-      if (want !== activeView || !cardEls.has(url)) {
-        activeView = want;
-        if (activeCategory !== "All" && activeCategory !== target.category) activeCategory = "All";
-        searchTerm = "";
-        document.getElementById("searchBox").value = "";
-        render();
-      }
+      if (activeCategory !== target.category || !cardEls.has(url)) { activeCategory = target.category; render(); }
     }
     const el = cardEls.get(url);
     if (!el) return;
@@ -1520,7 +1235,7 @@
   function buildCard(a, n) {
     const isNew = !seenUrls.has(a.url);
     const card = document.createElement("article");
-    card.className = "card" + (isNew ? " is-new" : "");
+    card.className = "card" + (isNew ? "" : " read");
     const occurred = a.occurredDate && a.occurredDate !== a.date
       ? ` · <span title="${esc(fmtFull(a.occurredDate))}">disclosed ${esc(fmtShort(a.occurredDate))}</span>` : "";
     const next = upcoming(a);
@@ -1549,7 +1264,6 @@
           <span class="badge critical-vulnerabilities">CVE</span>
           ${SEVERITIES.includes(a.severity) ? `<span class="sev sev-${a.severity}">${SEVERITY_LABEL[a.severity]}</span>` : ""}
         </div>
-        ${isNew ? '<span class="new-pill">New</span>' : ""}
       </div>
       <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
       <div class="src-line">
@@ -1568,9 +1282,9 @@
       </div>`;
     card.querySelector("h3 a").addEventListener("click", () => {
       markSeen(a.url);
-      card.classList.remove("is-new");
-      const pill = card.querySelector(".new-pill");
-      if (pill) pill.remove();
+      card.classList.add("read");
+      renderNav();
+      renderCounts();
     });
     cardEls.set(a.url, card);
     return card;
@@ -1599,7 +1313,7 @@
   function buildSkillCard(a, n) {
     const isNew = !seenUrls.has(a.url);
     const card = document.createElement("article");
-    card.className = "card" + (isNew ? " is-new" : "");
+    card.className = "card" + (isNew ? "" : " read");
     const id = `install-${n}`;
     const trust = String(a.trust || "");
     const meta = [
@@ -1615,7 +1329,6 @@
           ${a.kind ? `<span class="fact">${esc(a.kind)}</span>` : ""}
           ${a.useCase ? `<span class="fact">${esc(a.useCase)}</span>` : ""}
         </div>
-        ${isNew ? '<span class="new-pill">New</span>' : ""}
       </div>
       <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
       <div class="src-line">${meta}</div>
@@ -1625,9 +1338,9 @@
       ${a.caution ? `<p class="caution">${esc(a.caution)}</p>` : ""}`;
     card.querySelector("h3 a").addEventListener("click", () => {
       markSeen(a.url);
-      card.classList.remove("is-new");
-      const pill = card.querySelector(".new-pill");
-      if (pill) pill.remove();
+      card.classList.add("read");
+      renderNav();
+      renderCounts();
     });
     cardEls.set(a.url, card);
     return card;
@@ -1650,68 +1363,78 @@
   });
 
   /* ---- Page ---- */
-  function showView(view) {
-    activeView = view;
-    if (activeCategory !== "All" && VIEW_OF(activeCategory) !== view) activeCategory = "All";
-    render();
+  const side = document.getElementById("side"), scrim = document.getElementById("scrim"), menuBtn = document.getElementById("menuBtn");
+  function toggleSide(open) {
+    side.classList.toggle("open", open);
+    scrim.hidden = !open;
+    menuBtn.setAttribute("aria-expanded", String(open));
   }
-  Object.entries(VIEW_META).forEach(([v, m]) => { document.getElementById(m.btn).onclick = () => showView(v); });
-  document.getElementById("clearBtn").onclick = () => { skillTool = "All"; clearFilters(); };
+  menuBtn.onclick = () => toggleSide(!side.classList.contains("open"));
+  scrim.onclick = () => toggleSide(false);
+
+  function setTopic(cat) {
+    activeCategory = cat;
+    try { localStorage.setItem("myWatchTopic", cat); } catch (e) {}
+    toggleSide(false);
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  const LABEL = { vulns: ["CVE", "CVEs"], skills: ["pick", "picks"], ai: ["development", "developments"], news: ["story", "stories"] };
+
+  // Header: how many items this topic has and how many are still unread
+  let lastShown = null;
+  function renderCounts() {
+    if (!lastShown) return;
+    const { shown, all, one, many } = lastShown;
+    const unread = shown.filter(a => !seenUrls.has(a.url));
+    const resultEl = document.getElementById("resultLine");
+    resultEl.innerHTML = `<span>${shown.length === all ? "" : `${shown.length} of `}${all} ${all === 1 ? one : many}`
+      + (unread.length ? ` · <span class="new-count">${unread.length} unread</span>` : "") + `</span>`;
+    if (unread.length) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mark-read-btn";
+      btn.textContent = "Mark all read";
+      btn.onclick = () => markAllSeen(shown.map(a => a.url));
+      resultEl.appendChild(btn);
+    }
+  }
 
   function render() {
     if (!currentData) return;
     hidePop();
     populateDateSelect();
     renderScanline();
-    renderStats();
-    renderTabs();
+    renderThreat();
+    renderNav();
 
-    const items = getFiltered();
-    const inView = v => items.filter(a => VIEW_OF(a.category) === v);
-    Object.entries(VIEW_META).forEach(([v, m]) => {
-      const on = v === activeView, b = document.getElementById(m.btn);
-      b.classList.toggle("active", on);
-      b.setAttribute("aria-selected", String(on));
-      document.getElementById(m.sec).hidden = !on;
-      document.getElementById(m.count).textContent = plural(inView(v).length, m) + (v === "vulns" ? " · lifecycle & SOAR response" : "");
-    });
+    const view = VIEW_OF(activeCategory);
+    const [one, many] = LABEL[view];
+    document.getElementById("topicTitle").textContent = activeCategory;
+    ["newsSection", "vulnSection", "aiSection", "skillSection"].forEach(id =>
+      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection" }[view]);
 
-    const meta = VIEW_META[activeView];
-    const shown = activeView === "skills" ? skillSource() : inView(activeView);
-    const all = activeView === "skills" ? skillSource(true).length : currentData.articles.filter(a => VIEW_OF(a.category) === activeView).length;
-    const filtered = shown.length !== all;
-    const newItems = shown.filter(a => !seenUrls.has(a.url));
-    const resultEl = document.getElementById("resultLine");
-    resultEl.innerHTML = `<span>${filtered ? `Showing ${shown.length} of ${all} ${esc(meta.many)}` : esc(plural(shown.length, meta))}</span>`
-      + (newItems.length ? `<span class="new-count">· ${newItems.length} new</span>` : "");
-    if (newItems.length) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "mark-read-btn";
-      btn.textContent = "Mark all as read";
-      btn.onclick = () => markAllSeen(shown.map(a => a.url));
-      resultEl.appendChild(btn);
-    }
+    const shown = view === "skills" ? skillSource() : getFiltered();
+    const all = view === "skills" ? skillSource(true).length : shown.length;
+    lastShown = { shown, all, one, many };
+    renderCounts();
 
     cardEls.clear();
     const vulnsEl = document.getElementById("vulns");
     vulnsEl.innerHTML = "";
-    if (activeView === "vulns") {
+    if (view === "vulns") {
       renderLifecycle();
       shown.forEach((a, n) => vulnsEl.appendChild(buildCard(a, n)));
-    } else if (activeView === "ai") renderRows(shown, "aiRows", "topic");
-    else if (activeView === "skills") renderSkills(shown);
-    else renderRows(shown);
-    const emptyEl = document.getElementById("emptyState");
-    emptyEl.hidden = shown.length > 0;
-    emptyEl.firstChild.textContent = all ? "No articles match your filters." : "Nothing here in this brief. Briefs from 11 Dec 2026 onward include AI developments and skills.";
-    document.getElementById("clearBtn").hidden = !all;
+    } else if (view === "ai") renderRows(shown, "aiRows", "topic");
+    else if (view === "skills") renderSkills(shown);
+    else renderRows(shown, "rows", "region-group");
+    document.getElementById("emptyState").hidden = shown.length > 0;
 
     document.getElementById("footerNote").textContent =
-      "Brief of " + fmtFull(currentData.scanDate) + " · " + currentData.articles.length + " items · updated daily around 7:35 AM and 7:35 PM Malaysia time";
+      "Brief of " + fmtFull(currentData.scanDate) + " · updated around 7:35 AM and 7:35 PM Malaysia time";
   }
 
-  document.getElementById("searchBox").addEventListener("input", e => { searchTerm = e.target.value; render(); });
   document.getElementById("dateSelect").addEventListener("change", e => openBrief(e.target.value));
   renderLegend();
 
@@ -1740,7 +1463,6 @@
     currentData = kept || scans[0];
     statusEl.hidden = true;
     appEl.hidden = false;
-    document.getElementById("searchBox").disabled = false;
     document.getElementById("dateSelect").disabled = false;
     render();
   }
