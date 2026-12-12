@@ -141,10 +141,8 @@
   .spinner { width: 13px; height: 13px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.7s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
 
-  /* ---- Expanded row: summary, dates and a link to the article ---- */
-  .row-detail { display: none; padding: 2px 0 4px; cursor: auto; }
-  .row.open .row-detail { display: block; }
-  .detail-sum { margin: 10px 0 0; max-width: 80ch; font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); }
+  /* ---- Story pop-up: summary, dates and a link to the article ---- */
+  .detail-sum { margin: 14px 0 0; font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); }
   .detail-dates { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; font-size: 0.82rem; color: var(--text-muted); }
   .detail-dates li { display: flex; align-items: baseline; gap: 10px; }
   .detail-dates time { flex: none; min-width: 92px; color: var(--text-dim); font-variant-numeric: tabular-nums; }
@@ -154,21 +152,31 @@
     font-size: 0.85rem; color: var(--text); text-decoration: none;
   }
   .open-link:hover { border-color: var(--accent); }
-  .dl-list { display: flex; flex-direction: column; }
-  .dl-item {
-    font: inherit; text-align: left; cursor: pointer;
-    display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px;
-    padding: 10px 6px; border: 0; border-bottom: 1px solid var(--border); background: none; color: inherit;
+  .story-modal {
+    width: min(640px, calc(100vw - 32px)); max-height: min(82vh, 760px); overflow-y: auto;
+    padding: 22px 24px 24px; border: 1px solid var(--border-strong); border-radius: 14px;
+    background: var(--surface); color: var(--text);
   }
-  .dl-item:hover { background: var(--surface-2); }
-  .dl-when { display: flex; flex-direction: column; font-size: 0.78rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
-  .dl-when b { color: var(--text); font-weight: 600; }
-  .dl-when.soon b { color: var(--sev-high); }
-  .dl-what { display: flex; gap: 8px; align-items: baseline; font-size: 0.85rem; color: var(--text-muted); line-height: 1.4; }
-  .dl-what .swatch { flex: none; width: 7px; height: 7px; border-radius: 2px; background: var(--c); transform: translateY(-1px); }
-  .dl-empty { margin: 0; font-size: 0.85rem; color: var(--text-dim); }
-  .nav-dl { margin-top: 10px; }
-  #dlMain .dl-item { grid-template-columns: 110px minmax(0, 1fr); padding: 12px 6px; }
+  .story-modal::backdrop { background: rgba(3, 6, 18, 0.72); }
+  .story-modal h2 { margin: 8px 0 0; padding-right: 40px; font-size: 1.15rem; line-height: 1.4; font-weight: 650; }
+  .story-modal .meta { padding-right: 40px; }
+  .modal-close {
+    position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; padding: 0;
+    display: grid; place-items: center; border: 1px solid var(--border); border-radius: 8px;
+    background: none; color: var(--text); cursor: pointer;
+  }
+  .modal-close:hover { border-color: var(--accent); }
+
+  /* ---- News filter buttons ---- */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .filter {
+    font: inherit; font-size: 0.84rem; display: inline-flex; align-items: center; gap: 7px;
+    padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border);
+    background: none; color: var(--text-muted); cursor: pointer;
+  }
+  .filter:hover { color: var(--text); border-color: var(--border-strong); }
+  .filter[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  .filter .count { font-size: 0.78rem; opacity: 0.75; font-variant-numeric: tabular-nums; }
 
   /* ---- 30-day cyberattack trend: weekly totals + mirrored bars ---- */
   .trend { position: relative; display: grid; grid-template-columns: 150px 150px minmax(0, 1fr); gap: 12px; margin: 16px 0 8px; }
@@ -204,22 +212,25 @@
   .meta > * + *::before { content: "·"; margin: 0 7px; color: var(--text-dim); font-weight: 400; }
   .shape-next { display: inline-block; flex: none; width: 7px; height: 7px; border: 1.5px solid var(--text-muted); border-radius: 1px; transform: rotate(45deg); }
 
-  /* ---- Rows: one per article; the left bar is red until read, then green ---- */
-  .group-head { margin: 26px 0 2px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
-  .group-head b { margin-left: 6px; font-weight: 400; }
-  .rows { margin-top: 6px; }
-  .row { position: relative; padding: 14px 10px 14px 18px; border-bottom: 1px solid var(--border); cursor: pointer; }
-  .row:hover { background: var(--surface-2); }
-  .row.open { background: var(--surface-2); }
-  .row::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 3px; border-radius: 2px; background: var(--unread); }
-  .row.read::before { background: var(--read); }
-  .row.flash { animation: flash 1.6s ease-out; }
-  @keyframes flash { 0%, 35% { background: var(--accent-soft); } }
-  .row h3 { margin: 0 0 4px; font-size: 0.97rem; line-height: 1.4; font-weight: 600; }
-  .row h3 a { color: var(--text); text-decoration: none; }
-  .row h3 a:focus-visible { outline-offset: 4px; }
-  .row h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .row.read h3 { font-weight: 500; }
+  /* ---- Story boxes, side by side; the left edge is red until read, then green ---- */
+  .group-head { display: flex; align-items: center; gap: 8px; margin: 26px 0 0; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+  .group-head i { width: 8px; height: 8px; border-radius: 2px; }
+  .group-head b { font-weight: 400; }
+  .stories { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px; margin-top: 10px; }
+  .story {
+    display: flex; flex-direction: column; gap: 10px; min-width: 0;
+    padding: 14px 16px; border: 1px solid var(--border); border-left: 3px solid var(--unread); border-radius: 10px;
+    background: var(--surface); cursor: pointer; transition: background 0.15s ease;
+  }
+  .story:hover { background: var(--surface-hover); }
+  .story.read { border-left-color: var(--read); }
+  .story h3 {
+    margin: 0; font-size: 0.95rem; line-height: 1.4; font-weight: 600;
+    display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .story.read h3 { font-weight: 500; }
+  .story .meta { margin-top: auto; }
+  .story.flash { animation: cardflash 1.6s ease-out; }
 
   /* ---- CVE lifecycle timeline ---- */
   .cl {
@@ -626,7 +637,8 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .side, .cl-mk .kshape { transition: none; }
-    .row.flash, .card.flash { animation: none; outline: 2px solid var(--accent); }
+    .story.flash, .card.flash { animation: none; outline: 2px solid var(--accent); }
+    .story { transition: none; }
   }
 </style>
 
@@ -659,7 +671,11 @@
     </div>
 
     <div id="app" hidden>
-      <section id="newsSection"><div class="trend" id="trendMain" hidden></div><div id="rows"></div></section>
+      <section id="newsSection">
+        <div class="filters" id="newsFilter" role="group" aria-label="Filter news"></div>
+        <div class="trend" id="trendMain" hidden></div>
+        <div id="rows"></div>
+      </section>
 
     <section id="vulnSection" hidden>
       <section class="cl" aria-labelledby="clTitle">
@@ -685,7 +701,6 @@
     </section>
 
     <section id="aiSection" hidden><div id="aiRows"></div></section>
-      <section id="dlSection" hidden><div class="dl-list" id="dlMain"></div></section>
 
     <section id="skillSection" hidden>
       <div class="skill-bar">
@@ -707,8 +722,19 @@
       <footer id="footerNote"></footer>
     </div>
   </main>
-
 </div>
+
+<dialog class="story-modal" id="storyModal" aria-labelledby="smTitle">
+  <button type="button" class="modal-close" id="smClose" aria-label="Close">
+    <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <div class="meta" id="smMeta"></div>
+  <h2 id="smTitle"></h2>
+  <p class="detail-sum" id="smSum"></p>
+  <ul class="detail-dates" id="smDates"></ul>
+  <a class="open-link" id="smLink" target="_blank" rel="noopener noreferrer">Open article
+    <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></a>
+</dialog>
 <div class="cl-pop" id="clPop" role="dialog" aria-label="Articles on this date" hidden></div>
 
 <script>
@@ -724,6 +750,12 @@
     "AI Skills & Tools": "var(--cat-skill)"
   };
   // Which of the four views each category lives in
+  // Cyberattacks and Law & Government share one page, filtered with buttons
+  const NEWS = "Cyber & Government";
+  const NEWS_CATS = ["Cyberattacks", "Law & Government"];
+  const topicOf = c => NEWS_CATS.includes(c) ? NEWS : c;
+  CAT_COLOR[NEWS] = "var(--cat-cyber)";
+  let newsFilter = "All";                // "All" | "Cyberattacks" | "Law & Government"
   const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "AI Skills & Tools": "skills" })[c] || "news";
   const SEVERITIES = ["critical", "high", "medium", "low"];
   const SEVERITY_LABEL = { critical: "Critical", high: "High", medium: "Medium", low: "Low" };
@@ -748,6 +780,7 @@
   let currentData = null;
   let activeCategory = "Cyberattacks";  // the topic chosen in the sidebar
   try { activeCategory = localStorage.getItem("myWatchTopic") || activeCategory; } catch (e) {}
+  activeCategory = topicOf(activeCategory);
   const searchTerm = "";                 // search was removed; kept so the filter helper stays simple
   let skillTool = "All";                 // skills view: tool filter
   let skillRange = "brief";              // skills view: "brief" | "recent" (deduped across 30 days)
@@ -912,34 +945,45 @@
   function renderNav() {
     const nav = document.getElementById("nav");
     const cats = [...new Set(currentData.articles.map(a => a.category))].sort((a, b) => orderOf(a) - orderOf(b));
-    if (activeCategory !== DL && !cats.includes(activeCategory)) activeCategory = cats[0] || "Cyberattacks";
+    const topics = [...new Set(cats.map(topicOf))];
+    if (!topics.includes(activeCategory)) activeCategory = topics[0] || NEWS;
     nav.innerHTML = "";
-    cats.forEach(cat => {
-      const list = currentData.articles.filter(a => a.category === cat);
+    topics.forEach(topic => {
+      const list = currentData.articles.filter(a => topicOf(a.category) === topic);
       const unread = list.filter(a => !seenUrls.has(a.url)).length;
       const b = document.createElement("button");
       b.type = "button";
       b.className = "nav-item";
-      if (cat === activeCategory) b.setAttribute("aria-current", "page");
-      b.style.setProperty("--c", CAT_COLOR[cat] || "var(--text-muted)");
-      b.innerHTML = `<i class="swatch"></i><span class="name">${esc(cat)}</span>`
+      if (topic === activeCategory) b.setAttribute("aria-current", "page");
+      b.style.setProperty("--c", CAT_COLOR[topic] || "var(--text-muted)");
+      b.innerHTML = `<i class="swatch"></i><span class="name">${esc(topic)}</span>`
         + `<span class="num${unread ? " has-unread" : ""}" title="${unread ? unread + " unread" : "All read"}">${unread || list.length}</span>`;
-      b.onclick = () => setTopic(cat);
+      b.onclick = () => setTopic(topic);
       nav.appendChild(b);
     });
-    const dl = document.createElement("button");
-    dl.type = "button";
-    dl.className = "nav-item nav-dl";
-    if (activeCategory === DL) dl.setAttribute("aria-current", "page");
-    dl.style.setProperty("--c", "var(--text-muted)");
-    dl.innerHTML = `<i class="swatch"></i><span class="name">${DL}</span><span class="num">${upcomingDeadlines().length}</span>`;
-    dl.onclick = () => setTopic(DL);
-    nav.appendChild(dl);
+  }
+
+  // News page filter buttons: All / Cyberattacks / Law & Government, with counts
+  function renderNewsFilter() {
+    const host = document.getElementById("newsFilter");
+    const present = NEWS_CATS.filter(c => currentData.articles.some(a => a.category === c));
+    if (newsFilter !== "All" && !present.includes(newsFilter)) newsFilter = "All";
+    host.innerHTML = "";
+    ["All", ...present].forEach(f => {
+      const n = currentData.articles.filter(a => f === "All" ? NEWS_CATS.includes(a.category) : a.category === f).length;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "filter";
+      b.setAttribute("aria-pressed", String(f === newsFilter));
+      b.innerHTML = `${esc(f)} <span class="count">${n}</span>`;
+      b.onclick = () => { newsFilter = f; render(); };
+      host.appendChild(b);
+    });
   }
 
   function filterItems(list) {
     let items = list.slice();
-    if (activeCategory !== "All") items = items.filter(a => a.category === activeCategory);
+    items = items.filter(a => topicOf(a.category) === activeCategory && (activeCategory !== NEWS || newsFilter === "All" || a.category === newsFilter));
     if (searchTerm.trim()) {
       const q = searchTerm.trim().toLowerCase();
       items = items.filter(a =>
@@ -954,26 +998,25 @@
   }
 
 
-  /* ---- News: one row per article ---- */
-  function renderRows(news, hostId = "rows", key = "category") {
+  /* ---- Story boxes ---- */
+  const NEWS_GROUPS = ["Cyberattacks · Malaysia", "Cyberattacks · Overseas", "Law & Government"];
+  const newsGroup = a => a.category !== "Cyberattacks" ? a.category : a.region === "Malaysia" ? NEWS_GROUPS[0] : NEWS_GROUPS[1];
+  function renderRows(list, hostId, groupOf, order = []) {
     const host = document.getElementById(hostId);
     host.innerHTML = "";
-    const groupOf = key === "region-group" ? (a => !a.region ? "" : a.region === "Malaysia" ? "Malaysia" : "Overseas") : (a => a[key] || "Other");
-    const groups = news.some(groupOf)
-      ? [...new Set(news.map(groupOf))].sort((a, b) => orderOf(a) - orderOf(b) || a.localeCompare(b))
-      : [null];
-    groups.forEach(cat => {
-      const list = cat ? news.filter(a => groupOf(a) === cat) : news;
-      if (!list.length) return;
-      if (cat && groups.length > 1) {
+    const rank = g => { const i = order.indexOf(g); return i === -1 ? 99 : i; };
+    const groups = [...new Set(list.map(groupOf))].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+    groups.forEach(g => {
+      const items = list.filter(a => groupOf(a) === g);
+      if (groups.length > 1) {
         const h = document.createElement("h2");
         h.className = "group-head";
-        h.innerHTML = `<i style="background:${CAT_COLOR[cat] || CAT_COLOR[list[0].category] || "var(--text-muted)"}"></i>${esc(cat)} <b>${list.length}</b>`;
+        h.innerHTML = `<i style="background:${CAT_COLOR[items[0].category] || "var(--text-muted)"}"></i>${esc(g)} <b>${items.length}</b>`;
         host.appendChild(h);
       }
       const box = document.createElement("div");
-      box.className = "rows";
-      list.forEach(a => box.appendChild(buildRow(a)));
+      box.className = "stories";
+      items.forEach(a => box.appendChild(buildRow(a)));
       host.appendChild(box);
     });
   }
@@ -986,106 +1029,50 @@
     ].filter(Boolean).join("");
   }
 
-  // One row per article: headline and a quiet meta line; clicking the row shows its summary underneath
+  // One box per article: headline and a quiet meta line; clicking it opens the summary in a pop-up
   function buildRow(a) {
-    const row = document.createElement("article");
-    row.className = "row" + (seenUrls.has(a.url) ? " read" : "");
-    row.innerHTML = `
-      <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
-      <div class="meta">${rowMeta(a)}</div>
-      <div class="row-detail"></div>`;
-    row.addEventListener("click", e => {
-      if (e.target.closest(".row-detail a")) return;                // "Open article"
-      if (e.target.closest(".row-detail") && getSelection().toString()) return;   // selecting summary text
-      // Ctrl/Cmd/middle-click on the headline still opens the article itself
-      if (e.target.closest("a") && (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1)) return;
-      e.preventDefault();
-      toggleRow(a, row);
-    });
-    if (openRows.has(a.url)) toggleRow(a, row, true);
-    cardEls.set(a.url, row);
-    return row;
+    const box = document.createElement("article");
+    box.className = "story" + (seenUrls.has(a.url) ? " read" : "");
+    box.tabIndex = 0;
+    box.setAttribute("role", "button");
+    box.setAttribute("aria-haspopup", "dialog");
+    box.innerHTML = `<h3>${esc(a.title)}</h3><div class="meta">${rowMeta(a)}</div>`;
+    box.addEventListener("click", () => openStory(a, box));
+    box.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openStory(a, box); } });
+    cardEls.set(a.url, box);
+    return box;
   }
 
-  /* ---- Expanded rows and deadlines ---- */
-  const DL = "Upcoming deadlines";               // pseudo-topic: the deadlines list in the main column
-  const openRows = new Set();                    // rows showing their summary; kept across re-renders
-
-  function toggleRow(a, row, force) {
-    const open = force ?? !row.classList.contains("open");
-    row.classList.toggle("open", open);
-    if (!open) { openRows.delete(a.url); return; }
-    openRows.add(a.url);
+  /* ---- Story pop-up ---- */
+  const modal = document.getElementById("storyModal");
+  let modalReturn = null;
+  function openStory(a, box) {
+    document.getElementById("smMeta").innerHTML = rowMeta(a);
+    document.getElementById("smTitle").textContent = a.title;
+    document.getElementById("smSum").textContent = a.summary || "";
     const dates = [
       a.occurredDate && a.occurredDate !== a.date ? { date: a.occurredDate, label: "Happened" } : null,
       ...upcoming(a)
     ].filter(Boolean);
-    row.querySelector(".row-detail").innerHTML = `
-      <p class="detail-sum">${esc(a.summary)}</p>
-      ${dates.length ? `<ul class="detail-dates">${dates.map(m => `<li><time datetime="${esc(m.date)}">${esc(fmtDay(m.date))}</time><span>${esc(m.label)}${m.date >= todayISO() ? ` · ${esc(dayUntil(m.date))}` : ""}</span></li>`).join("")}</ul>` : ""}
-      <a class="open-link" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Open article
-        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></a>`;
+    const ul = document.getElementById("smDates");
+    ul.hidden = !dates.length;
+    ul.innerHTML = dates.map(m => `<li><time datetime="${esc(m.date)}">${esc(fmtDay(m.date))}</time><span>${esc(m.label)}${m.date >= todayISO() ? ` · ${esc(dayUntil(m.date))}` : ""}</span></li>`).join("");
+    document.getElementById("smLink").href = safeUrl(a.url);
+    modalReturn = box;
+    if (modal.showModal) modal.showModal(); else modal.setAttribute("open", "");
     if (!seenUrls.has(a.url)) {
       markSeen(a.url);
-      row.classList.add("read");
+      box.classList.add("read");
       renderNav();
       renderCounts();
     }
   }
-
-  // Dated milestones and CISA deadlines from the last 30 days of briefs, falling in the next `days` days
-  function upcomingDeadlines(days = 14) {
-    const today = todayISO(), until = addDays(today, days), seen = new Map();
-    scans.filter(s => s.scanDate >= addDays(today, -30)).forEach(s => (s.articles || []).forEach(a => {
-      const ms = [...(a.milestones || [])];
-      if (isISO(a.kevDue)) ms.push({ date: a.kevDue, label: `CISA deadline: ${(a.cves || []).join(", ") || a.title}` });
-      ms.forEach(m => {
-        if (!isISO(m.date) || m.date < today || m.date > until || !m.label) return;
-        const key = m.date + "|" + String(m.label).toLowerCase().replace(/\W+/g, " ").trim();
-        if (!seen.has(key) || seen.get(key).scan < s.scanDate) seen.set(key, { date: m.date, label: m.label, cat: a.category, url: a.url, scan: s.scanDate });
-      });
-    }));
-    // Briefs word the same event differently ("Sarawak polling day" vs "Sarawak state election polling day"),
-    // and a KEV deadline often also appears as a milestone: on the same date, keep one entry per CVE and
-    // one per set of overlapping words, preferring the newest brief's wording
-    const STOP = new Set(["the", "and", "for", "with", "from", "into", "over", "after", "before", "deadline", "day"]);
-    const words = l => new Set((String(l).toLowerCase().match(/[a-z0-9-]{3,}/g) || []).filter(w => !STOP.has(w)));
-    const same = (x, y) => {
-      const cx = (x.label.match(/CVE-\d{4}-\d+/i) || [""])[0], cy = (y.label.match(/CVE-\d{4}-\d+/i) || [""])[0];
-      if (cx || cy) return cx.toLowerCase() === cy.toLowerCase();
-      const a = words(x.label), b = words(y.label);
-      const shared = [...a].filter(w => b.has(w)).length;
-      const small = Math.min(a.size, b.size);
-      return x.cat === y.cat && small > 0 && shared >= Math.min(3, small) && shared / small >= 0.5;
-    };
-    const out = [];
-    [...seen.values()].sort((x, y) => x.date.localeCompare(y.date) || y.scan.localeCompare(x.scan)).forEach(d => {
-      if (!out.some(k => k.date === d.date && same(k, d))) out.push(d);
-    });
-    return out;
+  function closeStory() {
+    if (modal.close) modal.close(); else modal.removeAttribute("open");
   }
-
-  function renderDeadlines(host) {
-    const list = upcomingDeadlines();
-    host.innerHTML = list.length ? "" : `<p class="dl-empty">Nothing due in the next 14 days.</p>`;
-    list.forEach(d => {
-      const days = dayDiff(todayISO(), d.date);
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "dl-item";
-      b.innerHTML = `<span class="dl-when${days <= 2 ? " soon" : ""}"><b>${esc(fmtShort(d.date))}</b><span>${esc(dayUntil(d.date))}</span></span>`
-        + `<span class="dl-what"><i class="swatch" style="--c:${CAT_COLOR[d.cat] || "var(--text-muted)"}"></i><span>${esc(d.label)}</span></span>`;
-      b.onclick = () => {
-        if (activeCategory !== d.cat) { activeCategory = d.cat; render(); }
-        focusCard(d.url, d.scan);
-        const a = currentData.articles.find(x => x.url === d.url);
-        const el = cardEls.get(d.url);
-        if (a && el && el.classList.contains("row")) toggleRow(a, el, true);
-      };
-      host.appendChild(b);
-    });
-    return list.length;
-  }
+  document.getElementById("smClose").onclick = closeStory;
+  modal.addEventListener("click", e => { if (e.target === modal) closeStory(); });   // click on the dimmed backdrop
+  modal.addEventListener("close", () => { if (modalReturn && document.contains(modalReturn)) modalReturn.focus(); });
 
   /* ---- 30-day cyberattack trend ----
      A "new" story is a Cyberattacks story whose link was not in the previous brief. Counting stories per brief
@@ -1107,7 +1094,7 @@
   }
 
   function renderTrend(host) {
-    const show = activeCategory === "Cyberattacks";
+    const show = activeCategory === NEWS && newsFilter !== "Law & Government";
     host.hidden = !show;
     if (!show) { host.innerHTML = ""; return; }
     const days = trendDays();
@@ -1179,7 +1166,7 @@
   let trendTimer = 0;
   window.addEventListener("resize", () => {
     clearTimeout(trendTimer);
-    trendTimer = setTimeout(() => { if (currentData && activeCategory === "Cyberattacks") renderTrend(document.getElementById("trendMain")); }, 150);
+    trendTimer = setTimeout(() => { if (currentData && activeCategory === NEWS) renderTrend(document.getElementById("trendMain")); }, 150);
   });
 
   function renderPane() {
@@ -1446,7 +1433,7 @@
     if (scan && scan !== currentData.scanDate && !currentData.articles.some(a => a.url === url)) openBrief(scan);
     const target = currentData.articles.find(a => a.url === url);
     if (target) {
-      if (activeCategory !== target.category || !cardEls.has(url)) { activeCategory = target.category; render(); }
+      if (activeCategory !== topicOf(target.category) || !cardEls.has(url)) { activeCategory = topicOf(target.category); newsFilter = "All"; render(); }
     }
     const el = cardEls.get(url);
     if (!el) return;
@@ -1651,19 +1638,11 @@
     renderThreat();
     renderNav();
 
-    const isDl = activeCategory === DL;
-    const view = isDl ? "deadlines" : VIEW_OF(activeCategory);
+    const view = VIEW_OF(activeCategory);
     document.getElementById("topicTitle").textContent = activeCategory;
-    ["newsSection", "vulnSection", "aiSection", "skillSection", "dlSection"].forEach(id =>
-      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection", deadlines: "dlSection" }[view]);
-    if (isDl) {
-      const n = renderDeadlines(document.getElementById("dlMain"));
-      lastShown = null;
-      document.getElementById("resultLine").textContent = `${n} in the next 14 days`;
-      document.getElementById("emptyState").hidden = true;
-      renderPane();
-      return;
-    }
+    ["newsSection", "vulnSection", "aiSection", "skillSection"].forEach(id =>
+      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection" }[view]);
+    if (view === "news") renderNewsFilter();
     const [one, many] = LABEL[view];
 
     const shown = view === "skills" ? skillSource() : getFiltered();
@@ -1677,9 +1656,9 @@
     if (view === "vulns") {
       renderLifecycle();
       shown.forEach((a, n) => vulnsEl.appendChild(buildCard(a, n)));
-    } else if (view === "ai") renderRows(shown, "aiRows", "topic");
+    } else if (view === "ai") renderRows(shown, "aiRows", a => a.topic || "Other");
     else if (view === "skills") renderSkills(shown);
-    else renderRows(shown, "rows", "region-group");
+    else renderRows(shown, "rows", newsGroup, NEWS_GROUPS);
     document.getElementById("emptyState").hidden = shown.length > 0;
     renderPane();
 
