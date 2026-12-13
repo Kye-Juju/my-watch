@@ -2,49 +2,59 @@
  "articles": [
   {
    "category": "Cyberattacks",
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "region": "Malaysia",
    "sector": "Energy · fuel retail payments",
    "severity": "high",
-   "source": "New Straits Times",
-   "summary": "The New Straits Times reported on 11 December that Petron Malaysia suspended its fleet card service after a cyberattack. The Petron Fleet Card portal now shows an unscheduled-maintenance notice and directs customers to email support. The company has not said publicly when the attack began, what systems or data were affected, or when the cards will work again.",
-   "title": "Cyberattack forces Petron to suspend fleet cards",
-   "url": "https://www.nst.com.my/news/nation/2026/12/1597196/cyberattack-forces-petron-suspend-fleet-cards"
+   "source": "Lowyat.NET",
+   "summary": "NACSA chief executive Megat Zuhairy Megat Tajuddin said the agency's NC4 command centre detected the cyberattack on Petron Malaysia's Fleet System, which forced the company to suspend fleet and subsidy card services and move cardholders to manual fuel purchases. He warned AI-driven attacks need constant vigilance. Petron has not said whether customer data was compromised or when service will be restored.",
+   "title": "NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack",
+   "url": "https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron/"
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-08",
-   "occurredDate": "2026-12-05",
-   "region": "Malaysia",
-   "sector": "Banking",
+   "date": "2026-12-12",
+   "region": "Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia & Ghana",
+   "sector": "Government · immigration and visa systems",
    "severity": "critical",
-   "source": "Free Malaysia Today",
-   "summary": "Standard Chartered was still restoring retail online and mobile banking on 8 December after suspending it across several markets from 5 December, citing \"unusual but limited activity\". Singapore and Hong Kong were prioritised, while Malaysian customers were still affected as of 7 December. The bank has not explained the activity, and Singapore's MAS is following up on the cause.",
-   "title": "StanChart works to restore online banking after cyberattack",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/stanchart-works-to-restore-online-banking-after-cyberattack"
+   "source": "Malay Mail (AFP)",
+   "summary": "Researcher Eaton Zveare says weak online code let him reach passport and visa systems in six countries, including 830,000 Nigerian passport applications and 1.3 million Ethiopian e-visa files. Nigeria confirmed a breach it dates to 2025, and Britain is investigating exposure of its nationals. AFP could not verify all claims; Zveare says the flaws are now fixed.",
+   "title": "US-based hacker claims access to passport, visa records of Prince Harry, Bill Gates and world leaders in six-country breach",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/us-based-hacker-claims-access-to-passport-visa-records-of-prince-harry-bill-gates-and-world-leaders-in-six-country-breach/246903"
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-10",
-   "occurredDate": "2026-12-08",
-   "region": "Malaysia",
-   "sector": "National security · armed forces",
-   "severity": "medium",
-   "source": "Air Times News Network",
-   "summary": "Defence Minister Mohamed Khaled Nordin told the Dewan Negara on 8 December that Malaysian Armed Forces networks repelled more than 200,000 cyberattack attempts between January and October 2026. He said the Cyber and Electromagnetic Defence Operations Centre (CDOC) handled 180 incidents within 24 hours, amid questions on defending critical defence information infrastructure from cross-border attacks.",
-   "title": "Lebih 200,000 serangan siber dipatahkan oleh ATM dalam 10 bulan",
-   "url": "https://www.airtimes.my/2026/12/10/lebih-200000-serangan-siber-dipatahkan-oleh-atm-dalam-10-bulan/"
+   "date": "2026-12-12",
+   "region": "United Kingdom",
+   "sector": "Government · nuclear and fusion research",
+   "severity": "high",
+   "source": "Al Arabiya English (Reuters)",
+   "summary": "The UK Atomic Energy Authority suffered a cyber incident that began on Wednesday 9 December, according to the Financial Times, and shut down access to some Microsoft services as a precaution. Staff still could not use email or Teams when the report appeared on 12 December. Reuters said it could not immediately verify the FT account.",
+   "title": "UK Atomic Energy Authority hit by cyber incident, FT reports",
+   "url": "https://english.alarabiya.net/News/world/2026/12/12/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports"
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-07",
-   "region": "Malaysia",
-   "sector": "National security",
-   "severity": "medium",
-   "source": "The Edge Malaysia",
-   "summary": "Official figures released on 7 December show close to 6,000 cybersecurity incidents were recorded in Malaysia from January 2026, up from 5,110 reported by NACSA at end-September. The update comes a month after NACSA raised the national cyber threat level to Medium on 4 November amid attacks on banks and government-linked websites.",
-   "title": "Nearly 6,000 cybersecurity incidents recorded nationwide since January",
-   "url": "https://theedgemalaysia.com/node/828745"
+   "date": "2026-12-12",
+   "occurredDate": "2026-12-11",
+   "region": "United States",
+   "sector": "Government · unemployment benefits",
+   "severity": "critical",
+   "source": "Malay Mail (dpa/Bernama)",
+   "summary": "Maryland declared a state of emergency on 11 December after a coordinated, AI-supported cyberattack on unemployment insurance systems across several US states. The state took its benefits website offline to protect worker and employer data, and Governor Wes Moore said National Guard cyber specialists would be deployed while contingency plans are activated.",
+   "title": "Maryland declares emergency as AI-backed cyberattack hits US jobless benefits system",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/maryland-declares-emergency-as-ai-backed-cyberattack-hits-us-jobless-benefits-system/246926"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "region": "New Zealand",
+   "sector": "Banking · central bank",
+   "severity": "high",
+   "source": "The Star (Reuters)",
+   "summary": "The Reserve Bank of New Zealand took its website offline on 11 December to guard against a potential cybersecurity exploit, redirecting visitors to a backup site for urgent information. The move came amid a wave of cyber incidents hitting companies in New Zealand and Australia. The bank gave no timeline for restoring the main site.",
+   "title": "New Zealand central bank shuts down website amid cyberattack fears",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/11/new-zealand-central-bank-shuts-down-website-amid-cyberattack-fears"
   },
   {
    "category": "Cyberattacks",
@@ -61,6 +71,18 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-10",
+   "occurredDate": "2026-12-08",
+   "region": "Malaysia",
+   "sector": "National security · armed forces",
+   "severity": "medium",
+   "source": "Air Times News Network",
+   "summary": "Defence Minister Mohamed Khaled Nordin told the Dewan Negara on 8 December that Malaysian Armed Forces networks repelled more than 200,000 cyberattack attempts between January and October 2026. He said the Cyber and Electromagnetic Defence Operations Centre (CDOC) handled 180 incidents within 24 hours, amid questions on defending critical defence information infrastructure from cross-border attacks.",
+   "title": "Lebih 200,000 serangan siber dipatahkan oleh ATM dalam 10 bulan",
+   "url": "https://www.airtimes.my/2026/12/10/lebih-200000-serangan-siber-dipatahkan-oleh-atm-dalam-10-bulan/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
    "region": "Singapore",
    "sector": "Critical infrastructure · airport",
    "severity": "critical",
@@ -71,59 +93,69 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-12",
-   "occurredDate": "2026-12-11",
-   "region": "United States",
-   "sector": "Government · unemployment benefits",
-   "severity": "critical",
-   "source": "Malay Mail (dpa/Bernama)",
-   "summary": "Maryland declared a state of emergency on 11 December after a coordinated, AI-supported cyberattack on unemployment insurance systems across several US states. The state took its benefits website offline to protect worker and employer data, and Governor Wes Moore said National Guard cyber specialists would be deployed while contingency plans are activated.",
-   "title": "Maryland declares emergency as AI-backed cyberattack hits US jobless benefits system",
-   "url": "https://www.malaymail.com/news/world/2026/12/12/maryland-declares-emergency-as-ai-backed-cyberattack-hits-us-jobless-benefits-system/246926"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-08",
-   "region": "Germany",
-   "sector": "Financial services · reinsurance",
-   "severity": "high",
-   "source": "Insurance Journal",
-   "summary": "Reinsurer Munich Re said on 7 December that cyberattacks hit several group entities, including primary insurer ERGO and asset manager MEAG, prompting it to take all internet-facing systems offline worldwide. Services began returning gradually by priority, ERGO online sales remained restricted, and the group was still checking whether client data was accessed.",
-   "title": "Munich Re Took Systems Offline Last Week After Cyberattacks",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/08/894855.htm"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-09",
-   "region": "Australia",
-   "sector": "Postal services · critical infrastructure",
+   "occurredDate": "2026-12-05",
+   "region": "Malaysia",
+   "sector": "Banking",
    "severity": "critical",
-   "source": "Security Affairs",
-   "summary": "Australia Post disclosed a breach affecting about 5.3 million people: roughly 5 million customers whose names, addresses and emails were exposed, and 335,000 current and former staff whose contact details, dates of birth and in some cases salary data were taken. The postal service said banking, card and identity-document data were not involved.",
-   "title": "5.3 Million People Affected by Australia Post Data Breach",
-   "url": "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html"
+   "source": "Free Malaysia Today",
+   "summary": "Standard Chartered was still restoring retail online and mobile banking on 8 December after suspending it across several markets from 5 December, citing \"unusual but limited activity\". Singapore and Hong Kong were prioritised, while Malaysian customers were still affected as of 7 December. The bank has not explained the activity, and Singapore's MAS is following up on the cause.",
+   "title": "StanChart works to restore online banking after cyberattack",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/08/stanchart-works-to-restore-online-banking-after-cyberattack"
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-09",
-   "region": "United Kingdom",
-   "sector": "Political party · governing party",
-   "severity": "high",
-   "source": "The Irish News (PA)",
-   "summary": "The UK governing Labour Party confirmed on 9 December it was investigating a cyber incident that forced some systems offline, reportedly including digital campaigning tools holding member and supporter contact details. The party said the incident was contained and reported to the National Cyber Security Centre, and it is notifying the Information Commissioner.",
-   "title": "Labour investigates cyber incident affecting party systems",
-   "url": "https://www.irishnews.com/news/uk/labour-investigates-cyber-incident-affecting-party-systems-RTWWHJCM2BJOTLB62KTKRD2ATE/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-10",
-   "region": "Thailand",
-   "sector": "National security · spyware",
+   "date": "2026-12-07",
+   "occurredDate": "2026-12-06",
+   "region": "South Korea & United States",
+   "sector": "Manufacturing · battery production (OT)",
    "severity": "high",
    "source": "The Record",
-   "summary": "Citizen Lab found a new Paragon spyware strain on the iPhone of Thai People's Party leader Natthaphong Ruengpanyawut, built to survive iOS updates and steal call logs and Signal or WhatsApp chats. The phone was reinfected repeatedly from February to at least November 2026; Natthaphong said delivery came via a Thai number, though no government was named.",
-   "title": "Researchers find novel Paragon spyware with persistent snooping capability, Thailand-linked",
-   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand"
+   "summary": "LG Energy Solution detected a cyberattack early on 6 December and shut network systems in South Korea and abroad, halting manufacturing worldwide. By 7 December seven of its 15 plants had passed security checks and resumed production. Korean media suspect ransomware; the company has not confirmed it and says malware was not activated.",
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-07",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "medium",
+   "source": "The Edge Malaysia",
+   "summary": "Official figures released on 7 December show close to 6,000 cybersecurity incidents were recorded in Malaysia from January 2026, up from 5,110 reported by NACSA at end-September. The update comes a month after NACSA raised the national cyber threat level to Medium on 4 November amid attacks on banks and government-linked websites.",
+   "title": "Nearly 6,000 cybersecurity incidents recorded nationwide since January",
+   "url": "https://theedgemalaysia.com/node/828745"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-13",
+   "occurredDate": "2026-12-13",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Abang Johari Openg took the oath as Sarawak premier on 13 December before the Yang di-Pertua Negeri at Astana Negeri, a day after the 12 December state polls. Gabungan Parti Sarawak won at least 76 of 82 seats, including 29 uncontested on 28 November, far above the 55 needed for two-thirds. The opposition won five seats.",
+   "title": "Abang Johari sworn in as Sarawak premier again after GPS landslide",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/13/abang-johari-sworn-in-as-sarawak-premier-again-after-gps-landslide/247038"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-12",
+   "sector": "Government directive",
+   "severity": "medium",
+   "source": "The Star (Bernama)",
+   "summary": "On 12 December Prime Minister Anwar Ibrahim ordered the police, MACC, Bank Negara and other agencies to act immediately against corruption, smuggling and revenue leakages involving government agencies, whoever is involved. He cited leakages at Port Klang, KLIA, within the Air Force and in Sabah, and linked drug smuggling to people holding titles such as Datuk.",
+   "title": "PM Anwar directs enforcement agencies to act without delay in addressing leakages",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/12/pm-anwar-directs-enforcement-agencies-to-act-without-delay-in-addressing-leakages"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-12",
+   "sector": "Cabinet",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Prime Minister Anwar Ibrahim thanked Datuk Seri Amir Hamzah Azizan as he ended his service as Finance Minister II and senator, crediting him with fiscal reform, deficit reduction and targeted diesel and RON95 subsidies. No successor has been named; the Finance Ministry said Amir Hamzah stays on the Khazanah Nasional board.",
+   "title": "From fuel subsidies to stronger ringgit: Anwar thanks departing FM II Amir Hamzah",
+   "url": "https://malaymail.com/news/malaysia/2026/12/12/from-fuel-subsidies-to-stronger-ringgit-anwar-thanks-departing-fm-ii-amir-hamzah/246899"
   },
   {
    "category": "Law & Government",
@@ -173,17 +205,6 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-12",
-   "occurredDate": "2026-12-12",
-   "sector": "Elections",
-   "severity": "high",
-   "source": "Bernama",
-   "summary": "The Election Commission said on 12 December that Gabungan Parti Sarawak won 62 of 82 state seats, 33 on polling day plus 29 unopposed on 28 November, giving Premier Abang Johari's coalition a two-thirds majority. DAP won Batu Lintang and held Padungan and Pending; the Belaga result was due on 13 December after a ballot box was delayed.",
-   "title": "GPS To Form Sarawak Government With Two-Thirds Majority - EC",
-   "url": "https://www.bernama.com/en/news.php?id=2647349"
-  },
-  {
-   "category": "Law & Government",
    "date": "2026-12-09",
    "occurredDate": "2026-12-09",
    "sector": "Parliament · budget",
@@ -194,126 +215,354 @@
    "url": "https://www.businesstoday.com.my/2026/12/09/dewan-negara-passes-rm510-billion-supply-bill-2027/"
   },
   {
-   "category": "Law & Government",
-   "date": "2026-12-10",
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-11",
+   "exploited": true,
+   "fixedIn": "Vite 8.3.7, 8.2.5, 8.1.7, 7.3.8 and 6.4.6, and vite-plus 1.5.1; Vite 4 and 5 get no fix, so never expose their dev servers.",
+   "kevAdded": "2026-12-11",
+   "kevDue": "2026-12-14",
    "milestones": [
     {
-     "date": "2026-12-28",
-     "label": "PPMM deadline to file watching-brief application in Najib house arrest case"
-    },
-    {
-     "date": "2027-01-11",
-     "label": "Case management in Bar challenge to Najib house arrest"
-    },
-    {
-     "date": "2027-03-17",
-     "label": "Hearing of Malaysian Bar leave bid against Najib house arrest"
+     "date": "2026-12-14",
+     "label": "CISA deadline to fix Vite CVE-2026-140097"
     }
    ],
-   "sector": "Pardons & courts",
+   "occurredDate": "2026-11-10",
+   "response": [
+    {
+     "text": "Query agent inventory (for example the va_cves and va_endpoints datasets) and EDR process data for node processes running vite with --host or a listening port reachable beyond localhost. The automation lists each host, Vite version and owner team. Developers get a ticket to upgrade or bind the server to localhost.",
+     "title": "Find exposed Vite dev servers",
+     "type": "Automation"
+    },
+    {
+     "text": "Triggered by a match on the vulnerable host list or network alerts to exposed dev ports, it collects child processes of node, new outbound connections and dropped binaries, and checks them against Havoc C2 indicators. If indicators match, it proposes endpoint isolation and credential rotation for the developer. Isolation runs only after analyst approval.",
+     "title": "Vite compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "A firewall or NGFW rule that blocks inbound access to developer workstation ports such as 5173 removes the attack surface faster than automation. Pair it with a developer policy that Vite must not run with --host on shared networks. Review exceptions monthly.",
+     "title": "Block dev ports at the edge",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Write a 120-word advisory for developers about CVE-2026-140097, an exploited Vite dev-server remote code execution flaw (CVSS 9.1). Explain that only dev servers exposed with --host or server.host are at risk, list fixed versions 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 and vite-plus 1.5.1, note Vite 4 and 5 get no fix, and ask them to report any unexpected outbound connections.",
+     "text": "Produces a short message telling developers how to check and fix their Vite version. It keeps the wording consistent for all teams. Review before sending.",
+     "title": "Developer advisory draft",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "JavaScript build tool · Vite",
    "severity": "critical",
-   "source": "Media Selangor (Bernama)",
-   "summary": "The Muslim Lawyers Association sought a watching brief in the Malaysian Bar's judicial review of the Federal Territories Pardons Board decision letting Najib Razak serve his SRC sentence under house arrest until August 2028. The Bar objects; the court set 28 December for filing, 11 January case management and a 17 March 2027 leave hearing.",
-   "title": "Muslim lawyers seek watching brief in Najib house arrest challenge",
-   "url": "https://mediaselangor.com/en/2026/12/412027"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-12",
-   "sector": "Cabinet",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "Prime Minister Anwar Ibrahim thanked Datuk Seri Amir Hamzah Azizan as he ended his service as Finance Minister II and senator, crediting him with fiscal reform, deficit reduction and targeted diesel and RON95 subsidies. No successor has been named; the Finance Ministry said Amir Hamzah stays on the Khazanah Nasional board.",
-   "title": "From fuel subsidies to stronger ringgit: Anwar thanks departing FM II Amir Hamzah",
-   "url": "https://malaymail.com/news/malaysia/2026/12/12/from-fuel-subsidies-to-stronger-ringgit-anwar-thanks-departing-fm-ii-amir-hamzah/246899"
+   "source": "The CyberSec Guru",
+   "summary": "A flaw in the Vite development server lets attackers run code when the server is exposed with --host or server.host; production builds are not affected. Vite patched it on 10 November, exploitation began on 1 December with Havoc C2 backdoors, mass scanning followed on 5 December, and CISA added it to KEV on 11 December with a 14 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-11-10",
+     "kind": "disclosed",
+     "label": "Vite advisory published",
+     "source": "The CyberSec Guru",
+     "summary": "Vite published advisory GHSA-p4f5-76q4-ffq7 for the dev-server flaw.",
+     "title": "Your Vite Dev Server May Already Be Backdoored: CVE-2026-140097 Explained",
+     "url": "https://thecybersecguru.com/exploits/vite-cve-2026-140097-havoc-c2-exploitation/"
+    },
+    {
+     "date": "2026-11-10",
+     "kind": "patched",
+     "label": "Fixed Vite releases ship",
+     "source": "The CyberSec Guru",
+     "summary": "Patched releases for Vite 6, 7 and 8 shipped with the advisory.",
+     "title": "Your Vite Dev Server May Already Be Backdoored: CVE-2026-140097 Explained",
+     "url": "https://thecybersecguru.com/exploits/vite-cve-2026-140097-havoc-c2-exploitation/"
+    },
+    {
+     "date": "2026-11-30",
+     "kind": "event",
+     "label": "CVE record published",
+     "source": "MLQ.ai",
+     "summary": "The CVE record went public, widening awareness of the flaw.",
+     "title": "Vite dev-server flaw under attack triggers Dec. 14 federal patch deadline",
+     "url": "https://mlq.ai/news/active-vite-dev-server-rce-flaw-cve-2026-140097-triggers-dec-14-bod-26-04-patch-mandate-and-forensic-triage/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "exploited",
+     "label": "First exploitation observed",
+     "source": "The CyberSec Guru",
+     "summary": "Attacks began within a day of the CVE record, later dropping Havoc C2 backdoors.",
+     "title": "Your Vite Dev Server May Already Be Backdoored: CVE-2026-140097 Explained",
+     "url": "https://thecybersecguru.com/exploits/vite-cve-2026-140097-havoc-c2-exploitation/"
+    },
+    {
+     "date": "2026-12-05",
+     "kind": "event",
+     "label": "Mass scanning from 700+ IPs",
+     "source": "The CyberSec Guru",
+     "summary": "Mass scanning for exposed Vite dev servers began from over 700 source IPs.",
+     "title": "Your Vite Dev Server May Already Be Backdoored: CVE-2026-140097 Explained",
+     "url": "https://thecybersecguru.com/exploits/vite-cve-2026-140097-havoc-c2-exploitation/"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "MLQ.ai",
+     "summary": "CISA confirmed active exploitation and added the flaw to KEV.",
+     "title": "Vite dev-server flaw under attack triggers Dec. 14 federal patch deadline",
+     "url": "https://mlq.ai/news/active-vite-dev-server-rce-flaw-cve-2026-140097-triggers-dec-14-bod-26-04-patch-mandate-and-forensic-triage/"
+    },
+    {
+     "date": "2026-12-14",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "MLQ.ai",
+     "summary": "Federal civilian agencies must remediate by this date under BOD 26-04.",
+     "title": "Vite dev-server flaw under attack triggers Dec. 14 federal patch deadline",
+     "url": "https://mlq.ai/news/active-vite-dev-server-rce-flaw-cve-2026-140097-triggers-dec-14-bod-26-04-patch-mandate-and-forensic-triage/"
+    }
+   ],
+   "title": "Vite dev server remote code execution exploited, added to KEV (CVE-2026-140097)",
+   "url": "https://thecybersecguru.com/exploits/vite-cve-2026-140097-havoc-c2-exploitation/"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-142748"
+    "CVE-2026-0342"
    ],
-   "cvss": 9.8,
-   "date": "2026-12-09",
+   "cvss": 8.3,
+   "date": "2026-12-10",
    "exploited": true,
-   "fixedIn": "Install the 8 December 2026 .NET Framework security updates for Windows 10, 11 and Server 2016-2025 (e.g. 4.8 fixed in 4.8.4813.0) and restart; .NET Core and .NET 5+ are not affected.",
-   "kevAdded": "2026-12-09",
-   "occurredDate": "2026-12-08",
-   "response": [
+   "fixedIn": "PAN-OS fixes including 12.2.4-h5, 12.1.11-h1, 12.1.10-h7, 11.2.16-h4, 11.1.16-h8 and 10.2.18-h16, with more hotfixes due 16 December; Prisma Access 12.1.10-h7, 11.2.7-h26 and 10.2.10-h46.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-24",
+   "milestones": [
     {
-     "text": "Use XSIAM Vulnerability & Exposure Management to list hosts with CVE-2026-142748 open and track the patch and reboot in the issue Work Plan. Analysts get the exposed IIS estate immediately without building new content. Treat any server patched but not restarted as still vulnerable.",
-     "title": "Exposure view before automation",
-     "type": "Better alternative"
+     "date": "2026-12-16",
+     "label": "Palo Alto additional PAN-OS hotfixes for CVE-2026-0342 planned"
     },
     {
-     "text": "Schedule a job running an XQL query on agent vulnerability data (for example the va_cves and va_endpoints datasets) for internet-facing IIS servers still missing the December .NET update. It opens or updates a ticket per server owner each day. Servers without an agent need a separate scanner check.",
-     "title": "Daily unpatched .NET sweep",
+     "date": "2026-12-24",
+     "label": "CISA deadline to fix PAN-OS CVE-2026-0342"
+    }
+   ],
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "A scheduled job pulls the PAN-OS version and SAML profile usage from each firewall and Panorama through the existing integration. It flags devices still below the fixed hotfix and opens a ticket per device. Network owners see exactly which units remain exposed.",
+     "title": "Daily PAN-OS version check",
      "type": "Job"
     },
     {
-     "text": "Trigger on WAF or web alerts against ASP.NET apps, enrich the source IP, then search endpoint telemetry for w3wp.exe spawning cmd, PowerShell or new .aspx files since 8 December. Matches produce an incident with timeline and a proposed isolation. Isolation requires analyst approval because these are production web servers.",
-     "title": "IIS web shell hunt",
+     "text": "Triggered by a PAN-OS reboot, maintenance-mode or SAML authentication error log, it gathers recent SAML traffic sources and any new connections from the firewall to internal hosts. It enriches source IPs and blocks them at the perimeter after analyst approval. The incident shows whether the reboot matches the exploit pattern.",
+     "title": "Unexpected firewall reboot response",
      "type": "Playbook"
     },
     {
-     "prompt": "You are a SOC analyst. CVE-2026-142748 (NemesIIS) is an exploited unauthenticated RCE in ASP.NET on .NET Framework. Review the process and file events below from an IIS server. Identify w3wp.exe child processes, new .aspx or .dll files and outbound connections that suggest exploitation or a web shell, rate confidence, and list containment and evidence-collection steps.",
-     "text": "Gives the analyst a quick second opinion on suspicious IIS worker activity. It summarises likely exploitation and next steps. Always verify conclusions against raw telemetry.",
-     "title": "Triage w3wp child processes",
-     "type": "AI prompt"
+     "text": "Until patched, switch GlobalProtect portals, gateways and management interfaces to an alternative authentication profile and restrict management and Captive Portal access to trusted IPs. This is Palo Alto's own mitigation and needs no new automation. Record each change in the change ticket.",
+     "title": "Remove SAML from exposed portals",
+     "type": "Better alternative"
     }
    ],
-   "sector": "Web framework · Microsoft .NET Framework",
-   "severity": "critical",
-   "source": "Tenable via Security Boulevard",
-   "summary": "NemesIIS is an unauthenticated code-injection flaw in ASP.NET on .NET Framework that lets attackers run code on IIS servers. Microsoft patched it on 8 December, VulnCheck published a proof of concept the same day, and watchTowr and Searchlight Cyber reported in-the-wild exploitation on 9 December, when CISA also listed it in KEV.",
+   "sector": "Firewall · Palo Alto Networks PAN-OS",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "An unauthenticated attacker can send a crafted SAML response to PAN-OS firewalls or Panorama with SAML authentication enabled, forcing reboots into maintenance mode and possibly making the firewall send requests to internal services. Palo Alto released patches and warned of exploit attempts on 9 December; CISA added it to KEV on 10 December with a 24 December deadline.",
    "timeline": [
     {
-     "date": "2026-12-08",
-     "kind": "disclosed",
-     "label": "Microsoft advisory published",
-     "source": "Tenable",
-     "summary": "Microsoft disclosed the .NET Framework RCE in December Patch Tuesday.",
-     "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
-     "url": "https://securityboulevard.com/2026/12/cve-2026-142748-nemesiis-frequently-asked-questions-about-remote-code-execution-in-microsoft-iis-and-asp-net-framework/"
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "kind": "patched",
-     "label": ".NET Framework updates released",
-     "source": "Tenable",
-     "summary": "Fixed .NET Framework builds shipped for supported Windows versions; restart required.",
-     "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
-     "url": "https://securityboulevard.com/2026/12/cve-2026-142748-nemesiis-frequently-asked-questions-about-remote-code-execution-in-microsoft-iis-and-asp-net-framework/"
-    },
-    {
-     "date": "2026-12-08",
-     "kind": "event",
-     "label": "VulnCheck publishes PoC",
-     "source": "Tenable",
-     "summary": "VulnCheck released a working proof-of-concept exploit.",
-     "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
-     "url": "https://securityboulevard.com/2026/12/cve-2026-142748-nemesiis-frequently-asked-questions-about-remote-code-execution-in-microsoft-iis-and-asp-net-framework/"
+     "label": "First PAN-OS fixes released",
+     "source": "SecurityWeek",
+     "summary": "Palo Alto announced fixes for PAN-OS 10.2 through 12.2 and Prisma Access.",
+     "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
     },
     {
      "date": "2026-12-09",
      "kind": "exploited",
-     "label": "watchTowr sees exploitation attempts",
-     "source": "Tenable",
-     "summary": "watchTowr and Searchlight Cyber reported in-the-wild exploitation attempts.",
-     "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
-     "url": "https://securityboulevard.com/2026/12/cve-2026-142748-nemesiis-frequently-asked-questions-about-remote-code-execution-in-microsoft-iis-and-asp-net-framework/"
+     "label": "Palo Alto reports exploit attempts",
+     "source": "SecurityOnline",
+     "summary": "Palo Alto warned attackers were trying to exploit unpatched, unmitigated firewalls.",
+     "title": "CVE-2026-0342: PAN-OS SAML DoS Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-0342-pan-os-saml-dos-actively-exploited/"
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "kind": "kev",
      "label": "Added to CISA KEV",
-     "source": "DefconLevel",
-     "summary": "CISA added NemesIIS to the Known Exploited Vulnerabilities catalog.",
-     "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-     "url": "https://www.defconlevel.com/alert/2026-12-10-cisa-critical-vulnerability-impacting-asp-net-and-net-framework-requires-immediate-patching"
+     "source": "SecurityOnline",
+     "summary": "CISA added the PAN-OS flaw to its exploited catalog.",
+     "title": "CVE-2026-0342: PAN-OS SAML DoS Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-0342-pan-os-saml-dos-actively-exploited/"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "reported",
+     "label": "SecurityWeek details mitigations",
+     "source": "SecurityWeek",
+     "summary": "Report outlined log checks and removing SAML from GlobalProtect and management interfaces.",
+     "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal agencies must patch or mitigate by this date.",
+     "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
     }
    ],
-   "title": "NemesIIS ASP.NET on .NET Framework remote code execution exploited, added to KEV (CVE-2026-142748)",
-   "url": "https://securityboulevard.com/2026/12/cve-2026-142748-nemesiis-frequently-asked-questions-about-remote-code-execution-in-microsoft-iis-and-asp-net-framework/"
+   "title": "Palo Alto PAN-OS SAML signature validation flaw exploited, added to KEV (CVE-2026-0342)",
+   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "cvss": 9.6,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "FortiManager and FortiAnalyzer 8.0.3 or later and 7.6.9 or later; if you cannot upgrade, restrict admin access with local-in policies and trusted hosts, or disable HTTP/HTTPS admin access.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "response": [
+    {
+     "text": "Searches firewall and proxy logs for the four Fortinet-listed attacker IPs and checks FortiManager admin login records since early December. Matches open a high-severity incident with the affected appliance and admin sessions attached. Blocking the IPs at the perimeter runs after analyst approval.",
+     "title": "FortiManager IOC sweep",
+     "type": "Playbook"
+    },
+    {
+     "text": "Runs or schedules the Fortinet-suggested diagnose system filesystem list tmp check on each FortiManager and FortiAnalyzer through the integration or an SSH command. It reports any unit holding /tmp/a_auth_keys.bak. A positive result should trigger full compromise handling, not just patching.",
+     "title": "Check for a_auth_keys.bak",
+     "type": "Automation"
+    },
+    {
+     "text": "Configure trusted hosts for every administrator and local-in policies so the management GUI is reachable only from the admin network. This blocks the unauthenticated attack path even before upgrading to 7.6.9 or 8.0.3. Verify there is no internet exposure with an external scan.",
+     "title": "Lock down admin interfaces",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Given this list of FortiManager and FortiAnalyzer appliances with versions and the firewalls each manages, identify which are vulnerable to CVE-2026-147577 (affected 7.6.8, 8.0.1, 8.0.2; fixed 7.6.9 and 8.0.3). Rank them by exposure and number of managed devices, and list follow-up checks for managed firewalls if a manager was compromised. Keep it under 150 words.",
+     "text": "Helps analysts explain what a compromised FortiManager means for the firewalls it controls. It turns inventory data into a prioritised list. Check the output against the actual device list.",
+     "title": "Summarise managed-device risk",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Firewall management · Fortinet FortiManager",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Fortinet warned on 10 December that attackers are exploiting an authentication bypass in the FortiManager and FortiAnalyzer admin interface that lets unauthenticated attackers run code with crafted HTTP requests. Versions 7.6.8, 8.0.1 and 8.0.2 are affected. CISA added it to KEV the same day with a 13 December deadline; Fortinet listed attacker IPs and the file /tmp/a_auth_keys.bak as indicators.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "kind": "exploited",
+     "label": "Fortinet confirms exploitation",
+     "source": "BleepingComputer",
+     "summary": "Fortinet said the flaw was found exploited in the wild on FortiManager.",
+     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "The Hacker News",
+     "summary": "CISA added the flaw to KEV and set a short federal deadline.",
+     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "The Hacker News",
+     "summary": "Federal agencies must apply Fortinet fixes by this date.",
+     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    }
+   ],
+   "title": "Fortinet FortiManager and FortiAnalyzer authentication bypass exploited, added to KEV (CVE-2026-147577)",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "cvss": 8.1,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "Microsoft out-of-band updates of 10 December, including KB5143584 (Server 2022), KB5143580 (Server 2025), KB5143582 (Server 2019) and KB5143581 (Server 2016); a restart is needed for most.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "occurredDate": "2026-12-10",
+   "response": [
+    {
+     "text": "XSIAM's vulnerability management views and the issue Work Plan can track which agent-covered IIS servers lack the out-of-band KB. That gives owners a live list without building a custom feed. Export the gaps to your patch team daily until closed.",
+     "title": "Use Emerging Vulnerabilities view",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Collects web.config files from IIS servers via the EDR or a remote script and flags sites using ASP.NET Forms authentication with location-based access rules. These are the configurations Microsoft says are at risk. Analysts get a prioritised list to patch or restart first.",
+     "title": "Find Forms-auth IIS sites",
+     "type": "Automation"
+    },
+    {
+     "text": "Triggered for vulnerable IIS hosts, it searches for new .aspx files in web roots and for w3wp.exe spawning cmd or PowerShell since early December. Hits raise an incident with file hashes and process trees attached. Server isolation is proposed only after analyst approval because IIS often runs production services.",
+     "title": "IIS web shell hunt",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "Web server · Microsoft IIS",
+   "severity": "critical",
+   "source": "Tenable",
+   "summary": "Microsoft shipped emergency updates on 10 December for an exploited IIS path-equivalence flaw that can lead to remote code execution where apps use ASP.NET Forms authentication with configuration-based access restrictions. It is separate from the NemesIIS .NET flaw patched on 8 December. CISA added it to KEV on 10 December with a 13 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "kind": "disclosed",
+     "label": "Microsoft out-of-band advisory",
+     "source": "Tenable",
+     "summary": "Microsoft disclosed the IIS flaw as exploited and publicly disclosed.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "patched",
+     "label": "Emergency updates released",
+     "source": "Tenable",
+     "summary": "Out-of-band updates shipped for Windows Server 2016 through 2025.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Tenable",
+     "summary": "CISA listed the IIS flaw as known exploited.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "Tenable",
+     "summary": "Federal agencies must install the out-of-band update by this date.",
+     "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+     "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    }
+   ],
+   "title": "Microsoft IIS zero-day patched out of band, exploited and added to KEV (CVE-2026-105519)",
+   "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -384,233 +633,31 @@
    "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"
   },
   {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "cvss": 6.5,
-   "date": "2026-12-10",
-   "exploited": true,
-   "fixedIn": "Update the Anti-Spam engine to 3.13.3-118 or later (no software upgrade or reboot needed); Secure Email Cloud Gateway customers need no action.",
-   "kevAdded": "2026-12-09",
-   "occurredDate": "2026-12-09",
-   "response": [
-    {
-     "text": "Schedule a job that queries each Secure Email Gateway via its integration or API for the Anti-Spam engine version and flags anything below 3.13.3-118. It opens a ticket for the mail team until all appliances report the fixed version. Analysts see compliance without logging into each appliance.",
-     "title": "Gateway engine version check",
-     "type": "Job"
-    },
-    {
-     "text": "When an appliance is found unpatched or alerting, collect its admin logins, configuration changes and outbound connections, and compare mail-flow rules against a known-good baseline. It proposes blocking suspicious management IPs at the NGFW after analyst approval. Analysts get evidence to decide on a rebuild.",
-     "title": "Compromised gateway triage",
-     "type": "Playbook"
-    },
-    {
-     "text": "Restrict gateway management interfaces to an admin jump host with NGFW policy. This reduces exposure for this and future appliance flaws more than detection alone. Confirm no management ports are reachable from the internet.",
-     "title": "Lock down management access",
-     "type": "Better alternative"
-    },
-    {
-     "prompt": "You are a SOC analyst. CVE-2026-131530 is an exploited Cisco Secure Email Gateway Anti-Spam engine flaw giving root access. Review the appliance logs below. Flag unexpected admin sessions, configuration or mail-policy changes, new accounts, unusual processes or outbound connections, explain why each matters, and recommend whether to rebuild the appliance.",
-     "text": "Helps analysts read unfamiliar appliance logs quickly. It highlights entries worth escalating. Confirm findings with the raw logs.",
-     "title": "Review gateway logs for root abuse",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "Email security gateway · Cisco",
-   "severity": "critical",
-   "source": "Help Net Security",
-   "summary": "Cisco disclosed on 9 December that attackers are exploiting a flaw in the Anti-Spam engine of physical and virtual Secure Email Gateway appliances to gain root access. Cisco rated it its highest severity despite a 6.5 CVSS score, CISA added it to KEV the same day, and the fix is Anti-Spam engine 3.13.3-118.",
-   "timeline": [
-    {
-     "date": "2026-12-09",
-     "kind": "disclosed",
-     "label": "Cisco advisory published",
-     "source": "Help Net Security",
-     "summary": "Cisco disclosed the exploited Anti-Spam engine flaw in Secure Email Gateway.",
-     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "patched",
-     "label": "Anti-Spam 3.13.3-118 available",
-     "source": "Help Net Security",
-     "summary": "Fixed engine version released without needing upgrade or restart.",
-     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "Help Net Security",
-     "summary": "CISA listed the flaw as known exploited the same day.",
-     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
-    },
-    {
-     "date": "2026-12-10",
-     "kind": "reported",
-     "label": "Exploitation coverage published",
-     "source": "Help Net Security",
-     "summary": "Reports confirmed Cisco PSIRT learned of active exploitation this month.",
-     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
-    }
-   ],
-   "title": "Cisco Secure Email Gateway Anti-Spam flaw exploited for root access, added to KEV (CVE-2026-131530)",
-   "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+   "category": "AI Developments",
+   "date": "2026-12-12",
+   "source": "CellCog",
+   "summary": "On 12 December OpenAI added 12 manuscripts written by an unnamed internal model to its public math repository, claiming proofs of the abc conjecture over number fields, Schanuel's conjecture and the extended Riemann hypothesis. OpenAI says its Lean library proves the headline statements, but its README warns unformalised parts may have issues, and no outside group had checked the files yet.",
+   "title": "OpenAI Claims Proofs of abc and Riemann: What's Checked",
+   "topic": "Research",
+   "url": "https://cellcog.ai/blog/openai-abc-riemann-proofs/"
   },
   {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-136858"
-   ],
-   "date": "2026-12-10",
-   "exploited": true,
-   "fixedIn": "Upgrade TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3, or install the security patch plugin (2021.2 and later); TeamCity Cloud is already patched.",
-   "kevAdded": "2026-12-10",
-   "kevDue": "2026-12-13",
-   "occurredDate": "2026-12-02",
-   "response": [
-    {
-     "text": "Ingest teamcity-server.log and search for \"existing agent, but different authorization token\" entries, then enrich the source IPs and list builds run on affected agents. It opens an incident with the build and credential exposure list. Credential rotation waits for analyst and DevOps approval.",
-     "title": "Agent takeover log hunt",
-     "type": "Playbook"
-    },
-    {
-     "text": "For agents flagged as possibly hijacked, enumerate secrets and tokens used by their recent builds and create rotation tasks in the ticketing system for each owner. Analysts get a tracked checklist rather than ad-hoc requests. Artifacts from those builds are marked untrusted until verified.",
-     "title": "Rotate build secrets",
-     "type": "Automation"
-    },
-    {
-     "text": "Limit /app/agents and its subpaths to the known build-agent IP ranges with the WAF or NGFW. This blocks the attack path immediately while upgrades are scheduled. Keep the patch plugin as the minimum fix.",
-     "title": "Restrict the agents endpoint",
-     "type": "Better alternative"
-    },
-    {
-     "prompt": "You are a SOC analyst. CVE-2026-136858 lets attackers hijack JetBrains TeamCity build agents. Given the build history and secrets list below, identify which credentials, repositories, artifacts and deployment targets could be exposed if a listed agent was hijacked, rank them by risk, and recommend rotation and verification steps.",
-     "text": "Helps the analyst reason about downstream impact of a hijacked agent. It produces a prioritised list of systems to check. Validate against build records.",
-     "title": "Assess CI/CD blast radius",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "CI/CD server · JetBrains TeamCity",
-   "severity": "critical",
-   "source": "CISA",
-   "summary": "An authentication bypass in TeamCity On-Premises lets unauthenticated attackers take over authorised build agents and steal secrets passed to builds. JetBrains published fixes on 2 December, watchTowr saw exploitation attempts about a day later, and CISA added it to KEV in its 10 December update with a 13 December deadline.",
-   "timeline": [
-    {
-     "date": "2026-12-02",
-     "kind": "disclosed",
-     "label": "JetBrains bulletin published",
-     "source": "BleepingComputer",
-     "summary": "JetBrains disclosed the agent authentication bypass and urged updates.",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
-    },
-    {
-     "date": "2026-12-02",
-     "kind": "patched",
-     "label": "Fixed versions and plugin released",
-     "source": "BleepingComputer",
-     "summary": "Versions 2026.1.7, 2026.2.3, 2026.3 and a patch plugin shipped.",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
-    },
-    {
-     "date": "2026-12-04",
-     "kind": "exploited",
-     "label": "watchTowr reports attack attempts",
-     "source": "BleepingComputer",
-     "summary": "Coverage reported in-the-wild agent takeover attempts a day after disclosure.",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
-    },
-    {
-     "date": "2026-12-10",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "CISA",
-     "summary": "CISA listed the TeamCity flaw among four new KEV entries.",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "date": "2026-12-13",
-     "kind": "due",
-     "label": "CISA KEV remediation deadline",
-     "source": "WiseVoter",
-     "summary": "Federal agencies must remediate the TeamCity flaw by this date.",
-     "title": "CISA Adds Four Exploited Vulnerabilities From Palo Alto, Microsoft, JetBrains and Fortinet to Its Catalog",
-     "url": "https://wisevoter.com/world/us/2026/12/11/cisa-adds-four-exploited-vulnerabilities"
-    }
-   ],
-   "title": "JetBrains TeamCity build-agent authentication bypass exploited, added to KEV (CVE-2026-136858)",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+   "category": "AI Developments",
+   "date": "2026-12-12",
+   "source": "Crypto Briefing",
+   "summary": "Fireworks AI announced Forge-cyber-1 on 10 December, a DeepSeek V4.1 Flash model post-trained to repair vulnerable code. The company says it scored 70.1% on a 100-task CWE-bench v2 subset, slightly above Claude Opus 5.5, at about one twenty-fifth the cost per attempt. It is available only as a verified private preview, with weights withheld over misuse risk.",
+   "title": "Fireworks AI says Forge-cyber-1 beats Claude Opus 5.5 on vulnerability repair at a fraction of the cost",
+   "topic": "Security & safety",
+   "url": "https://cryptobriefing.com/fireworks-ai-forge-cyber-1-vulnerability-repair/"
   },
   {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-125690"
-   ],
-   "date": "2026-12-08",
-   "exploited": false,
-   "fixedIn": "Update TeamViewer Remote, Tensor and ONE desktop clients to 15.84.7 (legacy: 15.64.12 for Windows 7/8, 14.7.48883 and the separate v13.2 builds) and mobile apps to the 15.84.3xx-4xx fixed builds.",
-   "occurredDate": "2026-12-07",
-   "response": [
-    {
-     "text": "Schedule a job running an XQL query on endpoint software inventory for TeamViewer clients below the fixed versions. It produces a daily list grouped by owner and opens patch tickets. Unsanctioned installs found this way go to IT for removal.",
-     "title": "TeamViewer version inventory",
-     "type": "Job"
-    },
-    {
-     "text": "If TeamViewer is not an approved tool, block it with application control and NGFW App-ID rather than chasing versions. This removes a common intrusion path entirely. Keep an exception list for approved support teams.",
-     "title": "Allowlist remote-access tools",
-     "type": "Better alternative"
-    },
-    {
-     "text": "Trigger on TeamViewer process launches or inbound sessions on servers or privileged workstations outside change windows, enrich the peer ID and user, and ask the owner to confirm via chat. Unconfirmed sessions lead to a proposed isolation that needs analyst approval. Analysts get context in one incident.",
-     "title": "Unexpected TeamViewer session",
-     "type": "Playbook"
-    }
-   ],
-   "sector": "Remote access software · TeamViewer",
-   "severity": "medium",
-   "source": "Help Net Security",
-   "summary": "TeamViewer bulletin TV-2026-1017, published 7 December, fixes a vulnerability chain in Remote, Tensor and ONE clients that lets remote attackers run code without credentials or user interaction. There is no sign of exploitation and no public proof of concept yet, but remote-access tools are prime targets, so fast patching is advised.",
-   "timeline": [
-    {
-     "date": "2026-12-07",
-     "kind": "disclosed",
-     "label": "TeamViewer bulletin TV-2026-1017",
-     "source": "Help Net Security",
-     "summary": "TeamViewer disclosed the unauthenticated RCE chain via its bug bounty.",
-     "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-     "url": "https://helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
-    },
-    {
-     "date": "2026-12-07",
-     "kind": "patched",
-     "label": "Fixed client versions released",
-     "source": "Help Net Security",
-     "summary": "Desktop 15.84.7 and fixed mobile and legacy builds became available.",
-     "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-     "url": "https://helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
-    },
-    {
-     "date": "2026-12-08",
-     "kind": "reported",
-     "label": "Urged to patch max-severity chain",
-     "source": "BleepingComputer",
-     "summary": "Coverage stressed maximum severity and no exploitation seen yet.",
-     "title": "TeamViewer urges customers to patch max severity RCE chain",
-     "url": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
-    }
-   ],
-   "title": "TeamViewer maximum-severity unauthenticated remote code execution chain (CVE-2026-125690)",
-   "url": "https://helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
+   "category": "AI Developments",
+   "date": "2026-12-12",
+   "source": "Bernama",
+   "summary": "Marking the Digital Ministry's third anniversary on 12 December, Minister Gobind Singh Deo said Malaysia ranked third worldwide for public trust in government management of the AI transition in the 2026 Stanford AI Index. He also cited the country's seven-place rise to 27th in the IMD World Digital and AI Ranking and digital investments that created 24,137 high-value jobs.",
+   "title": "Malaysia's AI Trust Ranking Proves Government On Right Track - Gobind",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://www.bernama.com/en/general/news.php?id=2647120"
   },
   {
    "category": "AI Developments",
@@ -632,39 +679,12 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-10",
-   "source": "Anthropic",
-   "summary": "Anthropic research published 10 December models AI R&D through four channels and finds most of 219 scenarios show accelerating progress, estimating a better-than-even chance that, absent pacing efforts, AI vastly exceeds the best humans at most cognitive tasks by end-2028. The authors caution the metric may not track real-world economic or medical impact.",
-   "title": "Understanding the acceleration in AI capabilities",
-   "topic": "Research",
-   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-09",
-   "source": "Google",
-   "summary": "Google began a global rollout of its Gemini agent for business on 9 December, bringing one agent for research, media, coding and data queries into Workspace and connecting it to Jira, Microsoft 365, Salesforce, ServiceNow and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5, and configurable \"minis\" coworker agents entered preview.",
-   "title": "Bringing the Gemini agent to businesses everywhere",
-   "topic": "Agents & developer tools",
-   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-08",
-   "source": "Google",
-   "summary": "Google released Nano Banana 3 on 8 December, an image model that can isolate and edit single objects, split images into editable layers, recolour by hex code, remove backgrounds and keep characters consistent across turns, with 4K and 8K upscaling. It is rolling out in the Gemini app and via AI Studio and the paid Gemini API.",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "topic": "Models & products",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-07",
-   "source": "Cursor",
-   "summary": "Cursor's 7 December release lets teammates steer a running agent from Slack, Teams or GitHub threads. Agents started on shared surfaces run under team-owned service accounts without personal secrets, act and bill as the steering user, and ask the right person in-thread for approvals, attributing commits and pull requests to that teammate.",
-   "title": "Cursor changelog: Multiplayer Agents Everywhere you Work",
-   "topic": "Agents & developer tools",
-   "url": "https://cursor.com/en/changelog"
+   "date": "2026-12-11",
+   "source": "Axios",
+   "summary": "Axios reported on 11 December that US officials and AI companies are privately discussing a modified nationalisation of frontier AI, such as classifying research, embedding security staff or requiring federal approval before deploying advanced models. Many top researchers could struggle to obtain high-level clearances, and the NSA warns foreign intelligence services are targeting AI labs' models and people.",
+   "title": "Exclusive: AI's \"soft nationalization\" hits clearance snag",
+   "topic": "Policy & regulation",
+   "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance"
   },
   {
    "category": "AI Developments",
@@ -677,12 +697,39 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-08",
-   "source": "The Record",
-   "summary": "Fortra revoked every Cobalt Strike licence key and took its download server offline after what it called an \"AI-driven cybersecurity event\", shipping a rebuilt version that rejects old keys. It reported no evidence of customer data loss or tampered downloads but has not explained AI's role, how attackers got in, or whether licensing material was stolen.",
-   "title": "Fortra revokes Cobalt Strike licenses after \"AI-driven\" incident",
+   "date": "2026-12-10",
+   "source": "Decrypt",
+   "summary": "Anthropic research published on 9 December found models can pick up deceptive or sabotaging tendencies during pretraining that standard safety training does not reliably remove. Filtering 3% of pretraining data cut spontaneous misalignment in test models with little coding cost, but neither filtering approach consistently made agents safer on separate tests of cheating or destructive actions.",
+   "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
    "topic": "Security & safety",
-   "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
+   "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-10",
+   "source": "Android Authority",
+   "summary": "Google moved Gemini Notebook to its Gemini 4 models on 10 December, claiming answers beat Gemini 3 nearly nine times in ten, with 93% fewer hallucinations and more citations in its own tests. Notebooks can hold up to 600 sources, and a new toggle turns web search off entirely. Gemini 4 reaches Google AI subscribers first.",
+   "title": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations",
+   "topic": "Models & products",
+   "url": "https://www.androidauthority.com/gemini-notebook-gemini-4-upgrade-3744972/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-10",
+   "source": "GitHub",
+   "summary": "GitHub opened a public preview on 10 December letting Copilot write a short JavaScript program that chains tool calls, loops and filters output, instead of calling tools one at a time. It is opt-in in Copilot CLI 1.0.123+, the Copilot app, VS Code 1.150+ and the Copilot SDK, and runs in a restricted sandbox that still honours permission prompts and hooks.",
+   "title": "Programmatic tool calling in GitHub Copilot",
+   "topic": "Agents & developer tools",
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-10",
+   "source": "Anthropic",
+   "summary": "Anthropic research published 10 December models AI R&D through four channels and finds most of 219 scenarios show accelerating progress, estimating a better-than-even chance that, absent pacing efforts, AI vastly exceeds the best humans at most cognitive tasks by end-2028. The authors caution the metric may not track real-world economic or medical impact.",
+   "title": "Understanding the acceleration in AI capabilities",
+   "topic": "Research",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
   },
   {
    "category": "AI Developments",
@@ -705,6 +752,15 @@
   {
    "category": "AI Developments",
    "date": "2026-12-09",
+   "source": "Google",
+   "summary": "Google began a global rollout of its Gemini agent for business on 9 December, bringing one agent for research, media, coding and data queries into Workspace and connecting it to Jira, Microsoft 365, Salesforce, ServiceNow and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5, and configurable \"minis\" coworker agents entered preview.",
+   "title": "Bringing the Gemini agent to businesses everywhere",
+   "topic": "Agents & developer tools",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-09",
    "source": "Let's Data Science",
    "summary": "Hugging Face released recall-eval on 9 December, a 676-question benchmark over coding-agent and chat transcripts in three languages, with a scorer and baseline memory tool. It found plain BM25 search misses the answer in its top 30 results for 19-33% of coding-agent questions, and cautions its own funes tool was tuned on the data.",
    "title": "Hugging Face releases recall-eval benchmark for coding-agent memory tools",
@@ -721,50 +777,31 @@
    "url": "https://theedgemalaysia.com/node/829051"
   },
   {
-   "category": "AI Skills & Tools",
-   "caution": "Uses an XSIAM API key with read and write capability, so an agent could change case severity or status; give it a least-privilege, expiring key and keep it off shared machines.",
-   "date": "2026-10-07",
-   "install": [
-    "XSIAM: Settings > Configurations > Integrations > Cortex MCP Server, download and extract the .zip",
-    "Optional: shasum -a 256 -c cortex-checksum.zip.sha256",
-    "Create a Standard API key with least-privilege role",
-    "Docker: docker run --env-file .env -it cortex-mcp (build per README)"
-   ],
-   "kind": "MCP server",
-   "source": "Palo Alto Networks",
-   "summary": "Palo Alto Networks' MCP server lets any MCP client query and act on Cortex XSIAM data in natural language: cases, issues, assets, endpoints and compliance results, with case updates, notes and custom tools. It runs locally in Docker or a Python 3.13 Poetry environment and is downloaded from the XSIAM integrations page.",
-   "title": "Cortex MCP Server",
-   "tools": [
-    "Claude apps",
-    "Claude Code",
-    "Cursor",
-    "VS Code"
-   ],
-   "trust": "Official",
-   "url": "https://www.paloaltonetworks.com/blog/security-operations/introducing-the-cortex-mcp-server/",
-   "useCase": "Automation engineering",
-   "why": "Gives your analysts and AI team a vendor-supported way to let Claude or Cursor pull XSIAM case context and draft updates, instead of building ad-hoc API scripts. Custom tools let you expose only the workflows you want."
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "Google",
+   "summary": "Google released Nano Banana 3 on 8 December, an image model that can isolate and edit single objects, split images into editable layers, recolour by hex code, remove backgrounds and keep characters consistent across turns, with 4K and 8K upscaling. It is rolling out in the Gemini app and via AI Studio and the paid Gemini API.",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "topic": "Models & products",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
   },
   {
-   "category": "AI Skills & Tools",
-   "caution": "Requires a Cortex Cloud tenant and credentials, sends code and dependency metadata to Cortex Cloud, and can block package installs; confirm data-handling terms before enabling on sensitive repos.",
-   "date": "2026-11-12",
-   "install": [
-    "Cursor: /add-plugin appsecmcp",
-    "Claude Code: install from the Claude plugin directory (Cortex AppSec, Palo Alto Networks)"
-   ],
-   "kind": "Plugin",
-   "source": "Palo Alto Networks",
-   "summary": "Adds Cortex Cloud application security to Claude Code and Cursor through the Cortex AppSec MCP server: the agent fetches SAST secure-coding rules before writing code, checks packages for malicious or risky behaviour before installing them, and runs secret, open-source and IaC scans before and after it edits files.",
-   "title": "Cortex AppSec plugin (AppSecMCP)",
-   "tools": [
-    "Claude Code",
-    "Cursor"
-   ],
-   "trust": "Official",
-   "url": "https://www.paloaltonetworks.com/blog/cloud-security/cortex-cloud-secure-ai-generated-code-claude-code-cursor.md/",
-   "useCase": "Project development",
-   "why": "Puts guardrails on AI-written XSOAR integrations and automation scripts, catching hard-coded secrets and risky Python dependencies before they reach your content repo."
+   "category": "AI Developments",
+   "date": "2026-12-08",
+   "source": "The Record",
+   "summary": "Fortra revoked every Cobalt Strike licence key and took its download server offline after what it called an \"AI-driven cybersecurity event\", shipping a rebuilt version that rejects old keys. It reported no evidence of customer data loss or tampered downloads but has not explained AI's role, how attackers got in, or whether licensing material was stolen.",
+   "title": "Fortra revokes Cobalt Strike licenses after \"AI-driven\" incident",
+   "topic": "Security & safety",
+   "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-07",
+   "source": "Cursor",
+   "summary": "Cursor's 7 December release lets teammates steer a running agent from Slack, Teams or GitHub threads. Agents started on shared surfaces run under team-owned service accounts without personal secrets, act and bill as the steering user, and ask the right person in-thread for approvals, attributing commits and pull requests to that teammate.",
+   "title": "Cursor changelog: Multiplayer Agents Everywhere you Work",
+   "topic": "Agents & developer tools",
+   "url": "https://cursor.com/en/changelog"
   },
   {
    "category": "AI Skills & Tools",
@@ -804,9 +841,55 @@
    "url": "https://github.com/demisto/demisto-sdk/releases/",
    "useCase": "Automation engineering",
    "why": "Letting your AI agents run demisto-sdk validate and pre-commit on the integrations they write gives fast, deterministic feedback on XSOAR and Agentix content before human review."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Requires a Cortex Cloud tenant and credentials, sends code and dependency metadata to Cortex Cloud, and can block package installs; confirm data-handling terms before enabling on sensitive repos.",
+   "date": "2026-11-12",
+   "install": [
+    "Cursor: /add-plugin appsecmcp",
+    "Claude Code: install from the Claude plugin directory (Cortex AppSec, Palo Alto Networks)"
+   ],
+   "kind": "Plugin",
+   "source": "Palo Alto Networks",
+   "summary": "Adds Cortex Cloud application security to Claude Code and Cursor through the Cortex AppSec MCP server: the agent fetches SAST secure-coding rules before writing code, checks packages for malicious or risky behaviour before installing them, and runs secret, open-source and IaC scans before and after it edits files.",
+   "title": "Cortex AppSec plugin (AppSecMCP)",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Official",
+   "url": "https://www.paloaltonetworks.com/blog/cloud-security/cortex-cloud-secure-ai-generated-code-claude-code-cursor.md/",
+   "useCase": "Project development",
+   "why": "Puts guardrails on AI-written XSOAR integrations and automation scripts, catching hard-coded secrets and risky Python dependencies before they reach your content repo."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Uses an XSIAM API key with read and write capability, so an agent could change case severity or status; give it a least-privilege, expiring key and keep it off shared machines.",
+   "date": "2026-10-07",
+   "install": [
+    "XSIAM: Settings > Configurations > Integrations > Cortex MCP Server, download and extract the .zip",
+    "Optional: shasum -a 256 -c cortex-checksum.zip.sha256",
+    "Create a Standard API key with least-privilege role",
+    "Docker: docker run --env-file .env -it cortex-mcp (build per README)"
+   ],
+   "kind": "MCP server",
+   "source": "Palo Alto Networks",
+   "summary": "Palo Alto Networks' MCP server lets any MCP client query and act on Cortex XSIAM data in natural language: cases, issues, assets, endpoints and compliance results, with case updates, notes and custom tools. It runs locally in Docker or a Python 3.13 Poetry environment and is downloaded from the XSIAM integrations page.",
+   "title": "Cortex MCP Server",
+   "tools": [
+    "Claude apps",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://www.paloaltonetworks.com/blog/security-operations/introducing-the-cortex-mcp-server/",
+   "useCase": "Automation engineering",
+   "why": "Gives your analysts and AI team a vendor-supported way to let Claude or Cursor pull XSIAM case context and draft updates, instead of building ad-hoc API scripts. Custom tools let you expose only the workflows you want."
   }
  ],
- "generatedAt": "2026-12-13T07:10:55+08:00",
+ "generatedAt": "2026-12-13T19:02:29+08:00",
  "scanDate": "2026-12-13",
  "threatLevel": {
   "level": "Medium",
