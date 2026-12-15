@@ -1,0 +1,817 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-13",
+   "region": "Malaysia",
+   "sector": "Energy · fuel retail payments",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "NACSA chief executive Megat Zuhairy Megat Tajuddin said the agency's NC4 command centre detected the cyberattack on Petron Malaysia's Fleet System, which forced the company to suspend fleet and subsidy card services and move cardholders to manual fuel purchases. He warned AI-driven attacks need constant vigilance. Petron has not said whether customer data was compromised or when service will be restored.",
+   "title": "NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack",
+   "url": "https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-10",
+   "occurredDate": "2026-12-08",
+   "region": "Malaysia",
+   "sector": "National security · armed forces",
+   "severity": "medium",
+   "source": "Air Times News Network",
+   "summary": "Defence Minister Mohamed Khaled Nordin told the Dewan Negara on 8 December that Malaysian Armed Forces networks repelled more than 200,000 cyberattack attempts between January and October 2026. He said the Cyber and Electromagnetic Defence Operations Centre (CDOC) handled 180 incidents within 24 hours, amid questions on defending critical defence information infrastructure from cross-border attacks.",
+   "title": "Lebih 200,000 serangan siber dipatahkan oleh ATM dalam 10 bulan",
+   "url": "https://www.airtimes.my/2026/12/10/lebih-200000-serangan-siber-dipatahkan-oleh-atm-dalam-10-bulan/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "occurredDate": "2026-12-11",
+   "region": "Malaysia",
+   "sector": "National security · CERT alert",
+   "severity": "high",
+   "source": "ProductNation",
+   "summary": "MyCERT issued advisory MA-1518 on 11 December urging Malaysian organisations to install both Microsoft fixes for the actively exploited NemesIIS (.NET) and IIS2Bleed (HTTP.sys) flaws, rotate web.config secrets and machine keys, and review IIS logs from 8 December. Huntress counted about 1,500 IIS servers breached worldwide within 36 hours of disclosure; Windows Server 2012 has no NemesIIS patch.",
+   "title": "MyCERT Warns Malaysia After NemesIIS Breached About 1,500 IIS Servers in 36 Hours",
+   "url": "https://productnation.co/my/32461/mycert-iis-nemesiis-malaysia-Hf8A/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-15",
+   "region": "United States",
+   "sector": "Government · unemployment benefits",
+   "severity": "critical",
+   "source": "Connecticut Public",
+   "summary": "Connecticut's Department of Labor took its ReEmployCT unemployment system offline over the weekend of 12-13 December after suspicious activity, halting payments, new claims and weekly filings for several days. Officials said no funds were stolen but some personal data may have been exposed. More than a dozen states have reported attacks on jobless systems in the past two weeks, some suspected to use AI.",
+   "title": "CT unemployment benefits paused amid cyberattack",
+   "url": "https://www.ctpublic.org/2026-12-15/ct-unemployment-benefits-paused-amid-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-14",
+   "occurredDate": "2026-12-09",
+   "region": "United States",
+   "sector": "Government · federal, state & local web servers",
+   "severity": "critical",
+   "source": "TechRadar",
+   "summary": "Infrawatch reported that a Chinese-speaking actor, likely using the AI pentest tool ARTEX, backdoored 81 internet-facing US government IIS servers via the NemesIIS flaw (CVE-2026-142748) in under 13 hours on 9-10 December, gaining system-level control of 31. Victims include seven federal agencies, three federal courts, 10 state agencies and 45 municipal bodies.",
+   "title": "Attackers use ARTEX to crack Microsoft IIS zero day and access US government servers",
+   "url": "https://www.techradar.com/pro/security/attackers-use-artex-to-crack-microsoft-iis-zero-day-and-access-us-government-servers"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-15",
+   "region": "Japan",
+   "sector": "Cybersecurity vendor · partner portal",
+   "severity": "high",
+   "source": "BreachNews",
+   "summary": "Trend Micro disclosed on 15 December that attackers exploiting the NemesIIS IIS flaw stole partner-portal data from one server in Japan, including names, company names, emails, usernames and portal passwords. The company reset affected passwords, says products and services were not affected, and has not said how many partners were hit. It is a reminder that IIS-hosted partner portals are prime targets.",
+   "title": "Trend Micro Confirms NemesIIS Attackers Stole Partner Portal Names, Emails and Passwords",
+   "url": "https://breachnews.com/breaches/trend-micro-nemesiis-data-breach-partner-portal/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-15",
+   "region": "Australia & New Zealand",
+   "sector": "Retail · food supply chain",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "Woolworths warned on 15 December of shortages of meat, produce and milk after a cyberattack in which hackers accessed a database of 14 million customer records. Its online store remains offline and sales have fallen by about A$180 million since a second incident the previous week. Gaps are worst in Queensland and Adelaide; the chain holds 38% of national grocery sales.",
+   "title": "Shelves bare at Australian supermarket Woolworths as cyberattack disrupts supplies nationwide",
+   "url": "https://www.malaymail.com/news/money/2026/12/15/shelves-bare-at-australian-supermarket-woolworths-as-cyberattack-disrupts-supplies-nationwide/247249"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-13",
+   "occurredDate": "2026-12-06",
+   "region": "South Korea",
+   "sector": "Manufacturing · battery plants (OT)",
+   "severity": "high",
+   "source": "Crypto Briefing",
+   "summary": "LG Energy Solution detected an intrusion at its Ochang site on 6 December and shut networks at all 15 plants worldwide to pre-empt ransomware, stopping production for about 87 hours until 9 December. It found no data theft; police and KISA are investigating. Separately, Japan's WHI Holdings cancelled its planned 15 December IPO to deal with a subsidiary breach.",
+   "title": "Cyberattacks halt LG Energy Solution plants and scrap Japan's biggest planned IPO",
+   "url": "https://cryptobriefing.com/asia-pacific-cyberattacks-lg-energy-solution-ipo/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-15",
+   "occurredDate": "2026-12-06",
+   "region": "Singapore",
+   "sector": "Airport · passenger data (cloud)",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Changi Airport Group said on 15 December that data stolen in the breach it detected on 6 December relates only to flights completed before 1 August. About 1.7 million passengers' booking details, including passport information, were taken from a cloud environment hosting support systems. CAG is notifying passengers through airlines and working with Singapore's CSA, PDPC and aviation regulator.",
+   "title": "Changi Airport Group data breach: Stolen data tied to flights completed before Aug 1",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/changi-airport-group-data-breach-stolen-data-tied-to-flights-completed-before-aug-1"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-14",
+   "region": "United Kingdom",
+   "sector": "Critical infrastructure · energy",
+   "severity": "high",
+   "source": "Euronews",
+   "summary": "On 14 December the UK government said Russia's FSB Centre 16 almost certainly carried out an offensive cyberattack on a British energy-sector target in June, and sanctioned the unit. Officials called the impact limited and said supply was never at risk. The same unit is linked to a December 2025 attack on Poland's grid; the Kremlin rejected the claims.",
+   "title": "UK blames Russia's FSB for first known state cyberattack on its energy sector",
+   "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "milestones": [
+    {
+     "date": "2027-01-27",
+     "label": "Mention of Hanafisah Jais graft case, Shah Alam Sessions Court"
+    }
+   ],
+   "sector": "Royal matters · MACC",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sultan Sharafuddin Idris Shah revoked three state honours of former Selangor Royal Council secretary Hanafisah Jais, effective 3 December, the state secretary announced on 15 December. On the same day she claimed trial in Shah Alam to a false-claim charge over the Raja Muda's wedding supplies; she also faces five CBT counts totalling RM384,800. Mention is set for 27 January 2027.",
+   "title": "Selangor Sultan strips titles of former Royal Council secretary charged with graft, CBT",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/selangor-sultan-strips-titles-of-former-royal-council-secretary-charged-with-graft-cbt/247301"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "sector": "Parliament · constitutional reform",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Law and Institutional Reform Minister Azalina Othman Said said on 15 December she will meet party presidents and chief whips early in 2027 to secure two-thirds support for a Political Funding Act and a revived 10-year prime ministerial term limit. The term-limit amendment failed in March with 146 votes. The funding law may be phased in and still needs Cabinet approval.",
+   "title": "Azalina to sound out party chiefs on political funding law, 10-year PM term limit",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/azalina-to-sound-out-party-chiefs-on-political-funding-law-10-year-pm-term-limit/247279"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "milestones": [
+    {
+     "date": "2027-02-19",
+     "label": "Federal Court hears Na'imah Khalid's challenge to MACC Act asset-declaration provisions"
+    }
+   ],
+   "sector": "Courts · MACC Act constitutionality",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Federal Court will hear on 19 February 2027 whether Sections 30(5) and 36(2) of the MACC Act breach fair-trial and self-incrimination protections under Articles 5 and 8, in a reference by Toh Puan Na'imah Khalid, widow of Tun Daim Zainuddin. She was charged in January 2024 with failing to declare assets including Menara Ilham. The ruling could affect MACC asset-declaration powers.",
+   "title": "Federal Court to hear Daim's widow's legal challenge over asset declaration charge on Feb 19",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/federal-court-to-hear-daims-widows-legal-challenge-over-asset-declaration-charge-on-feb-19/247291"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "sector": "Rule of law · prosecution",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "Penang assemblyman Fahmi Zainol lodged a report with the MACC on 15 December asking it to examine differing prosecution decisions by the Attorney-General's Chambers in domestic-violence cases, which he described as double standards. The complaint adds to ongoing debate over separating the Attorney-General and Public Prosecutor roles, a reform left out of the latest parliamentary sitting.",
+   "title": "Penang rep Fahmi Zainol lodges MACC report against AGC, alleges double standards in domestic violence cases",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/penang-rep-fahmi-zainol-lodges-macc-report-against-agc-alleges-double-standards-in-domestic-violence-cases/247239"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "occurredDate": "2026-12-15",
+   "sector": "Courts · sentencing",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "In a unanimous judgment reported on 15 December, the Court of Appeal ruled that death sentences under the post-2023 discretionary regime are reserved for cases where 40 years' jail and whipping is unquestionably inadequate and reform impossible. It replaced a Kota Kinabalu murder convict's death sentence with 35 years and 12 strokes; he has appealed to the Federal Court.",
+   "title": "Court of Appeal sets strict threshold for imposing death penalty in murder cases",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/court-of-appeal-sets-strict-threshold-for-imposing-death-penalty-in-murder-cases/247278"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "sector": "Law reform · Sedition Act",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "Law and Institutional Reform Minister Azalina Othman Said said on 15 December that the Sedition Act 1948 must be reviewed because it may not cover offences committed through social media and AI, and because of 3R concerns. She gave no timeline and said the Criminal Law Reform Commission should take it up. She spoke at the launch of the Legal Aid and Public Defence Act.",
+   "title": "From 1948 to the age of AI: Azalina says Sedition Act needs to be modernised",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/from-1948-to-the-age-of-ai-azalina-says-sedition-act-needs-to-be-modernised/247286"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-14",
+   "sector": "Cabinet · finance ministry",
+   "severity": "high",
+   "source": "The Edge Malaysia",
+   "summary": "Treasury secretary-general Johan Mahmood Merican is reportedly lined up to replace Amir Hamzah Azizan as Finance Minister II, according to sources cited on 14 December. Amir's Senate term ended on 11 December and he chose to return to the corporate sector. Johan, Treasury chief since February 2023 and a former national budget director, declined to comment.",
+   "title": "Treasury head Johan Merican set to succeed Amir Hamzah as finance minister II",
+   "url": "https://theedgemalaysia.com/node/829562"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-09",
+   "sector": "Legislation · cybercrime",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said in a written Senate reply on 9 December that the Cybercrimes Bill 2026, already passed by Parliament, is being prepared for royal assent and should be gazetted in the first quarter of 2027, with the minister setting the start date. NACSA and police are preparing staff, training and digital-evidence procedures. Online fraud losses reached RM1.57 billion by October.",
+   "title": "Cybercrimes Bill 2026 Expected To Be Gazetted In Q1 Next Year - Zahid",
+   "url": "https://www.bernama.com/en/general/news.php?id=2646071"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-15",
+   "exploited": true,
+   "fixedIn": "vCenter 8.0 U3m, 9.0.2.0300 or 9.1.2, and VCF 5.2.5 (VMSA-2026-0011); vCenter 7.0 needs Broadcom extended support and no workaround exists.",
+   "kevAdded": "2026-12-15",
+   "kevDue": "2026-12-18",
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "label": "CISA deadline to fix VMware vCenter CVE-2026-123903"
+    }
+   ],
+   "occurredDate": "2026-11-24",
+   "response": [
+    {
+     "text": "Block access to vCenter management and directory-service ports from everything except admin jump hosts on your NGFW today, since Broadcom offers no workaround. This shrinks the attack surface while patch windows are scheduled. Verify with a quick external scan that no vCenter is internet-facing.",
+     "title": "Restrict vCenter network exposure",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook queries vCenter and SIEM logs for failed SASL binds followed by directory changes, new SSO accounts or Administrators group additions since 24 November. Hits open an incident with the account, source IP and timeline attached. Disabling accounts or isolating the appliance waits for analyst approval.",
+     "title": "vCenter compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job pulls vCenter versions from your CMDB or VMware integration and flags any host below the fixed builds. It posts the list to the ticketing system with the 18 December deadline. The job closes tickets automatically once a fixed build is reported.",
+     "title": "Daily vCenter build check",
+     "type": "Job"
+    },
+    {
+     "prompt": "You are a SOC analyst. Review the attached VMware vCenter vmdir and SSO audit log excerpts for signs of CVE-2026-123903 exploitation: failed SASL binds followed by directory operations on the same connection, new SSO users, Administrators group changes, or access to STS signing keys. List suspicious events with timestamps and source IPs, rate confidence, and recommend next containment steps.",
+     "text": "Use the assistant to turn raw vmdir and SSO audit logs into a short compromise assessment for the incident. It speeds up handover to the infrastructure team. An analyst confirms the conclusions before closing.",
+     "title": "Summarise vmdir log evidence",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Virtualisation management · VMware vCenter",
+   "severity": "critical",
+   "source": "MLQ",
+   "summary": "CISA added CVE-2026-123903 to KEV on 15 December with a three-day deadline. The flaw lets an unauthenticated attacker with network access to vCenter's directory service (vmdir) bypass authentication, create SSO admin accounts and reach SSO credentials. Broadcom patched it on 24 November, public proof-of-concept code followed the same week, and first exploitation was reported on 29 November.",
+   "timeline": [
+    {
+     "date": "2026-11-24",
+     "kind": "disclosed",
+     "label": "Broadcom VMSA-2026-0011 published",
+     "source": "MLQ",
+     "summary": "Broadcom disclosed the critical vmdir authentication bypass in vCenter Server.",
+     "title": "CISA gives agencies 3 days to patch exploited VMware vCenter flaw",
+     "url": "https://mlq.ai/news/cisa-gives-agencies-3-days-to-patch-exploited-vmware-vcenter-flaw/"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "patched",
+     "label": "Fixed vCenter builds released",
+     "source": "MLQ",
+     "summary": "Fixes shipped in vCenter 8.0 U3m, 9.0.2.0300, 9.1.2 and VCF 5.2.5.",
+     "title": "CISA gives agencies 3 days to patch exploited VMware vCenter flaw",
+     "url": "https://mlq.ai/news/cisa-gives-agencies-3-days-to-patch-exploited-vmware-vcenter-flaw/"
+    },
+    {
+     "date": "2026-11-25",
+     "kind": "event",
+     "label": "Public PoC validated by Rapid7",
+     "source": "Ostorlab",
+     "summary": "Two public PoCs appeared and Rapid7 confirmed one creates an SSO admin.",
+     "title": "VMware vCenter Auth Bypass via LDAP SASL (CVE-2026-123903)",
+     "url": "https://blog.ostorlab.co/vmware-vcenter-ldap-sasl-auth-bypass-cve-2026-123903.html"
+    },
+    {
+     "date": "2026-11-29",
+     "kind": "exploited",
+     "label": "First exploitation reported",
+     "source": "Threadlinqs",
+     "summary": "Hive Pro reported exploitation of an exposed vCenter 8.0 appliance in Japan.",
+     "title": "CISA KEV Additions: Broadcom VMware vCenter Server vmdir Authentication Bypass (CVE-2026-123903) and ONLYOFFICE Workspace ViewState RCE (CVE-2026-142119)",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-8442"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "MLQ",
+     "summary": "CISA listed the flaw as actively exploited and ordered forensic triage.",
+     "title": "CISA gives agencies 3 days to patch exploited VMware vCenter flaw",
+     "url": "https://mlq.ai/news/cisa-gives-agencies-3-days-to-patch-exploited-vmware-vcenter-flaw/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "MLQ",
+     "summary": "Federal agencies must patch vCenter by this date.",
+     "title": "CISA gives agencies 3 days to patch exploited VMware vCenter flaw",
+     "url": "https://mlq.ai/news/cisa-gives-agencies-3-days-to-patch-exploited-vmware-vcenter-flaw/"
+    }
+   ],
+   "title": "VMware vCenter Server vmdir authentication bypass now exploited (CVE-2026-123903)",
+   "url": "https://mlq.ai/news/cisa-gives-agencies-3-days-to-patch-exploited-vmware-vcenter-flaw/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-15",
+   "exploited": true,
+   "fixedIn": "ONLYOFFICE Workspace / Community Server 12.9.0 or later (Docker onlyoffice/communityserver:12.9.0.1980+); back up portal data before upgrading.",
+   "kevAdded": "2026-12-15",
+   "occurredDate": "2026-11-16",
+   "response": [
+    {
+     "text": "An automation searches asset inventory and web proxy logs for ONLYOFFICE Workspace hosts and their versions. It produces a list of portals below 12.9.0 with owners. Analysts get scope within minutes instead of manual hunting.",
+     "title": "Find exposed ONLYOFFICE portals",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook queries web and endpoint telemetry for POST requests to /Auth.aspx with large __VIEWSTATE values, and for the Mono service spawning shells, curl, wget or ssh. Matches create an incident with process trees attached. Endpoint isolation runs only after analyst approval.",
+     "title": "ViewState RCE hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "Until upgrades finish, add a WAF or NGFW rule that blocks unauthenticated POSTs to /Auth.aspx carrying oversized __VIEWSTATE values, or restrict the portal to VPN users. This is faster than building automation and cuts exposure immediately. Monitor for blocked attempts as an indicator of targeting.",
+     "title": "WAF rule as virtual patch",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Collaboration suite · ONLYOFFICE Workspace",
+   "severity": "critical",
+   "source": "WindowsForum",
+   "summary": "CISA added CVE-2026-142119 to KEV on 15 December. ONLYOFFICE Workspace (Community Server before 12.9.0 on Mono) deserialises a crafted __VIEWSTATE sent to /Auth.aspx without authentication, giving remote code execution. Barricade Cyber published an incident in which attackers used it in October to plant a web shell and a reverse SSH tunnel over port 443. Version 12.9.0 fixes it.",
+   "timeline": [
+    {
+     "date": "2026-11-16",
+     "kind": "patched",
+     "label": "Community Server 12.9.0 released",
+     "source": "WindowsForum",
+     "summary": "ONLYOFFICE shipped the fixed Community Server 12.9.0 release.",
+     "title": "CISA Flags Exploited VMware vCenter and ONLYOFFICE Flaws: Patch and Check for Compromise",
+     "url": "https://windowsforum.com/news/cisa-flags-exploited-vmware-vcenter-and-onlyoffice-flaws-patch-and-check-for-compromise.457081/"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "event",
+     "label": "CVE record and public exploit",
+     "source": "SecurityOnline",
+     "summary": "CVE published at CVSS 9.8 with a public Nuclei detection template.",
+     "title": "CVE-2026-142119: OnlyOffice Workspace RCE",
+     "url": "https://securityonline.info/cve-watchtower/cve-2026-142119/"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "exploited",
+     "label": "Barricade reveals in-the-wild intrusion",
+     "source": "WindowsForum",
+     "summary": "Barricade described an October breach via crafted ViewState posts to /Auth.aspx.",
+     "title": "CISA Flags Exploited VMware vCenter and ONLYOFFICE Flaws: Patch and Check for Compromise",
+     "url": "https://windowsforum.com/news/cisa-flags-exploited-vmware-vcenter-and-onlyoffice-flaws-patch-and-check-for-compromise.457081/"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "WindowsForum",
+     "summary": "CISA listed the ONLYOFFICE flaw as actively exploited.",
+     "title": "CISA Flags Exploited VMware vCenter and ONLYOFFICE Flaws: Patch and Check for Compromise",
+     "url": "https://windowsforum.com/news/cisa-flags-exploited-vmware-vcenter-and-onlyoffice-flaws-patch-and-check-for-compromise.457081/"
+    }
+   ],
+   "title": "ONLYOFFICE Workspace pre-auth ViewState RCE exploited (CVE-2026-142119)",
+   "url": "https://windowsforum.com/news/cisa-flags-exploited-vmware-vcenter-and-onlyoffice-flaws-patch-and-check-for-compromise.457081/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145717",
+    "CVE-2026-144435"
+   ],
+   "date": "2026-12-11",
+   "exploited": true,
+   "fixedIn": "Engineering hotfixes for BIG-IP APM 21.1.0, 17.5.x and 17.1.x listed in F5 K000164487 (e.g. Hotfix-BIGIP-21.1.0.4.0.48.3-ENG); AI Guardrails/Red Team 10.160.5.1.",
+   "kevAdded": "2026-12-09",
+   "kevDue": "2026-12-12",
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "CISA deadline to fix F5 AI Guardrails CVE-2026-144435"
+    }
+   ],
+   "response": [
+    {
+     "text": "A scheduled job queries the F5 integration or CMDB for BIG-IP APM versions and whether a VDI profile is configured. Unpatched devices with VDI enabled are raised as high-priority tickets. It runs daily until every device shows a hotfix.",
+     "title": "APM hotfix compliance check",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook collects BIG-IP logs and file listings, looking for unexpected changes under /etc/bigstart/scripts/ and TMM SIGSEGV crashes at address 0x4, as F5 advises. Findings are attached to an incident with device and timestamps. Taking a device offline requires analyst and network-team approval.",
+     "title": "BIG-IP compromise check",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Draft an emergency change request to apply F5 BIG-IP APM hotfixes for CVE-2026-145717 (exploited unauthenticated RCE affecting devices with a VDI profile). Include risk if not applied, affected device list placeholders, pre-checks (backup UCS, HA failover), implementation steps, validation (TMM stability, user VPN login test), rollback plan and communication notes. Keep it under 300 words.",
+     "text": "Use the assistant to draft an emergency change request for the hotfix with rollback steps and impact. It saves the network team time during an urgent patch. A human reviews the draft before submission.",
+     "title": "Draft F5 change request",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Remote access gateway · F5 BIG-IP APM",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "F5 confirmed that CVE-2026-145717 in BIG-IP Access Policy Manager was exploited before patching, letting unauthenticated attackers run code on appliances that have a VDI profile configured; a lower-severity SSRF in AI Guardrails (CVE-2026-144435) was also exploited. CISA added both to KEV on 9 December. Shadowserver tracks over 14,600 exposed APM instances; F5 has shared only behavioural indicators.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "kev",
+     "label": "Both flaws added to CISA KEV",
+     "source": "BleepingComputer",
+     "summary": "CISA added the APM RCE and AI Guardrails SSRF to KEV.",
+     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
+     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "event",
+     "label": "Unverified exploit repo appears",
+     "source": "SOCRadar",
+     "summary": "A GitHub repo claiming an exploit appeared, but no working PoC is verified.",
+     "title": "F5 BIG-IP APM CVE-2026-145717 and AI Guardrails exploited",
+     "url": "https://socradar.io/blog/f5-big-ip-apm-cve-2026-145717-ai-guardrails-exploited/"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "exploited",
+     "label": "F5 confirms zero-day attacks",
+     "source": "BleepingComputer",
+     "summary": "F5 said both flaws were exploited in the wild before fixes shipped.",
+     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
+     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "due",
+     "label": "CISA deadline for APM flaw",
+     "source": "BleepingComputer",
+     "summary": "Federal agencies had to fix CVE-2026-145717 by this date.",
+     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
+     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+    }
+   ],
+   "title": "F5 BIG-IP APM remote code execution exploited as zero-day (CVE-2026-145717)",
+   "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-10",
+   "exploited": true,
+   "fixedIn": "TeamCity On-Premises 2026.1.7, 2026.2.3 or 2026.3; a no-restart security patch plugin covers 2021.2 and later.",
+   "kevAdded": "2026-12-10",
+   "kevDue": "2026-12-13",
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "Limit requests to /app/agents and its subpaths to known build-agent IP ranges at the reverse proxy or NGFW, as JetBrains recommends. This blocks agent impersonation even before upgrades land. It is simpler and more reliable than detection alone.",
+     "title": "Restrict /app/agents endpoint",
+     "type": "Better alternative"
+    },
+    {
+     "text": "An automation pulls teamcity-server.log through the endpoint agent or log integration and searches for existing agents re-registering with a different authorization token. Matches are attached to an incident with agent name and source IP. Analysts confirm before revoking agents or rotating build secrets.",
+     "title": "TeamCity log indicator check",
+     "type": "Automation"
+    },
+    {
+     "text": "If compromise is suspected, a sub-playbook lists credentials used by affected build configurations and opens rotation tasks for each owner. It tracks completion in the incident. Rotation itself is approved and performed by the owning teams.",
+     "title": "CI/CD secret rotation",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "CI/CD server · JetBrains TeamCity",
+   "severity": "high",
+   "source": "CISA",
+   "summary": "CISA added CVE-2026-136858 to KEV on 10 December. The TeamCity On-Premises flaw lets an unauthenticated attacker impersonate an authorised build agent, often by guessing a low agent ID, to receive build jobs, read secrets or inject tampered artifacts. JetBrains disclosed and fixed it on 2 December, and watchTowr saw exploitation attempts a day later.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "JetBrains security bulletin",
+     "source": "BleepingComputer",
+     "summary": "JetBrains disclosed the agent authentication bypass in TeamCity On-Premises.",
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "patched",
+     "label": "Fixed versions and plugin released",
+     "source": "BleepingComputer",
+     "summary": "Versions 2026.1.7, 2026.2.3, 2026.3 and a security patch plugin shipped.",
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "exploited",
+     "label": "watchTowr sees exploit attempts",
+     "source": "SecurityWeek",
+     "summary": "Honeypots recorded attackers guessing agent IDs a day after disclosure.",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added the TeamCity flaw alongside Fortinet, Palo Alto and IIS bugs.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies had to fix TeamCity by this date.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "JetBrains TeamCity build-agent authentication bypass in KEV (CVE-2026-136858)",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "cvss": 7.5,
+   "date": "2026-12-11",
+   "exploited": false,
+   "fixedIn": "Microsoft's December 2026 Windows security update for CVE-2026-145705; until applied, disabling HTTP/2 and HTTP/3 in http.sys stops the over-read.",
+   "occurredDate": "2026-12-08",
+   "response": [
+    {
+     "text": "An automation runs an XQL query on the va_cves dataset for agent-covered Windows servers missing CVE-2026-145705, joined with hosts running IIS. It returns a prioritised list of internet-facing servers. Analysts get scope without waiting for the monthly scan.",
+     "title": "XQL check for missing patch",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook opens tasks to rotate ASP.NET machine keys, database passwords and other web.config secrets on IIS hosts that were exposed before patching, as MyCERT advises. It tracks each server to closure. Secret changes are made by application owners after approval.",
+     "title": "Post-patch key rotation",
+     "type": "Playbook"
+    },
+    {
+     "text": "Where patching is delayed, disable HTTP/2 and HTTP/3 in http.sys through group policy or registry, which Truesec says stops both the over-read and the crash. Test on one server first because it can affect performance. Remove the change once the update is installed.",
+     "title": "Temporary HTTP/2 and HTTP/3 disable",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Web server · Microsoft Windows HTTP.sys / IIS",
+   "severity": "high",
+   "source": "MyCERT",
+   "summary": "IIS2Bleed, patched on 8 December, is an HTTP.sys out-of-bounds read that researchers chain into unauthenticated RCE (rated 9.8) by leaking web.config machine keys; Microsoft rates it 7.5. A public proof-of-concept that leaks web.config appeared on 10 December. MyCERT's 11 December advisory tells Malaysian organisations to install it alongside the separate NemesIIS fix and rotate keys.",
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "kind": "disclosed",
+     "label": "Microsoft discloses IIS2Bleed",
+     "source": "Truesec",
+     "summary": "Microsoft disclosed the HTTP.sys flaw in December Patch Tuesday.",
+     "title": "IIS2Bleed (CVE-2026-145705): Vulnerability in Windows HTTP.sys Could Lead to Remote Code Execution",
+     "url": "https://www.truesec.com/hub/blog/iis2bleed-cve-2026-145705"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "patched",
+     "label": "Windows update released",
+     "source": "Truesec",
+     "summary": "Fixes shipped for Windows 10, 11 and Server 2019, 2022 and 2025.",
+     "title": "IIS2Bleed (CVE-2026-145705): Vulnerability in Windows HTTP.sys Could Lead to Remote Code Execution",
+     "url": "https://www.truesec.com/hub/blog/iis2bleed-cve-2026-145705"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "event",
+     "label": "Public PoC leaks machine keys",
+     "source": "Truesec",
+     "summary": "A GitHub PoC can disclose web.config and machineKeys, though not full RCE.",
+     "title": "IIS2Bleed (CVE-2026-145705): Vulnerability in Windows HTTP.sys Could Lead to Remote Code Execution",
+     "url": "https://www.truesec.com/hub/blog/iis2bleed-cve-2026-145705"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "event",
+     "label": "MyCERT advisory MA-1518",
+     "source": "ProductNation",
+     "summary": "MyCERT urged Malaysian organisations to patch IIS2Bleed and NemesIIS together.",
+     "title": "MyCERT Warns Malaysia After NemesIIS Breached About 1,500 IIS Servers in 36 Hours",
+     "url": "https://productnation.co/my/32461/mycert-iis-nemesiis-malaysia-Hf8A/"
+    }
+   ],
+   "title": "IIS2Bleed HTTP.sys memory leak can chain to IIS remote code execution (CVE-2026-145705)",
+   "url": "https://www.mycert.org.my/portal/advisory?id=MA-1518.122026"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "MacRumors",
+   "summary": "Apple switched on Apple Intelligence in mainland China on 14 December with iOS 27.3, iPadOS 27.3 and macOS 27.3, after regulatory approval and a partnership with Alibaba. Qwen powers Siri answers, Writing Tools and Visual Intelligence there. The China version omits the newer Siri AI and Siri app features from iOS 27, and needs an iPhone 15 Pro or newer.",
+   "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
+   "topic": "Models & products",
+   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "Let's Data Science",
+   "summary": "Google DeepMind released Gemini Decision 2 on 15 December, a model that returns probability scores instead of generated text for classification and routing decisions. Google claims a joint-top score on the Artificial Analysis Decision Index, 120-170 ms latency, a 256K-token context across text, image, audio, video and PDF, and pricing of $0.10 per million input tokens with no output charges.",
+   "title": "Google DeepMind releases Gemini Decision 2 decision model",
+   "topic": "Models & products",
+   "url": "https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "OfficeChai",
+   "summary": "Google DeepMind published case studies on 15 December of scientists using Gemini 4 agents in its Antigravity platform. Highlights include a Lean-verified proof on 3D quantum memory, AlphaFold 3 inputs that lifted average TM-scores from 0.66 to 0.84 on CASP17 targets, over 800 designed enzymes, and 63 merged speed-ups to nine widely cited simulation codes.",
+   "title": "Google Says Gemini 4 Helped Prove Passive 3D Quantum Memory Is Possible, Boosted AlphaFold Accuracy And Sped Up 9 Of The 10 Most-Cited Science Codes",
+   "topic": "Research",
+   "url": "https://officechai.com/ai/google-says-gemini-4-helped-prove-passive-3d-quantum-memory-is-possible-boosted-alphafold-accuracy-and-sped-up-9-of-the-10-most-cited-science-codes"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "Crypto Briefing",
+   "summary": "Anthropic moved Claude Science into the main Claude app as a beta for Pro, Max, Ultra, Team and Enterprise plans on 15 December. It adds access to more than 60 scientific databases, long-running HPC jobs, structure visualisation and reproducibility tools. The standalone desktop app is being retired, with access ending 16 December for most plans; Team and Enterprise admins must enable it.",
+   "title": "Anthropic brings Claude Science beta to paid Claude plans",
+   "topic": "Models & products",
+   "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "GitHub",
+   "summary": "GitHub said on 15 December that Copilot cloud sessions can now run, test and debug applications in a cloud sandbox, operating desktop apps and a preinstalled browser. Copilot returns screenshots and videos so developers can review how changes look and behave. It works wherever cloud sessions are supported: the Copilot app, VS Code, github.com and GitHub Mobile.",
+   "title": "GitHub Copilot now supports computer use in cloud sessions",
+   "topic": "Agents & developer tools",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "Channel Dive",
+   "summary": "Anthropic added resellers to its Claude Partner Network on 15 December, starting with nine firms in Japan and South Korea, including NEC, Nomura Research Institute, KDDI iret, Samsung SDS, LG CNS and SK AX. More regions are planned, with North America targeted for next year. Anthropic says Claude usage in Japan has grown tenfold in a year.",
+   "title": "Anthropic adds resellers to Claude Partner Network",
+   "topic": "Industry & business",
+   "url": "https://channeldive.com/news/anthropic-adds-resellers-to-claude-partner-network/885966"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "SiliconANGLE",
+   "summary": "All Purpose, which helps organisations build swarms of cooperating AI agents, has raised $180 million over three rounds at a valuation above $1 billion, with an NEA-led Series A. Backers include Mozilla Ventures, Ion Stoica and Palo Alto Networks CEO Nikesh Arora. It will spend on research, compute and work on agent memory, communication protocols and human oversight.",
+   "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+   "topic": "Industry & business",
+   "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "TechCrunch",
+   "summary": "Nvidia has reportedly paused shipments to China of four AI chips that US export rules still allow, including the L20, RTX Pro 5000 and RTX Pro 6000D, and dropped plans to ship the RTX Pro 5500 this month. ByteDance, Alibaba and Tencent had reportedly set aside over $35 billion for the cards. The move may relate to probes into alleged chip diversion.",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "topic": "Industry & business",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "Reason",
+   "summary": "Senators Jim Banks and Andy Kim are preparing a bipartisan bill, first reported on 14 December, that would let the US Commerce Department examine frontier developers and issue temporary cease-and-desist orders blocking model releases that pose an imminent national-security threat, subject to court review. It would cover closed models from firms with over $500 million revenue or $1 billion in compute spending.",
+   "title": "Senators want the Commerce Department to decide which AI models get released",
+   "topic": "Policy & regulation",
+   "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "Associated Press",
+   "summary": "Sam Altman and Greg Brockman were due in Washington on 15 December to pitch a new US federal agency to oversee AI, working alongside a proposed international body, a day after similar talks at the G20 summit in Florida. They planned to meet members of Congress and administration officials, and say OpenAI will keep working with California and other states regardless.",
+   "title": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+   "topic": "Policy & regulation",
+   "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-09",
+   "source": "Route Fifty",
+   "summary": "Microsoft president Brad Smith urged Congress on 9 December to pass comprehensive AI legislation in the first half of 2027. A Microsoft white paper proposes legal limits on the most dangerous capabilities, government evaluations of frontier models, industry action against misuse, incident-response capacity and international cooperation, plus know-your-customer duties for cloud providers serving AI models.",
+   "title": "Microsoft president calls for AI regulation: 'We should not wait'",
+   "topic": "Policy & regulation",
+   "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417652/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "techENT",
+   "summary": "MDEC showcased Durian Cloud, an AI and IoT platform by Malaysian firm Sustainable Hrvest, at its Jelajah Malaysia Digital roadshow in Bentong, Pahang, reported on 15 December. It tracks plant health, irrigation, rainfall and soil moisture in real time. MDEC says Digital AgTech adoption under its agriculture ministry programme has lifted productivity up to 20% across more than 60 solutions in Pahang.",
+   "title": "MDEC Spotlights AI-Powered Durian Cloud to Boost Yields and Cut Costs for Malaysian Durian Farmers",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://techent.tv/2026/12/15/mdec-spotlights-ai-powered-durian-cloud-to-boost-yields-and-cut-costs-for-malaysian-durian-farmers"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It can stage, commit, reset, checkout and merge in any repository the process can reach unless you pin --repository, so scope it to one repo and keep it on stdio or 127.0.0.1.",
+   "date": "2026-12-11",
+   "install": "uvx mcp-server-git --repository path/to/git/repo\n# or: pip install mcp-server-git && python -m mcp_server_git\n# VS Code: add a 'git' server in .vscode/mcp.json with command 'uvx' and args ['mcp-server-git']",
+   "kind": "MCP server",
+   "source": "Model Context Protocol project",
+   "summary": "The official MCP reference server for Git exposes 14 tools such as status, diff, log, add, commit, branch and merge, plus prompts for commit messages and change summaries. Version 2026.12.11 follows the December reference-server release that fixed 32 security advisories, several in this server.",
+   "title": "Git MCP server (mcp-server-git)",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://pypi.org/project/mcp_server_git",
+   "useCase": "Project development",
+   "why": "Lets your AI assistant review diffs and draft commit messages for XSOAR content packs and automation scripts without leaving the chat. Updating matters: older versions carried critical advisories."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It makes outbound web requests on the model's behalf and fetched pages can carry prompt injection; never pass --allow-private-ips on machines that can reach internal SOC systems.",
+   "date": "2026-12-11",
+   "install": "uvx mcp-server-fetch\n# or: pip install mcp-server-fetch && python -m mcp_server_fetch\n# Claude config: \"fetch\": {\"command\": \"uvx\", \"args\": [\"mcp-server-fetch\"]}",
+   "kind": "MCP server",
+   "source": "Model Context Protocol project",
+   "summary": "The official reference server that fetches a URL and returns it as Markdown, with chunked reading for long pages. Version 2026.12.11 blocks private, loopback, link-local and cloud-metadata addresses by default and checks every redirect.",
+   "title": "Fetch MCP server (mcp-server-fetch)",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://pypi.org/project/mcp-server-fetch",
+   "useCase": "Quality of life",
+   "why": "Useful for pulling vendor advisories, API docs and integration references into prompts while building XSOAR integrations, with SSRF guards on by default."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It launches whatever server command you give it and stores server secrets in the OS keychain, or unencrypted in ~/.mcp-inspector/secrets.json where no keychain exists.",
+   "date": "2026-12-11",
+   "install": "npx @modelcontextprotocol/inspector        # web UI\nnpx @modelcontextprotocol/inspector --cli  # CLI mode\nnpx @modelcontextprotocol/inspector uvx mcp-server-git  # inspect a server",
+   "kind": "CLI tool",
+   "source": "Model Context Protocol project",
+   "summary": "A web UI and CLI for connecting to any MCP server, listing its tools, resources and prompts, and calling them by hand to test and debug. Version 2.19.0 shipped on 11 December 2026 as part of a roughly weekly release cadence.",
+   "title": "MCP Inspector",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://github.com/modelcontextprotocol/inspector",
+   "useCase": "Automation engineering",
+   "why": "Ideal for your team when building or vetting MCP servers that wrap XSOAR or SIEM APIs: you can test each tool's inputs and outputs before letting Claude, Cursor or Copilot call it."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It needs the .NET runtime, sends prompts and test data to whichever cloud or local model you connect, and may require Azure sign-in; keep sensitive incident data out of cloud evaluations.",
+   "date": "2026-12-09",
+   "install": "1. Open Extensions in VS Code and search 'Foundry Toolkit for VS Code'\n2. Choose the extension published by Microsoft and select Install\n3. Open Foundry Toolkit from the Activity Bar\n4. Sign in to a Foundry project, or set up a local or existing model endpoint",
+   "kind": "Extension",
+   "source": "Microsoft",
+   "summary": "Microsoft's extension (formerly AI Toolkit) with a model playground for testing and comparing prompts, dataset-based evaluation of prompts and agents, an Agent Builder, tracing and an agent inspector. Version 1.6.24 shipped on 9 December 2026.",
+   "title": "Foundry Toolkit for Visual Studio Code",
+   "tools": [
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://code.visualstudio.com/docs/intelligentapps/overview",
+   "useCase": "Prompting",
+   "why": "Gives your AI team a repeatable way to compare models and evaluate prompts for SOC use cases, such as triage summaries, against test datasets before rolling them out."
+  }
+ ],
+ "generatedAt": "2026-12-16T07:14:55+08:00",
+ "scanDate": "2026-12-16",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
