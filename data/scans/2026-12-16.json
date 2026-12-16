@@ -2,17 +2,6 @@
  "articles": [
   {
    "category": "Cyberattacks",
-   "date": "2026-12-13",
-   "region": "Malaysia",
-   "sector": "Energy · fuel retail payments",
-   "severity": "high",
-   "source": "Lowyat.NET",
-   "summary": "NACSA chief executive Megat Zuhairy Megat Tajuddin said the agency's NC4 command centre detected the cyberattack on Petron Malaysia's Fleet System, which forced the company to suspend fleet and subsidy card services and move cardholders to manual fuel purchases. He warned AI-driven attacks need constant vigilance. Petron has not said whether customer data was compromised or when service will be restored.",
-   "title": "NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack",
-   "url": "https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron/"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-10",
    "occurredDate": "2026-12-08",
    "region": "Malaysia",
@@ -37,6 +26,52 @@
   },
   {
    "category": "Cyberattacks",
+   "date": "2026-12-13",
+   "region": "Malaysia",
+   "sector": "Energy · fuel retail payments",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "NACSA chief executive Megat Zuhairy Megat Tajuddin said the agency's NC4 command centre detected the cyberattack on Petron Malaysia's Fleet System, which forced the company to suspend fleet and subsidy card services and move cardholders to manual fuel purchases. He warned AI-driven attacks need constant vigilance. Petron has not said whether customer data was compromised or when service will be restored.",
+   "title": "NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack",
+   "url": "https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-13",
+   "occurredDate": "2026-12-06",
+   "region": "South Korea",
+   "sector": "Manufacturing · battery plants (OT)",
+   "severity": "high",
+   "source": "Crypto Briefing",
+   "summary": "LG Energy Solution detected an intrusion at its Ochang site on 6 December and shut networks at all 15 plants worldwide to pre-empt ransomware, stopping production for about 87 hours until 9 December. It found no data theft; police and KISA are investigating. Separately, Japan's WHI Holdings cancelled its planned 15 December IPO to deal with a subsidiary breach.",
+   "title": "Cyberattacks halt LG Energy Solution plants and scrap Japan's biggest planned IPO",
+   "url": "https://cryptobriefing.com/asia-pacific-cyberattacks-lg-energy-solution-ipo/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-14",
+   "region": "United Kingdom",
+   "sector": "Critical infrastructure · energy",
+   "severity": "high",
+   "source": "Euronews",
+   "summary": "On 14 December the UK government said Russia's FSB Centre 16 almost certainly carried out an offensive cyberattack on a British energy-sector target in June, and sanctioned the unit. Officials called the impact limited and said supply was never at risk. The same unit is linked to a December 2025 attack on Poland's grid; the Kremlin rejected the claims.",
+   "title": "UK blames Russia's FSB for first known state cyberattack on its energy sector",
+   "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-14",
+   "occurredDate": "2026-12-08",
+   "region": "Australia",
+   "sector": "Postal service · customer and staff data",
+   "severity": "critical",
+   "source": "Cyber Daily",
+   "summary": "A seller called KrimCo listed Australia Post data for US$15,000 on a Russian-language forum on 14 December, claiming 6.78 million emails and 3.4 million full records, and posted a sample. Australia Post disclosed on 8 December a breach affecting over 5 million customers and 335,000 staff; the same actor earlier offered Woolworths data.",
+   "title": "Exclusive: Hacker behind Woolworths breach offers Australia Post data for sale on hacking forum",
+   "url": "https://www.cyberdaily.au/security/14576-exclusive-hacker-behind-woolworths-breach-offers-australia-post-data-for-sale-on-hacking-forum"
+  },
+  {
+   "category": "Cyberattacks",
    "date": "2026-12-15",
    "region": "United States",
    "sector": "Government · unemployment benefits",
@@ -45,18 +80,6 @@
    "summary": "Connecticut's Department of Labor took its ReEmployCT unemployment system offline over the weekend of 12-13 December after suspicious activity, halting payments, new claims and weekly filings for several days. Officials said no funds were stolen but some personal data may have been exposed. More than a dozen states have reported attacks on jobless systems in the past two weeks, some suspected to use AI.",
    "title": "CT unemployment benefits paused amid cyberattack",
    "url": "https://www.ctpublic.org/2026-12-15/ct-unemployment-benefits-paused-amid-cyberattack"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-14",
-   "occurredDate": "2026-12-09",
-   "region": "United States",
-   "sector": "Government · federal, state & local web servers",
-   "severity": "critical",
-   "source": "TechRadar",
-   "summary": "Infrawatch reported that a Chinese-speaking actor, likely using the AI pentest tool ARTEX, backdoored 81 internet-facing US government IIS servers via the NemesIIS flaw (CVE-2026-142748) in under 13 hours on 9-10 December, gaining system-level control of 31. Victims include seven federal agencies, three federal courts, 10 state agencies and 45 municipal bodies.",
-   "title": "Attackers use ARTEX to crack Microsoft IIS zero day and access US government servers",
-   "url": "https://www.techradar.com/pro/security/attackers-use-artex-to-crack-microsoft-iis-zero-day-and-access-us-government-servers"
   },
   {
    "category": "Cyberattacks",
@@ -82,18 +105,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-13",
-   "occurredDate": "2026-12-06",
-   "region": "South Korea",
-   "sector": "Manufacturing · battery plants (OT)",
-   "severity": "high",
-   "source": "Crypto Briefing",
-   "summary": "LG Energy Solution detected an intrusion at its Ochang site on 6 December and shut networks at all 15 plants worldwide to pre-empt ransomware, stopping production for about 87 hours until 9 December. It found no data theft; police and KISA are investigating. Separately, Japan's WHI Holdings cancelled its planned 15 December IPO to deal with a subsidiary breach.",
-   "title": "Cyberattacks halt LG Energy Solution plants and scrap Japan's biggest planned IPO",
-   "url": "https://cryptobriefing.com/asia-pacific-cyberattacks-lg-energy-solution-ipo/"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-15",
    "occurredDate": "2026-12-06",
    "region": "Singapore",
@@ -106,14 +117,37 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-14",
-   "region": "United Kingdom",
-   "sector": "Critical infrastructure · energy",
+   "date": "2026-12-15",
+   "occurredDate": "2026-11-18",
+   "region": "United States",
+   "sector": "Insurance · benefits portal",
    "severity": "high",
-   "source": "Euronews",
-   "summary": "On 14 December the UK government said Russia's FSB Centre 16 almost certainly carried out an offensive cyberattack on a British energy-sector target in June, and sanctioned the unit. Officials called the impact limited and said supply was never at risk. The same unit is linked to a December 2025 attack on Poland's grid; the Kremlin rejected the claims.",
-   "title": "UK blames Russia's FSB for first known state cyberattack on its energy sector",
-   "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+   "source": "TechCrunch",
+   "summary": "MetLife told the SEC on 15 December that hackers stole information from its US group benefits portal in an attack on 18 November, where members manage benefits, personal and payment details. It has not said how many people are affected. The disclosure adds to a wave of attacks on financial and benefits firms including Athene and Principal.",
+   "title": "MetLife confirms data breach after November cyberattack",
+   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-16",
+   "occurredDate": "2026-12-10",
+   "region": "Singapore",
+   "sector": "Travel · third-party booking server",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "Chan Brothers Travel and Chan's World Holidays said on 16 December that about 80,000 customers may have had passport details, emails and phone numbers exposed after unauthorised access, detected on 10 December, to a booking-support server run by a third-party provider. No card or bank data was involved; authorities were notified and customers warned about phishing.",
+   "title": "Booked a holiday with Singapore travel agency Chan Brothers? Your passport details may have been exposed",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/16/booked-a-holiday-with-singapore-travel-agency-chan-brothers-your-passport-details-may-have-been-exposed/247408"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-14",
+   "sector": "Cabinet · finance ministry",
+   "severity": "high",
+   "source": "The Edge Malaysia",
+   "summary": "Treasury secretary-general Johan Mahmood Merican is reportedly lined up to replace Amir Hamzah Azizan as Finance Minister II, according to sources cited on 14 December. Amir's Senate term ended on 11 December and he chose to return to the corporate sector. Johan, Treasury chief since February 2023 and a former national budget director, declined to comment.",
+   "title": "Treasury head Johan Merican set to succeed Amir Hamzah as finance minister II",
+   "url": "https://theedgemalaysia.com/node/829562"
   },
   {
    "category": "Law & Government",
@@ -160,16 +194,6 @@
   {
    "category": "Law & Government",
    "date": "2026-12-15",
-   "sector": "Rule of law · prosecution",
-   "severity": "medium",
-   "source": "Malay Mail",
-   "summary": "Penang assemblyman Fahmi Zainol lodged a report with the MACC on 15 December asking it to examine differing prosecution decisions by the Attorney-General's Chambers in domestic-violence cases, which he described as double standards. The complaint adds to ongoing debate over separating the Attorney-General and Public Prosecutor roles, a reform left out of the latest parliamentary sitting.",
-   "title": "Penang rep Fahmi Zainol lodges MACC report against AGC, alleges double standards in domestic violence cases",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/penang-rep-fahmi-zainol-lodges-macc-report-against-agc-alleges-double-standards-in-domestic-violence-cases/247239"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-15",
    "occurredDate": "2026-12-15",
    "sector": "Courts · sentencing",
    "severity": "high",
@@ -190,23 +214,114 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-14",
-   "sector": "Cabinet · finance ministry",
+   "date": "2026-12-16",
+   "occurredDate": "2026-12-16",
+   "sector": "Courts · MACC powers",
    "severity": "high",
-   "source": "The Edge Malaysia",
-   "summary": "Treasury secretary-general Johan Mahmood Merican is reportedly lined up to replace Amir Hamzah Azizan as Finance Minister II, according to sources cited on 14 December. Amir's Senate term ended on 11 December and he chose to return to the corporate sector. Johan, Treasury chief since February 2023 and a former national budget director, declined to comment.",
-   "title": "Treasury head Johan Merican set to succeed Amir Hamzah as finance minister II",
-   "url": "https://theedgemalaysia.com/node/829562"
+   "source": "Free Malaysia Today",
+   "summary": "The Kuala Lumpur High Court ruled on 16 December that MACC breached activist Syarul Ema Rena Abu Samah's right to counsel under Article 5(3) of the Federal Constitution by denying her a lawyer after her February 2024 arrest. The judge rejected investigation-secrecy reasons and found she was under constructive arrest, limiting MACC's power to delay lawyer access.",
+   "title": "MACC breached Ratu Naga's right to lawyer, court rules",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/macc-breached-ratu-naga-s-right-to-lawyer-court-rules"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-09",
-   "sector": "Legislation · cybercrime",
-   "severity": "high",
-   "source": "Bernama",
-   "summary": "Deputy Prime Minister Ahmad Zahid Hamidi said in a written Senate reply on 9 December that the Cybercrimes Bill 2026, already passed by Parliament, is being prepared for royal assent and should be gazetted in the first quarter of 2027, with the minister setting the start date. NACSA and police are preparing staff, training and digital-evidence procedures. Online fraud losses reached RM1.57 billion by October.",
-   "title": "Cybercrimes Bill 2026 Expected To Be Gazetted In Q1 Next Year - Zahid",
-   "url": "https://www.bernama.com/en/general/news.php?id=2646071"
+   "date": "2026-12-16",
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "50% Christmas toll discount begins"
+    },
+    {
+     "date": "2027-02-04",
+     "label": "50% Chinese New Year toll discount begins"
+    }
+   ],
+   "sector": "Government directive · tolls",
+   "severity": "medium",
+   "source": "The Vibes",
+   "summary": "Works Minister Alexander Nanta Linggi announced on 16 December a 50 per cent toll discount for Class 1 vehicles on 23-24 December and again on 4-5 February 2027, with Johor's BSI and Tanjung Kupang plazas excluded. The government will pay concessionaires about RM38.6 million, covering more than 6.6 million vehicle trips.",
+   "title": "50 per cent toll discount in conjunction with Christmas and Chinese New Year 2027",
+   "url": "https://www.thevibes.com/articles/news/130840/50-per-cent-toll-discount-in-conjunction-with-christmas-and-chinese-new-year-2027"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145717",
+    "CVE-2026-144435"
+   ],
+   "date": "2026-12-11",
+   "exploited": true,
+   "fixedIn": "Engineering hotfixes for BIG-IP APM 21.1.0, 17.5.x and 17.1.x listed in F5 K000164487 (e.g. Hotfix-BIGIP-21.1.0.4.0.48.3-ENG); AI Guardrails/Red Team 10.160.5.1.",
+   "kevAdded": "2026-12-09",
+   "kevDue": "2026-12-12",
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "CISA deadline to fix F5 AI Guardrails CVE-2026-144435"
+    }
+   ],
+   "response": [
+    {
+     "text": "A scheduled job queries the F5 integration or CMDB for BIG-IP APM versions and whether a VDI profile is configured. Unpatched devices with VDI enabled are raised as high-priority tickets. It runs daily until every device shows a hotfix.",
+     "title": "APM hotfix compliance check",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook collects BIG-IP logs and file listings, looking for unexpected changes under /etc/bigstart/scripts/ and TMM SIGSEGV crashes at address 0x4, as F5 advises. Findings are attached to an incident with device and timestamps. Taking a device offline requires analyst and network-team approval.",
+     "title": "BIG-IP compromise check",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Draft an emergency change request to apply F5 BIG-IP APM hotfixes for CVE-2026-145717 (exploited unauthenticated RCE affecting devices with a VDI profile). Include risk if not applied, affected device list placeholders, pre-checks (backup UCS, HA failover), implementation steps, validation (TMM stability, user VPN login test), rollback plan and communication notes. Keep it under 300 words.",
+     "text": "Use the assistant to draft an emergency change request for the hotfix with rollback steps and impact. It saves the network team time during an urgent patch. A human reviews the draft before submission.",
+     "title": "Draft F5 change request",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Remote access gateway · F5 BIG-IP APM",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "F5 confirmed that CVE-2026-145717 in BIG-IP Access Policy Manager was exploited before patching, letting unauthenticated attackers run code on appliances that have a VDI profile configured; a lower-severity SSRF in AI Guardrails (CVE-2026-144435) was also exploited. CISA added both to KEV on 9 December. Shadowserver tracks over 14,600 exposed APM instances; F5 has shared only behavioural indicators.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "kev",
+     "label": "Both flaws added to CISA KEV",
+     "source": "BleepingComputer",
+     "summary": "CISA added the APM RCE and AI Guardrails SSRF to KEV.",
+     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
+     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "event",
+     "label": "Unverified exploit repo appears",
+     "source": "SOCRadar",
+     "summary": "A GitHub repo claiming an exploit appeared, but no working PoC is verified.",
+     "title": "F5 BIG-IP APM CVE-2026-145717 and AI Guardrails exploited",
+     "url": "https://socradar.io/blog/f5-big-ip-apm-cve-2026-145717-ai-guardrails-exploited/"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "exploited",
+     "label": "F5 confirms zero-day attacks",
+     "source": "BleepingComputer",
+     "summary": "F5 said both flaws were exploited in the wild before fixes shipped.",
+     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
+     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "due",
+     "label": "CISA deadline for APM flaw",
+     "source": "BleepingComputer",
+     "summary": "Federal agencies had to fix CVE-2026-145717 by this date.",
+     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
+     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+    }
+   ],
+   "title": "F5 BIG-IP APM remote code execution exploited as zero-day (CVE-2026-145717)",
+   "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -388,237 +503,187 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-145717",
-    "CVE-2026-144435"
+    "CVE-2026-142748"
    ],
-   "date": "2026-12-11",
+   "cvss": 9.8,
+   "date": "2026-12-15",
    "exploited": true,
-   "fixedIn": "Engineering hotfixes for BIG-IP APM 21.1.0, 17.5.x and 17.1.x listed in F5 K000164487 (e.g. Hotfix-BIGIP-21.1.0.4.0.48.3-ENG); AI Guardrails/Red Team 10.160.5.1.",
+   "fixedIn": "December 2026 .NET Framework security updates for 3.5 and 4.6.2-4.8.1 (Patch Tuesday, 8 December), followed by a restart; also install the separate IIS2Bleed (CVE-2026-145705) fix and regenerate ASP.NET machineKeys.",
    "kevAdded": "2026-12-09",
    "kevDue": "2026-12-12",
-   "milestones": [
-    {
-     "date": "2026-12-23",
-     "label": "CISA deadline to fix F5 AI Guardrails CVE-2026-144435"
-    }
-   ],
+   "occurredDate": "2026-12-08",
    "response": [
     {
-     "text": "A scheduled job queries the F5 integration or CMDB for BIG-IP APM versions and whether a VDI profile is configured. Unpatched devices with VDI enabled are raised as high-priority tickets. It runs daily until every device shows a hotfix.",
-     "title": "APM hotfix compliance check",
+     "text": "A scheduled job runs an XQL query on the va_cves and va_endpoints datasets to list agent-covered Windows servers with IIS that still lack the December .NET Framework update, joined with internet exposure from attack surface data. Analysts get a daily ranked list of worm-reachable servers. It only reports and opens tickets.",
+     "title": "Unpatched IIS exposure query",
      "type": "Job"
     },
     {
-     "text": "A playbook collects BIG-IP logs and file listings, looking for unexpected changes under /etc/bigstart/scripts/ and TMM SIGSEGV crashes at address 0x4, as F5 advises. Findings are attached to an incident with device and timestamps. Taking a device offline requires analyst and network-team approval.",
-     "title": "BIG-IP compromise check",
+     "text": "Playbook triggered by alerts where w3wp.exe spawns vbc.exe, cmd.exe, whoami or findstr searching for machineKey, as Huntress describes. It collects process trees and new ASPX files and checks scheduled tasks and new local admins. Isolating the server requires analyst approval because it may host production sites.",
+     "title": "w3wp child-process triage",
      "type": "Playbook"
     },
     {
-     "prompt": "Draft an emergency change request to apply F5 BIG-IP APM hotfixes for CVE-2026-145717 (exploited unauthenticated RCE affecting devices with a VDI profile). Include risk if not applied, affected device list placeholders, pre-checks (backup UCS, HA failover), implementation steps, validation (TMM stability, user VPN login test), rollback plan and communication notes. Keep it under 300 words.",
-     "text": "Use the assistant to draft an emergency change request for the hotfix with rollback steps and impact. It saves the network team time during an urgent patch. A human reviews the draft before submission.",
-     "title": "Draft F5 change request",
+     "text": "A WAF or NGFW rule blocking the curly-quote and repeated path patterns buys time on servers that cannot restart immediately. Patching alone does not evict an attacker who stole machineKeys, so rotating keys after patching matters more than further automation.",
+     "title": "WAF virtual patch and key rotation",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Explain to a non-specialist application owner, in under 150 words, why stolen ASP.NET machineKeys keep giving attackers access after the NemesIIS CVE-2026-142748 patch, what forged ViewState allows, and the exact steps to regenerate keys in IIS for each site and any web farm.",
+     "text": "Produces a short brief for app owners on why keys must be regenerated. Have the application owner confirm which sites share keys.",
+     "title": "Machine-key theft impact brief",
      "type": "AI prompt"
     }
    ],
-   "sector": "Remote access gateway · F5 BIG-IP APM",
+   "sector": "Web application server · Microsoft .NET Framework / IIS",
    "severity": "critical",
-   "source": "BleepingComputer",
-   "summary": "F5 confirmed that CVE-2026-145717 in BIG-IP Access Policy Manager was exploited before patching, letting unauthenticated attackers run code on appliances that have a VDI profile configured; a lower-severity SSRF in AI Guardrails (CVE-2026-144435) was also exploited. CISA added both to KEV on 9 December. Shadowserver tracks over 14,600 exposed APM instances; F5 has shared only behavioural indicators.",
+   "source": "The Hacker News",
+   "summary": "ESET reported on 14 December a self-spreading worm, NemesIIS Autohunt, that scans random country IP ranges on ports 80 and 443 and exploits IIS servers still missing Microsoft's 8 December .NET Framework fix. Attackers are dropping web shells, cryptominers, Cobalt Strike and Mallox, Weaxor and Sorry ransomware; CISA added the flaw to KEV on 9 December.",
    "timeline": [
+    {
+     "date": "2026-12-08",
+     "kind": "disclosed",
+     "label": "Patch Tuesday disclosure",
+     "source": "Huntress",
+     "summary": "Microsoft disclosed NemesIIS in its December security release.",
+     "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+     "url": "https://huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "patched",
+     "label": ".NET Framework updates shipped",
+     "source": "Help Net Security",
+     "summary": "Microsoft shipped .NET Framework security updates covering 3.5 and 4.6.2-4.8.1.",
+     "title": "NemesIIS (CVE-2026-142748) exploitation",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "exploited",
+     "label": "Mass exploitation begins",
+     "source": "Help Net Security",
+     "summary": "Arctic Wolf saw the first code-injection attempt around 07:20 UTC, then widespread scanning.",
+     "title": "NemesIIS (CVE-2026-142748) exploitation",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/"
+    },
     {
      "date": "2026-12-09",
      "kind": "kev",
-     "label": "Both flaws added to CISA KEV",
-     "source": "BleepingComputer",
-     "summary": "CISA added the APM RCE and AI Guardrails SSRF to KEV.",
-     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
-     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
-    },
-    {
-     "date": "2026-12-10",
-     "kind": "event",
-     "label": "Unverified exploit repo appears",
-     "source": "SOCRadar",
-     "summary": "A GitHub repo claiming an exploit appeared, but no working PoC is verified.",
-     "title": "F5 BIG-IP APM CVE-2026-145717 and AI Guardrails exploited",
-     "url": "https://socradar.io/blog/f5-big-ip-apm-cve-2026-145717-ai-guardrails-exploited/"
-    },
-    {
-     "date": "2026-12-11",
-     "kind": "exploited",
-     "label": "F5 confirms zero-day attacks",
-     "source": "BleepingComputer",
-     "summary": "F5 said both flaws were exploited in the wild before fixes shipped.",
-     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
-     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+     "label": "Added to CISA KEV",
+     "source": "Security Affairs",
+     "summary": "CISA added CVE-2026-142748 to KEV.",
+     "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
     },
     {
      "date": "2026-12-12",
      "kind": "due",
-     "label": "CISA deadline for APM flaw",
-     "source": "BleepingComputer",
-     "summary": "Federal agencies had to fix CVE-2026-145717 by this date.",
-     "title": "F5 patches BIG-IP APM, AI security flaws exploited as zero-days",
-     "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+     "label": "CISA remediation deadline",
+     "source": "Security Affairs",
+     "summary": "Federal civilian agencies had to patch by this date.",
+     "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "date": "2026-12-14",
+     "kind": "reported",
+     "label": "US government servers compromised",
+     "source": "SecurityWeek",
+     "summary": "Infrawatch said about 80 sites of 65 US government bodies were webshelled in under 13 hours.",
+     "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    },
+    {
+     "date": "2026-12-14",
+     "kind": "event",
+     "label": "Self-spreading worm reported",
+     "source": "Field Effect",
+     "summary": "ESET reported the NemesIIS Autohunt worm scanning and exploiting IIS hosts automatically.",
+     "title": "Mass exploitation of NemesIIS (CVE-2026-142748) against IIS servers",
+     "url": "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748"
     }
    ],
-   "title": "F5 BIG-IP APM remote code execution exploited as zero-day (CVE-2026-145717)",
-   "url": "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
+   "title": "NemesIIS ASP.NET RCE now spread by self-propagating worm against IIS servers (CVE-2026-142748)",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-136858"
+    "CVE-2026-141110"
    ],
-   "cvss": 9.1,
-   "date": "2026-12-10",
+   "cvss": 9.4,
+   "date": "2026-12-15",
    "exploited": true,
-   "fixedIn": "TeamCity On-Premises 2026.1.7, 2026.2.3 or 2026.3; a no-restart security patch plugin covers 2021.2 and later.",
-   "kevAdded": "2026-12-10",
-   "kevDue": "2026-12-13",
-   "occurredDate": "2026-12-02",
+   "fixedIn": "NetScaler ADC/Gateway and SVM 14.1-73.64 and 13.1-64.43 or later, 14.1-73.64 FIPS, and 13.1-37.296 for 13.1-FIPS/NDcPP (advisory CTX697390); restrict the SVM management interface.",
+   "occurredDate": "2026-12-10",
    "response": [
     {
-     "text": "Limit requests to /app/agents and its subpaths to known build-agent IP ranges at the reverse proxy or NGFW, as JetBrains recommends. This blocks agent impersonation even before upgrades land. It is simpler and more reliable than detection alone.",
-     "title": "Restrict /app/agents endpoint",
+     "text": "Restrict the NetScaler SVM management interface on the NGFW to admin jump hosts only, which removes the attack path even before patching. This is faster and more reliable than building automation. Confirm with an external scan that no SVM interface is reachable from the internet.",
+     "title": "Lock down SVM management access",
      "type": "Better alternative"
     },
     {
-     "text": "An automation pulls teamcity-server.log through the endpoint agent or log integration and searches for existing agents re-registering with a different authorization token. Matches are attached to an incident with agent name and source IP. Analysts confirm before revoking agents or rotating build secrets.",
-     "title": "TeamCity log indicator check",
-     "type": "Automation"
+     "text": "A playbook pulls NetScaler and SVM logs since 13 December for management logins from unknown IPs, config exports, new listening ports or bind shells. Hits open an incident with source IPs enriched and a timeline attached. Disabling interfaces or rotating credentials waits for analyst approval.",
+     "title": "NetScaler compromise triage",
+     "type": "Playbook"
     },
     {
-     "text": "If compromise is suspected, a sub-playbook lists credentials used by affected build configurations and opens rotation tasks for each owner. It tracks completion in the incident. Rotation itself is approved and performed by the owning teams.",
-     "title": "CI/CD secret rotation",
-     "type": "Playbook"
+     "text": "A scheduled job compares NetScaler and SVM build numbers from the CMDB or asset inventory against 14.1-73.64 and 13.1-64.43. It opens a ticket for every appliance below the fixed build. Tickets close automatically once a fixed build is reported.",
+     "title": "Unpatched NetScaler build check",
+     "type": "Job"
+    },
+    {
+     "prompt": "Our Citrix NetScaler SVM may have been accessed via CVE-2026-141110 and its configuration exported. List every type of secret or credential a NetScaler/SVM configuration can contain (LDAP bind accounts, RADIUS secrets, certificates and keys, nsroot, SNMP, API tokens), and give a prioritised rotation and verification checklist an operations team can follow in one change window.",
+     "text": "Generates a rotation checklist for secrets an attacker could have taken from stolen NetScaler configs. Have the network owner confirm the list before execution.",
+     "title": "Post-compromise secret rotation plan",
+     "type": "AI prompt"
     }
    ],
-   "sector": "CI/CD server · JetBrains TeamCity",
-   "severity": "high",
-   "source": "CISA",
-   "summary": "CISA added CVE-2026-136858 to KEV on 10 December. The TeamCity On-Premises flaw lets an unauthenticated attacker impersonate an authorised build agent, often by guessing a low agent ID, to receive build jobs, read secrets or inject tampered artifacts. JetBrains disclosed and fixed it on 2 December, and watchTowr saw exploitation attempts a day later.",
+   "sector": "Application delivery controller · Citrix NetScaler",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "Citrix fixed CVE-2026-141110, an unauthenticated authentication bypass reachable through the NetScaler SVM management interface, on 10 December. A public proof-of-concept appeared on 13 December, and Defused Cyber reported on 15 December that a suspected agentic attacker used it, then spent about six hours stealing configurations, testing egress and planting bind shells.",
    "timeline": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-10",
      "kind": "disclosed",
-     "label": "JetBrains security bulletin",
-     "source": "BleepingComputer",
-     "summary": "JetBrains disclosed the agent authentication bypass in TeamCity On-Premises.",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
-    },
-    {
-     "date": "2026-12-02",
-     "kind": "patched",
-     "label": "Fixed versions and plugin released",
-     "source": "BleepingComputer",
-     "summary": "Versions 2026.1.7, 2026.2.3, 2026.3 and a security patch plugin shipped.",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
-    },
-    {
-     "date": "2026-12-03",
-     "kind": "exploited",
-     "label": "watchTowr sees exploit attempts",
-     "source": "SecurityWeek",
-     "summary": "Honeypots recorded attackers guessing agent IDs a day after disclosure.",
-     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-     "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure"
+     "label": "Citrix advisory CTX697390",
+     "source": "Field Effect",
+     "summary": "Citrix published the advisory covering the SVM authentication bypass.",
+     "title": "Suspected AI-driven exploitation of critical Citrix NetScaler vulnerability",
+     "url": "https://fieldeffect.com/blog/ai-driven-exploit-of-citrix-netscaler-vulnerability"
     },
     {
      "date": "2026-12-10",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "CISA",
-     "summary": "CISA added the TeamCity flaw alongside Fortinet, Palo Alto and IIS bugs.",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+     "kind": "patched",
+     "label": "Fixed builds released",
+     "source": "Field Effect",
+     "summary": "Fixed NetScaler and SVM builds 14.1-73.64 and 13.1-64.43 shipped with the advisory.",
+     "title": "Suspected AI-driven exploitation of critical Citrix NetScaler vulnerability",
+     "url": "https://fieldeffect.com/blog/ai-driven-exploit-of-citrix-netscaler-vulnerability"
     },
     {
      "date": "2026-12-13",
-     "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "CISA",
-     "summary": "Federal agencies had to fix TeamCity by this date.",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "title": "JetBrains TeamCity build-agent authentication bypass in KEV (CVE-2026-136858)",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-145705"
-   ],
-   "cvss": 7.5,
-   "date": "2026-12-11",
-   "exploited": false,
-   "fixedIn": "Microsoft's December 2026 Windows security update for CVE-2026-145705; until applied, disabling HTTP/2 and HTTP/3 in http.sys stops the over-read.",
-   "occurredDate": "2026-12-08",
-   "response": [
-    {
-     "text": "An automation runs an XQL query on the va_cves dataset for agent-covered Windows servers missing CVE-2026-145705, joined with hosts running IIS. It returns a prioritised list of internet-facing servers. Analysts get scope without waiting for the monthly scan.",
-     "title": "XQL check for missing patch",
-     "type": "Automation"
-    },
-    {
-     "text": "A playbook opens tasks to rotate ASP.NET machine keys, database passwords and other web.config secrets on IIS hosts that were exposed before patching, as MyCERT advises. It tracks each server to closure. Secret changes are made by application owners after approval.",
-     "title": "Post-patch key rotation",
-     "type": "Playbook"
-    },
-    {
-     "text": "Where patching is delayed, disable HTTP/2 and HTTP/3 in http.sys through group policy or registry, which Truesec says stops both the over-read and the crash. Test on one server first because it can affect performance. Remove the change once the update is installed.",
-     "title": "Temporary HTTP/2 and HTTP/3 disable",
-     "type": "Better alternative"
-    }
-   ],
-   "sector": "Web server · Microsoft Windows HTTP.sys / IIS",
-   "severity": "high",
-   "source": "MyCERT",
-   "summary": "IIS2Bleed, patched on 8 December, is an HTTP.sys out-of-bounds read that researchers chain into unauthenticated RCE (rated 9.8) by leaking web.config machine keys; Microsoft rates it 7.5. A public proof-of-concept that leaks web.config appeared on 10 December. MyCERT's 11 December advisory tells Malaysian organisations to install it alongside the separate NemesIIS fix and rotate keys.",
-   "timeline": [
-    {
-     "date": "2026-12-08",
-     "kind": "disclosed",
-     "label": "Microsoft discloses IIS2Bleed",
-     "source": "Truesec",
-     "summary": "Microsoft disclosed the HTTP.sys flaw in December Patch Tuesday.",
-     "title": "IIS2Bleed (CVE-2026-145705): Vulnerability in Windows HTTP.sys Could Lead to Remote Code Execution",
-     "url": "https://www.truesec.com/hub/blog/iis2bleed-cve-2026-145705"
-    },
-    {
-     "date": "2026-12-08",
-     "kind": "patched",
-     "label": "Windows update released",
-     "source": "Truesec",
-     "summary": "Fixes shipped for Windows 10, 11 and Server 2019, 2022 and 2025.",
-     "title": "IIS2Bleed (CVE-2026-145705): Vulnerability in Windows HTTP.sys Could Lead to Remote Code Execution",
-     "url": "https://www.truesec.com/hub/blog/iis2bleed-cve-2026-145705"
-    },
-    {
-     "date": "2026-12-10",
      "kind": "event",
-     "label": "Public PoC leaks machine keys",
-     "source": "Truesec",
-     "summary": "A GitHub PoC can disclose web.config and machineKeys, though not full RCE.",
-     "title": "IIS2Bleed (CVE-2026-145705): Vulnerability in Windows HTTP.sys Could Lead to Remote Code Execution",
-     "url": "https://www.truesec.com/hub/blog/iis2bleed-cve-2026-145705"
+     "label": "Public PoC on GitHub",
+     "source": "Field Effect",
+     "summary": "A proof-of-concept exploit was published on GitHub.",
+     "title": "Suspected AI-driven exploitation of critical Citrix NetScaler vulnerability",
+     "url": "https://fieldeffect.com/blog/ai-driven-exploit-of-citrix-netscaler-vulnerability"
     },
     {
-     "date": "2026-12-11",
-     "kind": "event",
-     "label": "MyCERT advisory MA-1518",
-     "source": "ProductNation",
-     "summary": "MyCERT urged Malaysian organisations to patch IIS2Bleed and NemesIIS together.",
-     "title": "MyCERT Warns Malaysia After NemesIIS Breached About 1,500 IIS Servers in 36 Hours",
-     "url": "https://productnation.co/my/32461/mycert-iis-nemesiis-malaysia-Hf8A/"
+     "date": "2026-12-15",
+     "kind": "exploited",
+     "label": "Agentic exploitation reported",
+     "source": "The Hacker News",
+     "summary": "Defused Cyber reported a six-hour intrusion using the PoC from three rotating IPs.",
+     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
     }
    ],
-   "title": "IIS2Bleed HTTP.sys memory leak can chain to IIS remote code execution (CVE-2026-145705)",
-   "url": "https://www.mycert.org.my/portal/advisory?id=MA-1518.122026"
+   "title": "Citrix NetScaler SVM authentication bypass exploited by suspected AI agent (CVE-2026-141110)",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
   },
   {
    "category": "AI Developments",
@@ -628,6 +693,33 @@
    "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
    "topic": "Models & products",
    "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "Reason",
+   "summary": "Senators Jim Banks and Andy Kim are preparing a bipartisan bill, first reported on 14 December, that would let the US Commerce Department examine frontier developers and issue temporary cease-and-desist orders blocking model releases that pose an imminent national-security threat, subject to court review. It would cover closed models from firms with over $500 million revenue or $1 billion in compute spending.",
+   "title": "Senators want the Commerce Department to decide which AI models get released",
+   "topic": "Policy & regulation",
+   "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "AF.net (via AI Weekly)",
+   "summary": "Alibaba's Qwen team detailed Qwen-Image-2.1 on 14 December, a 7-billion-parameter diffusion transformer that handles text-to-image, multi-image editing and transparent output in one model. Generation with eight reference images fell from 250 to 37 seconds against its own baseline, and the paper reports first place among open models across LMArena image categories.",
+   "title": "Alibaba releases Qwen-Image-2.1 with 6.70x speedup and leads LMArena open rankings",
+   "topic": "Models & products",
+   "url": "https://af.net/realtime/alibaba-releases-qwen-image-2-1-with-6-70x-speedup-and-leads-lmarena-open-rankings/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "The Hacker News",
+   "summary": "Attackers used a maintainer's stolen credentials on 10 December to publish zotero-mcp-server 0.18.1, which drops infostealing malware on Windows and macOS when an MCP client starts the server. The package has over 10,000 weekly PyPI downloads; 0.18.1 is quarantined, 0.18.0 is safe, and affected users should rotate every reachable secret from a clean device.",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "topic": "Security & safety",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
   },
   {
    "category": "AI Developments",
@@ -694,15 +786,6 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-14",
-   "source": "Reason",
-   "summary": "Senators Jim Banks and Andy Kim are preparing a bipartisan bill, first reported on 14 December, that would let the US Commerce Department examine frontier developers and issue temporary cease-and-desist orders blocking model releases that pose an imminent national-security threat, subject to court review. It would cover closed models from firms with over $500 million revenue or $1 billion in compute spending.",
-   "title": "Senators want the Commerce Department to decide which AI models get released",
-   "topic": "Policy & regulation",
-   "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"
-  },
-  {
-   "category": "AI Developments",
    "date": "2026-12-15",
    "source": "Associated Press",
    "summary": "Sam Altman and Greg Brockman were due in Washington on 15 December to pitch a new US federal agency to oversee AI, working alongside a proposed international body, a day after similar talks at the G20 summit in Florida. They planned to meet members of Congress and administration officials, and say OpenAI will keep working with California and other states regardless.",
@@ -712,21 +795,112 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-09",
-   "source": "Route Fifty",
-   "summary": "Microsoft president Brad Smith urged Congress on 9 December to pass comprehensive AI legislation in the first half of 2027. A Microsoft white paper proposes legal limits on the most dangerous capabilities, government evaluations of frontier models, industry action against misuse, incident-response capacity and international cooperation, plus know-your-customer duties for cloud providers serving AI models.",
-   "title": "Microsoft president calls for AI regulation: 'We should not wait'",
-   "topic": "Policy & regulation",
-   "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417652/"
-  },
-  {
-   "category": "AI Developments",
    "date": "2026-12-15",
    "source": "techENT",
    "summary": "MDEC showcased Durian Cloud, an AI and IoT platform by Malaysian firm Sustainable Hrvest, at its Jelajah Malaysia Digital roadshow in Bentong, Pahang, reported on 15 December. It tracks plant health, irrigation, rainfall and soil moisture in real time. MDEC says Digital AgTech adoption under its agriculture ministry programme has lifted productivity up to 20% across more than 60 solutions in Pahang.",
    "title": "MDEC Spotlights AI-Powered Durian Cloud to Boost Yields and Cut Costs for Malaysian Durian Farmers",
    "topic": "Malaysia & ASEAN",
    "url": "https://techent.tv/2026/12/15/mdec-spotlights-ai-powered-durian-cloud-to-boost-yields-and-cut-costs-for-malaysian-durian-farmers"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "SiliconANGLE",
+   "summary": "Google released Lyria 4 on 15 December. It drafts a timestamped plan of tempo, instruments and lyrics before generating, so users can edit one section without regenerating the track, and produces songs of 45 seconds to five minutes. It is available in Flow Music, the Gemini API and AI Studio at 10 cents per song, with SynthID watermarks.",
+   "title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+   "topic": "Models & products",
+   "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "AF.net (via VentureBeat)",
+   "summary": "Nvidia released Nemotron 3.5 Decision on 15 December, an 8.49-billion-parameter open-weight model for fast discrete choices inside agent workflows such as model routing, tool selection and guardrail checks. It scored 66 on the Artificial Analysis Decision Index with about 98 ms average latency, and ships under the OpenMDW licence on Hugging Face and DeepInfra.",
+   "title": "Nvidia releases open 8.49B Nemotron 3.5 Decision for AI agents",
+   "topic": "Models & products",
+   "url": "https://af.net/realtime/nvidia-releases-open-8-49b-nemotron-3-5-decision-for-ai-agents/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "Neowin",
+   "summary": "OpenAI said on 14 December that ChatGPT's separate Chat and Work modes are becoming one conversation. ChatGPT can raise its reasoning level automatically, models at Medium reasoning or above can browse and edit cloud files, and ChatGPT and Codex now share one usage allowance. It is rolling out to Plus, Pro and Business, with Enterprise in beta.",
+   "title": "OpenAI merges Chat and Work into a single ChatGPT experience",
+   "topic": "Models & products",
+   "url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It sends your test prompts and data to whichever model providers you configure using your API keys, and red-team runs generate adversarial content, so use sanitised sample alerts rather than real customer data.",
+   "date": "2026-10-25",
+   "install": "npm i promptfoo\nnpx promptfoo@latest init\nnpx promptfoo eval",
+   "kind": "CLI tool",
+   "source": "Promptfoo",
+   "summary": "promptfoo is an open-source (MIT) command-line tool for testing prompts and LLM applications. It runs repeatable evaluations against test cases, compares models side by side, red-teams for prompt injection and data leakage, and runs in CI so prompt changes are checked like code. Release 0.125.1 shipped on 25 October.",
+   "title": "promptfoo",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://www.github.com/promptfoo/promptfoo/releases",
+   "useCase": "Prompting",
+   "why": "Gives your AI team regression tests for the prompts behind triage summaries and Cortex AI workflows, and a red-team pass for prompt-injection risk before an agent touches alert data."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Skills can include scripts that Claude runs on your machine and read or write files in your project; Anthropic marks them as demonstration material, so review a skill's scripts before enabling it on sensitive repositories.",
+   "date": "2026-12-04",
+   "install": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills\n/plugin install example-skills@anthropic-agent-skills",
+   "kind": "Skill",
+   "source": "Anthropic",
+   "summary": "Anthropic's public repository of Agent Skills: folders of instructions and scripts Claude loads on demand. It includes document skills for Word, Excel, PowerPoint and PDF, plus examples for web-app testing, MCP server generation, branding and internal comms, and a template and spec for writing your own skills.",
+   "title": "Anthropic Agent Skills (anthropics/skills)",
+   "tools": [
+    "Claude Code",
+    "Claude apps"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/anthropics/skills",
+   "useCase": "Project development",
+   "why": "The template and examples are a fast start for packaging your team's XSOAR content conventions and SOC report formats as reusable skills, and the document skills help produce playbook docs and reports."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It reads your GitGuardian incidents and can resolve incidents and open pull requests in monitored repositories, so grant only the OAuth scopes you need and keep personal access tokens out of shared config files.",
+   "date": "2026-12-04",
+   "install": "claude mcp add --transport http gitguardian https://mcp.gitguardian.com/mcp\nThen run /mcp, select gitguardian and complete browser sign-in\nCursor: add server url https://mcp.gitguardian.com/mcp (type http) to ~/.cursor/mcp.json",
+   "kind": "MCP server",
+   "source": "GitGuardian",
+   "summary": "GitGuardian's MCP server brings its secret detection and incident management into AI agents. Agents can scan code for leaked credentials, list and resolve secret incidents, create honeytokens and open pull requests that remove secrets, with tools limited by the token's OAuth scopes. A hosted endpoint and a local uvx mode are available.",
+   "title": "GitGuardian MCP Server",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor"
+   ],
+   "trust": "Official",
+   "url": "https://docs.gitguardian.com/ggmcp-docs/installation",
+   "useCase": "Automation engineering",
+   "why": "Lets Claude or Cursor check XSOAR integration code and automation scripts for hard-coded API keys before commit, and lets the SOC triage GitGuardian incidents from the same AI workspace."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "It needs the .NET runtime, sends prompts and test data to whichever cloud or local model you connect, and may require Azure sign-in; keep sensitive incident data out of cloud evaluations.",
+   "date": "2026-12-09",
+   "install": "1. Open Extensions in VS Code and search 'Foundry Toolkit for VS Code'\n2. Choose the extension published by Microsoft and select Install\n3. Open Foundry Toolkit from the Activity Bar\n4. Sign in to a Foundry project, or set up a local or existing model endpoint",
+   "kind": "Extension",
+   "source": "Microsoft",
+   "summary": "Microsoft's extension (formerly AI Toolkit) with a model playground for testing and comparing prompts, dataset-based evaluation of prompts and agents, an Agent Builder, tracing and an agent inspector. Version 1.6.24 shipped on 9 December 2026.",
+   "title": "Foundry Toolkit for Visual Studio Code",
+   "tools": [
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://code.visualstudio.com/docs/intelligentapps/overview",
+   "useCase": "Prompting",
+   "why": "Gives your AI team a repeatable way to compare models and evaluate prompts for SOC use cases, such as triage summaries, against test datasets before rolling them out."
   },
   {
    "category": "AI Skills & Tools",
@@ -786,26 +960,9 @@
    "url": "https://github.com/modelcontextprotocol/inspector",
    "useCase": "Automation engineering",
    "why": "Ideal for your team when building or vetting MCP servers that wrap XSOAR or SIEM APIs: you can test each tool's inputs and outputs before letting Claude, Cursor or Copilot call it."
-  },
-  {
-   "category": "AI Skills & Tools",
-   "caution": "It needs the .NET runtime, sends prompts and test data to whichever cloud or local model you connect, and may require Azure sign-in; keep sensitive incident data out of cloud evaluations.",
-   "date": "2026-12-09",
-   "install": "1. Open Extensions in VS Code and search 'Foundry Toolkit for VS Code'\n2. Choose the extension published by Microsoft and select Install\n3. Open Foundry Toolkit from the Activity Bar\n4. Sign in to a Foundry project, or set up a local or existing model endpoint",
-   "kind": "Extension",
-   "source": "Microsoft",
-   "summary": "Microsoft's extension (formerly AI Toolkit) with a model playground for testing and comparing prompts, dataset-based evaluation of prompts and agents, an Agent Builder, tracing and an agent inspector. Version 1.6.24 shipped on 9 December 2026.",
-   "title": "Foundry Toolkit for Visual Studio Code",
-   "tools": [
-    "VS Code"
-   ],
-   "trust": "Official",
-   "url": "https://code.visualstudio.com/docs/intelligentapps/overview",
-   "useCase": "Prompting",
-   "why": "Gives your AI team a repeatable way to compare models and evaluate prompts for SOC use cases, such as triage summaries, against test datasets before rolling them out."
   }
  ],
- "generatedAt": "2026-12-16T07:14:55+08:00",
+ "generatedAt": "2026-12-16T19:03:22+08:00",
  "scanDate": "2026-12-16",
  "threatLevel": {
   "level": "Medium",
