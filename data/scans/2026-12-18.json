@@ -1,0 +1,809 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-17",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "At his 17 December year-end briefing, PM Anwar Ibrahim said Malaysia receives daily reports of attempts to breach national institutions, banks and government departments, sometimes hundreds a day. NACSA, under the National Security Council, is drawing in university and private-sector expertise, and cybersecurity now sits in the government's emergency plan. He cited the Changi Airport incident as raising Malaysia's alertness.",
+   "title": "Cyberattack attempts happen on the daily, says PM",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/cyberattack-attempts-happen-on-the-daily-says-pm"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-17",
+   "region": "Poland",
+   "sector": "Critical infrastructure · energy",
+   "severity": "critical",
+   "source": "Cybernews (Reuters)",
+   "summary": "Orlen, Poland's main refiner and gas wholesaler, was hit by a cyberattack on 17 December and halted gas trading on the Polish power exchange. It cut its Plock refinery off from IT systems, though the refinery kept operating, and some petrol-station card payments failed. A spokesperson said the attack was likely from the East; the digital affairs minister said the state is providing intensive support.",
+   "title": "Poland's energy giant Orlen halts gas trading after cyberattack",
+   "url": "https://cybernews.com/news/orlen-poland-cyberattack-gas-trading-disruption/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-10",
+   "region": "United States",
+   "sector": "Government · emergency alerting",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "Attackers exploited the NemesIIS ASP.NET flaw (CVE-2026-142748) and on 10 December copied files from a legacy Justice Department emergency alert system, reportedly including employee phone numbers and messages. Gambit Security spotted the intrusion from attacker logs; the server was offline by 13 December. The department confirmed on 16 December that the system was being decommissioned and the matter is under investigation.",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-13",
+   "region": "United States",
+   "sector": "Software supply chain · cloud vendor",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "Redis said an attacker accessed an internal test service on 13 December, then used a stolen engineer GitHub token on 14 December to push secret-dumping workflows to nine public repositories. Backup data tied to 26 entry-tier customer databases was exfiltrated. Redis disabled GitHub Actions across 208 repositories, rotated credentials and issued new APT and RPM signing keys that users must install.",
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-16",
+   "region": "Japan",
+   "sector": "Security vendor · partner portal",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Trend Micro said attackers exploited the NemesIIS ASP.NET flaw (CVE-2026-142748) on one server to steal partner-portal names, email addresses, usernames and passwords. The firm had identified more than 50,000 potentially vulnerable assets and protected the rest. It reset passwords, is contacting customers and reported no unauthorised logins; products and services were not affected. Timing and victim count were not disclosed.",
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "url": "https://therecord.media/trend-micro-nemesiis-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-15",
+   "region": "South Korea",
+   "sector": "Retail · customer data",
+   "severity": "high",
+   "source": "The Star (Korea Herald/ANN)",
+   "summary": "A wave of attacks on South Korean retailers in the second half of 2026 exposed about 11.8 million personal records. Lotte On accounted for about 7.14 million members, including refund bank accounts and apartment entry codes. Pulmuone reported 570,000 affected and LF Mall over 150,000 after unauthorised access on 4 December, with smaller incidents at Kurly, CJ Olive Young and Hollys.",
+   "title": "South Korean retailers reel as hacks expose 11.8 million records",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/15/south-korean-retailers-reel-as-hacks-expose-118-million-records"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-15",
+   "region": "Italy",
+   "sector": "Retail · luxury brands",
+   "severity": "medium",
+   "source": "The Record",
+   "summary": "Brunello Cucinelli and Loro Piana said on 16 December they were investigating suspected attacks after the Emperador extortion group claimed data theft from four brands and demanded USD 1.55 million in total. Cucinelli found evidence of a compromised investor-relations web server on 15 December but no operational disruption. Claims against Gucci and Prada remain unconfirmed; Emperador also claimed the recent Nestle breach.",
+   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "region": "Malaysia",
+   "sector": "Media · subscriber data (third-party vendor)",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "The Edge Malaysia said on 17 December that subscriber names, contact details, addresses and subscription login credentials were exposed after an unauthorised party accessed systems run by Naviga Global, which supports its Virtual Newspaper platform. It was notified by service provider Miles 33 on 11 December, took the platform offline and told subscribers to reset reused passwords. Card data was not stored.",
+   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/17/the-edge-malaysia-confirms-subscriber-data-breach-urges-immediate-password-reset/247540"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-15",
+   "occurredDate": "2026-12-06",
+   "region": "Singapore",
+   "sector": "Airport · passenger data (cloud)",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Changi Airport Group said on 15 December that data stolen in the breach it detected on 6 December relates only to flights completed before 1 August. About 1.7 million passengers' booking details, including passport information, were taken from a cloud environment hosting support systems. CAG is notifying passengers through airlines and working with Singapore's CSA, PDPC and aviation regulator.",
+   "title": "Changi Airport Group data breach: Stolen data tied to flights completed before Aug 1",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/changi-airport-group-data-breach-stolen-data-tied-to-flights-completed-before-aug-1"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-14",
+   "region": "United Kingdom",
+   "sector": "Critical infrastructure · energy",
+   "severity": "high",
+   "source": "Euronews",
+   "summary": "On 14 December the UK government said Russia's FSB Centre 16 almost certainly carried out an offensive cyberattack on a British energy-sector target in June, and sanctioned the unit. Officials called the impact limited and said supply was never at risk. The same unit is linked to a December 2025 attack on Poland's grid; the Kremlin rejected the claims.",
+   "title": "UK blames Russia's FSB for first known state cyberattack on its energy sector",
+   "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-13",
+   "region": "Malaysia",
+   "sector": "Energy · fuel retail payments",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "NACSA chief executive Megat Zuhairy Megat Tajuddin said the agency's NC4 command centre detected the cyberattack on Petron Malaysia's Fleet System, which forced the company to suspend fleet and subsidy card services and move cardholders to manual fuel purchases. He warned AI-driven attacks need constant vigilance. Petron has not said whether customer data was compromised or when service will be restored.",
+   "title": "NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack",
+   "url": "https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-11",
+   "occurredDate": "2026-12-11",
+   "region": "Malaysia",
+   "sector": "National security · CERT alert",
+   "severity": "high",
+   "source": "ProductNation",
+   "summary": "MyCERT issued advisory MA-1518 on 11 December urging Malaysian organisations to install both Microsoft fixes for the actively exploited NemesIIS (.NET) and IIS2Bleed (HTTP.sys) flaws, rotate web.config secrets and machine keys, and review IIS logs from 8 December. Huntress counted about 1,500 IIS servers breached worldwide within 36 hours of disclosure; Windows Server 2012 has no NemesIIS patch.",
+   "title": "MyCERT Warns Malaysia After NemesIIS Breached About 1,500 IIS Servers in 36 Hours",
+   "url": "https://productnation.co/my/32461/mycert-iis-nemesiis-malaysia-Hf8A/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-17",
+   "sector": "Constitution · MA63 representation",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Anwar said on 17 December the government will add parliamentary seats and raise Sabah and Sarawak's share, but the one-third share the states seek still needs consensus. The change requires a constitutional amendment with a two-thirds majority, so talks with parties could start next year and the amendment process only in 2027. Sabah's interim revenue payment was raised to RM1.5bil.",
+   "title": "Sabah, S'wak to get more parliamentary representation, says Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/sabah-s039wak-to-get-more-parliamentary-representation-says-anwar"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-17",
+   "sector": "Federal government · coalition",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "At his 17 December year-end briefing, Anwar said he sees no immediate threat to the unity government, calling the reported Umno move a political manoeuvre and saying Sabah and Sarawak would keep backing him even if Umno left. He said Perak and Pahang state polls should not be rushed and could be held with GE16, and that no early-election request had reached him.",
+   "title": "No immediate threat to unity government's stability, says Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/no-immediate-threat-to-unity-governments-stability-says-anwar"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-17",
+   "sector": "Parliament · education law",
+   "severity": "high",
+   "source": "The Sun",
+   "summary": "The Dewan Negara passed the Education Act (Amendment) Bill 2026 on 17 December, ten days after the Dewan Rakyat. Parents may voluntarily enrol six-year-olds in Year One from 2027, with mandatory implementation proposed for 2029 after assessments of capacity, teachers and pupil readiness. About 3,150 contract teachers will be made permanent after two years.",
+   "title": "Senate passes Education Act (Amendment) Bill 2026 allowing voluntary Year One entry at six",
+   "url": "https://thesun.my/news/malaysia-news/senate-passes-education-act-amendment-bill-2026-allowing-voluntary-year-one-entry-at-six/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-17",
+   "occurredDate": "2026-12-11",
+   "sector": "Cabinet · Finance Ministry",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "The Finance Minister II post has been vacant since 11 December, when Amir Hamzah Azizan's Senate term expired. Anwar, who is also Finance Minister I, said on 17 December he is still weighing recommendations and wants editors' views before naming a successor. Ong Kian Ming had earlier proposed Liew Chin Tong for the role.",
+   "title": "Anwar yet to find replacement for Finance Minister II post",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/anwar-yet-to-find-replacement-for-finance-minister-ii-post"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-17",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "New smoking and vape product controls take effect in Malaysia"
+    }
+   ],
+   "occurredDate": "2026-12-15",
+   "sector": "Health regulation · gazetted orders",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "Health Minister Dzulkefly Ahmad signed three federal gazettes that take effect on 1 January 2027: liquid and gel nicotine are again exempted from the Poisons List, bottled vape liquid and loose tobacco sales are banned, and minimum prices are set at RM13.50 per cigarette pack. Vapes will be regulated under Act 852 after a May 2026 High Court ruling had restored the poisons listing.",
+   "title": "New smoking product controls to start from Jan 1",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/new-smoking-product-controls-to-start-from-jan-1"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "milestones": [
+    {
+     "date": "2027-01-27",
+     "label": "Mention of Hanafisah Jais graft case, Shah Alam Sessions Court"
+    }
+   ],
+   "sector": "Royal matters · MACC",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sultan Sharafuddin Idris Shah revoked three state honours of former Selangor Royal Council secretary Hanafisah Jais, effective 3 December, the state secretary announced on 15 December. On the same day she claimed trial in Shah Alam to a false-claim charge over the Raja Muda's wedding supplies; she also faces five CBT counts totalling RM384,800. Mention is set for 27 January 2027.",
+   "title": "Selangor Sultan strips titles of former Royal Council secretary charged with graft, CBT",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/selangor-sultan-strips-titles-of-former-royal-council-secretary-charged-with-graft-cbt/247301"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "sector": "Parliament · constitutional reform",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Law and Institutional Reform Minister Azalina Othman Said said on 15 December she will meet party presidents and chief whips early in 2027 to secure two-thirds support for a Political Funding Act and a revived 10-year prime ministerial term limit. The term-limit amendment failed in March with 146 votes. The funding law may be phased in and still needs Cabinet approval.",
+   "title": "Azalina to sound out party chiefs on political funding law, 10-year PM term limit",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/azalina-to-sound-out-party-chiefs-on-political-funding-law-10-year-pm-term-limit/247279"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-15",
+   "occurredDate": "2026-12-15",
+   "sector": "Courts · sentencing",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "In a unanimous judgment reported on 15 December, the Court of Appeal ruled that death sentences under the post-2023 discretionary regime are reserved for cases where 40 years' jail and whipping is unquestionably inadequate and reform impossible. It replaced a Kota Kinabalu murder convict's death sentence with 35 years and 12 strokes; he has appealed to the Federal Court.",
+   "title": "Court of Appeal sets strict threshold for imposing death penalty in murder cases",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/15/court-of-appeal-sets-strict-threshold-for-imposing-death-penalty-in-murder-cases/247278"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "cvss": 9.2,
+   "date": "2026-12-17",
+   "exploited": true,
+   "fixedIn": "Apply patch BNSF-40690 on ESG 9.2.x to 9.4.x; firmware 9.1.x and earlier must upgrade to 9.4.0.033.",
+   "kevAdded": "2026-12-17",
+   "response": [
+    {
+     "text": "Enrich each ESG appliance asset, pull its recent syslog and compare log volume against a baseline to flag gaps that suggest log deletion. The analyst gets a per-appliance verdict with missing-log windows and unexpected outbound connections. Containment, such as removing the appliance from mail flow, waits for analyst approval.",
+     "title": "ESG compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job queries the asset inventory or the Barracuda integration for every ESG and compares firmware against 9.4.0.033 or the BNSF-40690 patch state. Unpatched or unknown devices open a ticket with the owner. It runs until all appliances report as fixed.",
+     "title": "Daily ESG firmware check",
+     "type": "Job"
+    },
+    {
+     "text": "Restrict the ESG web interface to a management VLAN or VPN at the NGFW instead of relying on detection alone. This removes the unauthenticated attack path while patches roll out. Pair it with forwarding ESG logs off-box so deletions on the appliance cannot hide activity.",
+     "title": "Isolate admin interface",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are a SOC threat hunter. Barracuda ESG CVE-2026-151754 lets unauthenticated attackers inject OS commands via the mail-log web component, gain root, add persistent files and delete logs. Using our Cortex XSIAM data (firewall, proxy, syslog from ESG), list concrete hunting hypotheses, the log fields to check, and example XQL query outlines to find exploitation, persistence and log gaps since 1 December 2026. Flag what needs appliance forensics instead.",
+     "text": "Generates a hunting checklist and XQL starting points tailored to the appliance logs the SOC already ingests. Analysts validate every suggested query against real field names before running it.",
+     "title": "Hunt for ESG persistence",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Email gateway · Barracuda ESG",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "An unauthenticated command injection in the ESG web component that handles mail logs lets remote attackers run OS commands as root. Barracuda confirmed exploitation on a limited number of appliances, with attackers planting persistent files and deleting log entries. Mandiant disclosed the flaw; it was patched around 16 December and CISA added it to KEV on 17 December.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Exploitation confirmed by Barracuda",
+     "source": "The Hacker News",
+     "summary": "Barracuda said attackers gained root on a limited number of ESG appliances and erased logs.",
+     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "ZeroHour (CISA alert)",
+     "summary": "CISA added the ESG command injection to KEV alongside PingAM and Drupal flaws.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://zerohour.day/item/902f1f906a221ed11464b9355a0e706735e739be"
+    }
+   ],
+   "title": "Barracuda Email Security Gateway mail-log command injection exploited (CVE-2026-151754)",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-16",
+   "exploited": true,
+   "fixedIn": "Broadcom fixed it in vCenter Server 9.1.2, 9.0.2.0300 and 8.0 U3m.",
+   "kevAdded": "2026-12-15",
+   "kevDue": "2026-12-18",
+   "occurredDate": "2026-11-24",
+   "response": [
+    {
+     "text": "Pull vCenter SSO and event logs, list accounts added to Administrators since 24 November, and flag names such as svcmon or accounts created outside change windows. The analyst gets a table of suspicious principals with creation source IPs. Disabling an account requires analyst approval because it can break automation.",
+     "title": "Rogue vCenter admin hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation queries the vSphere integration or CMDB for each vCenter build and marks it vulnerable if below 9.1.2, 9.0.2.0300 or 8.0 U3m. Results update the incident and the vulnerability record. Unknown builds are listed for manual confirmation.",
+     "title": "Patch level check",
+     "type": "Automation"
+    },
+    {
+     "text": "Remove any internet exposure of vCenter at the NGFW and allow management only from a jump host. Because SAML signing-key bytes were stolen in the observed attack, rotate the vCenter STS signing certificate on any appliance that was exposed. This beats detection-only coverage for a 9.8 pre-auth bug.",
+     "title": "Pull vCenter off internet",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are an incident responder. A vCenter 8.0 appliance may have been hit by CVE-2026-123903 (vmdir auth bypass) where attackers dumped SSO directory entries, Kerberos master key and SAML signing key bytes and added an admin account. Write a prioritised recovery plan: evidence to preserve, accounts and certificates to rotate, how to check for forged-token use in downstream logs, and what to report to management. Keep it to 12 steps.",
+     "text": "Produces a recovery checklist for appliances that may have leaked SSO material. The incident lead reviews it before any certificate rotation, since rotation affects connected services.",
+     "title": "SSO key compromise plan",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Virtualisation management · VMware vCenter",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "An unauthenticated bypass in vCenter's VMware Directory Service lets a failed LDAP bind keep administrator identity. Hive Pro documented an AI-assisted actor who adapted the public proof of concept, created a rogue admin account and dumped SSO directory entries and signing-key material from an unpatched appliance in Japan. Broadcom patched on 24 November; CISA added it to KEV on 15 December.",
+   "timeline": [
+    {
+     "date": "2026-11-24",
+     "kind": "disclosed",
+     "label": "Broadcom advisory and PoC",
+     "source": "SecurityWeek",
+     "summary": "Broadcom announced fixes and public proof-of-concept code appeared shortly after.",
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    },
+    {
+     "date": "2026-11-24",
+     "kind": "patched",
+     "label": "Fixed builds released",
+     "source": "SecurityWeek",
+     "summary": "Patches shipped for vCenter 9.1.2, 9.0.2.0300 and 8.0 U3m.",
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    },
+    {
+     "date": "2026-11-29",
+     "kind": "exploited",
+     "label": "Exploitation begins",
+     "source": "SecurityWeek",
+     "summary": "Attacks started five days after disclosure against an unpatched appliance in Japan.",
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "The Hacker News",
+     "summary": "CISA added the flaw to KEV with an 18 December federal deadline.",
+     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "reported",
+     "label": "AI-assisted attack detailed",
+     "source": "SecurityWeek",
+     "summary": "Hive Pro described rogue admin creation and SSO key material theft.",
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "The Hacker News",
+     "summary": "Federal civilian agencies must patch or mitigate by this date.",
+     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    }
+   ],
+   "title": "VMware vCenter directory service authentication bypass exploited in AI-assisted attack (CVE-2026-123903)",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "cvss": 9.5,
+   "date": "2026-12-17",
+   "exploited": true,
+   "fixedIn": "No fixed version was named in the sources; mitigate by disabling self-service registration in the top-level realm and follow Ping Identity and NVD for the fix.",
+   "kevAdded": "2026-12-17",
+   "kevDue": "2026-12-20",
+   "milestones": [
+    {
+     "date": "2026-12-20",
+     "label": "CISA deadline to fix PingAM CVE-2026-133146"
+    }
+   ],
+   "response": [
+    {
+     "text": "Query PingAM audit logs for self-service registrations since 1 December whose usernames resemble reserved or admin identities. The analyst gets each account with registration IP, realm and subsequent sessions. Suspending accounts goes through analyst approval and the IAM team.",
+     "title": "Suspicious registration review",
+     "type": "Playbook"
+    },
+    {
+     "text": "Turn off self-service registration in the top-level realm or move it to a scoped sub-realm with approval. This removes the exploit path immediately, ahead of a vendor fix. Add a deployment check so the setting cannot be re-enabled silently.",
+     "title": "Disable top-level self-registration",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job pulls new identities from the PingAM integration or log feed every hour and alerts on any account granted elevated roles within a day of creation. Alerts open in XSOAR with the registration context attached. It stays active until the patch is applied.",
+     "title": "Hourly new-identity watch",
+     "type": "Job"
+    }
+   ],
+   "sector": "Identity provider · Ping Identity PingAM",
+   "severity": "critical",
+   "source": "Safeguard",
+   "summary": "An incomplete disallowed-input list in PingAM lets an attacker self-register a username matching a reserved identity and gain temporary elevated access. Default or unhardened self-hosted deployments with top-level self-service registration are at risk, and some PingIDM or ForgeOps setups may be affected. CISA added it to KEV on 17 December with a 20 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Safeguard",
+     "summary": "CISA listed the PingAM registration flaw as exploited in the wild.",
+     "title": "CVE-2026-133146 PingAM Flaw Lands on CISA KEV",
+     "url": "https://safeguard.sh/resources/blog/cve-2026-133146-pingam-kev-reserved-username-vulnerability"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "Safeguard",
+     "summary": "Federal agencies must apply mitigations or stop using the product.",
+     "title": "CVE-2026-133146 PingAM Flaw Lands on CISA KEV",
+     "url": "https://safeguard.sh/resources/blog/cve-2026-133146-pingam-kev-reserved-username-vulnerability"
+    }
+   ],
+   "title": "Ping Identity PingAM self-service registration privilege escalation exploited (CVE-2026-133146)",
+   "url": "https://safeguard.sh/resources/blog/cve-2026-133146-pingam-kev-reserved-username-vulnerability"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "cvss": 5.3,
+   "date": "2026-12-17",
+   "exploited": true,
+   "fixedIn": "Update Drupal core to the fixed 10.6, 11.4, 11.5 or 12.0 releases listed in SA-CORE-2026-020.",
+   "kevAdded": "2026-12-17",
+   "kevDue": "2026-12-20",
+   "milestones": [
+    {
+     "date": "2026-12-20",
+     "label": "CISA deadline to fix Drupal CVE-2026-154269"
+    }
+   ],
+   "occurredDate": "2026-12-16",
+   "response": [
+    {
+     "text": "Query the asset inventory and recent WAF or proxy logs for Drupal hosts answering requests under /jsonapi/. The analyst gets a list of exposed sites, their owners and request volumes from unfamiliar IPs. Results attach to a vulnerability ticket per site.",
+     "title": "Find exposed JSON:API sites",
+     "type": "Automation"
+    },
+    {
+     "text": "Block or authenticate /jsonapi/ paths at the WAF for sites that do not need public JSON:API access. This stops data exposure while site owners upgrade core. Remove the rule only after the fixed release is confirmed.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    },
+    {
+     "text": "For each exposed site, review access logs since 16 December for bulk JSON:API reads of user or restricted content types. The analyst gets an estimate of which records may have been read. Notification decisions stay with the data owner and DPO.",
+     "title": "Data exposure assessment",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "Web CMS · Drupal core",
+   "severity": "high",
+   "source": "ZeroHour",
+   "summary": "An incorrect authorization flaw in Drupal core's JSON:API module lets unauthenticated attackers browse restricted data. Drupal rated SA-CORE-2026-020 critical on 16 December even though CVSS is 5.3, and attackers began exploiting it on sites with the web services module enabled. CISA added it to KEV on 17 December with a 20 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "kind": "disclosed",
+     "label": "Drupal SA-CORE-2026-020 published",
+     "source": "ZeroHour",
+     "summary": "Drupal published a critical advisory and fixed core releases.",
+     "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+     "url": "https://zerohour.day/cves/CVE-2026-154269"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "patched",
+     "label": "Fixed core releases",
+     "source": "ZeroHour",
+     "summary": "Fixed releases shipped for the 10.6, 11.4, 11.5 and 12.0 branches.",
+     "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+     "url": "https://zerohour.day/cves/CVE-2026-154269"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Active exploitation reported",
+     "source": "ZeroHour",
+     "summary": "Attackers used the JSON:API flaw to expose restricted site data.",
+     "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+     "url": "https://zerohour.day/cves/CVE-2026-154269"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "ZeroHour (CISA alert)",
+     "summary": "CISA added the Drupal flaw to KEV.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://zerohour.day/item/902f1f906a221ed11464b9355a0e706735e739be"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "ZeroHour",
+     "summary": "Federal agencies must patch or mitigate by this date.",
+     "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+     "url": "https://zerohour.day/cves/CVE-2026-154269"
+    }
+   ],
+   "title": "Drupal core JSON:API missing authorization exploited (CVE-2026-154269)",
+   "url": "https://zerohour.day/cves/CVE-2026-154269"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-41225"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-16",
+   "exploited": true,
+   "fixedIn": "Upgrade to BIG-IP 21.0.0.2, 17.5.1.6 or 17.1.3.2 with the listed post-upgrade hotfixes; 16.1.x has no fix and must be upgraded.",
+   "kevAdded": "2026-12-16",
+   "kevDue": "2026-12-19",
+   "milestones": [
+    {
+     "date": "2026-12-19",
+     "label": "CISA deadline to fix F5 BIG-IP CVE-2026-41225"
+    }
+   ],
+   "occurredDate": "2026-05-13",
+   "response": [
+    {
+     "text": "Pull BIG-IP user lists through the F5 integration or API and flag accounts with Manager or higher roles that are unused, shared or recently created. The analyst gets a reviewed list for the network team. Role changes are made only after owner confirmation.",
+     "title": "Manager-role account audit",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Write a concise advisory (under 200 words) for our network team about F5 BIG-IP CVE-2026-41225: Manager-role users with iControl REST access can run arbitrary commands and escape Appliance mode. Include who is at risk, fixed versions 21.0.0.2, 17.5.1.6 and 17.1.3.2 with hotfixes, that 16.1.x has no fix, interim steps (restrict iControl REST to management networks, review Manager accounts) and the 19 December CISA deadline.",
+     "text": "Drafts a short owner-facing advisory so network teams act before the 19 December deadline. An analyst checks versions against the F5 advisory before sending.",
+     "title": "Explain exposure to owners",
+     "type": "AI prompt"
+    },
+    {
+     "text": "Limit iControl REST and the management interface to a dedicated management network and enforce MFA for admin roles via the IdP. This blocks the precondition attackers need. It is quicker and more reliable than detecting malicious configuration objects after the fact.",
+     "title": "Restrict iControl REST",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Application delivery controller · F5 BIG-IP",
+   "severity": "high",
+   "source": "Rescana",
+   "summary": "A user with at least the Manager role and network access to iControl REST can create configuration objects that run arbitrary commands, escalate privileges or escape Appliance mode on BIG-IP. F5 rates it 9.1 in Appliance mode and 7.2 otherwise. First disclosed in May, it was added to CISA KEV on 16 December with a 19 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-05-13",
+     "kind": "disclosed",
+     "label": "F5 advisory K000160916",
+     "source": "Rescana",
+     "summary": "F5 first published the iControl REST advisory.",
+     "title": "F5 BIG-IP iControl REST Flaw Exploited to Let Manager Accounts Run Commands: Upgrade Now",
+     "url": "https://www.rescana.com/post/f5-big-ip-icontrol-rest-cve-2026-41225-flaw-exploited-to-let-manager-accounts-run-commands-upgrade-now"
+    },
+    {
+     "date": "2026-11-20",
+     "kind": "event",
+     "label": "F5 advisory updated",
+     "source": "Rescana",
+     "summary": "F5 updated the advisory with current fixed versions and hotfixes.",
+     "title": "F5 BIG-IP iControl REST Flaw Exploited to Let Manager Accounts Run Commands: Upgrade Now",
+     "url": "https://www.rescana.com/post/f5-big-ip-icontrol-rest-cve-2026-41225-flaw-exploited-to-let-manager-accounts-run-commands-upgrade-now"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "event",
+     "label": "CSIRT Italia bulletin",
+     "source": "Rescana",
+     "summary": "Italy's CSIRT listed the CVE in a bulletin of actively exploited flaws.",
+     "title": "F5 BIG-IP iControl REST Flaw Exploited to Let Manager Accounts Run Commands: Upgrade Now",
+     "url": "https://www.rescana.com/post/f5-big-ip-icontrol-rest-cve-2026-41225-flaw-exploited-to-let-manager-accounts-run-commands-upgrade-now"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Rescana",
+     "summary": "CISA added the flaw to KEV in a record 22-CVE batch.",
+     "title": "F5 BIG-IP iControl REST Flaw Exploited to Let Manager Accounts Run Commands: Upgrade Now",
+     "url": "https://www.rescana.com/post/f5-big-ip-icontrol-rest-cve-2026-41225-flaw-exploited-to-let-manager-accounts-run-commands-upgrade-now"
+    },
+    {
+     "date": "2026-12-19",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "Rescana",
+     "summary": "Federal agencies must patch or mitigate by this date.",
+     "title": "F5 BIG-IP iControl REST Flaw Exploited to Let Manager Accounts Run Commands: Upgrade Now",
+     "url": "https://www.rescana.com/post/f5-big-ip-icontrol-rest-cve-2026-41225-flaw-exploited-to-let-manager-accounts-run-commands-upgrade-now"
+    }
+   ],
+   "title": "F5 BIG-IP iControl REST privileged API misuse added to KEV (CVE-2026-41225)",
+   "url": "https://www.rescana.com/post/f5-big-ip-icontrol-rest-cve-2026-41225-flaw-exploited-to-let-manager-accounts-run-commands-upgrade-now"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "TechCrunch",
+   "summary": "Anthropic expanded Claude's voice features on 17 December: voice mode can start tasks such as building a deck or updating a spreadsheet, desktop dictation works across apps on Mac, Windows and Linux, and Quick Write drafts messages from a spoken request. Dictation covers 60 languages, and a Live Translate beta arrives on mobile for Pro, Max and Ultra users.",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "topic": "Models & products",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "TechCrunch",
+   "summary": "Mistral released two open-weight models on 17 December: Nano, which runs on a single H100, and Flash 5, a 422-billion-parameter model aimed at finance, agentic engineering and cyber defence. Mistral claims Flash 5 matches DeepSeek V4.1 Flash. It also announced about EUR 229 million in debt financing for French data centres.",
+   "title": "Mistral takes aim at China's open AI dominance with two new models",
+   "topic": "Models & products",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-16",
+   "source": "TechCrunch",
+   "summary": "Meta added image and video generation to its Muse assistant on 16 December using two new Superintelligence Labs models, Muse Image 2 and Muse Video 2. Clips run up to 30 seconds, can be chained with consistent characters, and are pitched at small businesses and creators for easy sharing across Meta's apps.",
+   "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+   "topic": "Models & products",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "Zeniteq",
+   "summary": "Microsoft AI announced MAI Code 2.1 on 11 December. It scored 53 on Artificial Analysis' Coding Agent Index, level with OpenAI's GPT-6.2 Astra, and doubled its Terminal-Bench result to 54 percent. Access in GitHub Copilot and Microsoft Foundry is described as coming soon, with no pricing or general availability date yet.",
+   "title": "Microsoft Announces MAI Code 2.1 for Copilot and Foundry",
+   "topic": "Models & products",
+   "url": "https://www.zeniteq.com/news/microsoft-announces-mai-code-2-1-for-copilot-and-foundry-sawnnp"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-16",
+   "source": "GitHub Changelog",
+   "summary": "GitHub made Copilot generally available inside Xcode's built-in coding assistant with Xcode 27.3 on 16 December, so a beta Xcode is no longer needed. It brings agentic code writing, codebase exploration and multi-file edits to all Copilot plans; setup is under Xcode Settings, Intelligence, and the separate Copilot for Xcode extension remains.",
+   "title": "GitHub Copilot is now generally available in Xcode",
+   "topic": "Agents & developer tools",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "source": "Visual Studio Magazine",
+   "summary": "VS Code 1.151, covered on 15 December, makes GitHub environments generally available so agent sessions continue on a shared machine from other devices. It previews background scheduled automations, computer use in cloud sessions and programmatic tool calling, makes image generation GA in Copilot sessions, and schedules removal of the Local harness for February 2027.",
+   "title": "VS Code 1.151 Adds Background Automations and Expands Remote Agent Work",
+   "topic": "Agents & developer tools",
+   "url": "https://visualstudiomagazine.com/blogs/release-radar/2026/12/vs-code-1-151-adds-background-automations-and-expands-remote-agent-work.aspx"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "TechCrunch",
+   "summary": "AI app builder Lovable added native iOS and Android app creation on 17 December across all plans, covering prompt-built apps and backends, account setup, testing and app-store submission. Apps use Expo and React Native, and a first mobile app is free until year end, putting Lovable against Replit and Rork.",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "topic": "Agents & developer tools",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "Tech Startups",
+   "summary": "Data security firm Cyera raised USD 1 billion in a Series H led by Cyberstarts at a USD 20 billion valuation, under three months after its previous round. Its Cyera Omni platform combines data, identity and AI security to decide whether AI agents may take specific actions. Funds go to R&D, expansion and acquisitions.",
+   "title": "AI cybersecurity startup Cyera raises $1 billion at $20 billion valuation to secure enterprise AI agents",
+   "topic": "Industry & business",
+   "url": "https://techstartups.com/2026/12/17/ai-cybersecurity-startup-cyera-raises-1-billion-at-20-billion-valuation-to-secure-enterprise-ai-agents/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "TopFive AI",
+   "summary": "Physical Intelligence introduced pi1, an 8-billion-parameter robot foundation model pre-trained on robot actions alongside images, video and language. By the company's tests it sustains tasks for almost seven minutes versus 39 seconds for its predecessor. Access is via a partner API, and it raised USD 1.5 billion at a USD 20.6 billion valuation.",
+   "title": "Physical Intelligence unveils π1 robot model and raises $1.5B at a $20.6B valuation",
+   "topic": "Research",
+   "url": "https://topfive.ai/wire/physical-intelligence-unveils-1-robot-model-and-raises-1-5b-at-a-20-6b-valuation/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "Bernama",
+   "summary": "At the MY-AISafe AI Safety and Security Tabletop Exercise in Putrajaya on 17 December, Digital Minister Gobind Singh Deo said Malaysia must be able to detect and respond to AI incidents itself, citing a September case where an AI developer, not a Malaysian agency, shut down a voter-profiling operation. Findings feed a National AI Incident Handling Playbook and the AI Governance Bill.",
+   "title": "Gobind: Malaysia Must Strengthen Capacity To Respond To AI Risks",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://bernama.com/en/general/news.php?id=2649150"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Installs a Python CLI from GitHub and writes prompt and script files into your repository that the agent will execute; review generated scripts before running them.",
+   "date": "2026-12-01",
+   "install": "uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v1.4.6\nspecify init my-project",
+   "kind": "CLI tool",
+   "source": "GitHub",
+   "summary": "GitHub's open-source toolkit for spec-driven development. The Specify CLI scaffolds a project with slash commands that walk an AI coding agent from a written specification to a technical plan, task list and implementation, so requirements are captured before code is generated. Version 1.4.6 shipped on 1 December 2026.",
+   "title": "Spec Kit (Specify CLI)",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/github/spec-kit/releases",
+   "useCase": "Project development",
+   "why": "Gives the AI team a repeatable spec, plan and tasks workflow for XSOAR integrations and automation scripts, so agents build against agreed requirements instead of ad-hoc prompts."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Runs locally with tools that read and edit files and can execute shell commands (often disabled inside Claude Code); GPL-licensed; the README warns against installing it from MCP marketplaces. Review the source before installing.",
+   "date": "2026-10-19",
+   "install": "uv tool install -p 3.13 serena-agent\nserena init",
+   "kind": "MCP server",
+   "source": "Oraios",
+   "summary": "Open-source MCP server that gives coding agents IDE-style, symbol-level tools backed by language servers: find symbols and references, and edit or refactor at function and class level instead of reading whole files. Version 2.1.0 was released on 19 October 2026, and the project has around 31,000 GitHub stars.",
+   "title": "Serena",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Community",
+   "url": "https://github.com/oraios/serena",
+   "useCase": "Quality of life",
+   "why": "Cuts token use and errors when agents work in large Python codebases such as XSOAR content packs, because the agent retrieves only the symbols it needs."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "The bundled MCP server runs as a Docker container on your machine and pulls community-contributed prompts; review any instruction or agent file before adopting it team-wide.",
+   "date": "2026-08-24",
+   "install": "copilot plugin install awesome-copilot@awesome-copilot\nVS Code: use the 'Install in VS Code' link on the plugin page",
+   "kind": "Prompt library",
+   "source": "GitHub",
+   "summary": "Plugin from GitHub's community-driven awesome-copilot collection that helps you discover and generate Copilot custom agents, instructions, prompts and skills. It adds slash commands, a project-scaffolding agent and an MCP server that searches the catalogue. Version 1.1.0 was updated on 24 August 2026.",
+   "title": "Awesome Copilot plugin",
+   "tools": [
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://awesome-copilot.github.com/plugin/awesome-copilot/",
+   "useCase": "Prompting",
+   "why": "A quick way to give the team vetted Copilot instruction files and agents for Python, testing and documentation, and to standardise prompting across VS Code users."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reads your whole repository, runs Python tooling and can use many tokens; the shell command and GitHub Actions job run in auto mode, and the CI job should only be used where everyone who can push is trusted.",
+   "date": "2026-07-22",
+   "install": "/plugin install claude-security@claude-plugins-official\n/claude-security",
+   "kind": "Plugin",
+   "source": "Anthropic",
+   "summary": "Anthropic plugin that runs a multi-agent vulnerability scan of a repository or a branch diff inside Claude Code, with independent verifier agents checking each finding before the report. It outputs Markdown, JSONL and SARIF results and can draft patches you review and apply yourself. It launched in beta on 22 July 2026.",
+   "title": "Claude Security plugin",
+   "tools": [
+    "Claude Code",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://code.claude.com/docs/en/claude-security",
+   "useCase": "Automation engineering",
+   "why": "Lets the team scan XSOAR integrations and automation code before merge and feed SARIF results into existing code-scanning workflows, with patches kept under human review."
+  }
+ ],
+ "generatedAt": "2026-12-18T07:25:24+08:00",
+ "scanDate": "2026-12-18",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
