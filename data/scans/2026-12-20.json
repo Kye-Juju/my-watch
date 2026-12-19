@@ -1,0 +1,664 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-18",
+   "milestones": [
+    {
+     "date": "2026-12-21",
+     "label": "NACSA briefing for critical infrastructure sector heads"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "National cyber threat level rises to Caution"
+    }
+   ],
+   "occurredDate": "2026-12-18",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "The Star (Bernama)",
+   "summary": "The National Security Council, at a special meeting chaired by PM Anwar Ibrahim on 18 December, agreed to raise Malaysia's National Cyber Threat Level from Moderate to Caution from 24 December. NACSA will issue directives to critical information infrastructure entities and brief sector heads on 21 December, NC4 steps up 24-hour monitoring, and RM20.7 million goes to penetration testing at 207 federal agencies.",
+   "title": "National cyber threat level raised to 'Caution' effective Dec 24",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/18/national-cyber-threat-level-raised-to-039caution039-effective-dec-24"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-19",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "The Edge Malaysia",
+   "summary": "Bank Islam's mobile transactions stayed unavailable into a second day on 19 December, citing security enhancements and system checks, while Standard Chartered Malaysia was progressively restoring online banking with SC Mobile still offline. Alliance Bank, RHB and Public Bank also reported digital disruptions. No bank has confirmed a cyberattack, and all banks now cap selected digital payments at RM10,000.",
+   "title": "Bank Islam, StanChart still working to restore full online services",
+   "url": "https://theedgemalaysia.com/node/830414"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-19",
+   "region": "Malaysia",
+   "sector": "Banking · regulator directive",
+   "severity": "high",
+   "source": "The Vibes",
+   "summary": "Bank Negara Malaysia on 19 December directed financial institutions to harden cybersecurity and prepare for possible attacks after the national threat level was raised, warning that some banks' digital services and some of BNM's own public-facing systems may be briefly unavailable while safeguards are added. BNM is working with NACSA and outside experts and urged the public to watch for scam calls and messages.",
+   "title": "BNM orders banks to strengthen cyber defences as threat level rises",
+   "url": "https://www.thevibes.com/articles/news/130945/bnm-orders-banks-to-strengthen-cyber-defences-as-threat-level-rises"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-19",
+   "region": "Malaysia",
+   "sector": "Fintech · e-wallets",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "Boost temporarily suspended its e-wallet services for added security, saying funds and personal data remain safe, while BigPay restored wallet top-ups and Stashes withdrawals on 16 and 17 December after disruptions that began in late November. None of the e-wallet or bank outages reported this month has been officially linked to a cyberattack.",
+   "title": "Malaysia Is Getting Hit By Cyberattacks, Is Your E-Wallet Getting Caught In The Crossfire?",
+   "url": "https://www.therakyatpost.com/news/2026/12/19/malaysia-is-getting-hit-by-cyberattacks-is-your-e-wallet-getting-caught-in-the-crossfire/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-19",
+   "region": "Spain",
+   "sector": "Transport · national rail operator",
+   "severity": "high",
+   "source": "Gulf News",
+   "summary": "Spanish state rail operator Renfe said on 19 December that a cyberattack exposed loyalty-programme customers' email addresses, phone numbers and passwords, though not card data or ID numbers. It did not say how many were affected and told customers to change passwords. The incident adds to a Spanish wave that included payment processor Redsys, where up to 500,000 cards may be compromised.",
+   "title": "Spain's Renfe Faces Cyberattack Exposing Customer Data Amid Rising European Threats",
+   "url": "https://gulfnews.com/world/europe/spains-rail-operator-hit-by-cyberattack-1.500789823"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-19",
+   "occurredDate": "2026-12-11",
+   "region": "United States",
+   "sector": "Government · health insurance exchanges",
+   "severity": "high",
+   "source": "ABC7 (AP)",
+   "summary": "Vimo, which runs state health insurance marketplace systems, took systems offline on 11 December; officials now say data on about 63,000 Illinois and 41,000 Nevada customers was exposed. Separately, unemployment insurance portals in at least seven states remained offline on 19 December after attacks that began on 4 December, which the Labor Department's inspector general is investigating.",
+   "title": "Customer data in 2 state health exchanges was 'exposed' after cyberattack hit tech vendor",
+   "url": "https://abc7news.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "region": "South Korea",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "The Korea Herald",
+   "summary": "Woori Bank said an attack on its external partner-service application system exposed 14,175 records, mostly employee names, IDs, phone numbers and emails, and SC Bank Korea reported 236 customers' banking IDs and account numbers exposed. With Shinhan, KB Kookmin and Hana breached since late September, four of Korea's five major banks have now been hit via auxiliary systems, reportedly with AI-assisted tooling.",
+   "title": "4 of Korea's 5 major commercial banks have suffered data breaches amid a wave of cyberattacks",
+   "url": "https://www.koreaherald.com/article/10972833"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "region": "Australia",
+   "sector": "Government · corrections",
+   "severity": "high",
+   "source": "Cyber Daily",
+   "summary": "Cyber Security NSW declared a major incident after unauthorised access to Corrective Services NSW's Just Connect prison visit booking system, where about 550,000 records on current and former offenders may be compromised. The minister said visitor, victim and staff data was not affected. The system was taken offline and restored with affected elements disabled while impacts are assessed.",
+   "title": "Corrective Services NSW visitor system impacted by data breach, major incident declared",
+   "url": "https://www.cyberdaily.au/security/14608-corrective-services-nsw-visitor-system-impacted-by-data-breach-major-incident-declared"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-18",
+   "occurredDate": "2026-12-10",
+   "region": "Czech Republic",
+   "sector": "Government · citizen e-services",
+   "severity": "critical",
+   "source": "TechRadar",
+   "summary": "The Czech Interior Ministry disconnected large parts of the government network after uncovering a severe intrusion on 10 December, reportedly rooted in a 2023 compromise. The Citizen Portal and eDoklady went offline and ID card, passport and driving licence processing was disrupted; the Prime Minister warned banks share some of the affected infrastructure.",
+   "title": "Czech government shuts down key IT systems as another European nation hit by possible cyberattack",
+   "url": "https://www.techradar.com/pro/security/czech-government-shuts-down-key-it-systems-to-contain-possible-cyberattack"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-18",
+   "occurredDate": "2026-12-17",
+   "region": "Poland, Lithuania & Czech Republic",
+   "sector": "Critical infrastructure · energy",
+   "severity": "critical",
+   "source": "Notes from Poland",
+   "summary": "A ransomware attack on 17 December knocked out fuel dispensers and payment systems at Orlen stations in Poland, Lithuania and the Czech Republic, while electricity supplier Tauron reported possible access to customer data the same day. Poland's energy minister said attribution most likely points to Russia; the digital affairs minister called it a 'digital war'.",
+   "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+   "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "region": "Malaysia",
+   "sector": "Media · subscriber data (third-party vendor)",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "The Edge Malaysia said on 17 December that subscriber names, contact details, addresses and subscription login credentials were exposed after an unauthorised party accessed systems run by Naviga Global, which supports its Virtual Newspaper platform. It was notified by service provider Miles 33 on 11 December, took the platform offline and told subscribers to reset reused passwords. Card data was not stored.",
+   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/17/the-edge-malaysia-confirms-subscriber-data-breach-urges-immediate-password-reset/247540"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-17",
+   "occurredDate": "2026-06-19",
+   "region": "United States",
+   "sector": "Healthcare · cancer diagnostics",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "Regulatory filings tracked by breach monitors indicate about 14.5 million people were hit by the intrusion at Abbott's Cancer Diagnostics unit (formerly Exact Sciences), first accessed around 19 June and detected on 8 July. Abbott began notifications after 11 December; stolen data includes SSNs and medical records. ShinyHunters claimed it, using voice phishing.",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-18",
+   "occurredDate": "2026-12-18",
+   "sector": "Government stability",
+   "severity": "critical",
+   "source": "The Edge Malaysia",
+   "summary": "Umno information chief Azalina Othman Said said on 18 December the party will remain in the unity government until Parliament is dissolved, after PM Anwar said an attempt to topple his administration had fizzled for lack of majority support. She challenged PKR Youth to name the Umno figures it accused and said the pact does not bind Barisan Nasional to the same alliance at GE16, due by February 2028.",
+   "title": "Umno to stay in unity govt until GE16, says Azalina, amid alleged plot to oust Anwar",
+   "url": "https://theedgemalaysia.com/node/830325"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-19",
+   "occurredDate": "2026-12-19",
+   "sector": "Elections",
+   "severity": "high",
+   "source": "The Sun",
+   "summary": "PM Anwar Ibrahim said on 19 December he has not set a date for the 16th general election and is weighing three windows: after Hari Raya Aidilfitri, after National Day, or after the September 2027 SEA Games. Early Perak or Pahang state polls would depend on state constitutions and the Rulers' consent. He told Cabinet members to avoid complacency.",
+   "title": "Anwar open to early GE16 but says no decision has been made",
+   "url": "https://thesun.my/news/anwar-open-to-early-ge16-no-decision-has-been-made/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-18",
+   "occurredDate": "2026-12-17",
+   "sector": "Cabinet · corporate governance probe",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "At a 17 December briefing, PM Anwar ordered the probe into alleged 'corporate mafia' activities to continue with progress reported to Cabinet, and asked for the Special Investigation Committee's terms of reference to be finalised. He said the Securities Commission and Bank Negara have acted, and that MACC need not consult him before moving.",
+   "title": "Corporate mafia issue: Anwar wants investigation to continue, progress to be reported to Cabinet",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/18/corporate-mafia-issue-anwar-wants-investigation-to-continue-progress-to-be-reported-to-cabinet"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-18",
+   "occurredDate": "2026-10-30",
+   "sector": "MACC · public procurement",
+   "severity": "high",
+   "source": "Media Selangor (Bernama)",
+   "summary": "MACC is investigating suspected cartel collusion in 213 Education Ministry school cooked-food contracts worth about RM1.32 billion. The probe began on 30 October after an opposition MP's complaint; 20 witnesses including ministry officials and bidders have given statements, and possible Competition Act 2010 offences are being examined with the Public Accounts Committee.",
+   "title": "MACC probes alleged cartel in RM1.32b school meal contracts",
+   "url": "https://mediaselangor.com/en/2026/12/413409"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-18",
+   "occurredDate": "2026-12-18",
+   "sector": "Courts · AMLA asset forfeiture",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "The Court of Appeal unanimously quashed two 2021 deputy public prosecutor decisions releasing seized shares under the anti-money laundering law, ruling that a later High Court ownership judgment prevails and that failing to hear affected parties breached natural justice. The 18 December ruling confirms DPP release decisions are open to judicial review.",
+   "title": "Appeals court quashes DPP's orders releasing seized shares to businessmen",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/appeals-court-quashes-dpp-s-orders-releasing-seized-shares-to-businessmen"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-17",
+   "sector": "Constitution · MA63 representation",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Anwar said on 17 December the government will add parliamentary seats and raise Sabah and Sarawak's share, but the one-third share the states seek still needs consensus. The change requires a constitutional amendment with a two-thirds majority, so talks with parties could start next year and the amendment process only in 2027. Sabah's interim revenue payment was raised to RM1.5bil.",
+   "title": "Sabah, S'wak to get more parliamentary representation, says Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/17/sabah-s039wak-to-get-more-parliamentary-representation-says-anwar"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-16",
+   "occurredDate": "2026-12-16",
+   "sector": "Courts · MACC powers",
+   "severity": "high",
+   "source": "MalaysiaNow",
+   "summary": "The Kuala Lumpur High Court ruled on 16 December that MACC breached Article 5(3) of the Federal Constitution by denying activist Ratu Naga access to a lawyer after her February 2024 arrest, finding she was under constructive arrest. It is described as the first ruling on MACC's practice of withholding counsel from arrested persons.",
+   "title": "In landmark decision, court declares MACC breached constitution by denying Ratu Naga access to lawyer",
+   "url": "https://www.malaysianow.com/news/2026/12/16/in-landmark-decision-court-declares-macc-broke-constitution-by-denying-ratu-naga-access-to-lawyer"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-19",
+   "occurredDate": "2026-12-18",
+   "sector": "MACC · diplomatic service",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "The MACC opened an investigation paper on 18 December into Malaysia's charge d'affaires in Kathmandu over an alleged illegal RM45 million transfer to Malaysia. He was named among 28 people in a Nepali charge sheet filed on 14 December over fees allegedly collected from Nepali workers bound for Malaysia. Wisma Putra recalled him and formed a special committee; the embassy denies wrongdoing.",
+   "title": "MACC probes diplomat over alleged RM45mil transfer to Malaysia",
+   "url": "https://freemalaysiatoday.com/category/nation/2026/12/19/macc-probes-diplomat-over-alleged-rm45mil-transfer-to-malaysia"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "cvss": 9.2,
+   "date": "2026-12-17",
+   "exploited": true,
+   "fixedIn": "Apply patch BNSF-40690 on firmware 9.2.x to 9.4.x (pushed automatically where auto-patching is on); 9.1.x and older get no patch and must upgrade to 9.4.0.033.",
+   "kevAdded": "2026-12-17",
+   "kevDue": "2026-12-20",
+   "occurredDate": "2026-12-16",
+   "response": [
+    {
+     "text": "A playbook enumerates ESG appliances from the asset inventory, checks firmware and BNSF-40690 status, and hunts web-interface and mail-log events for the published attacker IPs. Analysts get a per-appliance verdict with evidence attached to the incident. Any isolation or rebuild step waits for analyst approval because the gateway carries production mail.",
+     "title": "ESG compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation pulls the attacker and relay IPs from the advisory coverage into an indicator list, enriches them, and pushes them to an NGFW block group. Analysts get a ticketed change record and hit counts from firewall logs. Run it in report-only mode first to confirm no business partners share the ranges.",
+     "title": "Block published attacker IPs",
+     "type": "Automation"
+    },
+    {
+     "text": "Limiting the ESG web interface to a management VLAN or VPN via NGFW policy removes the unauthenticated network path faster than any automation. It protects 9.1.x units that cannot be patched until upgrade. Confirm the rule with an external exposure scan afterwards.",
+     "title": "Restrict ESG admin interface",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are a SOC analyst. Using the Barracuda ESG CVE-2026-151754 details (unauthenticated mail-log command injection, root escalation, log deletion, persistent files, patch BNSF-40690), write a concise hunt checklist: artefacts to collect, log gaps that indicate wiping, network indicators to search in firewall and proxy logs, and questions to ask Barracuda support. Output as a numbered list with the data source for each item.",
+     "text": "The prompt asks the team's assistant to turn advisory details into a hunt checklist for persistent files and deleted log entries on ESG. Analysts get a structured list of artefacts and log sources to request from Barracuda support. Validate every item against vendor guidance before acting.",
+     "title": "Implant hunt checklist",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Email security gateway · Barracuda ESG",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "An unauthenticated attacker with network access to the ESG web interface can plant crafted text in the mail log that the appliance later executes, with Mandiant warning of escalation to root. Barracuda shipped a fix on 16 December after limited attacks that wiped logs and planted persistent files; CISA added it to KEV on 17 December. Patching does not remove existing implants.",
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "kind": "event",
+     "label": "Barracuda confirms the flaw",
+     "source": "SecurityWeek",
+     "summary": "Barracuda confirmed the vulnerability after reports of attacks on a limited number of appliances.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "disclosed",
+     "label": "Barracuda advisory published",
+     "source": "SecurityWeek",
+     "summary": "Barracuda disclosed CVE-2026-151754 and confirmed in-the-wild exploitation.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "patched",
+     "label": "Patch BNSF-40690 released",
+     "source": "SecurityWeek",
+     "summary": "Fix released five days after confirmation; older 9.1.x firmware must upgrade to 9.4.0.033.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityWeek",
+     "summary": "CISA listed the flaw as known exploited with a three-day federal deadline.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "reported",
+     "label": "Attacker IPs published",
+     "source": "The Hacker News",
+     "summary": "Update listed six attacker and relay IP addresses tied to China and Hong Kong infrastructure.",
+     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal civilian agencies must patch or remove affected ESG appliances.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    }
+   ],
+   "title": "Barracuda Email Security Gateway unauthenticated log-injection command execution exploited (CVE-2026-151754)",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "date": "2026-12-17",
+   "exploited": true,
+   "fixedIn": "Update to Drupal 12.0.1, 11.5.1 or 11.4.15; end-of-life Drupal 10 received a one-off 10.6.24 release. Sites without the JSON:API module are not affected.",
+   "kevAdded": "2026-12-17",
+   "kevDue": "2026-12-20",
+   "occurredDate": "2026-12-16",
+   "response": [
+    {
+     "text": "A scheduled job queries the asset inventory and web scanner results for Drupal sites, flags versions below the fixed releases, and opens one ticket per owner. Analysts get a running list of unpatched sites with JSON:API enabled. The job only reports; it never changes site configuration.",
+     "title": "Daily Drupal exposure sweep",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook pulls WAF and web server logs for unauthenticated requests to /jsonapi paths since 1 December, groups them by source, and enriches the IPs. Analysts get evidence of whether restricted entities were read. Escalation to the data owner and DPO requires analyst sign-off.",
+     "title": "JSON:API data exposure review",
+     "type": "Playbook"
+    },
+    {
+     "text": "A WAF rule that blocks or requires authentication for /jsonapi endpoints on sites that do not need public JSON:API access closes the hole immediately. It buys time for sites that cannot take a core update this weekend. Remove the rule once the site is on a fixed release.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Web CMS · Drupal core",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "Insufficient access checks in Drupal core's JSON:API module let unauthenticated attackers read data that should not be public. Drupal released fixes on 16 December while warning the flaw was already exploited, apparently as a zero-day, and CISA added it to KEV on 17 December. It is the second exploited flaw found by Anthropic's OSS scanner; attack scale is undisclosed.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "kind": "disclosed",
+     "label": "Drupal security advisory published",
+     "source": "The Hacker News",
+     "summary": "Drupal disclosed the JSON:API flaw and said it was being exploited in the wild.",
+     "title": "Drupal Warns of Actively Exploited JSON:API Flaw",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "patched",
+     "label": "Fixed core releases shipped",
+     "source": "The Hacker News",
+     "summary": "Drupal 12.0.1, 11.5.1, 11.4.15 and a one-off 10.6.24 were released.",
+     "title": "Drupal Warns of Actively Exploited JSON:API Flaw",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "exploited",
+     "label": "Exploitation confirmed by Drupal",
+     "source": "The Hacker News",
+     "summary": "The advisory stated the issue was already being exploited, likely as a zero-day.",
+     "title": "Drupal Warns of Actively Exploited JSON:API Flaw",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityWeek",
+     "summary": "CISA added the flaw to its catalog with a 20 December deadline.",
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal agencies must update affected Drupal sites.",
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    }
+   ],
+   "title": "Drupal core JSON:API unauthenticated access-check bypass exploited (CVE-2026-154269)",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "cvss": 8.8,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "Update the plugin to 1.9.3.1039 (HF5) or later, ideally 1.9.3.1040 (HF6); users on 1.9.4 should downgrade to 1.9.3 until a fix is released.",
+   "kevAdded": "2026-12-18",
+   "kevDue": "2027-01-01",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "CISA deadline to fix Acronis cPanel plugin CVE-2026-152070 and CVE-2026-152079"
+    }
+   ],
+   "occurredDate": "2026-12-15",
+   "response": [
+    {
+     "text": "An automation queries endpoint inventory (for example the va_endpoints and software datasets on agent-covered Linux hosts) for the Acronis cPanel plugin and compares versions with HF5 and HF6. Analysts get a list of hosting servers needing update or downgrade. Hosts without an agent are flagged for manual checks.",
+     "title": "Plugin version check",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook collects Acronis protection-plan changes, unknown pre or post commands and recent API client activity for each affected server. Analysts get a timeline that shows whether backups were abused for persistence. Rotating API client credentials is a gated step that needs analyst approval.",
+     "title": "Backup tampering review",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Draft a 150-word internal security advisory for server administrators about Acronis Backup plugin for cPanel & WHM flaws CVE-2026-152070 and CVE-2026-152079 (CVSS 8.8, local privilege escalation, exploited, CISA KEV deadline 1 January 2027). Include: affected versions, fix (1.9.3.1039 HF5 or later; downgrade 1.9.4 to 1.9.3), checks for unexpected protection plan changes and unknown pre/post commands, and when to rotate API credentials. Plain language, numbered steps.",
+     "text": "The prompt drafts a short internal advisory for hosting and platform teams. Analysts get clear upgrade or downgrade instructions and compromise checks in plain language. Review it against the Acronis advisory before sending.",
+     "title": "Customer advisory draft",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Hosting backup plugin · Acronis Backup for cPanel & WHM",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "Two flaws in Acronis' backup plugin for cPanel & WHM, an authorisation gap in log collection and an OS command injection, allow local privilege escalation on hosting servers. Acronis published its advisory on 15 December and reported limited targeted exploitation on 17 December; CISA added both to KEV on 18 December. Acronis advises checking protection plans and rotating API credentials if compromise is suspected.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "kind": "disclosed",
+     "label": "Acronis advisory published",
+     "source": "SecurityWeek",
+     "summary": "Acronis disclosed the two high-severity plugin flaws.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "patched",
+     "label": "Hotfix 1.9.3.1039 available",
+     "source": "SecurityWeek",
+     "summary": "Version 1.9.3.1039 (HF5) fixed both CVEs and several other bugs.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Acronis reports exploitation",
+     "source": "SecurityWeek",
+     "summary": "Advisory updated to say the flaws were used in limited, targeted attacks.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added both CVEs among ten new known exploited vulnerabilities.",
+     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal civilian agencies must patch the plugin.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    }
+   ],
+   "title": "Acronis Backup plugin for cPanel & WHM privilege escalation flaws exploited (CVE-2026-152070, CVE-2026-152079)",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "Anthropic",
+   "summary": "Anthropic said that from its next Opus model, Claude will refuse work on LLM pretraining, including data, tokenizers, architectures, optimizers and scaling, with blocked requests falling back to an earlier model. Public models are also trained to improve more slowly at LLM R&D, while internal research models are exempt. Anthropic admitted an earlier silent safeguard was a mistake and said blocks will be visible.",
+   "title": "Expanding our safeguards on AI research",
+   "topic": "Security & safety",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "OfficeChai",
+   "summary": "Anthropic open-sourced Rattle under Apache 2.0 on 17 December: a Rust-like, dependently typed language where function contracts are proved down to the compiled x86 machine code, using its own AnTT proof assistant. Demos include a verified compiler and zlib. Anthropic calls it an unmaintained research preview, not audited and not for production, targeting only x86-64 Linux for now.",
+   "title": "Anthropic Releases Rattle, A Rust-Like Language Built To Prove AI-Written Code Is Correct",
+   "topic": "Agents & developer tools",
+   "url": "https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-19",
+   "source": "Wccftech",
+   "summary": "Meta released Muse Glimmer 1.5, a dense roughly 30-billion-parameter open-weight model under the permissive Apache 2.0 licence, aimed at coding and agent work and small enough to run locally on a single 24GB consumer GPU. Coverage on 19 December says it outscores Alibaba's Qwen 4 in its size class, giving teams a stronger self-hosted option for sensitive code.",
+   "title": "Meta's New Muse Glimmer 1.5 Dethrones Alibaba's Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
+   "topic": "Models & products",
+   "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-19",
+   "source": "TechCrunch",
+   "summary": "FAA controller Michael Rejent filed a whistleblower disclosure to Congress alleging the hasty integration of the SMART AI system has confused controllers, citing autumn incidents where its recommendations contradicted local experts. The FAA administrator has pushed for AI to take on some duties such as high-altitude supervision, raising questions about safety-critical AI deployment.",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+   "topic": "Security & safety",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "OpenAI",
+   "summary": "OpenAI said it is not pursuing full recursive self-improvement and will keep AI-driven research under human direction, requiring human review of experimental evidence and safety cases before large training runs or deployments. It renamed its RSI team Research Intelligence, pledged investment in legibility and oversight tools, and said it would accept slower progress to preserve human control.",
+   "title": "Preserving human understanding",
+   "topic": "Security & safety",
+   "url": "https://openai.com/index/preserving-human-understanding/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "TechCrunch",
+   "summary": "US Commerce Secretary Howard Lutnick faced the Senate Banking Committee over why Megaspeed was not blacklisted sooner despite agency heads urging action on suspected Nvidia chip diversion to China via Southeast Asia. He said BIS opened its probe in late 2024 and that he expects Megaspeed-linked executive Alice Huang and an associate to be indicted soon.",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask 'who knew what and when'",
+   "topic": "Policy & regulation",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-19",
+   "source": "The Edge Malaysia",
+   "summary": "The US Commerce Department added 47 entities across about a dozen jurisdictions, including nine Malaysia-linked firms, Singapore companies and an Indonesian Megaspeed affiliate, to its Entity List, barring them from buying Nvidia AI chips without a licence. BIS cited an unacceptable risk of diversion to China and misleading behaviour during end-use checks; the firms named deny wrongdoing.",
+   "title": "US bans nine Malaysian firms, dozens of others from buying Nvidia chips",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://theedgemalaysia.com/node/830396"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-19",
+   "source": "The Star (Bernama)",
+   "summary": "Malaysia rose from 38th to 26th of 196 countries in Oxford Insights' 2026 Government AI Readiness Index, ranking ninth globally for AI infrastructure and seventh for compute capacity, but only 40th for AI sector maturity. Digital Minister Gobind Singh Deo said Malaysia wants homegrown AI, not just foreign data centres, targeting the top 20 by 2028 and top 10 by 2030.",
+   "title": "Malaysia jumps 12 places to rank 26th in Oxford AI readiness index",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/19/malaysia-jumps-12-places-to-rank-26th-in-oxford-ai-readiness-index"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Needs a VirusTotal/GTI API key (VT_APIKEY) and makes network calls to Google; keep analyse_file disabled unless you set a dedicated upload directory, and do not paste sensitive samples into shared sessions.",
+   "date": "2026-11-20",
+   "install": "pip install gti-mcp",
+   "kind": "MCP server",
+   "source": "Google (SecOps team)",
+   "summary": "Google's MCP server for Google Threat Intelligence and VirusTotal exposes about 30 tools: file, domain, IP and URL reports, IOC search, threat actor and campaign collections, hunting rulesets and threat profiles. File upload analysis is off unless an upload directory is configured. Version 0.1.4 shipped on 20 November 2026.",
+   "title": "Google Threat Intelligence MCP server (gti-mcp)",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://pypi.org/project/gti-mcp/",
+   "useCase": "Automation engineering",
+   "why": "Lets analysts and the AI team enrich indicators and pull actor context straight from Claude or Cursor while drafting XSOAR enrichment scripts or triage notes, without switching consoles."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Requires a PagerDuty User API token with that user's permissions; keep it read-only (avoid --enable-write-tools) unless needed, and note Claude Desktop stores the key in plain text in its config file.",
+   "date": "2026-07-07",
+   "install": "pip install pagerduty-mcp",
+   "kind": "MCP server",
+   "source": "PagerDuty",
+   "summary": "PagerDuty's official local MCP server lets an AI client read and manage incidents, services, on-call schedules and event orchestrations, with embedded VS Code views such as an incident command centre. It runs read-only by default; write tools such as creating incidents or schedule overrides load only with an explicit flag. Version 1.1.0 released 7 July 2026.",
+   "title": "PagerDuty MCP server (pagerduty-mcp)",
+   "tools": [
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://pypi.org/project/pagerduty-mcp",
+   "useCase": "Automation engineering",
+   "why": "Useful for on-call SOC work and for building automation that ties XSOAR incidents to PagerDuty escalations: query who is on call or summarise open incidents from the editor."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Public registry lookups need no token; adding a TFE_TOKEN lets the server act with that token's permissions on HCP Terraform, so use a least-privilege token and leave operational tools disabled.",
+   "date": "2026-08-25",
+   "install": "docker run -i --rm hashicorp/terraform-mcp-server",
+   "kind": "MCP server",
+   "source": "HashiCorp",
+   "summary": "HashiCorp's MCP server gives AI assistants live Terraform Registry provider and module documentation and, with a token, HCP Terraform and Terraform Enterprise workspace, project and team tools. Version 1.3.0 (25 August 2026) added team management and identity tools; destructive operations stay gated behind an explicit setting. Runs locally as a Docker container.",
+   "title": "Terraform MCP Server",
+   "tools": [
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://developer.hashicorp.com/terraform/mcp-server/release-notes",
+   "useCase": "Project development",
+   "why": "Grounds AI-written infrastructure code for SOC tooling, collectors and lab environments in current provider docs instead of stale training data, cutting broken Terraform from Copilot or Cursor."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Agents it launches can run shell commands, edit files and make network calls within the permissions you grant; set allowed_tools and permission_mode tightly and run it with a scoped API key.",
+   "date": "2026-12-16",
+   "install": "pip install claude-agent-sdk",
+   "kind": "CLI tool",
+   "source": "Anthropic",
+   "summary": "Anthropic's Python SDK runs the Claude Code agent loop from your own scripts: query() streams responses, ClaudeSDKClient adds custom in-process MCP tools and hooks, and allowed tools, permission modes and working directory are configurable. The Claude Code CLI is bundled. Version 0.2.197 shipped on 16 December, following 0.2.194's background-agent and auto-mode options.",
+   "title": "Claude Agent SDK for Python",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases",
+   "useCase": "Automation engineering",
+   "why": "A clean way for the AI team to embed Claude agents in Python automation, for example batch-reviewing XSOAR integration code or generating playbook docs, with hooks and tool allow-lists enforced in code."
+  }
+ ],
+ "generatedAt": "2026-12-20T07:27:56+08:00",
+ "scanDate": "2026-12-20",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
