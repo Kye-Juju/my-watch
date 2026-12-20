@@ -2,25 +2,45 @@
  "articles": [
   {
    "category": "Cyberattacks",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
+   "occurredDate": "2026-12-20",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "On 20 December Communications Minister Fahmi Fadzil said no cyber intrusion has so far led to money being stolen from Malaysian bank accounts, citing near-daily NACSA briefings. He called the temporary RM10,000 DuitNow cap a precaution to limit losses if accounts are accessed, urged two-step authentication, and directed NACSA and MCMC to run public awareness programmes.",
+   "title": "Bank savings safe, no theft from network intrusions so far, says Fahmi",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/20/bank-savings-safe-no-theft-from-network-intrusions-so-far-says-fahmi"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-20",
    "milestones": [
     {
-     "date": "2026-12-21",
-     "label": "NACSA briefing for critical infrastructure sector heads"
-    },
-    {
      "date": "2026-12-24",
-     "label": "National cyber threat level rises to Caution"
+     "label": "Malaysia national cyber threat level rises to Caution"
     }
    ],
    "occurredDate": "2026-12-18",
    "region": "Malaysia",
    "sector": "National security",
-   "severity": "high",
+   "severity": "critical",
    "source": "The Star (Bernama)",
-   "summary": "The National Security Council, at a special meeting chaired by PM Anwar Ibrahim on 18 December, agreed to raise Malaysia's National Cyber Threat Level from Moderate to Caution from 24 December. NACSA will issue directives to critical information infrastructure entities and brief sector heads on 21 December, NC4 steps up 24-hour monitoring, and RM20.7 million goes to penetration testing at 207 federal agencies.",
-   "title": "National cyber threat level raised to 'Caution' effective Dec 24",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/18/national-cyber-threat-level-raised-to-039caution039-effective-dec-24"
+   "summary": "NACSA chief executive Megat Zuhairy Megat Tajuddin said the move from Moderate to Caution, announced by the National Security Council on 18 December and effective 24 December, requires fuller preparedness to protect systems and critical infrastructure. He tied the rise to AI-assisted exploitation during 'Black October' incidents but said Malaysia is not facing large-scale attacks.",
+   "title": "Higher cyberthreat level demands more comprehensive preparedness, says Nacsa",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/20/higher-cyberthreat-level-demands-more-comprehensive-preparedness-says-nacsa"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-20",
+   "occurredDate": "2026-12-19",
+   "region": "Malaysia",
+   "sector": "Banking · payments",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Malaysia's banking associations and PayNet said the temporary RM10,000 per-transaction limit on DuitNow transfers, DuitNow QR and Shared ATM Network instant transfers applies to all customers as a precaution against rising cyber threats after the national threat level was raised. Interbank GIRO and RENTAS remain available for larger payments, and the limit will be reviewed as conditions change.",
+   "title": "Ceiling per transaction meant to protect customers, say banks",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/20/ceiling-per-transaction-meant-to-protect-customers-say-banks"
   },
   {
    "category": "Cyberattacks",
@@ -46,14 +66,14 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-19",
+   "date": "2026-12-17",
    "region": "Malaysia",
-   "sector": "Fintech · e-wallets",
+   "sector": "Media · subscriber data (third-party vendor)",
    "severity": "medium",
-   "source": "The Rakyat Post",
-   "summary": "Boost temporarily suspended its e-wallet services for added security, saying funds and personal data remain safe, while BigPay restored wallet top-ups and Stashes withdrawals on 16 and 17 December after disruptions that began in late November. None of the e-wallet or bank outages reported this month has been officially linked to a cyberattack.",
-   "title": "Malaysia Is Getting Hit By Cyberattacks, Is Your E-Wallet Getting Caught In The Crossfire?",
-   "url": "https://www.therakyatpost.com/news/2026/12/19/malaysia-is-getting-hit-by-cyberattacks-is-your-e-wallet-getting-caught-in-the-crossfire/"
+   "source": "Malay Mail",
+   "summary": "The Edge Malaysia said on 17 December that subscriber names, contact details, addresses and subscription login credentials were exposed after an unauthorised party accessed systems run by Naviga Global, which supports its Virtual Newspaper platform. It was notified by service provider Miles 33 on 11 December, took the platform offline and told subscribers to reset reused passwords. Card data was not stored.",
+   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/17/the-edge-malaysia-confirms-subscriber-data-breach-urges-immediate-password-reset/247540"
   },
   {
    "category": "Cyberattacks",
@@ -77,28 +97,6 @@
    "summary": "Vimo, which runs state health insurance marketplace systems, took systems offline on 11 December; officials now say data on about 63,000 Illinois and 41,000 Nevada customers was exposed. Separately, unemployment insurance portals in at least seven states remained offline on 19 December after attacks that began on 4 December, which the Labor Department's inspector general is investigating.",
    "title": "Customer data in 2 state health exchanges was 'exposed' after cyberattack hit tech vendor",
    "url": "https://abc7news.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-17",
-   "region": "South Korea",
-   "sector": "Banking",
-   "severity": "high",
-   "source": "The Korea Herald",
-   "summary": "Woori Bank said an attack on its external partner-service application system exposed 14,175 records, mostly employee names, IDs, phone numbers and emails, and SC Bank Korea reported 236 customers' banking IDs and account numbers exposed. With Shinhan, KB Kookmin and Hana breached since late September, four of Korea's five major banks have now been hit via auxiliary systems, reportedly with AI-assisted tooling.",
-   "title": "4 of Korea's 5 major commercial banks have suffered data breaches amid a wave of cyberattacks",
-   "url": "https://www.koreaherald.com/article/10972833"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-17",
-   "region": "Australia",
-   "sector": "Government · corrections",
-   "severity": "high",
-   "source": "Cyber Daily",
-   "summary": "Cyber Security NSW declared a major incident after unauthorised access to Corrective Services NSW's Just Connect prison visit booking system, where about 550,000 records on current and former offenders may be compromised. The minister said visitor, victim and staff data was not affected. The system was taken offline and restored with affected elements disabled while impacts are assessed.",
-   "title": "Corrective Services NSW visitor system impacted by data breach, major incident declared",
-   "url": "https://www.cyberdaily.au/security/14608-corrective-services-nsw-visitor-system-impacted-by-data-breach-major-incident-declared"
   },
   {
    "category": "Cyberattacks",
@@ -126,37 +124,45 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-17",
-   "region": "Malaysia",
-   "sector": "Media · subscriber data (third-party vendor)",
-   "severity": "medium",
-   "source": "Malay Mail",
-   "summary": "The Edge Malaysia said on 17 December that subscriber names, contact details, addresses and subscription login credentials were exposed after an unauthorised party accessed systems run by Naviga Global, which supports its Virtual Newspaper platform. It was notified by service provider Miles 33 on 11 December, took the platform offline and told subscribers to reset reused passwords. Card data was not stored.",
-   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/17/the-edge-malaysia-confirms-subscriber-data-breach-urges-immediate-password-reset/247540"
+   "date": "2026-12-18",
+   "region": "United Kingdom",
+   "sector": "Government · tax services",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "The Record reported on 18 December that attackers breached HMRC through an unpatched 2017 Oracle WebLogic flaw (CVE-2017-10271) in 2023, taking names, addresses and call times of about 8.5 million people who rang its call centres. HMRC had accepted the risk pending a data-centre move; the NCSC alerted it in January 2024. The ICO reprimanded HMRC, which will not notify victims.",
+   "title": "UK tax agency hacked and never told 8.5 million victims",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
   },
   {
    "category": "Cyberattacks",
    "date": "2026-12-17",
-   "occurredDate": "2026-06-19",
-   "region": "United States",
-   "sector": "Healthcare · cancer diagnostics",
+   "region": "Canada",
+   "sector": "Government",
    "severity": "critical",
-   "source": "SecurityWeek",
-   "summary": "Regulatory filings tracked by breach monitors indicate about 14.5 million people were hit by the intrusion at Abbott's Cancer Diagnostics unit (formerly Exact Sciences), first accessed around 19 June and detected on 8 July. Abbott began notifications after 11 December; stolen data includes SSNs and medical records. ShinyHunters claimed it, using voice phishing.",
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+   "source": "The Record",
+   "summary": "More than five million Alberta residents were warned on 16 December that a cyberattack on the provincial government exposed personal information, with Technology Minister Nate Glubish saying the full scope is still being assessed. The hacking group Azur had claimed theft of 523 GB of data; the minister had initially denied an incident earlier that week.",
+   "title": "Alberta says citizen data was stolen in a cyberattack",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-18",
-   "occurredDate": "2026-12-18",
-   "sector": "Government stability",
-   "severity": "critical",
-   "source": "The Edge Malaysia",
-   "summary": "Umno information chief Azalina Othman Said said on 18 December the party will remain in the unity government until Parliament is dissolved, after PM Anwar said an attempt to topple his administration had fizzled for lack of majority support. She challenged PKR Youth to name the Umno figures it accused and said the pact does not bind Barisan Nasional to the same alliance at GE16, due by February 2028.",
-   "title": "Umno to stay in unity govt until GE16, says Azalina, amid alleged plot to oust Anwar",
-   "url": "https://theedgemalaysia.com/node/830325"
+   "date": "2026-12-20",
+   "sector": "State government",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "Perak PKR chief Hairul Amir Sabri denied on 20 December that Pakatan Harapan is trying to unseat Menteri Besar Saarani Mohamad's state unity government, after a Sinar Harian report that parties tried to win over three assemblymen with exco posts. Perak PAS also denied involvement, and Hairul opposed an early state election, citing an estimated RM200 million cost.",
+   "title": "No move to topple Perak govt, says state PKR chief",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/no-move-to-topple-perak-govt-says-state-pkr-chief"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-20",
+   "sector": "Elections · coalition politics",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Umno supreme council member Nur Jazlan Mohamed said on 20 December the party will wait for the right moment for GE16 rather than quit the unity government, adding that closer ties with PAS could consolidate Malay support. Umno leaders including Ahmad Zahid Hamidi have dismissed talk of a move to unseat Anwar and say Umno stays until Parliament is dissolved.",
+   "title": "Umno prepared to wait for GE16, won't push for it, says supreme council member",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/20/umno-prepared-to-wait-for-ge16-won039t-push-for-it-says-supreme-council-member"
   },
   {
    "category": "Law & Government",
@@ -224,15 +230,158 @@
    "url": "https://www.malaysianow.com/news/2026/12/16/in-landmark-decision-court-declares-macc-broke-constitution-by-denying-ratu-naga-access-to-lawyer"
   },
   {
-   "category": "Law & Government",
-   "date": "2026-12-19",
-   "occurredDate": "2026-12-18",
-   "sector": "MACC · diplomatic service",
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "cvss": 8.8,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "Update the plugin to 1.9.3.1039 (HF5) or later, ideally 1.9.3.1040 (HF6); users on 1.9.4 should downgrade to 1.9.3 until a fix is released.",
+   "kevAdded": "2026-12-18",
+   "kevDue": "2027-01-01",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "CISA deadline to fix Acronis cPanel plugin CVE-2026-152070 and CVE-2026-152079"
+    }
+   ],
+   "occurredDate": "2026-12-15",
+   "response": [
+    {
+     "text": "An automation queries endpoint inventory (for example the va_endpoints and software datasets on agent-covered Linux hosts) for the Acronis cPanel plugin and compares versions with HF5 and HF6. Analysts get a list of hosting servers needing update or downgrade. Hosts without an agent are flagged for manual checks.",
+     "title": "Plugin version check",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook collects Acronis protection-plan changes, unknown pre or post commands and recent API client activity for each affected server. Analysts get a timeline that shows whether backups were abused for persistence. Rotating API client credentials is a gated step that needs analyst approval.",
+     "title": "Backup tampering review",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Draft a 150-word internal security advisory for server administrators about Acronis Backup plugin for cPanel & WHM flaws CVE-2026-152070 and CVE-2026-152079 (CVSS 8.8, local privilege escalation, exploited, CISA KEV deadline 1 January 2027). Include: affected versions, fix (1.9.3.1039 HF5 or later; downgrade 1.9.4 to 1.9.3), checks for unexpected protection plan changes and unknown pre/post commands, and when to rotate API credentials. Plain language, numbered steps.",
+     "text": "The prompt drafts a short internal advisory for hosting and platform teams. Analysts get clear upgrade or downgrade instructions and compromise checks in plain language. Review it against the Acronis advisory before sending.",
+     "title": "Customer advisory draft",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Hosting backup plugin · Acronis Backup for cPanel & WHM",
    "severity": "high",
-   "source": "Free Malaysia Today",
-   "summary": "The MACC opened an investigation paper on 18 December into Malaysia's charge d'affaires in Kathmandu over an alleged illegal RM45 million transfer to Malaysia. He was named among 28 people in a Nepali charge sheet filed on 14 December over fees allegedly collected from Nepali workers bound for Malaysia. Wisma Putra recalled him and formed a special committee; the embassy denies wrongdoing.",
-   "title": "MACC probes diplomat over alleged RM45mil transfer to Malaysia",
-   "url": "https://freemalaysiatoday.com/category/nation/2026/12/19/macc-probes-diplomat-over-alleged-rm45mil-transfer-to-malaysia"
+   "source": "SecurityWeek",
+   "summary": "Two flaws in Acronis' backup plugin for cPanel & WHM, an authorisation gap in log collection and an OS command injection, allow local privilege escalation on hosting servers. Acronis published its advisory on 15 December and reported limited targeted exploitation on 17 December; CISA added both to KEV on 18 December. Acronis advises checking protection plans and rotating API credentials if compromise is suspected.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "kind": "disclosed",
+     "label": "Acronis advisory published",
+     "source": "SecurityWeek",
+     "summary": "Acronis disclosed the two high-severity plugin flaws.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "patched",
+     "label": "Hotfix 1.9.3.1039 available",
+     "source": "SecurityWeek",
+     "summary": "Version 1.9.3.1039 (HF5) fixed both CVEs and several other bugs.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Acronis reports exploitation",
+     "source": "SecurityWeek",
+     "summary": "Advisory updated to say the flaws were used in limited, targeted attacks.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added both CVEs among ten new known exploited vulnerabilities.",
+     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal civilian agencies must patch the plugin.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    }
+   ],
+   "title": "Acronis Backup plugin for cPanel & WHM privilege escalation flaws exploited (CVE-2026-152070, CVE-2026-152079)",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-18",
+   "exploited": false,
+   "fixedIn": "SMA 1000 firmware 12.4.3-04052 (platform-hotfix) or later; the 12.5.x branch, SMA 100 series and firewall SSL-VPN are not affected.",
+   "occurredDate": "2026-12-17",
+   "response": [
+    {
+     "text": "An automation queries the asset inventory or the appliance management API for every SMA 1000 and compares its firmware with 12.4.3-04052. It returns a table of vulnerable appliances with owner and whether TCP 8443 or 22 is internet-reachable. Analysts get a patch list without logging in to each device.",
+     "title": "SMA 1000 firmware check",
+     "type": "Automation"
+    },
+    {
+     "text": "The playbook pulls appliance and firewall logs for unexpected management API calls, configuration exports, SSH logins and new accounts, then enriches the source IPs through threat intelligence. Findings are attached to the incident with a severity recommendation. Disabling VPN access or resetting credentials needs analyst approval because it affects remote users.",
+     "title": "SMA 1000 compromise hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "An NGFW policy that limits TCP 8443 and TCP 22 on the appliances to admin jump hosts removes the attack path immediately and is simpler than any automation. It should be applied before the hotfix window. Keep a change ticket so the rule is not later relaxed.",
+     "title": "Lock down management access",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Remote access appliance · SonicWall SMA 1000",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "SonicWall advisory SNWLID-2026-0024, published 17 December, fixes a CVSS 9.8 authentication bypass in the SMA 1000 management console REST API affecting 12.4.x firmware up to 12.4.3-03670. SonicWall reports suspected exploitation attempts but no confirmed compromise. With the management interface and SSH reachable, an unauthenticated attacker could take over the appliance's operating system.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "disclosed",
+     "label": "SonicWall advisory published",
+     "source": "BleepingComputer",
+     "summary": "Advisory SNWLID-2026-0024 disclosed the REST API authentication bypass and suspected exploitation attempts.",
+     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "patched",
+     "label": "Hotfix 12.4.3-04052 released",
+     "source": "SecurityWeek",
+     "summary": "SonicWall shipped platform-hotfix 12.4.3-04052 for SMA 6210, 7210 and 8200v appliances.",
+     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "reported",
+     "label": "Suspected attacks widely reported",
+     "source": "SecurityWeek",
+     "summary": "Security press reported the suspected exploitation and urged restricting management and SSH access.",
+     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+    }
+   ],
+   "title": "SonicWall SMA 1000 management API authentication bypass under suspected attack (CVE-2026-152654)",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -417,111 +566,90 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-152070",
-    "CVE-2026-152079"
+    "CVE-2026-145705"
    ],
-   "cvss": 8.8,
-   "date": "2026-12-18",
+   "cvss": 7.5,
+   "date": "2026-12-17",
    "exploited": true,
-   "fixedIn": "Update the plugin to 1.9.3.1039 (HF5) or later, ideally 1.9.3.1040 (HF6); users on 1.9.4 should downgrade to 1.9.3 until a fix is released.",
-   "kevAdded": "2026-12-18",
-   "kevDue": "2027-01-01",
-   "milestones": [
-    {
-     "date": "2027-01-01",
-     "label": "CISA deadline to fix Acronis cPanel plugin CVE-2026-152070 and CVE-2026-152079"
-    }
-   ],
-   "occurredDate": "2026-12-15",
+   "fixedIn": "Microsoft's December 2026 Patch Tuesday updates for HTTP.sys; if patching must wait, temporarily disable HTTP/2 and HTTP/3 in HTTP.sys.",
+   "kevDue": "2026-12-19",
+   "occurredDate": "2026-12-08",
    "response": [
     {
-     "text": "An automation queries endpoint inventory (for example the va_endpoints and software datasets on agent-covered Linux hosts) for the Acronis cPanel plugin and compares versions with HF5 and HF6. Analysts get a list of hosting servers needing update or downgrade. Hosts without an agent are flagged for manual checks.",
-     "title": "Plugin version check",
-     "type": "Automation"
+     "text": "A scheduled job runs an XQL query over the va_cves and va_endpoints datasets to list agent-covered Windows servers with IIS that still lack the December HTTP.sys update. It opens or updates one issue per unpatched host with owner and exposure context. Hosts without the agent need a separate scanner feed, so the job notes coverage gaps.",
+     "title": "Daily IIS patch-gap sweep",
+     "type": "Job"
     },
     {
-     "text": "A playbook collects Acronis protection-plan changes, unknown pre or post commands and recent API client activity for each affected server. Analysts get a timeline that shows whether backups were abused for persistence. Rotating API client credentials is a gated step that needs analyst approval.",
-     "title": "Backup tampering review",
+     "text": "Triggered by an alert on an IIS host, the playbook collects IIS and HTTP.sys logs, hunts for web shells and unusual w3wp.exe child processes, and checks whether the host was internet-facing before patching. It then creates a ticket to rotate ASP.NET machineKey values and other exposed secrets. Isolation of the endpoint waits for analyst approval.",
+     "title": "IIS compromise and key rotation",
      "type": "Playbook"
     },
     {
-     "prompt": "Draft a 150-word internal security advisory for server administrators about Acronis Backup plugin for cPanel & WHM flaws CVE-2026-152070 and CVE-2026-152079 (CVSS 8.8, local privilege escalation, exploited, CISA KEV deadline 1 January 2027). Include: affected versions, fix (1.9.3.1039 HF5 or later; downgrade 1.9.4 to 1.9.3), checks for unexpected protection plan changes and unknown pre/post commands, and when to rotate API credentials. Plain language, numbered steps.",
-     "text": "The prompt drafts a short internal advisory for hosting and platform teams. Analysts get clear upgrade or downgrade instructions and compromise checks in plain language. Review it against the Acronis advisory before sending.",
-     "title": "Customer advisory draft",
+     "text": "Until every server is patched, an NGFW or WAF rule that restricts IIS to trusted networks or blocks malformed HTTP/2 range requests cuts exposure faster than building new automation. Microsoft's interim workaround of disabling HTTP/2 and HTTP/3 in HTTP.sys is another option. Test both on a staging server first, because they can break dependent applications.",
+     "title": "Virtual patch at the edge",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are assisting a SOC analyst. For IIS host <hostname>, summarise from the attached IIS logs, HTTP.sys logs and EDR events: (1) evidence of HTTP/2 or HTTP/3 range-request abuse before the December 2026 patch date, (2) any ViewState errors or unusual POSTs after that, (3) new web shells or w3wp.exe child processes. Conclude whether ASP.NET machineKey rotation is required and list the evidence lines.",
+     "text": "Gives the analyst a quick, structured view of whether a given IIS server needs secret rotation after IIS2Bleed. The output should be checked against real logs before any action.",
+     "title": "Machine key exposure triage",
      "type": "AI prompt"
     }
    ],
-   "sector": "Hosting backup plugin · Acronis Backup for cPanel & WHM",
+   "sector": "Web server · Microsoft IIS",
    "severity": "high",
    "source": "SecurityWeek",
-   "summary": "Two flaws in Acronis' backup plugin for cPanel & WHM, an authorisation gap in log collection and an OS command injection, allow local privilege escalation on hosting servers. Acronis published its advisory on 15 December and reported limited targeted exploitation on 17 December; CISA added both to KEV on 18 December. Acronis advises checking protection plans and rotating API credentials if compromise is suspected.",
+   "summary": "Microsoft updated its advisory on 16 December to report reliable evidence of exploitation of IIS2Bleed, an out-of-bounds read in the HTTP.sys driver patched on 8 December. Unauthenticated requests can leak heap memory, including ASP.NET machineKey values, which can enable ViewState-based code execution. CISA added it to KEV with a 19 December federal deadline; rotate exposed secrets after patching.",
    "timeline": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-08",
      "kind": "disclosed",
-     "label": "Acronis advisory published",
+     "label": "Researchers publish IIS2Bleed details",
      "source": "SecurityWeek",
-     "summary": "Acronis disclosed the two high-severity plugin flaws.",
-     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+     "summary": "Researchers released technical details and an exploit demonstration for the HTTP.sys stale range count bug.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-08",
      "kind": "patched",
-     "label": "Hotfix 1.9.3.1039 available",
-     "source": "SecurityWeek",
-     "summary": "Version 1.9.3.1039 (HF5) fixed both CVEs and several other bugs.",
-     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+     "label": "Fixed in Patch Tuesday",
+     "source": "BleepingComputer",
+     "summary": "Microsoft shipped the HTTP.sys fix in December Patch Tuesday, initially rating it information disclosure.",
+     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-11",
+     "kind": "event",
+     "label": "Probing and member exploitation report",
+     "source": "SecurityWeek",
+     "summary": "ConnectWise saw scanning begin and Health-ISAC cited a member report of active exploitation.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+    },
+    {
+     "date": "2026-12-16",
      "kind": "exploited",
-     "label": "Acronis reports exploitation",
-     "source": "SecurityWeek",
-     "summary": "Advisory updated to say the flaws were used in limited, targeted attacks.",
-     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+     "label": "Microsoft confirms exploitation",
+     "source": "BleepingComputer",
+     "summary": "Microsoft's advisory update said it had reliable evidence of exploitation as of 16 December.",
+     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
     },
     {
-     "date": "2026-12-18",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "CISA",
-     "summary": "CISA added both CVEs among ten new known exploited vulnerabilities.",
-     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "date": "2027-01-01",
+     "date": "2026-12-19",
      "kind": "due",
-     "label": "CISA remediation deadline",
+     "label": "CISA KEV deadline",
      "source": "SecurityWeek",
-     "summary": "Federal civilian agencies must patch the plugin.",
-     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+     "summary": "US federal civilian agencies had to patch the KEV-listed flaw by this date.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
     }
    ],
-   "title": "Acronis Backup plugin for cPanel & WHM privilege escalation flaws exploited (CVE-2026-152070, CVE-2026-152079)",
-   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-18",
-   "source": "Anthropic",
-   "summary": "Anthropic said that from its next Opus model, Claude will refuse work on LLM pretraining, including data, tokenizers, architectures, optimizers and scaling, with blocked requests falling back to an earlier model. Public models are also trained to improve more slowly at LLM R&D, while internal research models are exempt. Anthropic admitted an earlier silent safeguard was a mistake and said blocks will be visible.",
-   "title": "Expanding our safeguards on AI research",
-   "topic": "Security & safety",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-18",
-   "source": "OfficeChai",
-   "summary": "Anthropic open-sourced Rattle under Apache 2.0 on 17 December: a Rust-like, dependently typed language where function contracts are proved down to the compiled x86 machine code, using its own AnTT proof assistant. Demos include a verified compiler and zlib. Anthropic calls it an unmaintained research preview, not audited and not for production, targeting only x86-64 Linux for now.",
-   "title": "Anthropic Releases Rattle, A Rust-Like Language Built To Prove AI-Written Code Is Correct",
-   "topic": "Agents & developer tools",
-   "url": "https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/"
+   "title": "Windows HTTP.sys 'IIS2Bleed' memory leak exploited in attacks (CVE-2026-145705)",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
   },
   {
    "category": "AI Developments",
@@ -543,24 +671,6 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-14",
-   "source": "OpenAI",
-   "summary": "OpenAI said it is not pursuing full recursive self-improvement and will keep AI-driven research under human direction, requiring human review of experimental evidence and safety cases before large training runs or deployments. It renamed its RSI team Research Intelligence, pledged investment in legibility and oversight tools, and said it would accept slower progress to preserve human control.",
-   "title": "Preserving human understanding",
-   "topic": "Security & safety",
-   "url": "https://openai.com/index/preserving-human-understanding/"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-17",
-   "source": "TechCrunch",
-   "summary": "US Commerce Secretary Howard Lutnick faced the Senate Banking Committee over why Megaspeed was not blacklisted sooner despite agency heads urging action on suspected Nvidia chip diversion to China via Southeast Asia. He said BIS opened its probe in late 2024 and that he expects Megaspeed-linked executive Alice Huang and an associate to be indicted soon.",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask 'who knew what and when'",
-   "topic": "Policy & regulation",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
-  },
-  {
-   "category": "AI Developments",
    "date": "2026-12-19",
    "source": "The Edge Malaysia",
    "summary": "The US Commerce Department added 47 entities across about a dozen jurisdictions, including nine Malaysia-linked firms, Singapore companies and an Indonesian Megaspeed affiliate, to its Entity List, barring them from buying Nvidia AI chips without a licence. BIS cited an unacceptable risk of diversion to China and misleading behaviour during end-use checks; the firms named deny wrongdoing.",
@@ -576,6 +686,161 @@
    "title": "Malaysia jumps 12 places to rank 26th in Oxford AI readiness index",
    "topic": "Malaysia & ASEAN",
    "url": "https://www.thestar.com.my/news/nation/2026/12/19/malaysia-jumps-12-places-to-rank-26th-in-oxford-ai-readiness-index"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-19",
+   "source": "BleepingComputer",
+   "summary": "BleepingComputer reported on 19 December that attackers posted tailored fake fixes on GitHub bug reports, including in OpenAI Codex and Claude Code repositories, urging users to run a PowerShell one-liner. A researcher counted 50 comments from 36 accounts across 45 repositories; the command loads code in memory and drops a fake Sysinternals binary. Anyone who ran it should rotate credentials.",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "topic": "Security & safety",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "Anthropic",
+   "summary": "Anthropic said that from its next Opus model, Claude will refuse work on LLM pretraining, including data, tokenizers, architectures, optimizers and scaling, with blocked requests falling back to an earlier model. Public models are also trained to improve more slowly at LLM R&D, while internal research models are exempt. Anthropic admitted an earlier silent safeguard was a mistake and said blocks will be visible.",
+   "title": "Expanding our safeguards on AI research",
+   "topic": "Security & safety",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "OfficeChai",
+   "summary": "Anthropic open-sourced Rattle under Apache 2.0 on 17 December: a Rust-like, dependently typed language where function contracts are proved down to the compiled x86 machine code, using its own AnTT proof assistant. Demos include a verified compiler and zlib. Anthropic calls it an unmaintained research preview, not audited and not for production, targeting only x86-64 Linux for now.",
+   "title": "Anthropic Releases Rattle, A Rust-Like Language Built To Prove AI-Written Code Is Correct",
+   "topic": "Agents & developer tools",
+   "url": "https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "Android Headlines",
+   "summary": "Perplexity released Hydra 1 Flash on 18 December, a 321-billion-parameter open-weight model under the MIT licence built for teams of research agents that split tasks, verify quotes and share notes. The 328 GB weights need server-grade GPUs; API pricing starts at US$0.15 per million input and US$0.50 per million output tokens, with web searches billed separately.",
+   "title": "Perplexity launches Hydra 1 Flash open weights",
+   "topic": "Models & products",
+   "url": "https://www.androidheadlines.com/2026/12/perplexity-launches-hydra-1-flash-open-weights.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "Axios",
+   "summary": "Axios reported on 18 December that AI-assisted attacks are overwhelming incident-response firms, so even retainer clients may wait a day or two for hands-on help. Palo Alto Networks' Unit 42 expects about 30% more cases this year, each taking roughly 63% longer, and a Reuters survey found some responders seeing attack volumes double.",
+   "title": "AI is helping cyberattackers move faster than help can arrive",
+   "topic": "Security & safety",
+   "url": "https://axios.com/2026/12/18/cyber-attacks-incident-response-wait-times"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "FStech",
+   "summary": "HSBC said on 16 December it will not let third-party AI agents use its digital banking platforms, covering payments, transfers, personal data, security controls and delegated authority, until the risks can be managed. Chief AI officer David Rice called for shared international rules on agent identity, consent and liability; UK regulators have raised similar concerns.",
+   "title": "HSBC blocks AI agents from accessing customer bank accounts",
+   "topic": "Industry & business",
+   "url": "https://fstech.co.uk/fst/HSBC_Blocks_AI_Agents_From_Accessing_Customer_Bank_Accounts.php"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "OpenAI",
+   "summary": "OpenAI said on 18 December its models wrote and tuned inference software for Etched's unfamiliar chips from documentation alone, building a Kimi-K3 attention kernel that reached 97% of roofline in 28 hours. The agents also lifted prefill throughput 14.2% for a large Kimi model and raised DeepSeek-V3.1 decode speed by up to 116% at high concurrency.",
+   "title": "Faster inference with Etched",
+   "topic": "Research",
+   "url": "https://openai.com/index/faster-inference-with-etched/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "Google Research",
+   "summary": "Google Research described Cogentic on 18 December, a Gemini-based multi-agent system that produced results in number theory, game theory, learning theory, combinatorics and complexity. Highlights include proving a key Cohen-Lenstra average equals exactly 2 and improving an approximate Nash equilibrium bound from 1/3 to 1/5; results were checked by experts or in Lean 4.",
+   "title": "Mathematical proof discovery with Gemini",
+   "topic": "Research",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "TechCrunch",
+   "summary": "US Commerce Secretary Howard Lutnick faced the Senate Banking Committee over why Megaspeed was not blacklisted sooner despite agency heads urging action on suspected Nvidia chip diversion to China via Southeast Asia. He said BIS opened its probe in late 2024 and that he expects Megaspeed-linked executive Alice Huang and an associate to be indicted soon.",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask 'who knew what and when'",
+   "topic": "Policy & regulation",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-17",
+   "source": "Anthropic",
+   "summary": "Anthropic released Quick write in beta on 17 December, letting Claude Desktop users on macOS, Windows and Linux (X11) dictate into almost any app by holding Right Command or Right Ctrl. Claude cleans up the speech before typing it at the cursor, it is available on Free through Ultra plans, and on managed devices an administrator must enable it.",
+   "title": "Dictate with Quick write",
+   "topic": "Models & products",
+   "url": "https://claude.com/changelog/dictate-with-quick-write"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-15",
+   "milestones": [
+    {
+     "date": "2027-01-14",
+     "label": "Copilot code review default effort switches to Adaptive"
+    }
+   ],
+   "source": "GitHub",
+   "summary": "GitHub made five Copilot code review features generally available on 15 December: Adaptive and Max review effort, Secret Protection AI scanning, dependency vulnerability checks and licence compliance. Automatic reviews at Adaptive effort cost 30% less until 31 December, and from 14 January 2027 the default effort changes from Balanced to Adaptive unless users set a level.",
+   "title": "Copilot code review: Max, Adaptive, security scans generally available",
+   "topic": "Agents & developer tools",
+   "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-14",
+   "source": "OpenAI",
+   "summary": "OpenAI said it is not pursuing full recursive self-improvement and will keep AI-driven research under human direction, requiring human review of experimental evidence and safety cases before large training runs or deployments. It renamed its RSI team Research Intelligence, pledged investment in legibility and oversight tools, and said it would accept slower progress to preserve human control.",
+   "title": "Preserving human understanding",
+   "topic": "Security & safety",
+   "url": "https://openai.com/index/preserving-human-understanding/"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Requires a billable Spanner Enterprise instance and Google Cloud credentials, uploads code structure from your repositories to that instance, and the plugin runs an MCP server that queries it, so confirm data-residency rules before indexing internal code.",
+   "date": "2026-12-19",
+   "install": [
+    "npm install -g @google-cloud/spannercg",
+    "gcloud auth application-default login",
+    "spannercg setup",
+    "cd /path/to/your-repo && spannercg census && spannercg index",
+    "claude plugin marketplace add cloudspannerecosystem/spannercg",
+    "claude plugin install spannercg@spannercg"
+   ],
+   "kind": "Plugin",
+   "source": "Google Cloud",
+   "summary": "Google's open-source SpannerCG indexes repositories into a queryable code graph in Spanner (symbols, call paths, cross-repo dependencies) and exposes it to coding agents through MCP. Agents navigate and assess blast radius without grep and full-file reads; Google reports up to 50% fewer tokens and 65% fewer tool calls in internal tests.",
+   "title": "SpannerCG (Spanner code graphs) plugin",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "useCase": "Quality of life",
+   "why": "Large XSOAR content packs and integration repos burn tokens when Claude Code greps through YAML and Python; a shared code graph cuts cost and speeds impact analysis before changing common scripts."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Agents it launches can run shell commands, edit files and make network calls within the permissions you grant; set allowed_tools and permission_mode tightly and run it with a scoped API key.",
+   "date": "2026-12-16",
+   "install": "pip install claude-agent-sdk",
+   "kind": "CLI tool",
+   "source": "Anthropic",
+   "summary": "Anthropic's Python SDK runs the Claude Code agent loop from your own scripts: query() streams responses, ClaudeSDKClient adds custom in-process MCP tools and hooks, and allowed tools, permission modes and working directory are configurable. The Claude Code CLI is bundled. Version 0.2.197 shipped on 16 December, following 0.2.194's background-agent and auto-mode options.",
+   "title": "Claude Agent SDK for Python",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases",
+   "useCase": "Automation engineering",
+   "why": "A clean way for the AI team to embed Claude agents in Python automation, for example batch-reviewing XSOAR integration code or generating playbook docs, with hooks and tool allow-lists enforced in code."
   },
   {
    "category": "AI Skills & Tools",
@@ -599,25 +864,6 @@
   },
   {
    "category": "AI Skills & Tools",
-   "caution": "Requires a PagerDuty User API token with that user's permissions; keep it read-only (avoid --enable-write-tools) unless needed, and note Claude Desktop stores the key in plain text in its config file.",
-   "date": "2026-07-07",
-   "install": "pip install pagerduty-mcp",
-   "kind": "MCP server",
-   "source": "PagerDuty",
-   "summary": "PagerDuty's official local MCP server lets an AI client read and manage incidents, services, on-call schedules and event orchestrations, with embedded VS Code views such as an incident command centre. It runs read-only by default; write tools such as creating incidents or schedule overrides load only with an explicit flag. Version 1.1.0 released 7 July 2026.",
-   "title": "PagerDuty MCP server (pagerduty-mcp)",
-   "tools": [
-    "Claude apps",
-    "Cursor",
-    "VS Code"
-   ],
-   "trust": "Official",
-   "url": "https://pypi.org/project/pagerduty-mcp",
-   "useCase": "Automation engineering",
-   "why": "Useful for on-call SOC work and for building automation that ties XSOAR incidents to PagerDuty escalations: query who is on call or summarise open incidents from the editor."
-  },
-  {
-   "category": "AI Skills & Tools",
    "caution": "Public registry lookups need no token; adding a TFE_TOKEN lets the server act with that token's permissions on HCP Terraform, so use a least-privilege token and leave operational tools disabled.",
    "date": "2026-08-25",
    "install": "docker run -i --rm hashicorp/terraform-mcp-server",
@@ -636,23 +882,41 @@
   },
   {
    "category": "AI Skills & Tools",
-   "caution": "Agents it launches can run shell commands, edit files and make network calls within the permissions you grant; set allowed_tools and permission_mode tightly and run it with a scoped API key.",
-   "date": "2026-12-16",
-   "install": "pip install claude-agent-sdk",
-   "kind": "CLI tool",
-   "source": "Anthropic",
-   "summary": "Anthropic's Python SDK runs the Claude Code agent loop from your own scripts: query() streams responses, ClaudeSDKClient adds custom in-process MCP tools and hooks, and allowed tools, permission modes and working directory are configurable. The Claude Code CLI is bundled. Version 0.2.197 shipped on 16 December, following 0.2.194's background-agent and auto-mode options.",
-   "title": "Claude Agent SDK for Python",
+   "caution": "Available on macOS and Linux only; it can create and modify 1Password Environments and variable names, and each access request is approved in the 1Password desktop app (Touch ID), so restrict it to developer vaults.",
+   "date": "2026-07-30",
+   "kind": "MCP server",
+   "source": "1Password",
+   "summary": "1Password's Environments MCP server lets Cursor create Environments and manage variable names without ever returning secret values. The agent can scan a codebase for hard-coded credentials, move them into 1Password and help rotate exposed values, while applications read configured values from a locally mounted .env file that is never written to disk.",
+   "title": "1Password Environments MCP server",
    "tools": [
-    "Claude Code"
+    "Cursor"
    ],
    "trust": "Official",
-   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases",
+   "url": "https://1password.com/blog/the-1password-environments-mcp-server-is-now-on-cursor-marketplace",
+   "useCase": "Project development",
+   "why": "Integration and automation scripts often accumulate API keys for SIEM, EDR and ticketing tools; this lets the AI assistant clean them out of repos without the model ever seeing the secret values."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Requires a PagerDuty User API token with that user's permissions; keep it read-only (avoid --enable-write-tools) unless needed, and note Claude Desktop stores the key in plain text in its config file.",
+   "date": "2026-07-07",
+   "install": "pip install pagerduty-mcp",
+   "kind": "MCP server",
+   "source": "PagerDuty",
+   "summary": "PagerDuty's official local MCP server lets an AI client read and manage incidents, services, on-call schedules and event orchestrations, with embedded VS Code views such as an incident command centre. It runs read-only by default; write tools such as creating incidents or schedule overrides load only with an explicit flag. Version 1.1.0 released 7 July 2026.",
+   "title": "PagerDuty MCP server (pagerduty-mcp)",
+   "tools": [
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://pypi.org/project/pagerduty-mcp",
    "useCase": "Automation engineering",
-   "why": "A clean way for the AI team to embed Claude agents in Python automation, for example batch-reviewing XSOAR integration code or generating playbook docs, with hooks and tool allow-lists enforced in code."
+   "why": "Useful for on-call SOC work and for building automation that ties XSOAR incidents to PagerDuty escalations: query who is on call or summarise open incidents from the editor."
   }
  ],
- "generatedAt": "2026-12-20T07:27:56+08:00",
+ "generatedAt": "2026-12-20T19:11:50+08:00",
  "scanDate": "2026-12-20",
  "threatLevel": {
   "level": "Medium",
