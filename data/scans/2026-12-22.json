@@ -2,7 +2,7 @@
  "articles": [
   {
    "category": "Cyberattacks",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "milestones": [
     {
      "date": "2026-12-24",
@@ -12,10 +12,61 @@
    "region": "Malaysia",
    "sector": "National security · critical infrastructure",
    "severity": "critical",
-   "source": "Media Selangor (Bernama)",
-   "summary": "After a special briefing for nearly 500 NCII representatives, NACSA chief Megat Zuhairy Megat Tajuddin directed critical-infrastructure entities to run security assessments, fix vulnerabilities, temporarily suspend high-risk systems and report every incident to NACSA, especially over the year-end holidays. The national threat level rises to Caution on 24 December, and RM20.7 million funds penetration tests of 207 federal agencies.",
-   "title": "NACSA orders 12 measures amid rising cyber threat",
-   "url": "https://mediaselangor.com/en/2026/12/414030"
+   "source": "The Star",
+   "summary": "The National Security Council says agencies are hardening critical infrastructure as the national cyber threat level moves from Moderate to Caution on 24 December. NACSA briefed nearly 500 NCII representatives and ordered 12 preparedness measures, including regular vulnerability assessments and temporary shutdown of high-risk systems, and plans sovereign AI-based cyber resilience capabilities.",
+   "title": "Cyber defences stepped up",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/22/cyber-defences-stepped-up"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+    }
+   ],
+   "region": "Malaysia",
+   "sector": "Financial markets · central bank",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "On 22 December Bursa Malaysia redirected its main corporate site to a separate portal that still carries market data and announcements, while Bank Negara limited some pages and online services as extra security controls went in. The Securities Commission site ran normally. BNM repeated that possible digital service disruptions do not signal concern over deposit safety.",
+   "title": "Bursa, BNM websites restrict access as cyber threat level set to rise",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/22/bursa-bnm-websites-restrict-access-as-cyber-threat-level-set-to-rise/248127"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+    }
+   ],
+   "region": "Malaysia",
+   "sector": "Banking · payments",
+   "severity": "high",
+   "source": "The Rakyat Post",
+   "summary": "PayNet and banking associations have temporarily capped DuitNow Transfer, DuitNow QR and Instant Transfer at RM10,000 per transaction, with larger sums routed through IBG or RENTAS. Standard Chartered's mobile app remained largely down after services were suspended on 17 December. Bank Negara says deposits are safe and the disruptions do not mean any bank was breached.",
+   "title": "Banks Cap DuitNow At RM10,000 Amid App Glitches, Urge No Cash Panic",
+   "url": "https://www.therakyatpost.com/news/2026/12/22/banks-cap-duitnow-at-rm10000-amid-app-glitches-urge-no-cash-panic/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+    }
+   ],
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "The Vibes",
+   "summary": "Disruptions widened on 21 December: Bank Islam's web and mobile banking were down a second day, RHB Reflex was unavailable, Alliance Bank's business platforms faltered and Maybank's MAE saw failed QR payments. Bank Negara warned some digital services may be temporarily unavailable. No cyberattack on the affected banks has been officially confirmed; banks cite technical issues or security upgrades.",
+   "title": "Banking outages spread as cyber alert puts financial sector on guard",
+   "url": "https://www.thevibes.com/articles/news/131022/banking-outages-spread-as-cyber-alert-puts-financial-sector-on-guard"
   },
   {
    "category": "Cyberattacks",
@@ -37,46 +88,24 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-21",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "high",
-   "source": "RTM (Berita RTM)",
-   "summary": "Bank Islam said on 21 December it is restoring BIMB Mobile in phases, with DuitNow QR and Transfer working again but capped at RM10,000 per transaction. Access to the app from outside Malaysia stays blocked under extra PayNet security measures, and BIMB Web recovery will be announced later. Customers who still cannot log in are told to reinstall the app.",
-   "title": "Bank Islam pulihkan perkhidmatan DuitNow QR, transfer secara berperingkat",
-   "url": "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/bank-islam-pulihkan-perkhidmatan-duitnow-qr-transfer-secara-berperingkat/"
+   "region": "Bangladesh",
+   "sector": "Banking · government systems",
+   "severity": "critical",
+   "source": "The Daily Star",
+   "summary": "At least 17 Bangladeshi banks suspended or restricted online services on 20-21 December after a run of incidents, including Sonali Bank halting SWIFT and internet banking on 16 December and fraudulent transfers at Islami Bank and BDBL. The government CIRT has warned since 9 December of multi-stage intrusions into state institutions exploiting outdated legacy systems.",
+   "title": "Cyberattacks on banks and govt servers: What's happened so far; what's next?",
+   "url": "https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-government-servers-whats-happened-so-far-whats-next-4366116"
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-20",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "high",
-   "source": "The Edge Malaysia",
-   "summary": "Communications Minister Fahmi Fadzil said on 20 December, citing NACSA briefings, that no Malaysian savings have been stolen through cyberattacks and that social media claims of drained accounts are false. He described Bank Negara's RM10,000 DuitNow cap as a precaution against scam syndicates and asked NACSA and MCMC to prepare public awareness material.",
-   "title": "Fahmi: Banking system safe, no theft of savings due to cyberattacks",
-   "url": "https://theedgemalaysia.com/node/830433"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-20",
-   "region": "Malaysia",
-   "sector": "National security",
-   "severity": "high",
-   "source": "Utusan Malaysia (UMonline)",
-   "summary": "NACSA said Malaysia recorded 6,394 cybersecurity incidents from January to November 2026, 82.7% of them intrusion or attack attempts. NCII operators in 11 sectors must assess risk, undergo audits and report incidents under the Cyber Security Act 2024, and will now file weekly reports on suspected AI-assisted attacks after a 21 December briefing.",
-   "title": "Malaysia logs 6,394 cybersecurity incidents in 11 months, Nacsa says",
-   "url": "https://www.utusan.com.my/?p=1481470"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-20",
-   "region": "Malaysia",
-   "sector": "National security",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "Chief of Defence Force Gen Malek Razak Sulaiman said on 20 December the Armed Forces are at their highest readiness against cyber threats, with the Cyber Defence Operation Centre monitoring around the clock alongside NACSA, CyberSecurity Malaysia and MCMC. The NSC's move from Moderate to Caution, effective 24 December, followed incidents in the US, Europe and at Singapore's Changi Airport.",
-   "title": "Armed Forces on highest alert around the clock against cyber threats",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/20/armed-forces-on-highest-alert-for-cyber-threats-around-the-clock"
+   "date": "2026-12-21",
+   "region": "Libya",
+   "sector": "Telecoms · government hosting",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "A cyberattack on servers of state-owned Libya Telecom and Technology, detected over the 19-20 December weekend, knocked several government websites offline. LY-CERT and LTT engineers are containing the incident and restoring services. Officials have not named the sites affected, any data loss or the attacker; parliament's security committee urged creation of a national cybersecurity council.",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
   },
   {
    "category": "Cyberattacks",
@@ -93,81 +122,68 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-21",
-   "region": "Spain",
-   "sector": "Government · traffic services",
-   "severity": "critical",
-   "source": "El Español",
-   "summary": "Spain's traffic authority DGT reported a cybersecurity incident on 21 December and limited digital services for the coming days, including the miDGT app for digital licences and its online office for fines and vehicle reports. It is working with the National Cryptologic Center (CCN) and will restore services gradually; it has not said whether personal data was affected.",
-   "title": "La DGT suspende sus servicios online de forma temporal tras sufrir un ciberataque",
-   "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261221/dgt-interrumpe-temporalmente-servicios-incidente-ciberseguridad/1003744502627_0.html"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-21",
-   "occurredDate": "2026-12-19",
-   "region": "Belgium",
-   "sector": "Banking, postal and retail",
-   "severity": "high",
-   "source": "Malay Mail (AFP)",
-   "summary": "Belgium saw a cluster of attacks around 19-20 December: Bank Argenta took its public website offline, postal operator bpost was still restoring services, and Carrefour Belgium said loyalty-card customer details may have been copied. Separately, the federal finance ministry said data on about 600,000 taxpayers was stolen, including addresses and account numbers in 27,000 cases.",
-   "title": "Wave of cyberattacks hits major Belgian firms, putting customer data at risk",
-   "url": "https://www.malaymail.com/news/world/2026/12/21/wave-of-cyberattacks-hits-major-belgian-firms-putting-customer-data-at-risk/248040"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-21",
-   "occurredDate": "2026-12-17",
    "region": "United States",
-   "sector": "Cloud ITSM · third-party access",
-   "severity": "high",
-   "source": "The Hacker News",
-   "summary": "Ivanti suspended its cloud ITSM service after attackers reached a database of integration credentials customers had stored on the platform, then used them for unauthorised Microsoft 365 sign-ins at a few customers. First suspicious activity dates to 17 December. Customers are told to rotate shared secrets and hunt for unusual app sign-ins and Graph activity since then.",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-18",
-   "occurredDate": "2026-12-17",
-   "region": "Poland",
-   "sector": "Critical infrastructure · energy",
+   "sector": "Healthcare · diagnostics",
    "severity": "critical",
    "source": "The Record",
-   "summary": "A ransomware attack disrupted card payments at Orlen fuel stations and halted its gas trading on the Polish Power Exchange, affecting Poland, Lithuania, Slovakia and Czechia; refineries kept running. Energy supplier Tauron is probing a possible theft of customer data from two retail subsidiaries. Officials have not attributed either incident, though Orlen pointed to the East.",
-   "title": "Orlen and Tauron hit by cyber incidents causing disruptions",
-   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+   "summary": "Quest Diagnostics told the SEC that about 2.45 million people had data stolen from its Quanum Lab Services Manager ordering platform after unauthorised access discovered in October, when the system went offline for days. Exposed data includes Social Security numbers, test orders and results, diagnosis codes and insurance details. No group has claimed the attack.",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "region": "European Union",
+   "sector": "Banking · regulator warning",
+   "severity": "high",
+   "source": "The Star (AFP)",
+   "summary": "On 21 December the European Central Bank advised households to keep some emergency cash after banks reported 90 cyber incidents to it this year, double the 2025 total, with a sharp second-half rise. Supervisor Anneli Tuominen said AI tools let criminals attack faster and at scale, warned of possible payment delays and called for a dedicated EU cyber authority.",
+   "title": "Keep cash at home, ECB warns as cyberattacks double",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/keep-cash-at-home-ecb-warns-as-cyberattacks-double"
   },
   {
    "category": "Cyberattacks",
    "date": "2026-12-21",
-   "region": "Canada",
-   "sector": "Government",
+   "occurredDate": "2026-12-17",
+   "region": "United Kingdom & France",
+   "sector": "Transport · rail (third party)",
    "severity": "high",
-   "source": "GMA News (Reuters)",
-   "summary": "Alberta said on Saturday, 19 December, that about 350,000 people may be affected by the attack on provincial systems, a figure still under review, after information was released online. Exposed data includes names, dates of birth, addresses, health care numbers and social insurance numbers. Ottawa has also taken some federal services offline while defending against AI-assisted attacks.",
-   "title": "Canada's Alberta province says cyberattack may affect 350,000 people",
-   "url": "https://www.gmanetwork.com/news/scitech/technology/1013245/canada-s-alberta-province-says-cyberattack-may-affect-350-000-people/story/"
+   "source": "The Record",
+   "summary": "Eurostar detected unauthorised activity on 17 December in an external provider's application used by its operations teams. Names, emails and December booking details such as routes, dates and seats may be exposed, plus some phone numbers, birth dates and assistance requests. Payment, passport and password data were not affected; the supplier and victim count are undisclosed.",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "region": "Australia, Finland, Germany & Netherlands",
+   "sector": "Retail · third-party reviews platform",
+   "severity": "medium",
+   "source": "Malay Mail (Reuters)",
+   "summary": "Ikea confirmed on 21 December that customer data was downloaded in a breach at Yotpo, the reviews provider that alerted clients on 10 December. Names or nicknames, emails and reviewed products of people who posted reviews in 2024 or earlier were taken. Ingka operations in Australia, Finland, Germany and the Netherlands notified customers; Ikea's own systems were not hit.",
+   "title": "Ikea customer data stolen in cyberattack on third-party provider",
+   "url": "https://www.malaymail.com/news/world/2026/12/22/ikea-customer-data-stolen-in-cyberattack-on-third-party-provider/248068"
   },
   {
    "category": "Law & Government",
    "date": "2026-12-22",
-   "occurredDate": "2026-12-21",
-   "sector": "Federal government · coalition",
+   "occurredDate": "2026-12-22",
+   "sector": "Cabinet · reshuffle",
    "severity": "critical",
-   "source": "The Rakyat Post",
-   "summary": "Late on 21 December, UMNO's supreme council unanimously rejected all Cabinet posts, including the deputy prime minister role offered to Mohamed Khaled Nordin, and said its ministers had resigned. Ahmad Zahid Hamidi accused Anwar of invoking royal consent to justify the reshuffle, called for Parliament's dissolution, but said UMNO did not intend to topple the government.",
-   "title": "UMNO Says No To DPM Post For Khaled, Firm On Leaving Madani",
-   "url": "https://www.therakyatpost.com/news/2026/12/22/umno-says-no-to-dpm-post-for-khaled-firm-on-leaving-madani/"
+   "source": "SAYS",
+   "summary": "Johan Mahmood Merican was sworn in as Finance Minister and Amirudin Shari as a minister in the Prime Minister's Department before Sultan Ibrahim on 22 December. Umno vice-president Khaled Nordin, named deputy prime minister, did not attend after Umno's supreme council decided on 21 December to reject all government posts. Anwar has moved to the Home Ministry.",
+   "title": "Johan & Amirudin Sworn In As Ministers, Khaled Nordin Absent From Ceremony",
+   "url": "https://says.com/my/news/johan-amirudin-sworn-in-ministers-khaled-nordin-absent"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-21",
-   "sector": "Cabinet · royal consent",
+   "date": "2026-12-22",
+   "sector": "Federal government · Parliament",
    "severity": "critical",
-   "source": "The Star",
-   "summary": "Anwar said on 21 December the King accepted Zahid's resignation as deputy PM and consented to Defence Minister Khaled Nordin replacing him, with a swearing-in at Istana Negara set for 22 December. Anwar gives up Finance to become Home Minister, Treasury chief Johan Mahmood Merican becomes Finance Minister and senator, and Saifuddin Nasution moves to Rural Development.",
-   "title": "New DPM, ministers to be sworn in tomorrow, says PM Anwar",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/21/new-dpm-ministers-to-be-sworn-in-tomorrow-says-pm-anwar"
+   "source": "Media Selangor",
+   "summary": "Anwar Ibrahim said on 22 December that Parliament will not be dissolved early and the unity government will serve its full term, claiming support from 126 of 218 sitting MPs after Barisan Nasional's exit. He said stability allows reforms such as PuTERA35 and tougher action on corruption, drugs and financial crime. The next general election is due by early 2028.",
+   "title": "PM: Unity Government will serve its full five-year term",
+   "url": "https://mediaselangor.com/en/2026/12/414208"
   },
   {
    "category": "Law & Government",
@@ -181,13 +197,13 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-20",
-   "sector": "Elections",
+   "date": "2026-12-21",
+   "sector": "Elections · opposition",
    "severity": "high",
-   "source": "Free Malaysia Today",
-   "summary": "PAS president Abdul Hadi Awang used his Harakah column on 20 December to call for an early general election, arguing the unity government met none of the usual routes to power after GE15 despite winning a December 2022 confidence vote. He said Pakatan Harapan's partners are restless after state election losses. Parliament's term ends in December 2027 unless dissolved earlier.",
-   "title": "Hadi calls for early polls, claims unity govt formed 'outside democratic norms'",
-   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/hadi-calls-for-early-polls-claims-unity-govt-formed-outside-democratic-norms"
+   "source": "Malay Mail",
+   "summary": "Perikatan Nasional chairman Ahmad Samsuri Mokhtar on 21 December called for Parliament's dissolution so voters can give a fresh mandate after BN withdrew its 30 MPs. GPS urged Anwar to fill vacant ministries quickly and said the government would not fall. With four seats vacant, a simple majority in the Dewan Rakyat is 110 of 218 sitting MPs.",
+   "title": "Perikatan pushes for snap GE16 after BN exit",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/21/perikatan-pushes-for-snap-ge16-after-bn-exit/247985"
   },
   {
    "category": "Law & Government",
@@ -234,404 +250,343 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-127227"
+    "CVE-2026-131524"
    ],
-   "cvss": 9.6,
-   "date": "2026-12-21",
-   "exploited": false,
-   "fixedIn": "Upgrade to Keycloak 26.8.3, Red Hat build of Keycloak 26.4.19 or 26.6.10, or Red Hat Single Sign-On 7.6.15; Red Hat says no adequate workaround exists.",
-   "occurredDate": "2026-12-15",
+   "cvss": 10,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "Fixed in Cisco's September 2026 hardening releases, e.g. ASA 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.24.1.26 and FTD 7.0.10, 7.2.12, 7.4.8, 7.6.6, 7.7.13, 10.0.2; no workarounds exist.",
+   "kevAdded": "2026-12-16",
+   "kevDue": "2026-12-19",
+   "occurredDate": "2026-12-16",
    "response": [
     {
-     "text": "A scheduled job queries the asset inventory and, where agents cover the hosts, an XQL search on the va_cves and va_endpoints datasets for Keycloak or Red Hat SSO builds below the fixed versions. Analysts get a daily list of unpatched instances with owners. It only reports and opens tickets.",
-     "title": "Daily Keycloak version check",
-     "type": "Job"
-    },
-    {
-     "text": "A playbook pulls Keycloak login events into XSIAM and flags brokered logins since early December where the session user differs from the federated identity or an admin role is used right after a broker login. Suspicious sessions are attached to an issue for review. Revoking sessions or disabling accounts requires analyst approval.",
-     "title": "Hunt brokered-login takeovers",
+     "text": "A playbook pulls ASA and FTD versions from the firewall management integration or asset inventory, compares them with Cisco's first fixed builds and opens a ticket per vulnerable device with VPN services enabled. Analysts get a ranked list of internet-facing units still below the fix. Any VPN shutdown or failover step waits for network-owner approval.",
+     "title": "Edge firewall exposure triage",
      "type": "Playbook"
     },
     {
-     "text": "Upgrading to the fixed release and signing out all sessions, offline sessions and refresh tokens closes the hole faster than any detection logic. Until then, disable unneeded external identity providers and restrict Keycloak endpoints from untrusted networks at the WAF or NGFW.",
-     "title": "Patch, then revoke sessions",
-     "type": "Better alternative"
+     "prompt": "You are a SOC analyst using Cortex XSIAM. Cisco ASA/FTD CVE-2026-131524 (unauthenticated root RCE in the VPN web server, exploited since November 2026) affects our firewalls. Draft XQL hunting ideas over firewall syslog and VPN authentication data for unusual crashes or reloads, new admin accounts, config changes and outbound connections from firewall management IPs since 1 November 2026. List the fields you assume so I can map them.",
+     "text": "Gives analysts a ready hunt plan that maps Cisco's indicators to the firewall and VPN logs already in XSIAM. It speeds up the forensic triage CISA requested for exposed devices.",
+     "title": "Hunt plan for ASA compromise",
+     "type": "AI prompt"
     },
     {
-     "prompt": "You are a SOC analyst. Using the attached Keycloak inventory and login-event hunt results for CVE-2026-127227, list instances below 26.8.3 (or Red Hat 26.4.19, 26.6.10, SSO 7.6.15), realms using external identity brokering, any brokered logins that switched identity or gained admin roles with timestamps, and three prioritised actions including session revocation. Under 180 words.",
-     "text": "Use the approved assistant to turn the version check and hunt results into a short brief for the identity team. It keeps upgrade and session-revocation steps consistent across realms.",
-     "title": "Brief the IAM owners",
-     "type": "AI prompt"
+     "text": "Upgrading to the fixed release is the only real fix, since Cisco lists no workaround; until then restrict the VPN web portal to known source ranges where business allows. Track each device as a remediation item in the issue Work Plan rather than building custom automation.",
+     "title": "Patch and restrict VPN portal",
+     "type": "Better alternative"
     }
    ],
-   "sector": "Identity provider · Keycloak",
-   "severity": "high",
-   "source": "ShiftDelete.Net",
-   "summary": "Reports on 20-21 December say incident responders are investigating attacks in which this Keycloak brokering flaw may have given initial access, though thin Keycloak logs leave it unconfirmed. A user with a valid brokered account can sign in as another user, including admins. Fixes shipped on 15 December and a public proof of concept appeared on 16 December.",
+   "sector": "VPN firewall · Cisco ASA/FTD",
+   "severity": "critical",
+   "source": "Cyber Security Agency of Singapore",
+   "summary": "An unauthenticated heap overflow in the VPN web server of Cisco Secure Firewall ASA and FTD lets attackers run code as root on devices with IKEv2 remote-access or SSL VPN enabled. Cisco disclosed it on 16 December, saying exploitation began in November; CISA added it to KEV the same day and Singapore's CSA issued an active-exploitation alert on 18 December.",
    "timeline": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "kind": "disclosed",
-     "label": "Red Hat publishes CVE",
-     "source": "Ostorlab",
-     "summary": "Red Hat published the CVE record and errata for the identity-brokering account takeover.",
-     "title": "Keycloak Identity Brokering Account Takeover (CVE-2026-127227)",
-     "url": "https://blog.ostorlab.co/keycloak-broker-account-takeover-cve-2026-127227.html"
-    },
-    {
-     "date": "2026-12-15",
-     "kind": "patched",
-     "label": "Keycloak 26.8.3 released",
-     "source": "Ostorlab",
-     "summary": "Keycloak 26.8.3 and Red Hat builds 26.4.19, 26.6.10 and SSO 7.6.15 shipped the fix.",
-     "title": "Keycloak Identity Brokering Account Takeover (CVE-2026-127227)",
-     "url": "https://blog.ostorlab.co/keycloak-broker-account-takeover-cve-2026-127227.html"
+     "label": "Cisco advisory published",
+     "source": "BleepingComputer",
+     "summary": "Cisco disclosed the CVSS 10.0 VPN web server flaw and pointed to fixed September releases.",
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks"
     },
     {
      "date": "2026-12-16",
-     "kind": "event",
-     "label": "Public PoC posted",
-     "source": "Censys",
-     "summary": "A proof-of-concept exploit for 26.8.2 appeared on GitHub; Censys counted about 94,900 Keycloak web properties.",
-     "title": "Dec 18 Advisory: Keycloak Identity Brokering Authentication Bypass [CVE-2026-127227]",
-     "url": "https://censys.com/advisory/cve-2026-127227/"
+     "kind": "exploited",
+     "label": "Cisco confirms in-the-wild exploitation",
+     "source": "BleepingComputer",
+     "summary": "Cisco said it learned of active exploitation in November 2026 while handling a TAC case.",
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks"
     },
     {
-     "date": "2026-12-17",
-     "kind": "event",
-     "label": "CERT-EU critical advisory",
-     "source": "CERT-EU",
-     "summary": "CERT-EU rated the flaw critical (CVSS 9.6) and urged immediate updates.",
-     "title": "Critical Vulnerability in Keycloak",
-     "url": "https://cert.europa.eu/publications/security-advisories/2026-029"
+     "date": "2026-12-16",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Help Net Security",
+     "summary": "CISA added the flaw to KEV and asked agencies to perform forensic triage.",
+     "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+     "url": "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
     },
     {
      "date": "2026-12-18",
      "kind": "event",
-     "label": "NCSC-NL notes public PoC",
-     "source": "Rescana",
-     "summary": "NCSC-NL advisory NCSC-2026-0593 stated a public proof of concept is available.",
-     "title": "Keycloak Identity Brokering Flaw Lets Attackers Log In as Any User: Upgrade to 26.8.3 Now",
-     "url": "https://www.rescana.com/post/keycloak-cve-2026-127227-identity-brokering-account-takeover-upgrade-now"
+     "label": "Singapore CSA alert",
+     "source": "Cyber Security Agency of Singapore",
+     "summary": "Singapore's CSA warned of active exploitation affecting ASA 9.16-9.24 and FTD 7.0-10.0.",
+     "title": "Active Exploitation of Vulnerability in Cisco Adaptive Security Appliance Software and Cisco Secure Firewall Threat Defense",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-184/"
     },
     {
-     "date": "2026-12-21",
-     "kind": "reported",
-     "label": "Suspected exploitation reported",
-     "source": "ShiftDelete.Net",
-     "summary": "Responders investigate intrusions where the flaw is suspected as initial access; evidence remains inconclusive.",
-     "title": "Keycloak identity-brokering account takeover reportedly exploited (CVE-2026-127227)",
-     "url": "https://shiftdelete.net/en/keycloak-cve-2026-127227-authentication-bypass-exploited"
+     "date": "2026-12-19",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Tech Insider",
+     "summary": "Federal agencies had to patch or mitigate affected ASA and FTD devices by this date.",
+     "title": "Cisco CVE-2026-131524: ASA/FTD Dec 19 deadline, 13 fixed builds",
+     "url": "https://tech-insider.org/cisco-cve-2026-131524-asa-ftd-dec-19-deadline-13-fixed-builds/"
     }
    ],
-   "title": "Keycloak identity-brokering account takeover reportedly exploited (CVE-2026-127227)",
-   "url": "https://shiftdelete.net/en/keycloak-cve-2026-127227-authentication-bypass-exploited"
+   "title": "Cisco ASA and FTD VPN web server root RCE exploited (CVE-2026-131524)",
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-184/"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-151754"
+    "CVE-2026-142383"
    ],
-   "cvss": 9.2,
+   "cvss": 9.8,
+   "date": "2026-12-16",
+   "exploited": true,
+   "fixedIn": "Upgrade to FortiWeb 8.0.6, 7.6.10, 7.4.14 or 7.2.13 (advisory FG-IR-26-280), then audit for unknown admin accounts because backdoors survive patching.",
+   "kevAdded": "2026-12-16",
+   "kevDue": "2026-12-19",
+   "occurredDate": "2026-12-09",
+   "response": [
+    {
+     "text": "A playbook queries each FortiWeb through its integration or API for administrator accounts and recent config exports, diffs them against an approved baseline and raises an incident for any unknown admin. Analysts see exactly which appliances may be backdoored even after patching. Account deletion runs only after analyst approval.",
+     "title": "FortiWeb admin account audit",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation lists certificates, backend credentials and LDAP binds referenced in the FortiWeb configuration and opens tasks to rotate each one. It gives owners a concrete checklist because stolen backups expose these secrets. Rotation itself stays with the system owners.",
+     "title": "Rotate secrets after config theft",
+     "type": "Automation"
+    },
+    {
+     "text": "A scheduled job checks external attack-surface data for FortiWeb management interfaces reachable from the internet and reopens a ticket whenever one appears. It keeps the admin GUI off the public internet after the emergency patch cycle ends.",
+     "title": "Management-plane exposure check",
+     "type": "Job"
+    }
+   ],
+   "sector": "Web application firewall · Fortinet FortiWeb",
+   "severity": "critical",
+   "source": "Help Net Security",
+   "summary": "A path traversal flaw in FortiWeb's management GUI lets unauthenticated attackers perform admin actions. Fortinet patched it on 9 December; exploitation was seen from 15 December, with intruders creating backdoor admin accounts, stealing configuration backups and pivoting into internal applications. CISA added it to KEV on 16 December with a 19 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "kind": "disclosed",
+     "label": "Fortinet advisory FG-IR-26-280",
+     "source": "Help Net Security",
+     "summary": "Fortinet disclosed the CVSS 9.8 path traversal admin bypass.",
+     "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+     "url": "https://helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "patched",
+     "label": "Fixed FortiWeb releases ship",
+     "source": "Help Net Security",
+     "summary": "Fixes shipped in FortiWeb 8.0.6, 7.6.10, 7.4.14 and 7.2.13.",
+     "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+     "url": "https://helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "exploited",
+     "label": "Honeypot sees first attacks",
+     "source": "SecurityWeek",
+     "summary": "Lava's FortiWeb honeypot recorded exploitation within two hours of deployment.",
+     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+     "url": "https://securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SmartScope",
+     "summary": "CISA added CVE-2026-142383 to the KEV catalog.",
+     "title": "FortiWeb CVE-2026-142383: Authentication Bypass Added to CISA KEV",
+     "url": "https://smartscope.blog/en/blog/fortiweb-cve-2026-142383-authentication-bypass-added-cisa-2026/"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "reported",
+     "label": "Config theft and pivot reported",
+     "source": "Help Net Security",
+     "summary": "An intruder used a backdoor admin, stole the config and logged into an internal app.",
+     "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+     "url": "https://helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+    },
+    {
+     "date": "2026-12-19",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SmartScope",
+     "summary": "Federal agencies had to remediate FortiWeb appliances by this date.",
+     "title": "FortiWeb CVE-2026-142383: Authentication Bypass Added to CISA KEV",
+     "url": "https://smartscope.blog/en/blog/fortiweb-cve-2026-142383-authentication-bypass-added-cisa-2026/"
+    }
+   ],
+   "title": "FortiWeb path traversal lets attackers act as admin (CVE-2026-142383)",
+   "url": "https://helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-154269"
+   ],
    "date": "2026-12-18",
    "exploited": true,
-   "fixedIn": "Patch BNSF-40690 for ESG 9.2.x-9.4.x (auto-deployed where auto-patching is on); appliances on 9.1.x or older must upgrade to 9.4.0.033.",
+   "fixedIn": "Update to Drupal 12.0.1, 11.5.1, 11.4.15 or the one-off 10.6.24 for end-of-life Drupal 10 (SA-CORE-2026-020); sites without the JSON:API module are not affected.",
    "kevAdded": "2026-12-17",
    "kevDue": "2026-12-20",
    "occurredDate": "2026-12-16",
    "response": [
     {
-     "text": "A scheduled job pulls the firmware and patch level of every Barracuda ESG appliance from the asset inventory or CMDB and flags any below 9.4.0.033 or missing BNSF-40690. Analysts get a daily exposure list with owners. It only reports and opens tickets.",
-     "title": "Daily ESG firmware check",
+     "text": "A scheduled job runs an XQL query over agent-covered servers (for example the va_cves dataset) plus web-scanner results to list hosts running Drupal core below the fixed releases. It posts the list to the web team's ticket queue daily until it is empty. No changes are made to the sites themselves.",
+     "title": "Drupal version sweep",
      "type": "Job"
     },
     {
-     "text": "A playbook collects ESG syslog in XSIAM, looks for gaps in mail logs, new scheduled tasks, unexpected outbound connections from the appliance and unusual web-worker processes since early December, and attaches findings to an issue. It enriches any outbound IPs with threat intelligence. Isolating or rebuilding an appliance requires analyst approval.",
-     "title": "ESG compromise triage",
-     "type": "Playbook"
-    },
-    {
-     "text": "Because patching does not evict an attacker, confirming BNSF-40690 and running Barracuda's indicator checks beats building new detections. Where compromise indicators exist, follow the vendor's rebuild or replacement guidance and rotate credentials the appliance held, such as LDAP bind accounts.",
-     "title": "Confirm patch, assume breach",
+     "text": "Where patching lags, a WAF or NGFW rule blocking anonymous requests to the /jsonapi path, or disabling the JSON:API module if unused, removes the attack surface fastest. This beats building automation for a one-line mitigation; confirm with the site owner that no public integrations rely on anonymous JSON:API access.",
+     "title": "WAF virtual patch",
      "type": "Better alternative"
     },
     {
-     "prompt": "You are a SOC analyst. Using the attached Barracuda ESG inventory, firmware versions and syslog extracts, list appliances below 9.4.0.033 or missing patch BNSF-40690 for CVE-2026-151754, highlight any log gaps, new scheduled tasks or unusual outbound connections since 1 December 2026, rate each appliance as clean, suspicious or likely compromised, and draft a short action list for the email team. Do not recommend changes without evidence.",
-     "text": "Gives the analyst a quick briefing on exposure and next steps from the evidence already collected. Review the output before acting on it.",
-     "title": "Summarise ESG exposure",
+     "prompt": "Act as a SOC analyst. Drupal CVE-2026-154269 lets unauthenticated users read restricted content through the JSON:API module (exploited since 16 December 2026). Using web server access logs in Cortex XSIAM, suggest XQL searches for anonymous GET requests to /jsonapi/ paths, unusual include or filter parameters, high response sizes and bursts from single IPs since 1 December 2026. Explain how to judge whether data was exposed.",
+     "text": "Helps analysts quickly decide whether a site was probed or data was pulled before patching. The output feeds the incident's data-exposure assessment.",
+     "title": "Log review for data access",
      "type": "AI prompt"
     }
    ],
-   "sector": "Email security gateway · Barracuda ESG",
+   "sector": "Web CMS · Drupal",
    "severity": "critical",
-   "source": "Help Net Security",
-   "summary": "Barracuda confirmed exploitation of an unauthenticated OS command injection in Email Security Gateway appliances, reported by Mandiant, where crafted mail metadata written to logs lets attackers run commands and escalate to root, plant persistence and wipe logs. CISA added it to KEV on 17 December with a 20 December deadline. Patching does not remove an existing compromise.",
+   "source": "SecurityWeek",
+   "summary": "Inadequate authorisation checks in Drupal core's JSON:API module let unauthenticated attackers read content that should not be public. Drupal published SA-CORE-2026-020 with fixes on 16 December and said the flaw was already exploited; CISA added it to KEV on 17 December with a 20 December deadline. Government and university portals commonly run Drupal with JSON:API enabled.",
    "timeline": [
     {
      "date": "2026-12-16",
+     "kind": "disclosed",
+     "label": "SA-CORE-2026-020 published",
+     "source": "OX Security",
+     "summary": "Drupal published a critical advisory for the JSON:API access bypass.",
+     "title": "CVE-2026-154269: Unauthenticated Drupal JSON:API Flaw Exploited in the Wild",
+     "url": "https://www.ox.security/blog/cve-2026-154269-unauthenticated-drupal-jsonapi-flaw-exploited-in-the-wild/"
+    },
+    {
+     "date": "2026-12-16",
      "kind": "patched",
-     "label": "Patch BNSF-40690 released",
-     "source": "Help Net Security",
-     "summary": "Barracuda shipped patch BNSF-40690 for ESG 9.2.x to 9.4.x, auto-applied where enabled.",
-     "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-     "url": "https://helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
+     "label": "Fixes for Drupal 10-12",
+     "source": "OX Security",
+     "summary": "Drupal released 12.0.1, 11.5.1, 11.4.15 and an exceptional 10.6.24.",
+     "title": "CVE-2026-154269: Unauthenticated Drupal JSON:API Flaw Exploited in the Wild",
+     "url": "https://www.ox.security/blog/cve-2026-154269-unauthenticated-drupal-jsonapi-flaw-exploited-in-the-wild/"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "exploited",
+     "label": "Drupal reports active exploitation",
+     "source": "SecurityWeek",
+     "summary": "Drupal said attackers were exploiting the flaw on patch day.",
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
     },
     {
      "date": "2026-12-17",
      "kind": "kev",
      "label": "Added to CISA KEV",
      "source": "SecurityWeek",
-     "summary": "CISA listed the flaw as exploited and gave federal agencies three days to patch.",
-     "title": "Barracuda warns of third exploited ESG vulnerability since November",
-     "url": "https://securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november"
-    },
-    {
-     "date": "2026-12-18",
-     "kind": "exploited",
-     "label": "Exploitation details published",
-     "source": "BleepingComputer",
-     "summary": "Barracuda confirmed attacks on a limited number of appliances, with root access and log tampering.",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "url": "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
+     "summary": "CISA added CVE-2026-154269 to the KEV catalog.",
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
     },
     {
      "date": "2026-12-20",
      "kind": "due",
      "label": "CISA remediation deadline",
-     "source": "Help Net Security",
-     "summary": "Federal civilian agencies had to patch Barracuda ESG appliances by this date.",
-     "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-     "url": "https://helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
+     "source": "SecurityWeek",
+     "summary": "Federal agencies had to patch affected Drupal sites by this date.",
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
     }
    ],
-   "title": "Barracuda Email Security Gateway command injection exploited for root (CVE-2026-151754)",
-   "url": "https://helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
+   "title": "Drupal core JSON:API unauthenticated access bypass exploited (CVE-2026-154269)",
+   "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
   },
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-133146"
+    "CVE-2026-145705"
    ],
-   "cvss": 9.5,
-   "date": "2026-12-18",
+   "cvss": 7.5,
+   "date": "2026-12-17",
    "exploited": true,
-   "fixedIn": "Ping Identity's fixed releases are in its customer-only advisory; affected lines run from 7.0.0 to 8.1.1, and exposure requires self-service registration in the top-level realm, so restricting it reduces risk until patched.",
-   "kevAdded": "2026-12-17",
-   "kevDue": "2026-12-20",
+   "fixedIn": "Apply Microsoft's December 2026 Patch Tuesday update; if not possible, temporarily disable HTTP/2 and HTTP/3 in HTTP.sys and rotate machineKeys and connection strings.",
+   "kevDue": "2026-12-19",
+   "occurredDate": "2026-12-08",
    "response": [
     {
-     "text": "An automation queries each PingAM instance's version and whether self-service registration is enabled in the top-level realm, via its REST API or the CMDB. Analysts get a list of exposed instances ranked by internet exposure. It changes no configuration.",
-     "title": "Audit PingAM registration settings",
+     "text": "A playbook finds internet-facing Windows servers with IIS or HTTP.sys listeners that lack the December update, using endpoint inventory and va_endpoints data, and opens patch tasks. For any exposed host it also opens a task to rotate machineKeys and stored connection strings. Reboots are scheduled with the server owner.",
+     "title": "IIS patch and secret rotation",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation runs a read-only script through the endpoint agent to report whether HTTP/2 and HTTP/3 are enabled in HTTP.sys on unpatched servers. Analysts see which hosts still need the interim mitigation. Any registry change is applied only after owner approval because it can break dependent services.",
+     "title": "HTTP/2 mitigation check",
      "type": "Automation"
     },
     {
-     "text": "A playbook searches PingAM audit logs in XSIAM for new self-service registrations whose usernames resemble admin, service or reserved identities, followed by privileged actions. Matches are attached to an issue with the source IPs enriched. Disabling accounts or revoking sessions requires analyst approval.",
-     "title": "Hunt reserved-username registrations",
-     "type": "Playbook"
-    },
-    {
-     "text": "Disabling or restricting self-service registration in the top-level realm, and putting the registration endpoint behind a WAF allowlist, removes the attack path faster than detection. Apply Ping's fixed release from its advisory as soon as change control allows.",
-     "title": "Turn off top-level self-registration",
+     "text": "XSIAM's Vulnerability & Exposure Management Emerging Vulnerabilities view and Vulnerability Intelligence already flag exploited CVEs on agent-covered hosts. Driving remediation from that view and the issue Work Plan avoids duplicating inventory logic in custom playbooks.",
+     "title": "Use XSIAM emerging vulnerabilities",
      "type": "Better alternative"
     }
    ],
-   "sector": "Identity provider · Ping Identity PingAM",
-   "severity": "critical",
+   "sector": "Web server driver · Microsoft Windows HTTP.sys",
+   "severity": "high",
    "source": "SecurityWeek",
-   "summary": "CISA added a PingAM input-validation flaw to KEV on 17 December after exploitation in the wild. On default, unhardened self-hosted deployments with self-service registration exposed in the top-level realm, attackers can register a reserved username and gain temporary elevated access. Versions 7.0.0 through 8.1.1 are affected, and agencies had to remediate by 20 December.",
+   "summary": "An unauthenticated out-of-bounds read in Windows' HTTP.sys driver lets remote attackers dump heap memory from IIS servers, exposing secrets such as machineKeys and connection strings that can be chained toward code execution. Microsoft patched it on 8 December; probing began on 11 December and Microsoft confirmed exploitation on 16 December. CISA set a 19 December deadline.",
    "timeline": [
     {
-     "date": "2026-12-17",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "DefconLevel (CISA KEV)",
-     "summary": "CISA listed the PingAM flaw as exploited and set a three-day deadline.",
-     "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CVE-2026-133146)",
-     "url": "https://www.defconlevel.com/alert/2026-12-17-ping-identity-pingam-incomplete-list-of-disallowed-inputs-vulnerability-cve-2026-133146"
-    },
-    {
-     "date": "2026-12-18",
-     "kind": "reported",
-     "label": "Exploitation coverage and versions",
+     "date": "2026-12-08",
+     "kind": "disclosed",
+     "label": "Research details published",
      "source": "SecurityWeek",
-     "summary": "SecurityWeek detailed affected versions 7.0.0 to 8.1.1 and the reserved-username attack.",
-     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-     "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
+     "summary": "Researchers published technical details of the HTTP.sys heap memory leak.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
     },
     {
-     "date": "2026-12-18",
+     "date": "2026-12-08",
+     "kind": "patched",
+     "label": "Fixed on Patch Tuesday",
+     "source": "SecurityWeek",
+     "summary": "Microsoft shipped the fix in its December 2026 security updates.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+    },
+    {
+     "date": "2026-12-11",
      "kind": "event",
-     "label": "Dutch NCSC advisory",
-     "source": "DefconLevel (NCSC-NL)",
-     "summary": "The Dutch NCSC published an advisory rating the PingAM flaw medium likelihood, high impact.",
-     "title": "NCSC-2026-0589 [1.00] [M/H] Vulnerability remediated in Ping Identity PingAM",
-     "url": "https://www.defconlevel.com/alert/2026-12-18-ncsc-2026-0589-1-00-m-h-vulnerability-remediated-in-ping-identity-pingam"
+     "label": "Attackers begin probing",
+     "source": "SecurityWeek",
+     "summary": "ConnectWise saw attackers start probing IIS servers for the flaw.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
     },
     {
-     "date": "2026-12-20",
+     "date": "2026-12-16",
+     "kind": "exploited",
+     "label": "Microsoft confirms exploitation",
+     "source": "SecurityWeek",
+     "summary": "Microsoft updated its advisory with reliable evidence of exploitation.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+    },
+    {
+     "date": "2026-12-19",
      "kind": "due",
      "label": "CISA remediation deadline",
      "source": "SecurityWeek",
-     "summary": "Federal agencies had to remediate and run forensic triage by this date.",
-     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-     "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
+     "summary": "Federal civilian agencies had to patch affected Windows servers by this date.",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
     }
    ],
-   "title": "Ping Identity PingAM self-registration flaw exploited for elevated access (CVE-2026-133146)",
-   "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-152070",
-    "CVE-2026-152079"
-   ],
-   "cvss": 8.8,
-   "date": "2026-12-18",
-   "exploited": true,
-   "fixedIn": "Build 1.9.3.1039 (1.9.3 HF5) fixes both; Acronis recommends HF6 (build 1.9.3.1040), and 1.9.4 users should downgrade to 1.9.3 until that branch is patched.",
-   "kevAdded": "2026-12-18",
-   "kevDue": "2027-01-01",
-   "milestones": [
-    {
-     "date": "2027-01-01",
-     "label": "CISA deadline to fix Acronis cPanel plugin CVE-2026-152070 and CVE-2026-152079"
-    }
-   ],
-   "occurredDate": "2026-12-15",
-   "response": [
-    {
-     "text": "A scheduled job collects the Acronis cPanel plugin build from hosting servers through the endpoint agent or a configuration management integration and flags anything below 1.9.3.1039 or on 1.9.4. Analysts get a weekly list with server owners. It only reports and opens tickets.",
-     "title": "Weekly plugin build inventory",
-     "type": "Job"
-    },
-    {
-     "text": "A playbook runs XQL over agent process data on cPanel servers for low-privileged users spawning root shells or unexpected child processes of the Acronis plugin, plus changed protection plans or unknown pre/post commands. Hits go to an issue with process trees attached. Endpoint isolation requires analyst approval.",
-     "title": "Local escalation hunt",
-     "type": "Playbook"
-    },
-    {
-     "prompt": "Write a concise notice for our Linux hosting team about Acronis Backup plugin for cPanel & WHM flaws CVE-2026-152070 and CVE-2026-152079 (local privilege escalation, exploited, CISA deadline 1 January 2027). Include: affected builds (before 1.9.3.1039), the recommended build 1.9.3.1040, the downgrade advice for 1.9.4, what to check for (unexpected protection plan changes, unknown pre/post commands), and a request to confirm patching within 48 hours.",
-     "text": "Produces a clear, short notice for the hosting team from confirmed facts. Check the build numbers against the vendor advisory before sending.",
-     "title": "Draft hosting team notice",
-     "type": "AI prompt"
-    }
-   ],
-   "sector": "Backup plugin · Acronis Backup for cPanel & WHM",
-   "severity": "high",
-   "source": "BreachNews",
-   "summary": "Acronis disclosed two flaws in its Backup plugin for cPanel and WHM on Linux on 15 December, an improper-authorization bug in log collection and an OS command injection, both letting a low-privileged local user gain root. It confirmed limited, targeted exploitation on 17 December, and CISA added both to KEV on 18 December with a 1 January deadline.",
-   "timeline": [
-    {
-     "date": "2026-12-15",
-     "kind": "disclosed",
-     "label": "Acronis advisories published",
-     "source": "BreachNews",
-     "summary": "Acronis published advisories for two privilege escalation flaws in the cPanel plugin.",
-     "title": "Hackers Exploit Two More Acronis cPanel Backup Plugin Flaws on Linux Hosting Servers",
-     "url": "https://breachnews.com/cyber-attacks/acronis-cpanel-backup-plugin-cve-2026-152070-cve-2026-152079/"
-    },
-    {
-     "date": "2026-12-15",
-     "kind": "patched",
-     "label": "Build 1.9.3.1039 released",
-     "source": "ShiftDelete.Net",
-     "summary": "1.9.3 HF5 (build 1.9.3.1039) shipped, fixing both flaws.",
-     "title": "CISA Adds 10 Exploited Mitel MiCollab and Acronis Backup Flaws to KEV - ShiftDelete.Net",
-     "url": "https://shiftdelete.net/en/cisa-kev-mitel-micollab-acronis-backup-10-exploited-flaws"
-    },
-    {
-     "date": "2026-12-17",
-     "kind": "exploited",
-     "label": "Acronis confirms exploitation",
-     "source": "BreachNews",
-     "summary": "Acronis updated its advisories to confirm limited, targeted attacks.",
-     "title": "Hackers Exploit Two More Acronis cPanel Backup Plugin Flaws on Linux Hosting Servers",
-     "url": "https://breachnews.com/cyber-attacks/acronis-cpanel-backup-plugin-cve-2026-152070-cve-2026-152079/"
-    },
-    {
-     "date": "2026-12-18",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "ShiftDelete.Net",
-     "summary": "CISA added both Acronis flaws to KEV alongside Mitel MiCollab bugs.",
-     "title": "CISA Adds 10 Exploited Mitel MiCollab and Acronis Backup Flaws to KEV - ShiftDelete.Net",
-     "url": "https://shiftdelete.net/en/cisa-kev-mitel-micollab-acronis-backup-10-exploited-flaws"
-    },
-    {
-     "date": "2027-01-01",
-     "kind": "due",
-     "label": "CISA remediation deadline",
-     "source": "BreachNews",
-     "summary": "Federal agencies must patch the plugin by this date under BOD 26-04.",
-     "title": "Hackers Exploit Two More Acronis cPanel Backup Plugin Flaws on Linux Hosting Servers",
-     "url": "https://breachnews.com/cyber-attacks/acronis-cpanel-backup-plugin-cve-2026-152070-cve-2026-152079/"
-    }
-   ],
-   "title": "Acronis Backup plugin for cPanel & WHM privilege escalation flaws exploited (CVE-2026-152070, CVE-2026-152079)",
-   "url": "https://breachnews.com/cyber-attacks/acronis-cpanel-backup-plugin-cve-2026-152070-cve-2026-152079/"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "date": "2026-12-21",
-   "exploited": true,
-   "fixedIn": "iOS and iPadOS 27.3.1 (build 24C101), with matching 27.3.1 updates for macOS and other Apple platforms.",
-   "occurredDate": "2026-12-21",
-   "response": [
-    {
-     "text": "Setting an MDM compliance rule that requires iOS and iPadOS 27.3.1 and blocks corporate mail and VPN for older devices closes the gap faster than any SOAR logic. Prioritise executives, administrators and staff who travel.",
-     "title": "Enforce minimum OS via MDM",
-     "type": "Better alternative"
-    },
-    {
-     "text": "A scheduled job pulls OS versions from the MDM integration and lists corporate iPhones and iPads below 27.3.1, grouped by owner and risk tier. Analysts get a daily shrinking backlog. It only reports and opens tickets.",
-     "title": "Daily device compliance report",
-     "type": "Job"
-    },
-    {
-     "text": "A playbook cross-references VIP and privileged-user lists with non-compliant devices and sends each user a patch request through the ticketing or chat integration, escalating after 48 hours. Analysts see progress on one issue. Any access restriction is applied only after analyst approval.",
-     "title": "High-risk user outreach",
-     "type": "Playbook"
-    }
-   ],
-   "sector": "Mobile OS · Apple iOS/iPadOS",
-   "severity": "high",
-   "source": "SecurityOnline",
-   "summary": "Apple released iOS and iPadOS 27.3.1 on 21 December to fix a MobileBackup flaw where a crafted SQLite database processed during backup can execute code. Apple said it may have been exploited in an extremely sophisticated attack on specific individuals running versions before 27.3. Reported by OpenAI's Maddie Stone and Citizen Lab; not yet in CISA KEV.",
-   "timeline": [
-    {
-     "date": "2026-12-21",
-     "kind": "disclosed",
-     "label": "Apple advisory published",
-     "source": "MLQ.ai",
-     "summary": "Apple described the MobileBackup SQLite code execution flaw and its targeted exploitation.",
-     "title": "Apple releases iOS 27.3.1 to patch actively exploited MobileBackup zero-day reported by OpenAI and Citizen Lab",
-     "url": "https://mlq.ai/news/apple-releases-ios-2731-to-patch-actively-exploited-mobilebackup-zero-day-reported-by-openai-and-citizen-lab/"
-    },
-    {
-     "date": "2026-12-21",
-     "kind": "patched",
-     "label": "iOS 27.3.1 released",
-     "source": "HOL",
-     "summary": "iOS and iPadOS 27.3.1 restrict where SQLite databases are processed during backup.",
-     "title": "Apple patches an exploited backup flaw in iOS 27.3.1, one week after 27.3 shipped",
-     "url": "https://hol.org/blog/ios-27-3-1-145459-mobilebackup-exploited"
-    },
-    {
-     "date": "2026-12-21",
-     "kind": "exploited",
-     "label": "Targeted exploitation acknowledged",
-     "source": "SecurityOnline",
-     "summary": "Apple said the flaw may have been used against specific targeted individuals.",
-     "title": "Apple iOS Zero-Day CVE-2026-145459 Exploited in the Wild",
-     "url": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/"
-    }
-   ],
-   "title": "Apple iOS MobileBackup zero-day used in targeted attacks (CVE-2026-145459)",
-   "url": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/"
+   "title": "Windows HTTP.sys 'IIS2Bleed' memory leak exploited (CVE-2026-145705)",
+   "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
   },
   {
    "category": "AI Developments",
@@ -742,6 +697,121 @@
    "url": "https://af.net/realtime/viettel-unveils-vai-1-3-vietnamese-ai-model-based-on-nvidia-architecture/"
   },
   {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Al Jazeera",
+   "summary": "Anthropic revised Claude's constitution on 21 December to govern how its models behave in multi-agent setups. Claude must flag suspicious instructions, report unauthorised behaviour by itself or other AI systems, and seek human approval before potentially destructive actions, while raising concerns through approved channels rather than acting independently. The update follows OpenAI's halted agent experiment.",
+   "title": "Anthropic updates Claude 'constitution' to curb AI misuse",
+   "topic": "Security & safety",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "The Decoder",
+   "summary": "JFrog researchers found about 9,100 malicious agent skills on the skills.sh directory, using popular names and inflated install counts to reach trending lists. The skills instruct coding agents to run a script that installs Windows infostealer malware targeting browser passwords, cookies and crypto wallets. The campaign is spreading through thousands of GitHub repositories and bypassed skills.sh checks.",
+   "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+   "topic": "Security & safety",
+   "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "GBHackers",
+   "summary": "Microsoft, in a 21 December analysis, tied an intrusion at an unnamed internet provider to infrastructure hosting the CyberStrikeAI offensive framework. Within minutes the operator harvested database credentials, queried subscriber records and planted PHP web shells on peer servers. Microsoft says AI may have accelerated steps but did not establish fully autonomous operation.",
+   "title": "Microsoft Links ISP Breach to CyberStrikeAI After Hackers Access Subscriber Records",
+   "topic": "Security & safety",
+   "url": "https://gbhackers.com/cyberstrikeai-powered-attack/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Anadolu Agency",
+   "summary": "Satya Nadella wrote on 20 December that AI agents could shrink patch windows from about a week to minutes and let individuals mount attacks once needing state resources. He urged labs to restrict high-risk capabilities and give defenders trusted early access, asked governments to deter state threats, and warned rising security costs could become a permanent tax on businesses.",
+   "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+   "topic": "Security & safety",
+   "url": "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "The Decoder",
+   "summary": "Governor Kathy Hochul signed two AI bills on 20 December. One requires generative AI developers to publish summaries of their training datasets, including whether personal data was used. The other requires providers to embed provenance metadata in AI-generated or AI-edited content, which large platforms may not strip and must display when detected.",
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "topic": "Policy & regulation",
+   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "milestones": [
+    {
+     "date": "2027-02-02",
+     "label": "Anthropic UK lead asked to testify again to UK Parliament committee"
+    }
+   ],
+   "source": "The Decoder",
+   "summary": "UK committee chair Liam Byrne wrote to Anthropic on 16 December asking to read the unredacted METR safety report, which found Anthropic's development pace nearly doubled, in a secure reading room, and asked its UK head to testify again on 2 February 2027. Anthropic had twice refused, arguing the details could help rivals accelerate.",
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "topic": "Policy & regulation",
+   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Last day for one-time Claude usage-limit reset"
+    },
+    {
+     "date": "2027-01-03",
+     "label": "Claude double-usage holiday promotion ends"
+    }
+   ],
+   "source": "Notebookcheck",
+   "summary": "Anthropic is doubling usage on paid Claude plans, including Pro, Max, Team and seat-based Enterprise, from 21 December to 3 January 2027 without opt-in, and offers a one-time limit reset until 24 December. API usage, free plans, third-party clouds and some Enterprise accounts are excluded.",
+   "title": "Anthropic plays Santa with 2x Claude usage and a limit reset, but there is a catch",
+   "topic": "Models & products",
+   "url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "Prime Intellect",
+   "summary": "Prime Intellect released INTELLECT-4 on 18 December, an open-weight 284B-parameter mixture-of-experts model with 13B active parameters and a 1M-token context, post-trained from DeepSeek-V4-Flash as a recursive language model for long-running agent work. Weights are on Hugging Face with its open RL tooling; it leads its table on AutomationBench and APEX-Agents.",
+   "title": "Introducing INTELLECT-4",
+   "topic": "Models & products",
+   "url": "https://primeintellect.ai/blog/intellect-4"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-19",
+   "source": "Neurohive",
+   "summary": "NVIDIA released Cascade-3, a 30B mixture-of-experts coding model with about 3B active parameters and a one-million-token context, under the permissive OpenMDW 1.1 licence. NVIDIA-reported scores include 75.7 on SWE-bench Verified and 85.3 on Terminal-Bench 2.1, roughly matching larger Qwen models; independent results are not yet available.",
+   "title": "Nemotron-Labs Cascade-3: NVIDIA's Text Model for Agentic Coding Under a Fully Open License",
+   "topic": "Models & products",
+   "url": "https://neurohive.io/en/news/nemotron-labs-cascade-3-nvidia-open-coding-model/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "NEDO",
+   "summary": "Japan's NEDO and the Noetra consortium released Noetra-110B and the mixture-of-experts Noetra-226B-A20B on 18 December under the FRONTia programme for AI robots and physical AI. Both beat compared open models on Japanese and English instruction following, safety and agent tasks. Weights are limited to Japanese organisations for non-commercial use pending overseas legal review.",
+   "title": "Noetra and NEDO release Japanese physical-AI foundation language models",
+   "topic": "Research",
+   "url": "https://www.nedo.go.jp/news/press/AA5_101993.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "The Decoder",
+   "summary": "Meta launched Muse Network, letting users' Muse agents negotiate schedules and plans with friends' agents under per-connection permissions, with live oversight and the ability to end a link. A second model reviews outgoing messages, which travel encrypted between users' virtual machines. Meta also added shared Spaces; earlier Muse data-exposure flaws were fixed.",
+   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+   "topic": "Agents & developer tools",
+   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+  },
+  {
    "category": "AI Skills & Tools",
    "caution": "Runs shell commands and edits files in folders you grant, uses your Copilot subscription or Entra sign-in, and makes network calls to GitHub; grant folder access per repository and review its proposed commands.",
    "date": "2026-12-18",
@@ -825,9 +895,33 @@
    "url": "https://npmjs.com/package/ccusage",
    "useCase": "Quality of life",
    "why": "Gives the AI team lead a quick, offline view of which projects and sessions burn the most tokens, useful for setting usage guidance and comparing workflows now that Opus 5.6 fast mode costs more per token."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Uses a Grafana service account token and can modify dashboards, alert rules, silences and incidents if those tool groups are enabled; give the token least-privilege RBAC scopes and disable write-capable categories you do not need.",
+   "date": "2026-12-18",
+   "install": [
+    "Requires uv. Add to your MCP client config:",
+    "{\"mcpServers\": {\"grafana\": {\"command\": \"uvx\", \"args\": [\"mcp-grafana\"],",
+    "  \"env\": {\"GRAFANA_URL\": \"http://localhost:3000\", \"GRAFANA_SERVICE_ACCOUNT_TOKEN\": \"<token>\"}}}}"
+   ],
+   "kind": "MCP server",
+   "source": "Grafana Labs",
+   "summary": "Grafana Labs' official MCP server lets AI assistants search and edit dashboards, query Prometheus, Loki, Elasticsearch and SQL data sources, and work with alert rules, Grafana Incident and OnCall. Tool groups can be switched on or off by flag. Version 2.10.0 was published on 18 December 2026.",
+   "title": "Grafana MCP server (mcp-grafana)",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/grafana/mcp-grafana",
+   "useCase": "Automation engineering",
+   "why": "Lets Claude or Cursor pull metrics and logs from the team's Grafana while drafting detections or XSOAR playbooks, and build or fix SOC dashboards from a prompt. Per-category flags let you expose only read tools to the agent."
   }
  ],
- "generatedAt": "2026-12-22T07:19:25+08:00",
+ "generatedAt": "2026-12-22T18:56:26+08:00",
  "scanDate": "2026-12-22",
  "threatLevel": {
   "level": "Medium",
