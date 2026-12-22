@@ -1,0 +1,717 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+    }
+   ],
+   "region": "Malaysia",
+   "sector": "National security · threat level",
+   "severity": "critical",
+   "source": "Scoop",
+   "summary": "In a joint statement on 22 December, MCMC and NACSA confirmed the National Cyber Threat Level moves from Moderate to the next tier on 24 December as a precaution, following the National Security Council's 18 December decision. They cite AI misuse speeding up attacks, say the situation is under control, and urge households, firms and NCII operators to tighten defences.",
+   "title": "Malaysia's cyber threat level to rise to 'Alert' on Dec 24 as MCMC, NACSA urge vigilance",
+   "url": "https://www.scoop.my/news/306138/malaysias-cyber-threat-level-to-rise-to-alert-on-dec-24-as-mcmc-nacsa-urge-vigilance/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+    }
+   ],
+   "region": "Malaysia",
+   "sector": "Financial markets · central bank",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "On 22 December Bursa Malaysia redirected its main corporate site to a separate portal that still carries market data and announcements, while Bank Negara limited some pages and online services as extra security controls went in. The Securities Commission site ran normally. BNM repeated that possible digital service disruptions do not signal concern over deposit safety.",
+   "title": "Bursa, BNM websites restrict access as cyber threat level set to rise",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/22/bursa-bnm-websites-restrict-access-as-cyber-threat-level-set-to-rise/248127"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+    }
+   ],
+   "region": "Malaysia",
+   "sector": "Banking · payments",
+   "severity": "high",
+   "source": "The Rakyat Post",
+   "summary": "PayNet and banking associations have temporarily capped DuitNow Transfer, DuitNow QR and Instant Transfer at RM10,000 per transaction, with larger sums routed through IBG or RENTAS. Standard Chartered's mobile app remained largely down after services were suspended on 17 December. Bank Negara says deposits are safe and the disruptions do not mean any bank was breached.",
+   "title": "Banks Cap DuitNow At RM10,000 Amid App Glitches, Urge No Cash Panic",
+   "url": "https://www.therakyatpost.com/news/2026/12/22/banks-cap-duitnow-at-rm10000-amid-app-glitches-urge-no-cash-panic/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "region": "Malaysia",
+   "sector": "National security · diplomacy",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "Ukraine's ambassador offered government-level cybersecurity cooperation, proposing an agreement between Ukraine's cyber agency and NACSA, after Anwar said some attacks on Malaysia appeared to originate from Ukraine. Kyiv sent a note seeking clarification and argued attackers routinely route operations through compromised servers in third countries. The idea may be raised at a bilateral commission meeting in February 2027.",
+   "title": "Ukraine eyes cyber tie-up",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/22/ukraine-eyes-cyber-tie-up"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-18",
+   "region": "Malaysia",
+   "sector": "Business banking · fraud",
+   "severity": "medium",
+   "source": "Free Malaysia Today (Bernama)",
+   "summary": "Perak police are investigating under the Computer Crimes Act after an Ipoh accountant found on 18 December that three company bank accounts she managed had been drained of about RM1.63 million through 19 transfers to 16 third-party accounts. Police urged firms to use MFA, dual approval for payments, daily limits and dedicated banking computers.",
+   "title": "RM1.63mil lost after 3 company accounts allegedly hacked",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/rm1-63mil-lost-after-3-company-accounts-allegedly-hacked"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "region": "Australia",
+   "sector": "Government · retail · banking",
+   "severity": "critical",
+   "source": "Free Malaysia Today (AFP)",
+   "summary": "More than 90 Australian organisations were hit in December, including Woolworths, National Australia Bank, Bunnings and Monash IVF, and Home Affairs reported its own cyber incident on 20 December. Interior Minister Tony Burke warned on 22 December that stolen data could fuel a second wave, including AI-voice impersonation of help desks; Albanese convened state leaders the same day.",
+   "title": "Australia warns second wave of cyberattacks could be coming",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/australia-warns-second-wave-of-cyberattacks-could-be-coming"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-04",
+   "region": "Japan",
+   "sector": "Insurance · third-party provider",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Sompo Japan Insurance said up to 27.57 million customer records may have been exposed through servers of survey vendor Scala Communications, breached on 4 December. About 11.6 million records include names, contacts, birth dates and policy numbers, plus 960,000 free-text survey answers that may hold health details. Sompo says its own systems were not compromised.",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-19",
+   "region": "Australia",
+   "sector": "IT distribution · Microsoft CSP",
+   "severity": "high",
+   "source": "BleepingComputer",
+   "summary": "Distributor Dicker Data said attackers with stolen credentials accessed its Microsoft Cloud Solution Provider management environment on 19-20 December, targeting 62 customer tenancies of 53 partners. They bypassed MFA with Temporary Access Passes, created admin accounts and reset passwords. No data theft is confirmed yet; partners are told to hunt for rogue admins and app registrations.",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-21",
+   "region": "United States",
+   "sector": "Healthcare · hospital network",
+   "severity": "high",
+   "source": "News 6 ClickOrlando",
+   "summary": "Florida hospital operator Orlando Health disclosed a 'cyber event' early on 21 December that knocked out phone lines, the patient portal and several electronic systems, forcing staff onto paper charting. More than 40 hours later it had not named the cause, said whether patient data was exposed, or given a restoration timeline. Care and appointments are continuing.",
+   "title": "Orlando Health cyber event disrupts phones, electronic systems; cause remains unknown",
+   "url": "https://www.clickorlando.com/news/local/2026/12/22/orlando-health-cyber-event-disrupts-phones-electronic-systems-cause-remains-unknown/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-11-27",
+   "region": "United States",
+   "sector": "Retail · e-commerce payments",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "Guitar Center told regulators that card data for 4,372,397 customers was stolen after attackers breached its e-commerce system on 27 November. They abused an API key in a legacy cloud app, exploited a public legacy server, and stole the key protecting card numbers. CVVs were not taken and many cards had expired; no group has claimed it.",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "region": "Switzerland",
+   "sector": "Food & consumer goods · identity directory",
+   "severity": "high",
+   "source": "BleepingComputer",
+   "summary": "Have I Been Pwned added more than 1 million unique email addresses with names, job titles, phones and locations from a Nestlé breach the company has confirmed. Two extortion groups, Emperador and The Cabal, leaked overlapping samples apparently taken from Nestlé's Microsoft Entra ID directory; Emperador demanded US$80 million. Nestlé says operations were unaffected.",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-22",
+   "sector": "Cabinet · royal consent",
+   "severity": "critical",
+   "source": "Free Malaysia Today",
+   "summary": "Anwar said on 22 December that further Cabinet decisions are on hold until Barisan Nasional ministers and deputies submit resignation letters, as the Agong asked him to wait because some are willing to stay. Zahid insists all BN and Umno office holders resigned en bloc. Anwar claims 126 of 218 sitting MPs back his government.",
+   "title": "Anwar to defer decisions on Cabinet until resignation letters received",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/anwar-to-defer-decisions-on-cabinet-until-resignation-letters-received"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-22",
+   "sector": "Cabinet · reshuffle",
+   "severity": "critical",
+   "source": "SAYS",
+   "summary": "Johan Mahmood Merican was sworn in as Finance Minister and Amirudin Shari as a minister in the Prime Minister's Department before Sultan Ibrahim on 22 December. Umno vice-president Khaled Nordin, named deputy prime minister, did not attend after Umno's supreme council decided on 21 December to reject all government posts. Anwar has moved to the Home Ministry.",
+   "title": "Johan & Amirudin Sworn In As Ministers, Khaled Nordin Absent From Ceremony",
+   "url": "https://says.com/my/news/johan-amirudin-sworn-in-ministers-khaled-nordin-absent"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-22",
+   "sector": "Federal government · Parliament",
+   "severity": "critical",
+   "source": "Media Selangor",
+   "summary": "Anwar Ibrahim said on 22 December that Parliament will not be dissolved early and the unity government will serve its full term, claiming support from 126 of 218 sitting MPs after Barisan Nasional's exit. He said stability allows reforms such as PuTERA35 and tougher action on corruption, drugs and financial crime. The next general election is due by early 2028.",
+   "title": "PM: Unity Government will serve its full five-year term",
+   "url": "https://mediaselangor.com/en/2026/12/414208"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-21",
+   "sector": "Elections · opposition",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Perikatan Nasional chairman Ahmad Samsuri Mokhtar on 21 December called for Parliament's dissolution so voters can give a fresh mandate after BN withdrew its 30 MPs. GPS urged Anwar to fill vacant ministries quickly and said the government would not fall. With four seats vacant, a simple majority in the Dewan Rakyat is 110 of 218 sitting MPs.",
+   "title": "Perikatan pushes for snap GE16 after BN exit",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/21/perikatan-pushes-for-snap-ge16-after-bn-exit/247985"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-16",
+   "occurredDate": "2026-12-16",
+   "sector": "Courts · MACC powers",
+   "severity": "high",
+   "source": "MalaysiaNow",
+   "summary": "The Kuala Lumpur High Court ruled on 16 December that MACC breached Article 5(3) of the Federal Constitution by denying activist Ratu Naga access to a lawyer after her February 2024 arrest, finding she was under constructive arrest. It is described as the first ruling on MACC's practice of withholding counsel from arrested persons.",
+   "title": "In landmark decision, court declares MACC breached constitution by denying Ratu Naga access to lawyer",
+   "url": "https://www.malaysianow.com/news/2026/12/16/in-landmark-decision-court-declares-macc-broke-constitution-by-denying-ratu-naga-access-to-lawyer"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-18",
+   "occurredDate": "2026-10-30",
+   "sector": "MACC · public procurement",
+   "severity": "high",
+   "source": "Media Selangor (Bernama)",
+   "summary": "MACC is investigating suspected cartel collusion in 213 Education Ministry school cooked-food contracts worth about RM1.32 billion. The probe began on 30 October after an opposition MP's complaint; 20 witnesses including ministry officials and bidders have given statements, and possible Competition Act 2010 offences are being examined with the Public Accounts Committee.",
+   "title": "MACC probes alleged cartel in RM1.32b school meal contracts",
+   "url": "https://mediaselangor.com/en/2026/12/413409"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-16",
+   "sector": "Government directive · online safety",
+   "severity": "medium",
+   "source": "The Sun",
+   "summary": "After the 16 December Cabinet meeting, Communications Minister Fahmi Fadzil said MCMC will audit social media platforms for compliance with the Child Protection Code and Online Safety Act risk rules before the under-16 ban starts in January 2027. MyKad will serve as the age reference, not an identity check, and platforms are reviewing MCMC feedback on personal-data safeguards.",
+   "title": "MCMC to audit social media platforms ahead of under-16 access ban",
+   "url": "https://thesun.my/news/mcmc-to-audit-social-media-platforms-ahead-of-under-16-access-ban/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "cvss": 9.3,
+   "date": "2026-12-22",
+   "exploited": true,
+   "fixedIn": "ServiceNow has patched hosted instances; self-hosted customers should apply the fixed Zurich, Australia and Brazil patch builds listed in KB3241765.",
+   "kevAdded": "2026-12-22",
+   "kevDue": "2026-12-25",
+   "milestones": [
+    {
+     "date": "2026-12-25",
+     "label": "CISA deadline to fix ServiceNow CVE-2026-138442"
+    }
+   ],
+   "occurredDate": "2026-12-16",
+   "response": [
+    {
+     "text": "Check each self-hosted ServiceNow instance's build against the fixed patch list in KB3241765 and confirm hosted instances show the vendor update. This is faster and more reliable than building detection for an unauthenticated sandbox escape. Track any instance that cannot be patched before 25 December as an exception with an owner.",
+     "title": "Confirm patch build first",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls recent ServiceNow system, transaction and script-execution logs from the SIEM, flags unauthenticated requests that triggered server-side script activity, and lists new admin users or scheduled jobs. Analysts get one incident with a timeline per instance. Any account disablement or integration-credential rotation waits for analyst approval because ServiceNow often runs the SOC's own ticketing.",
+     "title": "ServiceNow compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Our ServiceNow instance may be affected by CVE-2026-138442, an unauthenticated sandbox escape allowing code execution. List the integration credentials, MID Server accounts, OAuth apps, API keys and XSOAR instance settings typically stored in or reachable from ServiceNow, rank them by privilege and blast radius, and produce a rotation and verification checklist with owners and evidence to collect.",
+     "text": "Use the team's approved assistant to list every integration whose credentials live in or pass through ServiceNow. Analysts get a rotation checklist ordered by privilege. Review the list with the platform owner before rotating anything.",
+     "title": "Rotate ServiceNow-linked secrets",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "ITSM / workflow platform · ServiceNow",
+   "severity": "critical",
+   "source": "CISA",
+   "summary": "An unsafe-reflection flaw lets an unauthenticated attacker escape ServiceNow's script sandbox and run code on an instance. ServiceNow published advisory KB3241765 on 16 December and said it saw limited exploitation before remediation; CISA added it to KEV on 22 December with a 25 December deadline. Two companion flaws (CVE-2026-133518, CVE-2026-129922) were fixed together.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "kind": "disclosed",
+     "label": "ServiceNow advisory KB3241765",
+     "source": "Cloud Security Alliance",
+     "summary": "ServiceNow first published its advisory for the sandbox escape.",
+     "title": "ServiceNow CVE-2026-138442: Vendor-Reported Exploitation, Conflicting Signals",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-servicenow-cve-2026-138442-sandbox-escape/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Vendor reports limited exploitation",
+     "source": "Cloud Security Alliance",
+     "summary": "The CVE record said ServiceNow detected limited exploitation before remediation.",
+     "title": "ServiceNow CVE-2026-138442: Vendor-Reported Exploitation, Conflicting Signals",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-servicenow-cve-2026-138442-sandbox-escape/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "reported",
+     "label": "Patched releases detailed",
+     "source": "The Hacker News",
+     "summary": "Coverage listed fixed Zurich, Australia and Brazil patch builds and CVSS 9.3.",
+     "title": "Critical ServiceNow AI Platform Bug",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the flaw as exploited in the wild.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies must mitigate or stop using affected instances.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "ServiceNow AI Platform unauthenticated sandbox escape RCE (CVE-2026-138442)",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "cvss": 9.2,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "ESG firmware 9.4.0.033, or patch BNSF-40690 for 9.2.x-9.4.x; firmware 9.1.x and older must upgrade to 9.4.0.033.",
+   "kevAdded": "2026-12-17",
+   "kevDue": "2026-12-20",
+   "occurredDate": "2026-12-16",
+   "response": [
+    {
+     "text": "Limit the ESG web interface to trusted management networks with an NGFW rule while patching is verified. This removes the unauthenticated attack path immediately and needs no automation. Keep the rule after patching as standing hardening.",
+     "title": "Restrict ESG admin interface",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook queries ESG syslog in the SIEM for gaps in log sequence, unexpected processes or scheduled tasks, and outbound connections from the appliance since November. Analysts get a per-appliance verdict with evidence. If compromise indicators appear, opening a Barracuda support case and isolating the appliance require analyst approval, since patching does not remove attacker changes.",
+     "title": "ESG compromise hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job compares each ESG's reported firmware against 9.4.0.033 or patch BNSF-40690 using the asset inventory and raises a ticket for any non-compliant appliance. The SOC sees remaining exposure daily. Appliances on 9.1.x are flagged for upgrade because they receive no patch.",
+     "title": "Firmware compliance check",
+     "type": "Job"
+    }
+   ],
+   "sector": "Email security gateway · Barracuda ESG",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "An unauthenticated command injection in the ESG web interface gave attackers root on a limited number of appliances, where they deleted log entries and planted persistence files. Barracuda confirmed the flaw on 11 December and shipped a fix about five days later; CISA added it to KEV on 17 December with forensic triage required. It is the third exploited ESG flaw since November.",
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "kind": "event",
+     "label": "Barracuda confirms the flaw",
+     "source": "SecurityWeek",
+     "summary": "Barracuda confirmed the command injection vulnerability internally.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "patched",
+     "label": "Fix released and disclosed",
+     "source": "SecurityWeek",
+     "summary": "Barracuda pushed the fix to auto-updating appliances and disclosed attacks.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "BleepingComputer",
+     "summary": "CISA listed the flaw and ordered federal agencies to patch by Sunday.",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "url": "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "exploited",
+     "label": "Root access and log wiping reported",
+     "source": "BleepingComputer",
+     "summary": "Reports detailed root compromise, deleted logs and persistence files; Mandiant reported it.",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "url": "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal deadline to patch and complete forensic triage passed.",
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    }
+   ],
+   "title": "Barracuda Email Security Gateway unauthenticated command injection zero-day (CVE-2026-151754)",
+   "url": "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "cvss": 9.5,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "Apply the fix in Ping Identity's support-portal advisory; affected self-hosted versions run from 7.0.0 through 8.1.1, and exposure requires self-service registration enabled in the top-level realm.",
+   "kevAdded": "2026-12-17",
+   "kevDue": "2026-12-20",
+   "response": [
+    {
+     "text": "Turn off self-service registration in the PingAM top-level realm, or move it to a sub-realm, until the vendor fix is applied. This closes the reported attack path with a configuration change. Confirm with the IAM team that no production journey depends on it.",
+     "title": "Disable top-level self-registration",
+     "type": "Better alternative"
+    },
+    {
+     "text": "An automation queries PingAM audit logs in the SIEM for accounts created through self-registration since November whose usernames resemble admin, service or reserved names. Analysts get a list with creation source IP and later privileged actions. Disabling any account requires analyst approval and IAM sign-off.",
+     "title": "Hunt suspicious new identities",
+     "type": "Automation"
+    },
+    {
+     "text": "For confirmed suspicious registrations, a playbook revokes the user's sessions and tokens through the IdP integration, opens an IAM ticket to rotate signing keys and client secrets, and checks downstream apps for access by that identity. Analysts get a containment record. Each revocation step pauses for approval.",
+     "title": "Session and key rotation",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "Identity provider · Ping Identity PingAM",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "Self-hosted PingAM installations that expose self-service registration in the top-level realm let an attacker register a username matching a reserved identity and gain temporary elevated access. CISA added the flaw to KEV on 17 December with a 20 December federal deadline, and the Dutch NCSC issued an advisory on 18 December. Versions 7.0.0 through 8.1.1 are affected.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityWeek",
+     "summary": "CISA said the flaw has been exploited in the wild.",
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "event",
+     "label": "Dutch NCSC advisory issued",
+     "source": "NCSC-NL via DefconLevel",
+     "summary": "The Netherlands' NCSC published an advisory rating the issue medium likelihood, high impact.",
+     "title": "NCSC-2026-0589 Vulnerability remediated in Ping Identity PingAM",
+     "url": "https://www.defconlevel.com/alert/2026-12-18-ncsc-2026-0589-1-00-m-h-vulnerability-remediated-in-ping-identity-pingam"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "reported",
+     "label": "Exploitation coverage published",
+     "source": "SecurityWeek",
+     "summary": "SecurityWeek detailed affected versions and the reserved-identity registration trick.",
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal civilian agencies had to remediate by this date.",
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
+    }
+   ],
+   "title": "Ping Identity PingAM self-service registration privilege escalation (CVE-2026-133146)",
+   "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "date": "2026-12-22",
+   "exploited": true,
+   "fixedIn": "iOS 27.3.1 and iPadOS 27.3.1.",
+   "kevAdded": "2026-12-22",
+   "kevDue": "2026-12-25",
+   "milestones": [
+    {
+     "date": "2026-12-25",
+     "label": "CISA deadline to fix Apple CVE-2026-145459"
+    }
+   ],
+   "response": [
+    {
+     "text": "Set an MDM minimum OS version of 27.3.1 and use conditional access to block corporate mail and apps on older devices. This protects the whole fleet faster than any detection. Prioritise executives, finance and SOC staff who are likelier spyware targets.",
+     "title": "Enforce iOS 27.3.1 via MDM",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job pulls device OS versions from the MDM integration and opens tickets for corporate iPhones and iPads below 27.3.1, grouped by owner. The SOC sees patch progress daily until the gap closes. Devices still unpatched after a set grace period are escalated to the user's manager.",
+     "title": "Daily iOS compliance report",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 150-word advisory for senior executives and SOC staff explaining that Apple fixed an actively exploited iPhone flaw (CVE-2026-145459) in iOS 27.3.1 that may have been used in targeted spyware attacks. Tell them how to update now, when to consider Lockdown Mode, and whom to contact if their phone behaves oddly. Plain language, no jargon.",
+     "text": "Use the approved assistant to draft a short advisory for high-risk staff on updating and on Lockdown Mode. Analysts get a ready message in plain language. Review it before sending so it matches company mobile policy.",
+     "title": "High-risk user advisory",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Mobile OS · Apple iOS/iPadOS",
+   "severity": "high",
+   "source": "CyberScoop",
+   "summary": "A SQL injection flaw in MobileBackup lets a crafted SQLite database processed during backup run arbitrary code. Apple said it may have been exploited in an extremely sophisticated attack on specific individuals; Citizen Lab co-reported it, suggesting mercenary spyware. Apple fixed it in iOS 27.3.1, and CISA added it to KEV on 22 December with a 25 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "kind": "patched",
+     "label": "iOS 27.3.1 fix reported",
+     "source": "CyberScoop",
+     "summary": "Apple's fix in iOS 27.3.1 was reported alongside two other patched flaws.",
+     "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+     "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the MobileBackup flaw as exploited in the wild.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies must update affected iPhones and iPads by this date.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Apple iOS and iPadOS MobileBackup zero-day exploited in targeted attacks (CVE-2026-145459)",
+   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "The Decoder",
+   "summary": "Internal Anthropic figures reported on 22 December say AI agents now do about half of the company's research work and code output per person has risen roughly 150-fold. Citing the Financial Times, the report says Anthropic expects meaningful recursive self-improvement as early as mid-2027 and is slowing its next major training run in response.",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "topic": "Research",
+   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Unite.AI",
+   "summary": "OpenAI now requires an approved safety case covering alignment, containment and monitoring before any research job that uses inference can run, enforced by an internal Control Room system. It published a redacted case for an unreleased model, IM2, and said Control Room paused model output at least 41 times between September and November.",
+   "title": "OpenAI Requires Safety Cases for All Research Jobs Using Inference",
+   "topic": "Security & safety",
+   "url": "https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Let's Data Science",
+   "summary": "Google DeepMind described a mostly deterministic oversight agent that vets AI agent actions before they execute, alongside a prompt-injection defence white paper published 21 December. Google reports four times fewer successful attacks than an AI-only monitor in its tests and is rolling it out in Antigravity and Gemini app code execution; independent figures on false positives are not yet public.",
+   "title": "Google DeepMind Details Security Oversight Agent for AI Agents",
+   "topic": "Security & safety",
+   "url": "https://letsdatascience.com/news/google-deepmind-details-security-oversight-agent-for-ai-agen-4c57f695"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Nextgov/FCW",
+   "summary": "A White House task force memo sent to agency heads on 22 December says existing consumer-protection and federal laws already cover AI harms and tells agencies to enforce them rather than write burdensome new rules. It names four risk areas: harms to children, fraud, cyberattacks on critical infrastructure, and national security threats.",
+   "title": "White House tells agencies to enforce existing laws on AI",
+   "topic": "Policy & regulation",
+   "url": "https://nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "CNBC",
+   "summary": "The US House unanimously passed the Senate's three-bill AI chip export control package on 21 December, sending it to President Trump. The bills tighten controls on advanced chips and chipmaking tools to China after Nvidia smuggling hearings; China's Commerce Ministry has threatened countermeasures. The rules could also affect AI data-centre builds in Malaysia.",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "topic": "Policy & regulation",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Reuters (via AOL)",
+   "summary": "Reuters reported on 22 December that ByteDance, Alibaba and Tencent have committed to buy more than 2 million Intel Crescent Island AI chips, potentially worth over US$20 billion, though no firm orders exist yet. Intel is pitching them as a replacement for suspended Nvidia shipments, with mass production expected in the second quarter of 2027.",
+   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "topic": "Industry & business",
+   "url": "https://www.aol.com/articles/exclusive-intel-wins-major-china-063206000.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "U.S. News (Reuters)",
+   "summary": "S&P Global cut Nvidia's long-term credit rating to AA- from AA with a negative outlook on 22 December, citing weak internal controls and board oversight amid export-control investigations. Nvidia shares fell about 4% to 5%. S&P had placed the rating on watch in late November.",
+   "title": "S&P Downgrades Nvidia by One Notch Amid Governance Concerns, Export Scrutiny",
+   "topic": "Industry & business",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-22/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "The Decoder",
+   "summary": "Moonshot released Kimi K3.2 Flash, a low-cost model priced at US$0.30 per million input and US$1.20 per million output tokens. Artificial Analysis scores it level with Kimi K3.1 Pro, but it uses about 3.4 times as many output tokens per task. Open weights and API access are promised in the coming weeks.",
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "topic": "Models & products",
+   "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "VentureBeat",
+   "summary": "US lab Reflection AI opened its 839-billion-parameter mixture-of-experts Beam 2.0 Base model to approved enterprises on 22 December through a Trusted Access Program, letting them post-train and own custom models. Unlike the first Beam, the weights are gated rather than openly published. Reflection claims about twice the compute efficiency of its predecessor.",
+   "title": "Reflection AI opens access to Beam 2.0 Base for approved enterprises",
+   "topic": "Models & products",
+   "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "The Decoder",
+   "summary": "Anthropic's prompting guide for Claude Opus 5.6 recommends handing over larger tasks with clear success criteria such as passing tests, and letting the model choose its approach. It suggests putting rules in CLAUDE.md and setting time targets to cut wasted test runs, attaching screenshots directly, and giving API users larger token budgets for coding.",
+   "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+   "topic": "Agents & developer tools",
+   "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Free Malaysia Today (Reuters)",
+   "summary": "Reuters reports that fears of an AI slowdown and tighter US chip export curbs, now including Malaysia, are weighing on Malaysian assets. The FBM KLCI is down about 13% since August, with the heaviest losses in AI-linked developers and power suppliers. Analysts say the coalition upheaval adds downside risk to the data-centre-driven growth story.",
+   "title": "Malaysia's safe-bet status under threat from political strains, US chip curbs",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://freemalaysiatoday.com/category/business/2026/12/22/malaysia-s-safe-bet-status-under-threat-from-political-strains-us-chip-curbs"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Skills can run local tools such as CodeQL, Semgrep and shell commands and read your codebase; install only the individual plugins you need from the marketplace.",
+   "date": "2026-12-10",
+   "install": "/plugin marketplace add trailofbits/skills\n/plugin menu",
+   "kind": "Plugin",
+   "source": "Trail of Bits",
+   "summary": "A Claude Code plugin marketplace from security firm Trail of Bits with skills for security research and audits: CodeQL and Semgrep static analysis, Semgrep rule creation, variant analysis, false-positive checking, supply-chain auditing of npm, PyPI and Go dependencies, GitHub Actions agent-risk auditing and YARA rule authoring.",
+   "title": "Trail of Bits Skills",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://github.com/trailofbits/skills",
+   "useCase": "Project development",
+   "why": "The semgrep-rule-creator, yara-authoring and fp-check skills map directly to detection-as-code and alert-triage work, and supply-chain-risk-auditor fits reviewing Python dependencies in XSOAR integrations."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Runs locally through npx (Node.js 24+) with no network or file access of its own; pin the package version so updates are deliberate.",
+   "date": "2026-12-05",
+   "install": "VS Code: add to .vscode/mcp.json\n{\"servers\":{\"sequential-thinking\":{\"command\":\"npx\",\"args\":[\"-y\",\"@modelcontextprotocol/server-sequential-thinking\"]}}}",
+   "kind": "MCP server",
+   "source": "Model Context Protocol (reference servers)",
+   "summary": "Reference MCP server that gives any client a sequentialthinking tool for step-by-step problem solving: the model breaks a task into numbered thoughts, revises or branches earlier steps, and adjusts how many steps it needs. Updated in the 5 December servers release (v2.7.0), which also fixed a batch of security advisories.",
+   "title": "Sequential Thinking MCP server",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+   "useCase": "Prompting",
+   "why": "Useful for structuring complex playbook design, incident timelines and multi-step automation plans with models that otherwise jump to an answer, and simple to roll out to the AI team as a shared config."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Agents can read and, if allowed, write database data and schemas; set write permissions to ask or deny and connect with a restricted read-only database user.",
+   "date": "2026-12-08",
+   "install": "Extensions view: search DataGrip and click Install\nor Quick Open: JetBrains.datagrip-server",
+   "kind": "Extension",
+   "source": "JetBrains",
+   "summary": "Early-access VS Code extension that brings JetBrains' DataGrip database engine into the editor and exposes MCP tools so coding agents can create and test connections, browse schemas, run SQL and import or export data across 40-plus engines including PostgreSQL, SQL Server, MongoDB and Redis.",
+   "title": "DataGrip Extension for VS Code",
+   "tools": [
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://www.jetbrains.com/help/datagrip-extension/get_started_vs_code.html",
+   "useCase": "Project development",
+   "why": "Lets Copilot or Claude agents inspect lab and reporting databases behind SOC tooling directly from VS Code, with per-category allow, ask or deny permissions for schema and data access."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "MCP servers act on your Cloudflare account through OAuth or API tokens and can change WAF, DNS and Zero Trust settings; grant least-privilege tokens and require approval for write actions.",
+   "date": "2026-12-15",
+   "install": "/plugin marketplace add cloudflare/skills\n/plugin install cloudflare@cloudflare",
+   "kind": "Plugin",
+   "source": "Cloudflare",
+   "summary": "Cloudflare's official Claude Code plugin installs Cloudflare skills and registers its MCP servers, including the API server at mcp.cloudflare.com that covers the whole Cloudflare API in a small token footprint, plus docs, browser rendering and Zero Trust CASB servers. Setup guide last updated 15 December.",
+   "title": "Cloudflare Skills plugin for Claude Code",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://developers.cloudflare.com/agent-setup/claude-code/",
+   "useCase": "Automation engineering",
+   "why": "If your organisation fronts services with Cloudflare, analysts can query WAF events, DNS and Zero Trust settings or draft virtual-patch rules for a new CVE from Claude Code instead of the dashboard."
+  }
+ ],
+ "generatedAt": "2026-12-23T07:22:36+08:00",
+ "scanDate": "2026-12-23",
+ "threatLevel": {
+  "level": "Medium",
+  "previous": "Low",
+  "since": "2026-11-04",
+  "source": "NACSA",
+  "url": "https://www.thestar.com.my/news/nation/2026/11/04/nacsa-raises-level-of-cyber-security-threat-to-medium"
+ }
+}
