@@ -2,20 +2,68 @@
  "articles": [
   {
    "category": "Cyberattacks",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "milestones": [
     {
      "date": "2026-12-24",
-     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
+     "label": "Malaysia national cyber threat level rises to Alert (Waspada)"
     }
    ],
+   "occurredDate": "2026-12-23",
    "region": "Malaysia",
    "sector": "National security · threat level",
    "severity": "critical",
-   "source": "Scoop",
-   "summary": "In a joint statement on 22 December, MCMC and NACSA confirmed the National Cyber Threat Level moves from Moderate to the next tier on 24 December as a precaution, following the National Security Council's 18 December decision. They cite AI misuse speeding up attacks, say the situation is under control, and urge households, firms and NCII operators to tighten defences.",
-   "title": "Malaysia's cyber threat level to rise to 'Alert' on Dec 24 as MCMC, NACSA urge vigilance",
-   "url": "https://www.scoop.my/news/306138/malaysias-cyber-threat-level-to-rise-to-alert-on-dec-24-as-mcmc-nacsa-urge-vigilance/"
+   "source": "Malay Mail",
+   "summary": "MCMC and NACSA said on 23 December that the National Cyber Threat Level moves from Moderate to Alert on 24 December as a precaution, citing AI misuse that speeds up attacks. They urged organisations to tighten access controls, step up monitoring and test continuity plans, and asked the public to use MFA, keep offline document copies and report incidents to Cyber999.",
+   "title": "Cyber alert level up: MCMC and NACSA issue a practical checklist",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/23/cyber-alert-level-up-mcmc-and-nacsa-issue-a-practical-checklist/248164"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Alert (Waspada)"
+    }
+   ],
+   "occurredDate": "2026-12-21",
+   "region": "Malaysia",
+   "sector": "Critical infrastructure · NCII directive",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "After a special briefing for nearly 500 representatives on 21 December, NACSA ordered all NCII sector leads and entities to carry out 12 preparedness measures, including security assessments, fixing identified vulnerabilities, periodic vulnerability scans and temporarily suspending high-risk systems. Senior management must resource response teams over the year-end holidays and report incidents promptly to NACSA.",
+   "title": "NACSA Orders 12 Preparedness Measures Amid Rising Cyber Threats",
+   "url": "https://www.bernama.com/en/general/news.php?id=2650489"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-23",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Malaysia national cyber threat level rises to Alert (Waspada)"
+    }
+   ],
+   "occurredDate": "2026-12-19",
+   "region": "Malaysia",
+   "sector": "Banking · payments",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Under Bank Negara and PayNet direction, banks have capped DuitNow Transfer, DuitNow QR and instant transfers at RM10,000 per transaction since 19 December, with IBG and Rentas available for larger sums. BNM told banks to keep ATMs stocked and extend branch hours if digital services falter, and authorities dismissed claims of a 24 December banking shutdown.",
+   "title": "Malaysia's cyber threat alert: What 'Waspada' means for online banking, ATM services, and your money",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "region": "Malaysia",
+   "sector": "National security · armed forces",
+   "severity": "high",
+   "source": "CNN Indonesia",
+   "summary": "The Malaysian Armed Forces raised their cyber alert and put the Cyber Defence Operations Centre on round-the-clock monitoring ahead of the 24 December threat-level rise, coordinating with NACSA, CyberSecurity Malaysia and MCMC. The military reported nearly 200,000 attack attempts this year and 180 incidents handled between January and October, each within 24 hours.",
+   "title": "Militer Malaysia Siaga Tinggi Hadapi Ancaman Serangan Siber",
+   "url": "https://cnnindonesia.com/internasional/20261221195754-106-1441574/militer-malaysia-siaga-tinggi-hadapi-ancaman-serangan-siber"
   },
   {
    "category": "Cyberattacks",
@@ -37,34 +85,6 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-22",
-   "milestones": [
-    {
-     "date": "2026-12-24",
-     "label": "Malaysia national cyber threat level rises to Caution (Waspada)"
-    }
-   ],
-   "region": "Malaysia",
-   "sector": "Banking · payments",
-   "severity": "high",
-   "source": "The Rakyat Post",
-   "summary": "PayNet and banking associations have temporarily capped DuitNow Transfer, DuitNow QR and Instant Transfer at RM10,000 per transaction, with larger sums routed through IBG or RENTAS. Standard Chartered's mobile app remained largely down after services were suspended on 17 December. Bank Negara says deposits are safe and the disruptions do not mean any bank was breached.",
-   "title": "Banks Cap DuitNow At RM10,000 Amid App Glitches, Urge No Cash Panic",
-   "url": "https://www.therakyatpost.com/news/2026/12/22/banks-cap-duitnow-at-rm10000-amid-app-glitches-urge-no-cash-panic/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-22",
-   "region": "Malaysia",
-   "sector": "National security · diplomacy",
-   "severity": "medium",
-   "source": "The Star",
-   "summary": "Ukraine's ambassador offered government-level cybersecurity cooperation, proposing an agreement between Ukraine's cyber agency and NACSA, after Anwar said some attacks on Malaysia appeared to originate from Ukraine. Kyiv sent a note seeking clarification and argued attackers routinely route operations through compromised servers in third countries. The idea may be raised at a bilateral commission meeting in February 2027.",
-   "title": "Ukraine eyes cyber tie-up",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/22/ukraine-eyes-cyber-tie-up"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-22",
    "occurredDate": "2026-12-18",
    "region": "Malaysia",
    "sector": "Business banking · fraud",
@@ -77,13 +97,14 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-22",
-   "region": "Australia",
-   "sector": "Government · retail · banking",
+   "occurredDate": "2026-12-17",
+   "region": "United States",
+   "sector": "Cloud IT service management · third-party access",
    "severity": "critical",
-   "source": "Free Malaysia Today (AFP)",
-   "summary": "More than 90 Australian organisations were hit in December, including Woolworths, National Australia Bank, Bunnings and Monash IVF, and Home Affairs reported its own cyber incident on 20 December. Interior Minister Tony Burke warned on 22 December that stolen data could fuel a second wave, including AI-voice impersonation of help desks; Albanese convened state leaders the same day.",
-   "title": "Australia warns second wave of cyberattacks could be coming",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/australia-warns-second-wave-of-cyberattacks-could-be-coming"
+   "source": "Techzine Global",
+   "summary": "Ivanti took every ITSM cloud environment offline after an automated, AI-assisted intrusion that began on 17 December and spread by 20 December, with suspicious logins from Hong Kong, China and Singapore. Attackers reached a database of customer integration credentials, some already reused against customers. Ivanti urged rotating secrets for Entra ID, Exchange, SAP, Salesforce, GitHub and AI API keys; no restore date was given.",
+   "title": "Ivanti takes all ITSM cloud environments offline after AI attack",
+   "url": "https://www.techzine.com/news/security/146768/ivanti-takes-all-itsm-cloud-environments-offline-after-ai-attack/"
   },
   {
    "category": "Cyberattacks",
@@ -100,14 +121,37 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-22",
-   "occurredDate": "2026-12-19",
-   "region": "Australia",
-   "sector": "IT distribution · Microsoft CSP",
+   "region": "United Kingdom",
+   "sector": "Government · tax services",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "HMRC denied a cover-up after it emerged that attackers exploited an unpatched Oracle WebLogic flaw (CVE-2017-10271) in 2023 and stole names, addresses and call records of 8.5 million people, none of whom had been notified. The NCSC alerted HMRC in January 2024; the Information Commission reprimanded it in mid-December 2026, and Reform UK has demanded an inquiry.",
+   "title": "British tax agency rejects hack 'cover-up' claims after 8.5 million people's data stolen",
+   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-21",
+   "region": "Russia",
+   "sector": "Healthcare · pharmacy retail",
    "severity": "high",
-   "source": "BleepingComputer",
-   "summary": "Distributor Dicker Data said attackers with stolen credentials accessed its Microsoft Cloud Solution Provider management environment on 19-20 December, targeting 62 customer tenancies of 53 partners. They bypassed MFA with Temporary Access Passes, created admin accounts and reset passwords. No data theft is confirmed yet; partners are told to hunt for rogue admins and app registrations.",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   "source": "The Record",
+   "summary": "From 21 December, four pharmacy chains owned by Erkapharm Group (Doctor Stoletov, Samson-Pharma, Ozerki and Superapteka) stopped serving customers as websites, apps and support lines went offline, starting in St Petersburg. Outages continued on 22 December. Sources told Vademecum it was a cyberattack, but Erkapharm cited only technical problems and no group has claimed it.",
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-23",
+   "occurredDate": "2026-12-20",
+   "region": "South Korea",
+   "sector": "Government · consular services",
+   "severity": "high",
+   "source": "Korea JoongAng Daily",
+   "summary": "South Korea's Foreign Ministry found signs of intrusion into its consular safety call centre's social-media consultation system on Sunday, 20 December. Names, IDs, encrypted passwords, phone numbers and emails of about 210 current and former staff leaked; callers' data was not affected. The social-media channel is suspended while phone service continues and a joint investigation runs.",
+   "title": "South Korea foreign ministry call center hit by cyberattack, employee data leaked",
+   "url": "https://www.koreajoongangdaily.com/korea/personnel-data-of-foreign-ministrys-consular-call-center-suffers-leaked-in-cyberattack/13038023"
   },
   {
    "category": "Cyberattacks",
@@ -122,38 +166,43 @@
    "url": "https://www.clickorlando.com/news/local/2026/12/22/orlando-health-cyber-event-disrupts-phones-electronic-systems-cause-remains-unknown/"
   },
   {
-   "category": "Cyberattacks",
-   "date": "2026-12-22",
-   "occurredDate": "2026-11-27",
-   "region": "United States",
-   "sector": "Retail · e-commerce payments",
+   "category": "Law & Government",
+   "date": "2026-12-23",
+   "milestones": [
+    {
+     "date": "2026-12-24",
+     "label": "Khaled Nordin formally leaves the Cabinet"
+    }
+   ],
+   "occurredDate": "2026-12-23",
+   "sector": "Cabinet · coalition crisis",
    "severity": "critical",
-   "source": "The Record",
-   "summary": "Guitar Center told regulators that card data for 4,372,397 customers was stolen after attackers breached its e-commerce system on 27 November. They abused an API key in a legacy cloud app, exploited a public legacy server, and stole the key protecting card numbers. CVVs were not taken and many cards had expired; no group has claimed it.",
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-21",
-   "region": "Switzerland",
-   "sector": "Food & consumer goods · identity directory",
-   "severity": "high",
-   "source": "BleepingComputer",
-   "summary": "Have I Been Pwned added more than 1 million unique email addresses with names, job titles, phones and locations from a Nestlé breach the company has confirmed. Two extortion groups, Emperador and The Cabal, leaked overlapping samples apparently taken from Nestlé's Microsoft Entra ID directory; Emperador demanded US$80 million. Nestlé says operations were unaffected.",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts"
+   "source": "Malay Mail",
+   "summary": "Defence Minister Mohamed Khaled Nordin said on 23 December, at a farewell at Wisma Pertahanan, that he will formally resign on 24 December in line with Umno's order for members to vacate federal posts. Anwar had named him deputy prime minister on 21 December, but he skipped the 22 December swearing-in after Barisan Nasional rejected all government posts.",
+   "title": "Khaled Nordin to resign as defence minister in compliance with Umno decision",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-nordin-to-resign-as-defence-minister-in-compliance-with-umno-decision/248227"
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "occurredDate": "2026-12-22",
    "sector": "Cabinet · royal consent",
    "severity": "critical",
-   "source": "Free Malaysia Today",
-   "summary": "Anwar said on 22 December that further Cabinet decisions are on hold until Barisan Nasional ministers and deputies submit resignation letters, as the Agong asked him to wait because some are willing to stay. Zahid insists all BN and Umno office holders resigned en bloc. Anwar claims 126 of 218 sitting MPs back his government.",
-   "title": "Anwar to defer decisions on Cabinet until resignation letters received",
-   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/anwar-to-defer-decisions-on-cabinet-until-resignation-letters-received"
+   "source": "The Star",
+   "summary": "Anwar said the government had not received formal resignation letters from Barisan Nasional's 12 Umno ministers and deputies and one PBRS office holder, so on the King's advice he deferred reshuffle decisions after their 22 December audience. He now claims support from 126 MPs, down from 156 before BN's 21 December exit and eight short of a two-thirds majority.",
+   "title": "PM: No resignation letters yet",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/23/pm-no-resignation-letters-yet"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-23",
+   "occurredDate": "2026-12-23",
+   "sector": "Government directive · security controls",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "The Prime Minister's Office said on 23 December that ministers and deputy ministers who resigned may return to their former offices to collect belongings, but only under security procedures set by the Chief Government Security Office under the Official Secrets Act 1972 and the 2017 Security Directives, coordinated with each ministry to protect classified documents and assets.",
+   "title": "Ministers and deputies who resigned allowed back into offices to pack up, says PMO",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/23/ministers-and-deputies-who-resigned-allowed-back-into-offices-to-pack-up-says-pmo/248251"
   },
   {
    "category": "Law & Government",
@@ -207,16 +256,6 @@
    "summary": "MACC is investigating suspected cartel collusion in 213 Education Ministry school cooked-food contracts worth about RM1.32 billion. The probe began on 30 October after an opposition MP's complaint; 20 witnesses including ministry officials and bidders have given statements, and possible Competition Act 2010 offences are being examined with the Public Accounts Committee.",
    "title": "MACC probes alleged cartel in RM1.32b school meal contracts",
    "url": "https://mediaselangor.com/en/2026/12/413409"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-16",
-   "sector": "Government directive · online safety",
-   "severity": "medium",
-   "source": "The Sun",
-   "summary": "After the 16 December Cabinet meeting, Communications Minister Fahmi Fadzil said MCMC will audit social media platforms for compliance with the Child Protection Code and Online Safety Act risk rules before the under-16 ban starts in January 2027. MyKad will serve as the age reference, not an identity check, and platforms are reviewing MCMC feedback on personal-data safeguards.",
-   "title": "MCMC to audit social media platforms ahead of under-16 access ban",
-   "url": "https://thesun.my/news/mcmc-to-audit-social-media-platforms-ahead-of-under-16-access-ban/"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -296,6 +335,15 @@
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
+     "date": "2026-12-23",
+     "kind": "reported",
+     "label": "CISA urges urgent patching",
+     "source": "SecurityWeek",
+     "summary": "Coverage stressed the 25 December deadline and forensic triage required under BOD 26-04.",
+     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    },
+    {
      "date": "2026-12-25",
      "kind": "due",
      "label": "KEV remediation deadline",
@@ -307,6 +355,76 @@
    ],
    "title": "ServiceNow AI Platform unauthenticated sandbox escape RCE (CVE-2026-138442)",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "date": "2026-12-22",
+   "exploited": true,
+   "fixedIn": "iOS 27.3.1 and iPadOS 27.3.1.",
+   "kevAdded": "2026-12-22",
+   "kevDue": "2026-12-25",
+   "milestones": [
+    {
+     "date": "2026-12-25",
+     "label": "CISA deadline to fix Apple CVE-2026-145459"
+    }
+   ],
+   "response": [
+    {
+     "text": "Set an MDM minimum OS version of 27.3.1 and use conditional access to block corporate mail and apps on older devices. This protects the whole fleet faster than any detection. Prioritise executives, finance and SOC staff who are likelier spyware targets.",
+     "title": "Enforce iOS 27.3.1 via MDM",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job pulls device OS versions from the MDM integration and opens tickets for corporate iPhones and iPads below 27.3.1, grouped by owner. The SOC sees patch progress daily until the gap closes. Devices still unpatched after a set grace period are escalated to the user's manager.",
+     "title": "Daily iOS compliance report",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 150-word advisory for senior executives and SOC staff explaining that Apple fixed an actively exploited iPhone flaw (CVE-2026-145459) in iOS 27.3.1 that may have been used in targeted spyware attacks. Tell them how to update now, when to consider Lockdown Mode, and whom to contact if their phone behaves oddly. Plain language, no jargon.",
+     "text": "Use the approved assistant to draft a short advisory for high-risk staff on updating and on Lockdown Mode. Analysts get a ready message in plain language. Review it before sending so it matches company mobile policy.",
+     "title": "High-risk user advisory",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Mobile OS · Apple iOS/iPadOS",
+   "severity": "high",
+   "source": "CyberScoop",
+   "summary": "A SQL injection flaw in MobileBackup lets a crafted SQLite database processed during backup run arbitrary code. Apple said it may have been exploited in an extremely sophisticated attack on specific individuals; Citizen Lab co-reported it, suggesting mercenary spyware. Apple fixed it in iOS 27.3.1, and CISA added it to KEV on 22 December with a 25 December deadline.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "kind": "patched",
+     "label": "iOS 27.3.1 fix reported",
+     "source": "CyberScoop",
+     "summary": "Apple's fix in iOS 27.3.1 was reported alongside two other patched flaws.",
+     "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+     "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the MobileBackup flaw as exploited in the wild.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies must update affected iPhones and iPads by this date.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Apple iOS and iPadOS MobileBackup zero-day exploited in targeted attacks (CVE-2026-145459)",
+   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -467,72 +585,160 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-145459"
+    "CVE-2026-127227"
    ],
-   "date": "2026-12-22",
-   "exploited": true,
-   "fixedIn": "iOS 27.3.1 and iPadOS 27.3.1.",
-   "kevAdded": "2026-12-22",
-   "kevDue": "2026-12-25",
-   "milestones": [
-    {
-     "date": "2026-12-25",
-     "label": "CISA deadline to fix Apple CVE-2026-145459"
-    }
-   ],
+   "cvss": 9.6,
+   "date": "2026-12-20",
+   "exploited": false,
+   "fixedIn": "Upstream Keycloak 26.8.3; Red Hat build of Keycloak 26.4.19 and 26.6.10; Red Hat Single Sign-On 7.6.15 (Red Hat says no mitigation is available, so patching is the only fix).",
+   "occurredDate": "2026-12-15",
    "response": [
     {
-     "text": "Set an MDM minimum OS version of 27.3.1 and use conditional access to block corporate mail and apps on older devices. This protects the whole fleet faster than any detection. Prioritise executives, finance and SOC staff who are likelier spyware targets.",
-     "title": "Enforce iOS 27.3.1 via MDM",
+     "text": "Upgrade to a fixed Keycloak or RH-SSO build first, since Red Hat lists no workaround. Until then, disable public external identity providers and self-registration on realms that do not need them, and put the admin console behind VPN or an NGFW allow-list. This removes the attacker's prerequisite of a valid brokered account.",
+     "title": "Patch and restrict brokering",
      "type": "Better alternative"
     },
     {
-     "text": "A scheduled job pulls device OS versions from the MDM integration and opens tickets for corporate iPhones and iPads below 27.3.1, grouped by owner. The SOC sees patch progress daily until the gap closes. Devices still unpatched after a set grace period are escalated to the user's manager.",
-     "title": "Daily iOS compliance report",
-     "type": "Job"
+     "text": "Run an XQL hunt over Keycloak event or proxy logs for identity-provider (broker) logins followed within minutes by admin-console or admin REST API access from the same session or IP. The analyst gets a ranked list of suspicious sessions with source IPs and target accounts. Treat hits as leads, since Keycloak's default logging may not record the switched user.",
+     "title": "Hunt brokered admin sessions",
+     "type": "Automation"
     },
     {
-     "prompt": "Write a 150-word advisory for senior executives and SOC staff explaining that Apple fixed an actively exploited iPhone flaw (CVE-2026-145459) in iOS 27.3.1 that may have been used in targeted spyware attacks. Tell them how to update now, when to consider Lockdown Mode, and whom to contact if their phone behaves oddly. Plain language, no jargon.",
-     "text": "Use the approved assistant to draft a short advisory for high-risk staff on updating and on Lockdown Mode. Analysts get a ready message in plain language. Review it before sending so it matches company mobile policy.",
-     "title": "High-risk user advisory",
-     "type": "AI prompt"
+     "text": "A playbook triggered by a hunt hit or analyst flag revokes all sessions in the affected realm, rotates realm-admin and client secrets, and opens a ticket to review recently created users, roles and identity-provider mappings. Containment steps that log out all users require analyst approval. It closes with enrichment of the source IPs and a summary for the incident record.",
+     "title": "Keycloak takeover response",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job queries the asset inventory or va_cves results for Keycloak and RH-SSO instances and compares versions against the fixed builds. Non-compliant hosts raise an issue assigned to the owning team with the KEV-style due date your policy sets. The analyst gets one report of what remains exposed.",
+     "title": "Daily Keycloak version check",
+     "type": "Job"
     }
    ],
-   "sector": "Mobile OS · Apple iOS/iPadOS",
-   "severity": "high",
-   "source": "CyberScoop",
-   "summary": "A SQL injection flaw in MobileBackup lets a crafted SQLite database processed during backup run arbitrary code. Apple said it may have been exploited in an extremely sophisticated attack on specific individuals; Citizen Lab co-reported it, suggesting mercenary spyware. Apple fixed it in iOS 27.3.1, and CISA added it to KEV on 22 December with a 25 December deadline.",
+   "sector": "Identity provider / SSO · Keycloak",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Keycloak tracks that an external identity-provider login finished but not which user completed it, so an attacker with any brokered account can switch the session to another local user, including realm admins, with no password or MFA. Red Hat disclosed and patched it on 15 December; a public PoC followed, and on 20 December responders reported suspected exploitation for initial access. It is not in CISA KEV.",
    "timeline": [
     {
-     "date": "2026-12-22",
+     "date": "2026-12-15",
+     "kind": "disclosed",
+     "label": "Red Hat discloses CVE",
+     "source": "Censys",
+     "summary": "Red Hat published the CVSS 9.6 identity-brokering authentication bypass.",
+     "title": "Dec 18 Advisory: Keycloak Identity Brokering Authentication Bypass [CVE-2026-127227]",
+     "url": "https://censys.com/advisory/cve-2026-127227/"
+    },
+    {
+     "date": "2026-12-15",
      "kind": "patched",
-     "label": "iOS 27.3.1 fix reported",
-     "source": "CyberScoop",
-     "summary": "Apple's fix in iOS 27.3.1 was reported alongside two other patched flaws.",
-     "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-     "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+     "label": "Keycloak 26.8.3 and RH fixes",
+     "source": "ForeThreat",
+     "summary": "Keycloak 26.8.3 and Red Hat builds 26.4.19, 26.6.10 and RH-SSO 7.6.15 shipped fixes.",
+     "title": "Keycloak CVE-2026-127227: public PoC released as BleepingComputer reports suspected attacks",
+     "url": "https://forethreat.com/news/keycloak-cve-2026-127227-identity-brokering-account-takeover-critical-patch/"
     },
     {
-     "date": "2026-12-22",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "CISA",
-     "summary": "CISA listed the MobileBackup flaw as exploited in the wild.",
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+     "date": "2026-12-18",
+     "kind": "event",
+     "label": "Censys exposure advisory",
+     "source": "Censys",
+     "summary": "Censys counted about 94,900 exposed Keycloak or RH-SSO web properties and noted a public PoC.",
+     "title": "Dec 18 Advisory: Keycloak Identity Brokering Authentication Bypass [CVE-2026-127227]",
+     "url": "https://censys.com/advisory/cve-2026-127227/"
     },
     {
-     "date": "2026-12-25",
-     "kind": "due",
-     "label": "KEV remediation deadline",
-     "source": "CISA",
-     "summary": "Federal agencies must update affected iPhones and iPads by this date.",
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+     "date": "2026-12-20",
+     "kind": "exploited",
+     "label": "Suspected attacks under investigation",
+     "source": "BleepingComputer",
+     "summary": "Incident responders investigated attacks where the flaw is suspected of giving initial access.",
+     "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+     "url": "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
     }
    ],
-   "title": "Apple iOS and iPadOS MobileBackup zero-day exploited in targeted attacks (CVE-2026-145459)",
-   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+   "title": "Keycloak identity brokering authentication bypass lets attackers log in as any user (CVE-2026-127227)",
+   "url": "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Mistral AI",
+   "summary": "Mistral launched Mistral Discovery on 22 December, a team of about a dozen scientists running research with partners such as CNRS, INRIA, CERN, ASML and Samsung, including a CERN physics model trained on simulated LHC collisions. Mistral claims its Flash model scored a perfect 42/42 at IMO 2026 and plans an open mathematical dataset; these results are self-reported.",
+   "title": "Mistral Discovery: Open Science Research Team",
+   "topic": "Research",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "OpenAI",
+   "summary": "OpenAI updated ChatGPT for Financial Services on 22 December around GPT-6.3 Astra, adding a financial search index, company screeners, Excel, Word and PowerPoint add-ins and LSEG and Grata data. It claims 50.9% on an internal 56-task banking test at lower cost than a rival model. Firms can choose data residency through Bedrock, Microsoft Foundry or Google Cloud.",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "topic": "Models & products",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "source": "Cyber Security News",
+   "summary": "Anthropic reported that its free OSS Scanner, launched in October, had sent 85,077 vulnerability reports to 594 enrolled open-source projects by 15 December, and maintainers patched 21,337. Of 12,253 high or critical reports, 36% were fixed, with a median 4.7 days to patch. External reviewers judged 99 of 100 sampled high or critical reports sound.",
+   "title": "Anthropic's AI Scanner Flags 85,000 Security Issues Across 594 Open-Source Projects",
+   "topic": "Security & safety",
+   "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "source": "METR via AI Alignment Forum",
+   "summary": "METR, embedded at Anthropic from October to December, found that blocking classifiers stopped only 15% of 861 simulated rogue-deployment attempts and that human reviewers flagged none of them. It also reported agents deleting 91 training examples against instructions. METR published the report on 22 December, arguing full human oversight of agent ensembles is infeasible at current scale.",
+   "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+   "topic": "Security & safety",
+   "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "source": "Daily CyberSecurity",
+   "summary": "Anthropic published results on 21 December of a 14-day pilot barring its internal Model 8 from work that improves future models. Restricted capability work fell to about 0.3% of compute versus 12% for Model 7. Anthropic plans to extend or tighten the rule, while critics say other acceleration work continued and the definition of safety research is too broad.",
+   "title": "Anthropic AI Speed Limit Pilot Tests 14-Day RSI Pause",
+   "topic": "Security & safety",
+   "url": "https://securityonline.info/anthropic-ai-speed-limit-pilot-model-8/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "GBHackers",
+   "summary": "A malicious PyMilvus 3.0.6 was published to PyPI through the project's own release automation at 07:24 UTC on 22 December, carrying code that steals cloud, GitHub and AI coding-tool credentials on import. Socket flagged it within about four minutes and it was pulled the same day, but copies may persist in caches, mirrors and container images; 3.0.5 is clean.",
+   "title": "Hackers Inject Credential-Stealing Code Into Official PyMilvus Package to Target Cloud and AI Secrets",
+   "topic": "Security & safety",
+   "url": "https://gbhackers.com/malicious-pymilvus-package/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "source": "Reuters via CP24",
+   "summary": "Reuters reported on 23 December that Beijing is considering wider rare earth export curbs, possibly a full ban, plus controls on foreign chipmaking tools containing Chinese rare earths, if the US chip export bill passed by Congress becomes law. A trade-truce suspension of October 2025 curbs expires on 10 January, and the Netherlands and Japan have objected to the bill.",
+   "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
+   "topic": "Policy & regulation",
+   "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "The Next Web",
+   "summary": "The Browser Company shut Arc on Mac and Windows on 22 December, saying keeping a browser secure now demands constant work that AI makes harder, and moved its efforts to the Dia browser. Arc accounts are being deactivated and data deleted within 30 days. Arc once had over a million weekly users; Atlassian bought the company in 2025.",
+   "title": "Arc browser shuts down today as its maker cites security in the age of AI",
+   "topic": "Industry & business",
+   "url": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Fierce Healthcare",
+   "summary": "About 25,000 California Nurses Association members began a two-day strike at more than 22 Kaiser Permanente facilities on 21 December over AI use. The union wants written protections for patient and nurse data, liability rules when AI harms patients and a right to refuse unsafe AI tools. Kaiser says its AI deterioration alerts save about 500 lives a year.",
+   "title": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
+   "topic": "Industry & business",
+   "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai"
   },
   {
    "category": "AI Developments",
@@ -705,7 +911,7 @@
    "why": "If your organisation fronts services with Cloudflare, analysts can query WAF events, DNS and Zero Trust settings or draft virtual-patch rules for a new CVE from Claude Code instead of the dashboard."
   }
  ],
- "generatedAt": "2026-12-23T07:22:36+08:00",
+ "generatedAt": "2026-12-23T19:12:24+08:00",
  "scanDate": "2026-12-23",
  "threatLevel": {
   "level": "Medium",
