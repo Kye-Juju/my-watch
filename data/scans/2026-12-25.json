@@ -1,0 +1,1321 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "milestones": [
+    {
+     "date": "2026-12-26",
+     "label": "Maybank2u website scheduled to reopen (8am)"
+    },
+    {
+     "date": "2027-01-04",
+     "label": "Maybank nightly 10pm-8am maintenance window ends"
+    }
+   ],
+   "occurredDate": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "RHB said its internet and mobile banking suffered intermittent disruptions on 24 December, the day the national cyber threat level rose to Caution, without giving a cause. Maybank extended its Maybank2u website suspension to 8am on 26 December, with nightly maintenance until 4 January, while a temporary RM10,000 per-transaction cap on DuitNow and instant transfers stays in place.",
+   "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Capital markets · regulator",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "The Securities Commission urged capital market firms and investors on 24 December to step up cyber hygiene as the national threat level moved to Caution. It said markets were operating normally but precautionary measures could temporarily limit some services, issued holiday-period advisories on controls, monitoring and incident response, and is coordinating with NACSA and Bank Negara.",
+   "title": "Malaysia's heightened cyber threat alert prompts Securities Commission warning to investors, market players",
+   "url": "https://www.malaymail.com/news/money/2026/12/24/malaysias-heightened-cyber-threat-alert-prompts-securities-commission-warning-to-investors-market-players/248378"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Data protection · regulator",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "As the Caution threat level took effect on 24 December, Personal Data Protection Commissioner Shariffah Rashidah Syed Othman reminded data controllers and processors of their Section 9 security duty and Section 12B breach-notification obligations under the PDPA. She warned that AI misuse could fuel identity theft and fraud, and said her office would act sternly against non-compliance.",
+   "title": "'Stay vigilant': National cyber threat level raised to Caution, all parties urged to strengthen data protection",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/stay-vigilant-national-cyber-threat-level-raised-to-caution-all-parties-urged-to-strengthen-data-protection/248298"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-20",
+   "region": "Malaysia",
+   "sector": "National security",
+   "severity": "high",
+   "source": "Bernama",
+   "summary": "Chief Secretary Shamsul Azri Abu Bakar said on 20 December that NACSA and other agencies had drafted action plans and held coordination meetings after overseas incidents, including the Changi Airport Group breach. He cited foreign warnings, including the UK's, that banks could be targeted, urged civil servants to stay vigilant, and said Malaysia's cyber situation remains under control.",
+   "title": "Cyber Threats: Malaysia Heightens Preparedness, Situation Under Control - Chief Secretary",
+   "url": "https://www.bernama.com/en/general/news.php?id=2650129"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-20",
+   "region": "Malaysia",
+   "sector": "Banking · payments",
+   "severity": "high",
+   "source": "The Vibes",
+   "summary": "The Vibes reported that the RM10,000 PayNet cap imposed on 19 December coincided with Bank Islam suspending its web and mobile apps and disruptions at Alliance Bank, RHB, Standard Chartered and the Boost e-wallet, with intermittent card rejections in Kuala Lumpur. The article frames the outages as a deliberate precautionary lockdown ahead of holiday spending.",
+   "title": "KL digital gridlock: Cyber alert triggers payment disruptions, emergency banking caps",
+   "url": "https://www.thevibes.com/articles/news/130970/kl-digital-gridlock-cyber-alert-triggers-payment-disruptions-emergency-banking-caps"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-20",
+   "region": "Malaysia",
+   "sector": "State government",
+   "severity": "medium",
+   "source": "Media Selangor",
+   "summary": "Selangor executive councillor Dr Fahmi Ngah said on 20 December that no threats had been detected against the state's NINE and SELangkah apps, but told their private operators to tighten security and take full responsibility for any data leak. The warning came as the national threat level was set to rise to Caution on 24 December.",
+   "title": "No cyber threat to state apps, providers urged to up security — Exco",
+   "url": "https://mediaselangor.com/en/2026/12/413843"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "region": "France",
+   "sector": "Government · mobile device management",
+   "severity": "high",
+   "source": "Malay Mail (Anadolu)",
+   "summary": "France's Interior Ministry suspended HESPERIS, the mobile device management system that gives administrative staff email on their phones, after ANSSI flagged suspicious malicious connections, reports said on 24 December. Police and gendarmes are not affected. The case went to the Paris prosecutor and CNIL was notified; the ministry suffered a data-theft attack about a year ago.",
+   "title": "Suspected cyberattack hits France's Interior Ministry, targeting staff phones",
+   "url": "https://www.malaymail.com/news/world/2026/12/24/suspected-cyberattack-hits-frances-interior-ministry-targeting-staff-phones/248389"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "milestones": [
+    {
+     "date": "2027-01-04",
+     "label": "Australian agencies plan to bring offline services back"
+    }
+   ],
+   "occurredDate": "2026-12-23",
+   "region": "Australia",
+   "sector": "Government · tax and regulator services",
+   "severity": "critical",
+   "source": "Malay Mail (AFP)",
+   "summary": "Online services of Australia's securities regulator, employment ministry, treasury and tax office went offline from the evening of 23 December, with a planned return on 4 January. The Signals Directorate warned holiday staffing leaves organisations exposed after a December wave hitting more than 90 organisations, including Woolworths, which the government blamed on AI-enabled tools.",
+   "title": "Australian government services go dark on holiday cyberattack fears",
+   "url": "https://www.malaymail.com/news/world/2026/12/24/australian-government-services-go-dark-on-holiday-cyberattack-fears/248286"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "milestones": [
+    {
+     "date": "2026-12-28",
+     "label": "PaperCut NG/MF fixed versions 26.0.8 and 25.0.15 released (23:00 UTC)"
+    }
+   ],
+   "occurredDate": "2026-12-24",
+   "region": "Global",
+   "sector": "Print management · PaperCut",
+   "severity": "high",
+   "source": "BleepingComputer",
+   "summary": "PaperCut warned on 24 December that attackers are using AI-built multi-step exploit chains against internet-facing NG and MF servers, including 26.0.7 and 25.0.14, timed for holiday staffing. No CVEs are public yet; fixed 26.0.8 and 25.0.15 are due on 28 December. It urges blocking internet access now and checking for rogue admins, plugin files and tampered logs.",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "occurredDate": "2026-12-17",
+   "region": "South Africa",
+   "sector": "Retail · loyalty platform",
+   "severity": "high",
+   "source": "The Citizen",
+   "summary": "Retailer Pepkor said an attacker accessed its +MORE loyalty platform on 17 December, taking email addresses and rewards numbers of 1.57 million customers and fuller personal details, possibly including ID numbers, for about 105,000. Customers were told on 23 December; no payment data was stored. Some registration services are suspended while the platform is rebuilt.",
+   "title": "Pepkor security breach exposes data of 1.57 million customers",
+   "url": "https://www.citizen.co.za/news/pepkor-security-breach-exposes-data-of-1-57-million-customers/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "occurredDate": "2026-12-20",
+   "region": "United States",
+   "sector": "Healthcare",
+   "severity": "high",
+   "source": "WKMG ClickOrlando",
+   "summary": "Orlando Health's 'cyber event', disclosed on 20 December and disrupting electronic systems and phone lines, entered its fourth day on 24 December. Two proposed class actions filed on 23 December allege an extortion group called Vortex listed the system on its leak site on 19 November claiming 10.9GB of data; the hospital has not called it a cyberattack and declined to comment.",
+   "title": "Before Orlando Health cyber event, extortion group executed data breach, lawsuit says",
+   "url": "https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "region": "Portugal",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "Anadolu Agency",
+   "summary": "State-owned Caixa Geral de Depositos, Portugal's biggest bank, confirmed on 21 December that a cyberattack forced it to suspend its website and app after disruptions began over the weekend. It activated contingency plans and notified authorities, saying no customer data or accounts appear compromised, while cards kept working. Police warned of a growing wave of attacks on Portuguese institutions.",
+   "title": "Portugal's largest bank suspends online services after cyberattack",
+   "url": "https://aa.com.tr/en/europe/portugal-s-largest-bank-suspends-online-services-after-cyberattack/4166203"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "region": "Bangladesh",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "Dhaka Tribune",
+   "summary": "More than 24 Bangladeshi banks suspended or restricted internet banking, apps and e-commerce payments by 21 December after national cyber agency warnings, and Bangladesh Bank told lenders not to resume until security is verified. bKash paused bank-linked services. Losses of about Tk13 lakh from three BDBL accounts are under investigation; the central bank reported no large-scale deposit losses.",
+   "title": "Over two dozen banks suspend or limit digital services amid cyber threat fears",
+   "url": "https://www.dhakatribune.com/business/428203/over-two-dozen-banks-suspend-or-limit-digital"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "region": "United States",
+   "sector": "Insurance",
+   "severity": "high",
+   "source": "Insurance Journal",
+   "summary": "Erie Indemnity told the SEC on 21 December that an unauthorised third party accessed and removed data, possibly including policy and claims information, from its network. Erie Insurance took online accounts and its mobile app offline during the response and engaged law enforcement. The insurer suffered a month-long outage in 2025; MetLife and Allstate also reported recent incidents.",
+   "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-20",
+   "region": "Israel & United States",
+   "sector": "Security vendor · micro-segmentation",
+   "severity": "high",
+   "source": "CTech by Calcalist",
+   "summary": "Akamai said on 20 December it is investigating unauthorised access to the environment of Guardicore, the Israeli micro-segmentation firm it bought in 2021. It called the intrusion limited, said there is no evidence customer environments or other Akamai services were reached, and has contacted Guardicore customers. Organisations using Guardicore should review agent and console access.",
+   "title": "Akamai's Guardicore environment breached in cyber incident",
+   "url": "https://www.calcalistech.com/ctechnews/article/qf4am6zc5"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-12-17",
+   "region": "United States",
+   "sector": "Cloud vendor · third-party access",
+   "severity": "critical",
+   "source": "CyberScoop",
+   "summary": "Ivanti's ITSM cloud stays offline after an automated ARTEX-driven campaign, tracked by Microsoft as Storm-3429, abused integration client secrets in customers' Entra ID tenants from 17 December to read mail via Microsoft Graph without MFA. Ivanti told all commercial ITSM customers to treat shared credentials as compromised; Expel saw mailbox searches for passwords and API keys.",
+   "title": "Ivanti takes all ITSM cloud environments offline after AI-driven attack (Storm-3429)",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "occurredDate": "2026-11-27",
+   "region": "United States",
+   "sector": "Retail · e-commerce",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "Guitar Center said attackers used an API key embedded in a legacy cloud application to reach an internal search component on 27 November and stole online order records from 2015 onward. Oregon officials put the total at 4,372,397 people; data includes card numbers and expiry dates but not CVVs. The proxy was taken offline and credentials rotated.",
+   "title": "Guitar Center says 4.3 million people had credit cards stolen in Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-22",
+   "region": "United Kingdom",
+   "sector": "Political party",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Britain's governing Labour Party told members on 22 December that some personal data of members and supporters was compromised, forcing it to take digital campaigning and membership tools offline. Core membership, donation and financial systems were not accessed. The party reported the incident to the NCSC, the ICO and police, and will write to those affected in January.",
+   "title": "UK Labour Party confirms member data was accessed in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-21",
+   "region": "Libya",
+   "sector": "Telecoms · government hosting",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Libyan authorities said on 20 December that a cyberattack hit servers of state-owned Libya Telecom and Technology, the Tripoli internet and hosting provider, disrupting several government websites. LY-CERT is working on containment and attribution. A parliamentary committee warned of a national security threat if it links to recent unauthorised access to civil-registry databases.",
+   "title": "Hackers target Libyan state-owned telecom, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "sector": "Royal decree · Cabinet",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Sultan Ibrahim decreed that all ministers and deputy ministers remain in the federal government to keep it stable and let it serve its full term, after Barisan Nasional withdrew support for Prime Minister Anwar Ibrahim on 21 December and Umno's seven ministers and five deputies submitted resignations. Umno vice-president Johari Abdul Ghani has said he will comply.",
+   "title": "King orders all ministers, deputy ministers to stay on to preserve political stability",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/24/king-orders-all-ministers-deputy-ministers-to-stay-on-to-preserve-political-stability"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "milestones": [
+    {
+     "date": "2027-01-09",
+     "label": "Umno special general assembly on its political direction"
+    }
+   ],
+   "sector": "Political realignment",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "Despite the King's decree, Umno secretary-general Asyraf Wajdi Dusuki said on 24 December the party now sits with the Opposition and its seven ministers and five deputies cannot stay, citing Articles 43(5) and 43A(3). Umno will hold talks with opposition parties and a special general assembly on 9 January to set its direction.",
+   "title": "Umno declares itself part of Opposition bloc, calls special general assembly for Jan 9",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/umno-declares-itself-part-of-opposition-bloc-calls-special-general-assembly-for-jan-9/248346"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "sector": "Constitution · royal decree",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "Lawyer Andrew Khoo said Article 43 leaves ministers constitutionally free to resign, though they should weigh the King's advice against party interests, while constitutional expert Bastian Pius Vendargon said the royal statement is not a binding order. The debate, reported on 24 December, frames the standoff between the palace decree and Umno's mass resignations.",
+   "title": "Ministers free to resign but should heed king’s advice, says lawyer",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/ministers-free-to-resign-but-should-heed-king-s-advice-says-lawyer"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "sector": "Cabinet",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Umno vice-president Johari Abdul Ghani said on 24 December he will remain Investment, Trade and Industry Minister until the government's term ends, in line with the royal decree, breaking with his party's en bloc resignation. The crisis began when Anwar sought to replace Ahmad Zahid Hamidi as deputy prime minister with Khaled Nordin, who declined and quit as defence minister.",
+   "title": "Johari stays on in Cabinet to comply with King’s decree",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/24/johari-stays-on-in-cabinet-to-comply-with-kings-decree"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "sector": "Political realignment",
+   "severity": "high",
+   "source": "The Edge Malaysia",
+   "summary": "PAS president Abdul Hadi Awang visited Umno president Ahmad Zahid Hamidi at his Kajang home on 24 December, and both pledged to set aside past differences after BN's exit from the unity government. Hadi pointed to their cooperation in the Johor, Negeri Sembilan and Melaka polls. Anwar says he still has the support of 126 of 218 MPs.",
+   "title": "Umno and PAS chiefs meet, pledge to put past behind them",
+   "url": "https://theedgemalaysia.com/node/830999"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-23",
+   "sector": "Elections · GE16",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "Perikatan Nasional deputy chairman Tuan Ibrahim Tuan Man said on 23 December that BN leaving the unity government frees it to work with PN, building on their wins in Negeri Sembilan and Melaka. No formal electoral pact exists yet. He does not expect Anwar to call a snap election and said PN is ready for GE16 whenever it comes.",
+   "title": "BN’s withdrawal will hasten collaboration with PN, says Tuan Ibrahim",
+   "url": "https://freemalaysiatoday.com/category/nation/2026/12/23/bn-s-withdrawal-will-hasten-collaboration-with-pn-says-tuan-ibrahim"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-22",
+   "sector": "Parliament · coalition",
+   "severity": "medium",
+   "source": "The Vibes",
+   "summary": "DAP secretary-general Anthony Loke said on 22 December the Madani government retains at least 126 MPs and DAP will back Anwar until the 15th Parliament's term ends in about a year. He urged a focus on reforms, anti-corruption and the economy, and accused Zahid of reviving an 'everything is DAP's fault' narrative to justify Umno's exit.",
+   "title": "DAP pledges to keep Anwar in power until Parliament term ends despite BN turmoil",
+   "url": "https://www.thevibes.com/articles/news/131077/dap-pledges-to-keep-anwar-in-power-until-parliament-term-ends-despite-bn-turmoil"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "Under-16 ban on new social media accounts takes effect"
+    },
+    {
+     "date": "2027-03-31",
+     "label": "Target to finish age verification of suspected under-16 accounts"
+    }
+   ],
+   "sector": "Regulation · Online Safety Act",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Under the Online Safety Act 2025's Child Protection Code, children under 16 cannot open new Facebook, Instagram, TikTok or YouTube accounts from 1 January 2027. Platforms with at least 8 million Malaysian users will assess existing accounts and require age verification from suspected minors, targeting completion by 31 March, the ministry, MCMC and platforms said on 24 December.",
+   "title": "Malaysia's under-16 social media ban starts Jan 1: What happens to existing accounts?",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysias-under-16-social-media-ban-starts-jan-1-what-happens-to-existing-accounts/248323"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-23",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "Singaporean visitors must submit the Malaysia Digital Arrival Card"
+    }
+   ],
+   "sector": "Government directive · border control",
+   "severity": "medium",
+   "source": "AsiaOne",
+   "summary": "Malaysia's Border Control and Protection Agency announced on 23 December that Singaporeans will lose their exemption from the Malaysia Digital Arrival Card from 1 January 2027 and must submit it within three days before arrival via MyNIISe. The move reverses the exemption introduced in January 2024; some border-pass holders remain fully exempt.",
+   "title": "Singaporeans entering Malaysia must complete Malaysia Digital Arrival Card from Jan 1, 2027",
+   "url": "https://www.asiaone.com/singapore/malaysia-digital-arrival-card-requirement-singaporeans"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "occurredDate": "2026-12-23",
+   "sector": "MACC · corruption probe",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "MACC arrested a Malaysian diplomatic officer posted in Nepal on 23 December when he came to give a statement in Putrajaya, and a magistrate remanded him for three days on 24 December. He allegedly took bribes from two companies to keep Bio-Medical System charges of NPR3,000 per Nepali worker in place. The case is under Section 16 of the MACC Act.",
+   "title": "Malaysian diplomat in Nepal remanded over alleged bribes tied to BMS charges on Nepali workers",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysian-diplomat-remanded-over-alleged-bribes-tied-to-bms-charges-on-nepali-workers/248336"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-23",
+   "exploited": true,
+   "fixedIn": "Movable Type 9.3.3, 9.0.13 or 8.8.9 (Premium 9.3.3, 9.0.13 or 2.21) fixes both; on unsupported versions delete mt-wizard.cgi.",
+   "kevAdded": "2026-12-23",
+   "kevDue": "2026-12-26",
+   "milestones": [
+    {
+     "date": "2026-12-26",
+     "label": "CISA deadline to fix Movable Type CVE-2026-125615 and CVE-2026-144980"
+    }
+   ],
+   "occurredDate": "2026-12-01",
+   "response": [
+    {
+     "text": "Schedule a recurring XQL search over web proxy, WAF and web server logs for requests to mt-wizard.cgi and unusual Data API list calls since 1 December. Any hit opens an issue with the source IP, target host and response code for analyst triage.",
+     "title": "Hunt mt-wizard.cgi requests",
+     "type": "Job"
+    },
+    {
+     "text": "Push a WAF or NGFW rule that blocks external access to mt-wizard.cgi and restricts the Data API to trusted networks while owners upgrade. This closes the exploit path in minutes without waiting for the CMS team; remove the rule only after version 9.3.3, 9.0.13 or 8.8.9 is confirmed.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook enriches the attacking IPs, collects the CMS host process and file listings through the agent, and checks for new CGI or Perl files in the web root. It produces a findings summary and requires analyst approval before isolating the web server.",
+     "title": "Movable Type compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Write a concise notice to internal website owners about actively exploited Movable Type flaws CVE-2026-125615 (unauthenticated OS command injection via mt-wizard.cgi) and CVE-2026-144980 (Data API information leak). Include: who is affected, upgrade to 9.3.3, 9.0.13 or 8.8.9 (Premium 2.21), delete mt-wizard.cgi on unsupported versions, check web logs since 1 December, and the CISA deadline of 26 December 2026. Keep it under 200 words.",
+     "text": "Ask the approved assistant to draft a short notice to website owners explaining the risk and required steps. Review the draft before sending.",
+     "title": "Draft owner notification",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web CMS · Movable Type",
+   "severity": "critical",
+   "source": "CISA",
+   "summary": "CISA added two Movable Type flaws to KEV on 23 December with a 26 December deadline. CVE-2026-125615 (CVSS 9.8), patched on 1 December amid live attacks, lets unauthenticated attackers run OS commands via a leftover mt-wizard.cgi setup script; CVE-2026-144980 leaks data through Data API endpoints. Movable Type powers many Japanese and Asian corporate sites.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "Six Apart advisory and JVN alert",
+     "source": "SecurityOnline",
+     "summary": "Six Apart and JVN disclosed the mt-wizard.cgi OS command injection, CVE-2026-125615.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "patched",
+     "label": "Fixed 9.3.2, 9.0.12, 8.8.8 released",
+     "source": "SecurityOnline",
+     "summary": "Six Apart shipped 9.3.2, 9.0.12 and 8.8.8 and advised deleting mt-wizard.cgi.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-01",
+     "kind": "exploited",
+     "label": "Vendor reports live attacks",
+     "source": "SecurityOnline",
+     "summary": "Six Apart said attacks exploiting CVE-2026-125615 had already been observed.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "event",
+     "label": "Four more flaws, JPCERT alert",
+     "source": "Japan Cyber Watch",
+     "summary": "JVN#87281170 covered four more flaws; attacks on CVE-2026-144980 confirmed; 9.3.3 released.",
+     "title": "Movable Type Flaw Already Under Attack: Every Version Since 2006 Affected, and Deleting One File Is the First Fix",
+     "url": "https://japancyberwatch.com/articles/movable-type-mt-wizard-flaw-exploited-cve-2026-125615"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added CVE-2026-125615 and CVE-2026-144980 to the KEV catalog.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "reported",
+     "label": "Fix versions and KEV deadline reported",
+     "source": "Security Affairs",
+     "summary": "Security Affairs confirmed JPCERT-observed attacks and fixed builds 9.3.3, 9.0.13 and 8.8.9.",
+     "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "date": "2026-12-26",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "CISA",
+     "summary": "Federal civilian agencies must patch or remove Movable Type by this date.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Six Apart Movable Type mt-wizard.cgi command injection and Data API leak exploited (CVE-2026-125615, CVE-2026-144980)",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "cvss": 9.1,
+   "date": "2026-12-23",
+   "exploited": true,
+   "fixedIn": "Upgrade to Quantum CatDV Server 10.8.1 or later.",
+   "kevAdded": "2026-12-23",
+   "kevDue": "2026-12-26",
+   "milestones": [
+    {
+     "date": "2026-12-26",
+     "label": "CISA deadline to fix Quantum CatDV CVE-2026-156441"
+    }
+   ],
+   "occurredDate": "2026-12-21",
+   "response": [
+    {
+     "text": "An automation queries CatDV user lists through its API or database export and flags administrator accounts created since early December. Analysts get a table of new admins with creation time and source for quick validation.",
+     "title": "Audit new CatDV admins",
+     "type": "Automation"
+    },
+    {
+     "text": "A scheduled job uses XQL on agent and network data to find hosts running CatDV Server and any inbound connections from the internet. It opens an issue for each exposed instance still below version 10.8.1.",
+     "title": "Exposure check via XQL",
+     "type": "Job"
+    },
+    {
+     "text": "Limit CatDV Server to internal or VPN-only access with an NGFW rule until the upgrade is done. This removes the unauthenticated attack surface faster than building automation.",
+     "title": "Restrict access at the firewall",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Media asset management · Quantum CatDV",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "Quantum confirmed attackers chained CVE-2026-156441 (CVSS 9.1), which lets anyone create CatDV administrator accounts, with SQL injection CVE-2026-156442 against a customer on CatDV Server 10.8.0. Exploitation surfaced on 21 December and CISA added both to KEV on 23 December; the federal deadline is 26 December. Upgrading to 10.8.1 fixes both.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "kind": "exploited",
+     "label": "Quantum confirms customer compromise",
+     "source": "SecurityOnline",
+     "summary": "Quantum said attackers used both flaws to create admin accounts on CatDV 10.8.0.",
+     "title": "catdv zero day cve 2026 156441 exploited",
+     "url": "https://securityonline.info/catdv-zero-day-cve-2026-156441-exploited/"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "reported",
+     "label": "Admin-creation attacks detailed",
+     "source": "Daily Security Review",
+     "summary": "Reporting confirmed 10.8.1 as the fix and no public proof-of-concept.",
+     "title": "Quantum CatDV Zero-Day CVE-2026-156441 Exploited to Create Admins",
+     "url": "https://dailysecurityreview.com/resources/quantum-catdv-zero-day-cve-2026-156441-exploited-to-create-admins/"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added CVE-2026-156441 and CVE-2026-156442 to the KEV catalog.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-26",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "CISA",
+     "summary": "Federal civilian agencies must upgrade CatDV Server by this date.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Quantum CatDV Server unauthenticated admin creation and SQL injection exploited (CVE-2026-156441, CVE-2026-156442)",
+   "url": "https://securityonline.info/catdv-zero-day-cve-2026-156441-exploited/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "cvss": 9.3,
+   "date": "2026-12-22",
+   "exploited": true,
+   "fixedIn": "ServiceNow has patched hosted instances; self-hosted customers should apply the fixed Zurich, Australia and Brazil patch builds listed in KB3241765.",
+   "kevAdded": "2026-12-22",
+   "kevDue": "2026-12-25",
+   "occurredDate": "2026-12-16",
+   "response": [
+    {
+     "text": "Check each self-hosted ServiceNow instance's build against the fixed patch list in KB3241765 and confirm hosted instances show the vendor update. This is faster and more reliable than building detection for an unauthenticated sandbox escape. Track any instance that cannot be patched before 25 December as an exception with an owner.",
+     "title": "Confirm patch build first",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls recent ServiceNow system, transaction and script-execution logs from the SIEM, flags unauthenticated requests that triggered server-side script activity, and lists new admin users or scheduled jobs. Analysts get one incident with a timeline per instance. Any account disablement or integration-credential rotation waits for analyst approval because ServiceNow often runs the SOC's own ticketing.",
+     "title": "ServiceNow compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Our ServiceNow instance may be affected by CVE-2026-138442, an unauthenticated sandbox escape allowing code execution. List the integration credentials, MID Server accounts, OAuth apps, API keys and XSOAR instance settings typically stored in or reachable from ServiceNow, rank them by privilege and blast radius, and produce a rotation and verification checklist with owners and evidence to collect.",
+     "text": "Use the team's approved assistant to list every integration whose credentials live in or pass through ServiceNow. Analysts get a rotation checklist ordered by privilege. Review the list with the platform owner before rotating anything.",
+     "title": "Rotate ServiceNow-linked secrets",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "ITSM / workflow platform · ServiceNow",
+   "severity": "critical",
+   "source": "CISA",
+   "summary": "An unsafe-reflection flaw lets unauthenticated attackers escape ServiceNow's script sandbox and run code on an instance. ServiceNow published KB3241765 on 16 December after limited exploitation, and CISA's KEV deadline of 25 December falls today. ServiceNow often holds SOC ticketing and integration credentials, so self-hosted instances still on vulnerable builds need patching and a credential review.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "kind": "disclosed",
+     "label": "ServiceNow advisory KB3241765",
+     "source": "Cloud Security Alliance",
+     "summary": "ServiceNow first published its advisory for the sandbox escape.",
+     "title": "ServiceNow CVE-2026-138442: Vendor-Reported Exploitation, Conflicting Signals",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-servicenow-cve-2026-138442-sandbox-escape/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Vendor reports limited exploitation",
+     "source": "Cloud Security Alliance",
+     "summary": "The CVE record said ServiceNow detected limited exploitation before remediation.",
+     "title": "ServiceNow CVE-2026-138442: Vendor-Reported Exploitation, Conflicting Signals",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-servicenow-cve-2026-138442-sandbox-escape/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "reported",
+     "label": "Patched releases detailed",
+     "source": "The Hacker News",
+     "summary": "Coverage listed fixed Zurich, Australia and Brazil patch builds and CVSS 9.3.",
+     "title": "Critical ServiceNow AI Platform Bug",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the flaw as exploited in the wild.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "reported",
+     "label": "CISA urges urgent patching",
+     "source": "SecurityWeek",
+     "summary": "Coverage stressed the 25 December deadline and forensic triage required under BOD 26-04.",
+     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies must mitigate or stop using affected instances.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "ServiceNow AI Platform unauthenticated sandbox escape RCE (CVE-2026-138442)",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "date": "2026-12-22",
+   "exploited": true,
+   "fixedIn": "iOS 27.3.1 and iPadOS 27.3.1.",
+   "kevAdded": "2026-12-22",
+   "kevDue": "2026-12-25",
+   "occurredDate": "2026-12-21",
+   "response": [
+    {
+     "text": "Set an MDM minimum OS version of 27.3.1 and use conditional access to block corporate mail and apps on older devices. This protects the whole fleet faster than any detection. Prioritise executives, finance and SOC staff who are likelier spyware targets.",
+     "title": "Enforce iOS 27.3.1 via MDM",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled job pulls device OS versions from the MDM integration and opens tickets for corporate iPhones and iPads below 27.3.1, grouped by owner. The SOC sees patch progress daily until the gap closes. Devices still unpatched after a set grace period are escalated to the user's manager.",
+     "title": "Daily iOS compliance report",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 150-word advisory for senior executives and SOC staff explaining that Apple fixed an actively exploited iPhone flaw (CVE-2026-145459) in iOS 27.3.1 that may have been used in targeted spyware attacks. Tell them how to update now, when to consider Lockdown Mode, and whom to contact if their phone behaves oddly. Plain language, no jargon.",
+     "text": "Use the approved assistant to draft a short advisory for high-risk staff on updating and on Lockdown Mode. Analysts get a ready message in plain language. Review it before sending so it matches company mobile policy.",
+     "title": "High-risk user advisory",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Mobile OS · Apple iOS/iPadOS",
+   "severity": "high",
+   "source": "CyberScoop",
+   "summary": "A SQL injection flaw in iOS MobileBackup lets a crafted SQLite database processed during backup run arbitrary code. Apple, crediting Citizen Lab researchers, said it may have been used in an extremely sophisticated attack on specific individuals, suggesting mercenary spyware. iOS and iPadOS 27.3.1 shipped on 21 December; CISA's KEV deadline is today, 25 December.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "kind": "patched",
+     "label": "iOS 27.3.1 released",
+     "source": "MacDailyNews",
+     "summary": "Apple shipped iOS and iPadOS 27.3.1 with the MobileBackup fix.",
+     "title": "U.S. CISA issues Christmas Day remediation mandate for federal agencies to secure Apple devices",
+     "url": "https://macdailynews.com/2026/12/23/u-s-cisa-issues-christmas-day-remediation-mandate-for-federal-agencies-to-secure-apple-devices"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the MobileBackup flaw as exploited in the wild.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "due",
+     "label": "KEV remediation deadline",
+     "source": "CISA",
+     "summary": "Federal agencies must update affected iPhones and iPads by this date.",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "title": "Apple iOS and iPadOS MobileBackup zero-day exploited in targeted attacks (CVE-2026-145459)",
+   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-128050"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-22",
+   "exploited": true,
+   "fixedIn": "Mirth Connect 4.7.0 or later, BridgeLink 26.3.1 or later, Open Integration Engine 4.6.1 or later; change default admin credentials and restrict the management API.",
+   "occurredDate": "2026-12-01",
+   "response": [
+    {
+     "text": "A scheduled XQL job inventories hosts running mcservice.exe or the Mirth Java service and checks for internet-reachable management ports. Each exposed or outdated instance becomes an issue assigned to the clinical systems team.",
+     "title": "Find exposed integration engines",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook checks for shells spawned by the integration engine process, access to mirth.properties, .aws or .ssh folders, and connections to the published IOCs. It summarises findings and asks for analyst approval before isolating a clinical server, because isolation may interrupt HL7 feeds.",
+     "title": "Mirth intrusion triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation adds 177.4.12.11 and auto.c3pool.org to NGFW and EDR block lists and tags the indicators in the threat intel library. Analysts get confirmation of which enforcement points accepted the block.",
+     "title": "Block published IOCs",
+     "type": "Automation"
+    },
+    {
+     "prompt": "Create a step-by-step checklist for responding to a suspected compromise of a Mirth Connect integration engine exploited via default admin credentials (CVE-2026-128050). Include upgrading to 4.7.0+, changing admin passwords, restricting the management API, reviewing channels for malicious scripts, and rotating AWS keys, SSH keys, database passwords and AI API keys stored on the host. Note clinical downtime considerations.",
+     "text": "Ask the approved assistant for a rotation checklist tailored to an integration engine compromise. Validate it with the system owner before use.",
+     "title": "Credential rotation checklist",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Healthcare integration engine · Mirth Connect",
+   "severity": "critical",
+   "source": "Field Effect",
+   "summary": "Palo Alto Networks Unit 42 and Field Effect reported on 22 December that attackers have exploited CVE-2026-128050 (CVSS 9.8) since 2 December, less than 13 hours after disclosure. Using default admin credentials on exposed management APIs, they created channels that ran scripts, read mirth.properties and hunted AWS, SSH and AI API keys. Mirth Connect is common in hospital HL7 integration.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "CISA ICS medical advisory",
+     "source": "DefCon Level (CISA)",
+     "summary": "CISA advisory ICSMA-26-335-01 disclosed the default-credential flaw.",
+     "title": "Nextgen Healthcare Mirth Connect (ICSMA-26-335-01)",
+     "url": "https://www.defconlevel.com/alert/2026-12-01-cisa-nextgen-healthcare-mirth-connect-icsma-26-335-01"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "reported",
+     "label": "Fixed versions publicised",
+     "source": "The HIPAA Journal",
+     "summary": "Fixed versions 4.7.0, 26.3.1 and 4.6.1 were highlighted to healthcare users.",
+     "title": "Critical Default Credential Vulnerability Affects Mirth Connect, BridgeLink and Open Integration Engine",
+     "url": "https://www.hipaajournal.com/critical-vulnerability-mirth-connect-bridgelink-open-integration-engine/"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "exploited",
+     "label": "First exploitation seen by Unit 42",
+     "source": "Field Effect",
+     "summary": "Unit 42 observed exploitation at 08:54 UTC, under 13 hours after disclosure.",
+     "title": "Critical Mirth Connect vulnerability exploited",
+     "url": "https://fieldeffect.com/blog/critical-mirth-connect-vulnerability-exploited"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "event",
+     "label": "Unit 42 exploitation report",
+     "source": "Forethreat",
+     "summary": "Unit 42 published activity details and IOCs, including a Monero mining pool.",
+     "title": "Unit 42 reports exploitation of Mirth Connect default credentials flaw CVE-2026-128050 to harvest cloud and AI API keys",
+     "url": "https://forethreat.com/news/mirth-connect-cve-2026-128050-default-credentials-exploited-dec-2026/"
+    }
+   ],
+   "title": "Mirth Connect, BridgeLink and Open Integration Engine default-credential RCE exploited (CVE-2026-128050)",
+   "url": "https://fieldeffect.com/blog/critical-mirth-connect-vulnerability-exploited"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-127227"
+   ],
+   "cvss": 9.6,
+   "date": "2026-12-20",
+   "exploited": false,
+   "fixedIn": "Upstream Keycloak 26.8.3; Red Hat build of Keycloak 26.4.19 and 26.6.10; Red Hat Single Sign-On 7.6.15 (Red Hat says no mitigation is available, so patching is the only fix).",
+   "occurredDate": "2026-12-15",
+   "response": [
+    {
+     "text": "Upgrade to a fixed Keycloak or RH-SSO build first, since Red Hat lists no workaround. Until then, disable public external identity providers and self-registration on realms that do not need them, and put the admin console behind VPN or an NGFW allow-list. This removes the attacker's prerequisite of a valid brokered account.",
+     "title": "Patch and restrict brokering",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Run an XQL hunt over Keycloak event or proxy logs for identity-provider (broker) logins followed within minutes by admin-console or admin REST API access from the same session or IP. The analyst gets a ranked list of suspicious sessions with source IPs and target accounts. Treat hits as leads, since Keycloak's default logging may not record the switched user.",
+     "title": "Hunt brokered admin sessions",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook triggered by a hunt hit or analyst flag revokes all sessions in the affected realm, rotates realm-admin and client secrets, and opens a ticket to review recently created users, roles and identity-provider mappings. Containment steps that log out all users require analyst approval. It closes with enrichment of the source IPs and a summary for the incident record.",
+     "title": "Keycloak takeover response",
+     "type": "Playbook"
+    },
+    {
+     "text": "A scheduled job queries the asset inventory or va_cves results for Keycloak and RH-SSO instances and compares versions against the fixed builds. Non-compliant hosts raise an issue assigned to the owning team with the KEV-style due date your policy sets. The analyst gets one report of what remains exposed.",
+     "title": "Daily Keycloak version check",
+     "type": "Job"
+    }
+   ],
+   "sector": "Identity provider / SSO · Keycloak",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Keycloak tracks that an external identity-provider login finished but not which user completed it, so an attacker with any brokered account can switch the session to another local user, including realm admins, with no password or MFA. Red Hat disclosed and patched it on 15 December; a public PoC followed, and on 20 December responders reported suspected exploitation for initial access. It is not in CISA KEV.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "kind": "disclosed",
+     "label": "Red Hat discloses CVE",
+     "source": "Censys",
+     "summary": "Red Hat published the CVSS 9.6 identity-brokering authentication bypass.",
+     "title": "Dec 18 Advisory: Keycloak Identity Brokering Authentication Bypass [CVE-2026-127227]",
+     "url": "https://censys.com/advisory/cve-2026-127227/"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "patched",
+     "label": "Keycloak 26.8.3 and RH fixes",
+     "source": "ForeThreat",
+     "summary": "Keycloak 26.8.3 and Red Hat builds 26.4.19, 26.6.10 and RH-SSO 7.6.15 shipped fixes.",
+     "title": "Keycloak CVE-2026-127227: public PoC released as BleepingComputer reports suspected attacks",
+     "url": "https://forethreat.com/news/keycloak-cve-2026-127227-identity-brokering-account-takeover-critical-patch/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "event",
+     "label": "Censys exposure advisory",
+     "source": "Censys",
+     "summary": "Censys counted about 94,900 exposed Keycloak or RH-SSO web properties and noted a public PoC.",
+     "title": "Dec 18 Advisory: Keycloak Identity Brokering Authentication Bypass [CVE-2026-127227]",
+     "url": "https://censys.com/advisory/cve-2026-127227/"
+    },
+    {
+     "date": "2026-12-20",
+     "kind": "exploited",
+     "label": "Suspected attacks under investigation",
+     "source": "BleepingComputer",
+     "summary": "Incident responders investigated attacks where the flaw is suspected of giving initial access.",
+     "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+     "url": "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
+    }
+   ],
+   "title": "Keycloak identity brokering authentication bypass lets attackers log in as any user (CVE-2026-127227)",
+   "url": "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-146868",
+    "CVE-2026-146888",
+    "CVE-2026-155112",
+    "CVE-2026-155111",
+    "CVE-2026-155117",
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146879"
+   ],
+   "cvss": 9.9,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "Upgrade MiCollab to 10.3 HF1 (10.3.0.105) or later and MiVB SVI to R2.1.0.9-6 or later; Mitel KB000129466 gives service-impacting hardening for systems that cannot upgrade yet.",
+   "kevAdded": "2026-12-18",
+   "kevDue": "2026-12-21",
+   "occurredDate": "2026-12-02",
+   "response": [
+    {
+     "text": "A playbook takes MiCollab hosts from the asset inventory, checks their version against 10.3 HF1 and queries NGFW logs for inbound access to the AWV and client service web paths. Unpatched internet-facing servers get a ticket and a proposed firewall block, applied only after analyst approval since it interrupts conferencing.",
+     "title": "Contain exposed MiCollab servers",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation runs an XQL hunt over agent and syslog data for new files written under the MiCollab web directories and for shell processes spawned by its web services since 2 December. Matches are attached to the incident with timestamps so analysts can judge compromise before patching.",
+     "title": "Hunt web shells on MiCollab",
+     "type": "Automation"
+    },
+    {
+     "text": "Restrict MiCollab AWV and client portals to VPN or known partner IPs on the NGFW or WAF until the hotfix is applied. This removes internet exposure immediately and is simpler than building detection for every exploited path.",
+     "title": "Virtual patch at the edge",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "You are a SOC analyst. Using the attached MiCollab inventory, version checks and XQL hunt results for Mitel MISA-2026-0015 (CVE-2026-146868, CVE-2026-146888 and related exploited flaws), list servers below MiCollab 10.3 HF1, any signs of web shells or unexpected shell processes with timestamps, and three prioritised actions for the UC team. Under 180 words.",
+     "text": "Use the approved assistant to turn hunt and version results into a short action brief for the unified communications team. It keeps remediation updates consistent before the 21 December deadline.",
+     "title": "Brief the UC team",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Unified communications · Mitel MiCollab",
+   "severity": "critical",
+   "source": "Mitel",
+   "summary": "Mitel's MISA-2026-0015 confirms in-the-wild exploitation of eight MiCollab and MiVoice Business SVI flaws, led by a 9.9 unrestricted file upload and a 9.0 AWV command injection. CISA added them to KEV on 18 December and the 21 December federal deadline has passed. MiCollab is often internet-facing for remote conferencing, so unpatched servers should be hunted for web shells.",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "kind": "disclosed",
+     "label": "Mitel advisory first issued",
+     "source": "Mitel",
+     "summary": "Mitel published a critical security update advisory for MiCollab and MiVB SVI.",
+     "title": "Mitel Product Security Advisory MISA-2026-0015",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "event",
+     "label": "Advisory adds CVEs and scores",
+     "source": "Mitel",
+     "summary": "Revision 3.0 added descriptions and CVSS scores; Mitel lists eight flaws as actively exploited.",
+     "title": "Mitel Product Security Advisory MISA-2026-0015",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "DEV Community",
+     "summary": "CISA catalogued the exploited Mitel flaws with a three-day remediation deadline.",
+     "title": "[2026-12-19] Critical Vulnerabilities in Mitel and Fortinet Products Added to CISA KEV with Active Exploitation Confirmed",
+     "url": "https://dev.to/jeff_shin/2026-12-19-critical-vulnerabilities-in-mitel-and-fortinet-products-added-to-cisa-kev-with-active-4222"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Mitel",
+     "summary": "Federal civilian agencies must patch or mitigate the Mitel flaws by this date.",
+     "title": "Mitel Product Security Advisory MISA-2026-0015",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    }
+   ],
+   "title": "Mitel MiCollab file upload and AWV command injection exploited (CVE-2026-146868, CVE-2026-146888)",
+   "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "cvss": 8.8,
+   "date": "2026-12-18",
+   "exploited": true,
+   "fixedIn": "Update the plugin to 1.9.3.1039 (HF5) or later, ideally 1.9.3.1040 (HF6); users on 1.9.4 should downgrade to 1.9.3 until a fix is released.",
+   "kevAdded": "2026-12-18",
+   "kevDue": "2027-01-01",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "CISA deadline to fix Acronis cPanel plugin CVE-2026-152070 and CVE-2026-152079"
+    }
+   ],
+   "occurredDate": "2026-12-15",
+   "response": [
+    {
+     "text": "An automation queries endpoint inventory (for example the va_endpoints and software datasets on agent-covered Linux hosts) for the Acronis cPanel plugin and compares versions with HF5 and HF6. Analysts get a list of hosting servers needing update or downgrade. Hosts without an agent are flagged for manual checks.",
+     "title": "Plugin version check",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook collects Acronis protection-plan changes, unknown pre or post commands and recent API client activity for each affected server. Analysts get a timeline that shows whether backups were abused for persistence. Rotating API client credentials is a gated step that needs analyst approval.",
+     "title": "Backup tampering review",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Draft a 150-word internal security advisory for server administrators about Acronis Backup plugin for cPanel & WHM flaws CVE-2026-152070 and CVE-2026-152079 (CVSS 8.8, local privilege escalation, exploited, CISA KEV deadline 1 January 2027). Include: affected versions, fix (1.9.3.1039 HF5 or later; downgrade 1.9.4 to 1.9.3), checks for unexpected protection plan changes and unknown pre/post commands, and when to rotate API credentials. Plain language, numbered steps.",
+     "text": "The prompt drafts a short internal advisory for hosting and platform teams. Analysts get clear upgrade or downgrade instructions and compromise checks in plain language. Review it against the Acronis advisory before sending.",
+     "title": "Customer advisory draft",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Hosting backup plugin · Acronis Backup for cPanel & WHM",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "Two flaws in Acronis' backup plugin for cPanel & WHM, an authorisation gap in log collection and an OS command injection, allow local privilege escalation on hosting servers. Acronis published its advisory on 15 December and reported limited targeted exploitation on 17 December; CISA added both to KEV on 18 December. Acronis advises checking protection plans and rotating API credentials if compromise is suspected.",
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "kind": "disclosed",
+     "label": "Acronis advisory published",
+     "source": "SecurityWeek",
+     "summary": "Acronis disclosed the two high-severity plugin flaws.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "patched",
+     "label": "Hotfix 1.9.3.1039 available",
+     "source": "SecurityWeek",
+     "summary": "Version 1.9.3.1039 (HF5) fixed both CVEs and several other bugs.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "exploited",
+     "label": "Acronis reports exploitation",
+     "source": "SecurityWeek",
+     "summary": "Advisory updated to say the flaws were used in limited, targeted attacks.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA added both CVEs among ten new known exploited vulnerabilities.",
+     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal civilian agencies must patch the plugin.",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    }
+   ],
+   "title": "Acronis Backup plugin for cPanel & WHM privilege escalation flaws exploited (CVE-2026-152070, CVE-2026-152079)",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Anthropic (Claude changelog)",
+   "summary": "Anthropic flagged a breaking change: Opus 5.6 and Sonnet 5.6 use Structured Outputs v2, so JSON outputs and strict tool use are no longer guaranteed to match the schema. Failures end with a new schema_enforcement_failed stop reason, while Amazon Bedrock returns a 400 error. Notebookcheck noted failed responses are still billed and the strict-tool cap rises to 256.",
+   "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "topic": "Agents & developer tools",
+   "url": "https://claude.com/changelog/structured-outputs-v2"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Anthropic (Claude changelog)",
+   "summary": "Anthropic launched a beta on 22 December that lets one Claude project send messages to the user's other projects, covering Claude and Claude Code on Pro, Max and Ultra plans. The first cross-project message triggers an 'Allow once' or 'Always allow' prompt, and messaging can be switched off per project in settings.",
+   "title": "Projects can now message each other",
+   "topic": "Agents & developer tools",
+   "url": "https://claude.com/changelog/projects-can-message-each-other"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Anthropic",
+   "summary": "Claude 3D Builds, a new beta artifact type, lets paid users describe an object and get an editable 3D model with parts lists, build steps and print-ready files, plus a physics simulation and early stress test. Anthropic credits better spatial reasoning in Opus 5.6 and Sonnet 5.6 and bars weapons and copyrighted characters under its usage policy.",
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "topic": "Models & products",
+   "url": "https://claude.com/blog/claude-3d-builds"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Crypto Briefing",
+   "summary": "Benchmark firm Artificial Analysis found Claude Opus 5.6's refusal rate on its Intelligence Index rose from 3.0% to 3.9%, and Sonnet 5.6's from 0.3% to 2.9% at maximum effort, concentrated in chemistry, biology, computer science and maths questions. On its coding-agent index, Opus refusals fell while Sonnet's rose slightly.",
+   "title": "Artificial Analysis: Claude 5.6 models show higher refusal rates on Intelligence Index",
+   "topic": "Models & products",
+   "url": "https://cryptobriefing.com/claude-5-6-refusal-rates-artificial-analysis/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Newsweek",
+   "summary": "Newsweek reported on 22 December that Anthropic's new limits on pretraining-research help in Opus 5.6 sparked a 'DeClaude' boycott backed by critics including Elon Musk, Yann LeCun and Hugging Face's Clément Delangue, plus an 'MIT + NO CLAUDE' licence. Anthropic shares fell as much as 11% on their first Nasdaq-100 trading day.",
+   "title": "'DeClaude' boycott explained as Anthropic launches new models",
+   "topic": "Industry & business",
+   "url": "https://newsweek.com/declaude-boycott-explained-as-anthropic-launches-new-models-12852121"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Crypto Briefing",
+   "summary": "NVIDIA Research released NOCA, an Apache-2.0 open computer-use agent framework (v0.0.1 on 16 December) that enforces limits outside the model: credentials stay out of the sandbox, actions must match a fresh screen observation, approvals bind to exact calls and completion needs cited evidence. Paired with Claude Opus 5.5 it reported 88.1% on OSWorld 1.0.",
+   "title": "Nvidia releases NOCA, open-source software that checks AI agents’ computer actions",
+   "topic": "Agents & developer tools",
+   "url": "https://cryptobriefing.com/nvidia-releases-noca-ai-agent-safety/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "SiliconANGLE",
+   "summary": "Citing Bloomberg, SiliconANGLE reported that incident responders are turning away clients as AI-assisted attacks surge: Unit 42 fields over 50 AI-related calls a day and says such cases take about 60% longer to investigate, while CrowdStrike counted 457 AI-assisted intrusions in November versus 42 in September. A China-linked group reportedly used ARTEX against about 290 organisations.",
+   "title": "Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity",
+   "topic": "Security & safety",
+   "url": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "MediaPost",
+   "summary": "OpenAI launched ChatGPT for Marketing on 18 December, a workspace for research, campaign briefs and visual and video ads with an OpenAI-built Marketing plugin that learns brand guidelines and connects to tools such as HubSpot, Salesforce Marketing Cloud, Canva and Figma. It follows similar sales and accounting editions as OpenAI builds revenue before a possible 2027 IPO.",
+   "title": "OpenAI Unveils 'ChatGPT For Marketing' Ahead Of IPO",
+   "topic": "Models & products",
+   "url": "https://www.mediapost.com/publications/article/420215/openai-unveils-chatgpt-for-marketing-ahead-of-ip.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Wccftech",
+   "summary": "OpenAI announced Voyager, an early-access programme giving selected companies and research groups its most advanced models, starting with GPT-Ada, which generates editable 3D worlds. Demos included an original Unreal Engine game OpenAI says took about two weeks. Epic Games COO Daniel Vogel said game development will never be the same.",
+   "title": "Epic Games COO says game development 'will never be the same' as OpenAI GPT-Ada builds a 3D platformer in 2 weeks",
+   "topic": "Models & products",
+   "url": "https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Crypto Briefing",
+   "summary": "A Google preprint posted on 17 December pairs a team of Gemini 4 Argon agents with a physics simulator to solve molecular structures from raw NMR spectra, identifying 19 of 20 compounds (95% top-1 accuracy) without web access. Standalone frontier models scored 50% to 80%. The benchmark is small, but the verifier-plus-agents design is notable for lab automation.",
+   "title": "Google researchers say Gemini 4 Argon agent team identified 19 of 20 molecules",
+   "topic": "Research",
+   "url": "https://cryptobriefing.com/google-gemini-4-argon-agents-molecule-identification/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Crypto Briefing (citing Reuters)",
+   "summary": "Reuters reported on 22 December that leading labs are pitching rival US regulatory models before Democrats take Congress: Microsoft backs mandatory pre-release safety testing, Anthropic independent auditors embedded in labs, OpenAI a new federal agency, and Google a FINRA-style industry self-regulator. Several bipartisan bills exist but none has passed.",
+   "title": "AI giants pitch safety testing and new regulators ahead of Democrats’ 2027 Congress takeover",
+   "topic": "Policy & regulation",
+   "url": "https://cryptobriefing.com/ai-giants-shape-us-rules-democratic-congress/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Malay Mail (Bernama)",
+   "summary": "Communications Minister Fahmi Fadzil said on 22 December the Malaysian Media Council should intensify talks with platforms and journalists on AI risks, citing personal data exposure from models that can extract passwords from video or read conversations without audio. He also plans to raise unequal TikTok monetisation between journalists and influencers with the company.",
+   "title": "Fahmi: Media Council must step up talks with social media firms, journalists on AI risks",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/22/fahmi-media-council-must-step-up-talks-with-social-media-firms-journalists-on-ai-risks/248139"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-18",
+   "source": "TNGlobal",
+   "summary": "Coursera and MyDIGITAL's Global Skills Report 2026 Malaysia snapshot ranks Malaysia 9th in Asia-Pacific and 36th of 98 countries on an AI-human skills index. AI course enrolments rose 49% year on year, AI security enrolments 314% and agentic-workflow courses 156%, while the Rakyat Digital learning pass has 44,600 active learners.",
+   "title": "Malaysia ranks 36th globally in AI-human skills readiness",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://technode.global/2026/12/18/malaysia-ranks-36th-globally-in-ai-human-skills-readiness/"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Research preview whose config format may change; it restricts but does not audit what the wrapped process does, and the Windows backend has known gaps.",
+   "date": "2026-10-24",
+   "install": "npm install -g @anthropic-ai/sandbox-runtime\n# Linux also needs: bubblewrap, socat, ripgrep",
+   "kind": "CLI tool",
+   "source": "Anthropic",
+   "summary": "The open-source (Apache-2.0) OS-level sandbox behind Claude Code, released as an npm package. It wraps any process, including agents, local MCP servers and shell commands, in filesystem and network allowlists using Seatbelt on macOS and bubblewrap on Linux, with an alpha Windows build, without needing containers.",
+   "title": "Anthropic Sandbox Runtime (srt)",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/anthropic-experimental/sandbox-runtime",
+   "useCase": "Automation engineering",
+   "why": "Lets the team run Claude Code, untrusted MCP servers or XSOAR script tests with explicit file and domain allowlists, a practical guardrail for agents touching SOC credentials."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Installs hooks that intercept tool calls, runs commands in its own sandbox and can fetch URLs; it is source-available under Elastic License 2.0, not open source. Review the source before installing.",
+   "date": "2026-11-08",
+   "install": "/plugin marketplace add mksglu/context-mode\n/plugin install context-mode@context-mode\n/reload-plugins",
+   "kind": "MCP server",
+   "source": "mksglu (community)",
+   "summary": "An MCP server plus hooks that keeps bulky tool output out of the model context by running it in a sandbox and indexing results, and stores session state in SQLite so work resumes after compaction. It supports Claude Code, Cursor and GitHub Copilot in VS Code, among many other agents.",
+   "title": "Context Mode",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Community",
+   "url": "https://github.com/mksglu/context-mode",
+   "useCase": "Quality of life",
+   "why": "Cuts token spend and context loss on long log-, XQL- or JSON-heavy sessions, which is where SOC automation work burns through context fastest."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Skills steer the agent to edit files, run tests and prepare PRs in your repo; install via one method only to avoid duplicates. Review the source before installing.",
+   "date": "2026-10-29",
+   "install": "claude plugin install mattpocock-skills@claude-plugins-official\n# other agents: npx skills@latest add mattpocock/skills -a <agent>\n# then once per repo: /setup-matt-pocock-skills",
+   "kind": "Skill",
+   "source": "Matt Pocock (community)",
+   "summary": "A widely used set of engineering and productivity agent skills: spec writing, ticket breakdown, TDD, bug diagnosis, code review, PR preparation, codebase architecture and handoff notes. It installs through the official Claude plugin directory, Copilot in VS Code or the skills CLI for Cursor and other agents.",
+   "title": "Matt Pocock Skills (mattpocock/skills)",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Community",
+   "url": "https://github.com/mattpocock/skills",
+   "useCase": "Project development",
+   "why": "Gives the AI team a shared, repeatable spec-to-PR workflow and review discipline across Claude Code, Cursor and Copilot without writing those prompts from scratch."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reads session transcripts, files under ~/.claude and git metadata locally and states it makes no network calls; the optional extra-command feature runs a shell command each refresh if enabled. Review the source before installing.",
+   "date": "2026-11-02",
+   "install": "/plugin marketplace add jarrodwatts/claude-hud\n/plugin install claude-hud\n/reload-plugins\n/claude-hud:setup",
+   "kind": "Plugin",
+   "source": "Jarrod Watts (community)",
+   "summary": "A Claude Code statusline plugin that shows context-window usage, rate-limit usage, active tools, running subagents, todo progress and the git branch beneath the prompt, read from Claude Code's statusline data and session transcript.",
+   "title": "Claude HUD",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Community",
+   "url": "https://github.com/jarrodwatts/claude-hud",
+   "useCase": "Quality of life",
+   "why": "Makes context and rate-limit burn visible during long automation sessions, helping the team decide when to compact, hand off or split work."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Subagents and commands can edit files and run shell commands; the catalogue is large, so install selectively. Review the source before installing.",
+   "date": "2026-11-09",
+   "install": "/plugin marketplace add wshobson/agents\n/plugin install python-development@claude-code-workflows",
+   "kind": "Subagent",
+   "source": "Seth Hobson (community)",
+   "summary": "An MIT-licensed catalogue of 94 plugins with about 199 subagents, 186 skills and 103 commands, written once in Claude Code plugin format and adapted for Codex, Cursor, Copilot and others. Highlights include python-development (FastAPI, testing, packaging) and security-scanning plugins.",
+   "title": "Agentic Plugin Marketplace (wshobson/agents)",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Community",
+   "url": "https://github.com/wshobson/agents",
+   "useCase": "Automation engineering",
+   "why": "Install only the python-development or security-scanning plugin to get specialist Python and review subagents for XSOAR integration and script work without bloating context."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "/lfg can push branches, open PRs and watch CI on its own (it does not merge unless allowed); restrict git remotes and permissions before using autonomous mode.",
+   "date": "2026-11-09",
+   "install": "/plugin marketplace add EveryInc/compound-engineering-plugin\n/plugin install compound-engineering\n# Cursor agent chat: /add-plugin compound-engineering",
+   "kind": "Plugin",
+   "source": "Every",
+   "summary": "Every's plugin of 39 skills that runs a brainstorm, plan, build, review and 'compound' loop so each change records lessons for the next, with commands such as /ce-plan, /ce-work, /ce-code-review and an autonomous /lfg pipeline. It runs in Claude Code, Cursor, Codex, Copilot CLI and other agents.",
+   "title": "Compound Engineering plugin",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://github.com/EveryInc/compound-engineering-plugin",
+   "useCase": "Project development",
+   "why": "Useful for an AI team lead who wants planning, review and captured learnings baked into how engineers drive agents on detection and automation projects."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Skills guide the agent to run gcloud, API and Terraform commands with whatever Google Cloud credentials are active; use least-privilege service accounts.",
+   "date": "2026-08-03",
+   "install": "claude plugin marketplace add google/skills\nclaude plugin install <plugin>@google-plugins\n# or: npx skills add google/skills",
+   "kind": "Skill",
+   "source": "Google",
+   "summary": "Google's official Apache-2.0 repository of agent skills for Google Cloud and other products, covering BigQuery, Cloud Run, GKE, IAM, Cloud Logging, Security Command Center and Google SecOps, with skills evaluated weekly against no-skill baselines. It installs as Claude Code plugins or via the skills CLI.",
+   "title": "Google Agent Skills (google/skills)",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://github.com/google/skills",
+   "useCase": "Automation engineering",
+   "why": "The SecOps, IAM, logging and BigQuery skills help when building detections, enrichment or automation that touch Google Cloud or Google SecOps alongside XSIAM."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "The local server gives the assistant full access to your Things data and the cloud server can create or change tasks; keep incident details out of personal task lists.",
+   "date": "2026-12-24",
+   "kind": "MCP server",
+   "source": "Cultured Code",
+   "summary": "Cultured Code added two Model Context Protocol servers to the Things to-do app in public beta: a local Mac server with full read and write access to tasks and projects, and a cloud server that lets mobile Claude, ChatGPT and Grok add or edit to-dos without reading them. Requires Things 3.26.",
+   "title": "Things MCP servers (Things 3.26 beta)",
+   "tools": [
+    "Claude Code",
+    "Claude apps"
+   ],
+   "trust": "Official",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "useCase": "Quality of life",
+   "why": "Lets a team lead turn meeting notes, incident follow-ups and agent output into tracked to-dos directly from Claude without copy-pasting."
+  }
+ ],
+ "generatedAt": "2026-12-25T07:38:16+08:00",
+ "scanDate": "2026-12-25",
+ "threatLevel": {
+  "label": "Caution (Waspada)",
+  "level": "High",
+  "previous": "Medium",
+  "since": "2026-12-24",
+  "source": "NACSA",
+  "url": "https://www.bernama.com/en/general/news.php?id=2649781"
+ }
+}
