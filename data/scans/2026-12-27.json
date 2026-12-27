@@ -113,64 +113,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-26",
-   "occurredDate": "2026-12-20",
-   "region": "United States",
-   "sector": "Healthcare",
-   "severity": "high",
-   "source": "BleepingComputer",
-   "summary": "Orlando Health confirmed on 26 December that the open-source AI pentest framework ARTEX was behind the attack that made it take systems offline on 20 December. Emergency rooms stay open on paper processes, MyChart is partly restored, staff must reset passwords and Epic supplied 400 Chromebooks. The attack is believed contained; entry point and data impact are not yet disclosed.",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "url": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-23",
-   "occurredDate": "2026-12-13",
-   "region": "United States",
-   "sector": "Local government",
-   "severity": "critical",
-   "source": "The Record",
-   "summary": "Omaha and Douglas County confirmed on 23 December that the INC ransomware gang stole data in an attack that began 13 December, knocking out government networks, phones and police systems. Separately, attacks on state unemployment systems since 7 December have hit more than 30 states; Kansas, Missouri and Maryland declared emergencies, and Kansas says Social Security numbers were stolen.",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-23",
-   "region": "Hong Kong",
-   "sector": "Financial services · brokers",
-   "severity": "high",
-   "source": "South China Morning Post",
-   "summary": "Hong Kong's Securities and Futures Commission met four broker associations this week after a string of account hacks and unauthorised trades, with 20 cases costing about 100 investors HK$100 million in 2026. Earlier the SFC said some intrusions exploited a Microsoft IIS flaw in internet trading systems and ordered patching by 24 December; it is reviewing the 14 largest brokerage systems.",
-   "title": "SFC holds urgent meetings with brokers after losses of US$12.8m in cyberattacks this year",
-   "url": "https://scmp.com/business/banking-finance/article/3379123/sfc-holds-urgent-meetings-brokers-after-losses-us128m-cyberattacks-year"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-22",
-   "region": "Singapore",
-   "sector": "Banking · national alert",
-   "severity": "high",
-   "source": "Bloomberg (via Yahoo Finance)",
-   "summary": "The Monetary Authority of Singapore put the financial sector on heightened alert on 22 December, telling firms to step up monitoring, scan for vulnerabilities and harden continuity plans as attacks spread across Asia. Singapore also raised its national cyber threat level. Recent local incidents include a UOB Kay Hian client breach, a Changi Airport passenger data breach and a CapitaLand app disruption.",
-   "title": "Singapore puts banks on heightened alert as cyber hacks rise",
-   "url": "https://sg.finance.yahoo.com/news/singapore-puts-banks-heightened-alert-235507229.html"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-22",
-   "occurredDate": "2026-12-19",
-   "region": "Global",
-   "sector": "Internet standards body · web services",
-   "severity": "high",
-   "source": "The Hacker News",
-   "summary": "An attacker used a CVSS 9.8 flaw in the open-source Nu HTML Checker behind W3C's public validator to get into internal systems on 19-20 December, staying about 32 hours. Password hashes were stolen and staff and board mailboxes read, so W3C reset all passwords. Fixed checker version 26.12.22 shipped on 22 December; self-hosted validators should be updated.",
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-24",
    "region": "France",
    "sector": "Government · interior ministry",
@@ -222,27 +164,85 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-25",
-   "occurredDate": "2026-12-22",
-   "region": "South Korea",
-   "sector": "Government · customs",
+   "date": "2026-12-27",
+   "occurredDate": "2026-12-24",
+   "region": "New Zealand",
+   "sector": "Law enforcement · intelligence system",
    "severity": "high",
-   "source": "Malay Mail (Yonhap)",
-   "summary": "The Korea Customs Service said personal information of an estimated 860,000 travellers may have been exposed through its customs declaration website. It detected unusual access on Tuesday, 22 December, blocked it, and described the incident as a cyberattack involving artificial intelligence. The specific data categories were not disclosed.",
-   "title": "South Korea customs website hack may have exposed personal data of 860,000 people",
-   "url": "https://www.malaymail.com/news/world/2026/12/25/south-korea-customs-website-hack-may-have-exposed-personal-data-of-860000-people/248461"
+   "source": "Malay Mail (Reuters)",
+   "summary": "New Zealand Police said on 27 December that hackers likely took some information from an externally provided operational intelligence system after suspicious activity was spotted on Christmas Eve. The vendor and the National Cyber Security Centre shut the system down and contained the attack. Police say core operational systems were unaffected and are still working out what data was retrieved.",
+   "title": "New Zealand police report suspected data breach, say core systems unaffected",
+   "url": "https://www.malaymail.com/news/world/2026/12/27/new-zealand-police-report-suspected-data-breach-say-core-systems-unaffected/248640"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "occurredDate": "2026-12-24",
+   "region": "China",
+   "sector": "Financial services · payment institutions",
+   "severity": "critical",
+   "source": "The Pioneer (citing Caixin)",
+   "summary": "Caixin reported that AI-assisted attackers breached settlement accounts tied to more than 50 Chinese third-party payment firms on the night of 24 December, abusing flaws in ERP and office-automation systems, mostly from Kingdee and Yonyou, to send fake transfer orders through bank direct-connect links. One firm lost several million yuan. The central bank issued a warning and Kingdee told clients on 25 December to pause direct payments.",
+   "title": "Over 50 Chinese payment firms hit with AI-powered cyberattack, Caixin reports",
+   "url": "https://dailypioneer.com/business/over-50-chinese-payment-firms-hit-with-ai-powered-cyberattack-caixin-reports"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-26",
+   "occurredDate": "2026-12-25",
+   "region": "United States & Canada",
+   "sector": "Healthcare · senior care EHR",
+   "severity": "critical",
+   "source": "The Next Web",
+   "summary": "PointClickCare took its nursing-home records platform offline on Christmas Day after detecting suspicious activity, cutting US and Canadian care homes off from health records, medication tracking and pharmacy links. On 26 December it confirmed a security incident and began phased restoration, but the core platform was still down about 35 hours in. Data exposure, the attacker and the number of affected facilities are unknown.",
+   "title": "Nursing home software PointClickCare confirms a security incident",
+   "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
   },
   {
    "category": "Cyberattacks",
    "date": "2026-12-24",
-   "occurredDate": "2026-12-22",
-   "region": "Singapore",
-   "sector": "Healthcare",
+   "occurredDate": "2026-12-20",
+   "region": "Portugal",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "Gulf News",
+   "summary": "State-owned Caixa Geral de Depósitos suspended its website, app and online banking after detecting an attack on 20 December, affecting about 2.6 million digital customers, and confirmed the cyberattack on 21 December. Cards, ATMs and branches kept working. Portugal put its Cyber Crisis Office on its second alert level on 23 December. CGD says there is no evidence accounts or data were compromised and is restoring services gradually.",
+   "title": "Portugal's largest bank hit by cyberattack, digital banking for 2.6 million customers disrupted",
+   "url": "https://gulfnews.com/business/banking/portugals-largest-bank-hit-by-cyberattack-disrupting-digital-banking-for-26-million-customers-1.500794616"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-25",
+   "occurredDate": "2026-12-24",
+   "region": "Cambodia",
+   "sector": "Banking",
    "severity": "high",
-   "source": "SC Media",
-   "summary": "National Healthcare Group Health disclosed that attackers abused an application weakness and session keys in a patient-feedback CRM during August and September, exposing NRIC numbers, contacts and chronic-disease codes of about 1.1 million people. The breach was found on 22 December; officials said core medical records were isolated and AI tools may have been used.",
-   "title": "Singapore health provider reports data breach affecting 1.1 million people",
-   "url": "https://www.scworld.com/brief/singapore-health-provider-reports-data-breach-affecting-1-1-million-people"
+   "source": "Khaosod English",
+   "summary": "National Bank of Cambodia Governor Chea Serey said on 24 December that attackers took over accounts at several banks and moved money to other institutions before withdrawing it. The central bank capped cross-bank KHQR transfers at US$500 and warned it could suspend the service. Some banks began two weeks of temporary security measures from 25 December, which the NBC said does not mean they were attacked.",
+   "title": "Cyberattacks hit Cambodian banks as NBC caps transfers at $500",
+   "url": "https://khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-25",
+   "region": "India",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "Anadolu Agency",
+   "summary": "State-owned Bank of India temporarily stopped digital fund transfers and new beneficiaries across retail and corporate internet and mobile banking after detecting an attempted attack on its transaction processing system, Anadolu reported on 25 December. A stock exchange filing said a few customers' credentials may be compromised, with no material impact found so far. The bank gave no restoration date amid a wider wave of attacks on Indian banks.",
+   "title": "Bank of India halts digital fund transfers after suspected cyberattack",
+   "url": "https://www.aa.com.tr/en/economy/bank-of-india-halts-digital-fund-transfers-after-suspected-cyberattack/4170602"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "region": "Singapore",
+   "sector": "Healthcare and retail · data breaches",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Singapore Police and the Cyber Security Agency said on 27 December that overseas cybercriminals used agentic offensive frameworks such as ARTEX in recent breaches, including NHG Health's exposure of about 1.1 million people and incidents at MoneyMax, Koufu and Aspial Lifestyle. Some linked individuals have been identified and foreign police asked to help. Agencies urged MFA, offline backups and fast patching.",
+   "title": "AI tools used in recent Singapore data breaches; police identify linked suspects",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
   },
   {
    "category": "Law & Government",
@@ -264,42 +264,12 @@
   {
    "category": "Law & Government",
    "date": "2026-12-26",
-   "sector": "Cabinet",
-   "severity": "high",
-   "source": "The Vibes",
-   "summary": "Prime Minister Anwar Ibrahim said on 26 December he will not rush to replace Barisan Nasional ministers, since the King has consented to all serving ministers and deputies staying on. He will let willing ministers continue, while Umno holds to its withdrawal decision and waits for its general assembly, leaving the Cabinet's make-up unsettled into January.",
-   "title": "Anwar waits for Istana, Umno looks to party assembly",
-   "url": "https://www.thevibes.com/articles/news/131206/anwar-waits-for-istana-umno-looks-to-party-assembly"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-26",
    "sector": "Parliament · government majority",
    "severity": "high",
    "source": "Bloomberg (via The Spokesman-Review)",
    "summary": "Sarawak's Gabungan Parti Sarawak, with 23 MPs, said on 26 December it will back Anwar until his term ends in late 2027, citing political and economic stability. Anwar says he has 126 MPs, above the 110 needed, after Barisan Nasional quit the coalition and called for snap polls. BN has deferred any return decision to Umno's 9 January meeting.",
    "title": "Key Malaysian coalition partner backs Anwar for his full term",
    "url": "https://www.spokesman.com/stories/2026/dec/26/key-malaysian-coalition-partner-backs-anwar-for-hi/"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-26",
-   "sector": "Cabinet",
-   "severity": "medium",
-   "source": "The Star",
-   "summary": "Sabah Barisan Nasional chairman Arthur Joseph Kurup said in a letter dated 26 December that he will keep serving as Natural Resources and Environmental Sustainability Minister in line with the royal decree. He joins Johari Abdul Ghani in staying despite Umno and BN declaring on 21 December that they had withdrawn support and their ministers had resigned.",
-   "title": "Arthur Kurup willing to heed King's decree and serve in Anwar's Cabinet",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/26/arthur-kurup-willing-to-heed-king039s-decree-and-serve-in-anwar039s-cabinet"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-25",
-   "sector": "Party politics",
-   "severity": "medium",
-   "source": "Malaysiakini",
-   "summary": "Amanah vice-president Mahfuz Omar urged Umno president Ahmad Zahid Hamidi on 25 December to take temporary leave so the party can reassess quitting the unity government. Umno's supreme council rejected all Cabinet posts after BN withdrew on 21 December, while Johari Abdul Ghani stays on under the royal decree. Mahfuz criticised waiting for the 9 January assembly.",
-   "title": "Take leave as Umno president to resolve political impasse, Mahfuz tells Zahid",
-   "url": "https://www.malaysiakini.com/news/917197-take-leave-as-umno-president-to-resolve-political-impasse-mahfuz-tells-zahid"
   },
   {
    "category": "Law & Government",
@@ -323,32 +293,6 @@
   },
   {
    "category": "Law & Government",
-   "date": "2026-12-25",
-   "milestones": [
-    {
-     "date": "2027-01-09",
-     "label": "Umno special general assembly on leaving the unity government"
-    }
-   ],
-   "sector": "Cabinet · royal decree",
-   "severity": "critical",
-   "source": "The Star",
-   "summary": "Umno said all seven of its ministers and five deputy ministers have formally submitted resignation letters and the party now sits with the opposition, despite the King's 24 December decree that ministers stay. Istana Negara said the King received but did not accept the resignations. Umno holds a special general assembly on 9 January.",
-   "title": "Umno stands by resignation despite royal decree",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/25/umno-stands-by-resignation-despite-royal-decree"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-25",
-   "sector": "Parliament · PM",
-   "severity": "critical",
-   "source": "Malay Mail (Bernama)",
-   "summary": "Speaking in Langkawi on 25 December, Prime Minister Anwar Ibrahim rejected opposition calls to dissolve Parliament, saying his government has 128 MPs and remains stable. He said he would step down only if he lost majority support, urged acceptance of the King's decree keeping ministers in office, and cited a 2022 pact not to dissolve before term ends.",
-   "title": "No reason to dissolve Parliament when government remains stable, says Anwar",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/25/no-reason-to-dissolve-parliament-when-government-remains-stable-says-anwar/248463"
-  },
-  {
-   "category": "Law & Government",
    "date": "2026-12-26",
    "milestones": [
     {
@@ -363,22 +307,6 @@
    "summary": "The Selangor palace said on 26 December that Sultan Sharafuddin Idris Shah will choose a successor to Mentri Besar Amirudin Shari, who was sworn in as a federal minister on 22 December, after returning from leave on 2 January. Amirudin's federal post takes effect only once a new MB is appointed, and he continues state duties meanwhile; the palace urged no speculation.",
    "title": "Selangor Sultan to decide on new MB upon return from holiday",
    "url": "https://www.thestar.com.my/news/nation/2026/12/26/selangor-sultan-to-decide-on-new-mb-upon-return-from-holiday"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-26",
-   "milestones": [
-    {
-     "date": "2027-01-09",
-     "label": "Umno special general assembly on unity government exit"
-    }
-   ],
-   "sector": "Cabinet · royal decree",
-   "severity": "critical",
-   "source": "Malay Mail",
-   "summary": "Umno vice-president Johari Abdul Ghani said on 26 December that obeying the King's decree is a must, explaining why he remains investment, trade and industry minister although Umno's supreme council rejected all government posts after BN quit the unity government on 21 December. He denied claims his party membership had lapsed; Umno's special general assembly on 9 January will set its direction.",
-   "title": "Johari Ghani: Upholding Agong's order 'a must', after staying on as minister despite Umno decision",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/26/johari-ghani-upholding-agongs-order-a-must-after-staying-on-as-minister-despite-umno-decision/248532"
   },
   {
    "category": "Law & Government",
@@ -425,6 +353,62 @@
    "summary": "A Putrajaya magistrates' court on 26 December extended to 29 December the MACC remand of a Malaysian diplomat formerly posted in Nepal. He is suspected of taking bribes so two firms could keep charging Nepali workers biomedical screening fees, a scheme involving about RM46 million. MACC is investigating under Section 16 of the MACC Act; Wisma Putra recalled the officer.",
    "title": "Remand extended for diplomat in Nepal medical fee scandal",
    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/remand-extended-for-diplomat-in-nepal-medical-fee-scandal"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-27",
+   "milestones": [
+    {
+     "date": "2027-01-09",
+     "label": "Umno special general assembly on GE16 preparations"
+    }
+   ],
+   "occurredDate": "2026-12-27",
+   "sector": "Royal matters · Cabinet",
+   "severity": "critical",
+   "source": "Free Malaysia Today",
+   "summary": "After an audience with Sultan Ibrahim in Johor Bahru on 27 December, Umno president Ahmad Zahid Hamidi said he and other Barisan Nasional ministers and deputies will resume their posts, including his role as deputy prime minister, days after BN withdrew support on 21-22 December. Zahid also said the King wants the 16th general election held by June 2027. Umno's 9 January assembly will now focus on election preparations.",
+   "title": "After meeting king, Zahid says he'll return as DPM",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-27",
+   "milestones": [
+    {
+     "date": "2026-12-28",
+     "label": "Anwar's audience with the King on Cabinet and GE16"
+    }
+   ],
+   "occurredDate": "2026-12-27",
+   "sector": "Constitutional matters · Cabinet",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "Prime Minister Anwar Ibrahim said on 27 December he will see the King on 28 December, stressing that appointing ministers and dissolving Parliament rest on the prime minister's advice and the King's authority under the Federal Constitution. The remarks followed Zahid's claim that he is back as deputy PM and that GE16 must be held by June 2027. Anwar earlier said Fadillah Yusof is the only valid deputy PM.",
+   "title": "Anwar to meet King tomorrow, says polls and Cabinet picks hinge on PM's advice",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-27",
+   "occurredDate": "2026-12-27",
+   "sector": "State government · Sarawak Cabinet",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sarawak Premier Abang Johari Openg named an expanded state Cabinet on 27 December with 14 ministers and 32 deputies, including a new ministry for digital development covering AI, technology and innovation. Energy and the new economy were realigned, with the premier keeping energy and oversight of all ministries, while Douglas Uggah takes finance and Len Talif Salleh heads the digital portfolio.",
+   "title": "Abang Johari unveils expanded Sarawak Cabinet with 14 ministers, 32 deputies and dedicated digital ministry",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/27/abang-johari-unveils-expanded-sarawak-cabinet-with-14-ministers-32-deputies-and-dedicated-digital-ministry/248608"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-26",
+   "occurredDate": "2026-12-25",
+   "sector": "Sovereignty · foreign affairs",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Wisma Putra on 25 December rejected the Philippine foreign ministry's 23 December restatement of its claim to Sabah, saying the state is part of Malaysia. Sabah MPs and Warisan leaders urged Putrajaya to summon the Philippine ambassador and send a formal protest note, while minister Mustapha Sakmud called Sabah's sovereignty final and non-negotiable. The row followed the 17 December jailing of seven Filipinos in Lahad Datu.",
+   "title": "Calls grow for Manila to drop Sabah claim as state leaders demand firmer action",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/26/calls-grow-for-manila-to-drop-sabah-claim-as-state-leaders-demand-firmer-action"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -1177,6 +1161,114 @@
    "url": "https://www.thestar.com.my/business/business-news/2026/12/22/seafic-msia-has-105-data-centre-campuses-with-10607mw-capacity"
   },
   {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "The Next Web",
+   "summary": "Anthropic is rolling out a beta that lets Claude save website passwords and sign in during browser tasks for US Pro, Max and Ultra users on web, iPhone and Mac. By default each sign-in needs passkey approval; an 'Always allow' option lets scheduled tasks log in unattended. Anthropic warns prompt injection risk remains, saved logins expire after 90 days, and many banks are excluded.",
+   "title": "Claude can now store your passwords and sign in to websites for you",
+   "topic": "Models & products",
+   "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "TechFlow",
+   "summary": "DeepSeek updated its API documentation on 25 December to add image search to its Search API, backed by its own search engine. Developers can run text-to-image and image-to-image queries, add text hints and restrict a search to regions of an image, getting both images and text back. Image search is billed at the same rate as text search.",
+   "title": "DeepSeekSearchAPI Update: Supports Image Search",
+   "topic": "Models & products",
+   "url": "https://techflowpost.com/en-US/newsletter/151231/deepseeksearchapi-update-image-search"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "TeslaNorth",
+   "summary": "Elon Musk said on 25 December that a new C/C++ training stack lets SpaceX's AI unit train a 3.6-trillion-parameter Grok model in about 20 days on 220,000 Nvidia GB300 chips, versus over six months on the old JAX stack. He put the run at about 130 trillion tokens. The figures are Musk's own; the model is meant mainly to help train smaller models.",
+   "title": "How SpaceX's New Software Cut Grok Training to 20 Days, According to Musk",
+   "topic": "Models & products",
+   "url": "https://teslanorth.com/2026/12/25/musk-spacex-grok-3-6t-training-20-days/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "TestingCatalog",
+   "summary": "Mistral released the Voxtral 3.1 audio family on 21 December in public preview on its API at unchanged prices: Small and Mini transcription, a realtime transcriber and a Mini text-to-speech model. Mistral claims 37% fewer transcription errors than ElevenLabs Scribe v3, a TTS model ranked third on a voice arena, cross-language voice cloning and turn detection in about 200 ms.",
+   "title": "Mistral launches Voxtral 3.1 transcription and voice models",
+   "topic": "Models & products",
+   "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-24",
+   "source": "SiliconANGLE",
+   "summary": "SOCRadar reported on 24 December that autonomous agents built on the open-source ARTEX pentest framework have attacked or probed 51 US government organisations since mid-November, registering on a Defense Department platform as an Air Force colonel and gaining code execution at three defence suppliers. One operator exfiltrated 1,221 files from a foreign affairs department. SOCRadar tracks 23,755 hosts running such frameworks.",
+   "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+   "topic": "Security & safety",
+   "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-24",
+   "source": "DefenseScoop",
+   "summary": "The Pentagon released an unclassified summary of its 2026 cyber strategy on 24 December. It says AI lets more attackers automate exploitation, commits to machine-speed defence and faster AI adoption across cyber missions including offence, calls for protecting frontier models and their compute, and proposes a 'Cyber Effects as a Service' model with private firms. Hegseth signed it on 20 November.",
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "topic": "Policy & regulation",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "The Next Web",
+   "summary": "Japan's Cabinet approved a five-year growth plan expecting about ¥160 trillion of investment across 17 fields from around April 2027, with the state covering roughly ¥27 trillion. Chips get ¥39.4 trillion, physical AI ¥4.6 trillion targeting 350,000 AI robots by 2030, and data centres and batteries ¥21.9 trillion. A record ¥151.7 trillion draft budget was also approved.",
+   "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
+   "topic": "Policy & regulation",
+   "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "TechNode",
+   "summary": "Tencent confirmed on 25 December it is restructuring Youtu Lab, one of its first AI research units founded in 2012 and known for computer vision and OCR. Reports say the standalone lab is dissolved, with teams moved into the Cloud and Smart Industries Group and other divisions. Tencent cited new efficiency and commercial demands created by large models.",
+   "title": "Tencent restructures pioneering AI research lab Youtu to bring research closer to products",
+   "topic": "Industry & business",
+   "url": "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-product/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-24",
+   "source": "Korea JoongAng Daily",
+   "summary": "SK hynix disclosed on 24 December that it will put US$10 billion in cash, in quarterly instalments over the next year, into an externally managed fund investing mainly in overseas-listed AI and semiconductor companies. The plan uses profits from the AI memory boom; the company says capital spending and shareholder returns are unchanged and detailed policy will follow next year.",
+   "title": "SK hynix bets its AI windfall on more AI with $10 billion fund",
+   "topic": "Industry & business",
+   "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "S&P Global Market Intelligence",
+   "summary": "S&P Global Market Intelligence research published on 22 December found that venture capital and private equity mega rounds reached a record of about US$410 billion in 2026, driven by investor appetite for AI companies. The analysis says capital is increasingly concentrated in the very largest funding rounds as investors write ever bigger cheques.",
+   "title": "AI drives record $410B in 2026 venture capital mega rounds",
+   "topic": "Industry & business",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/ai-drives-record-410b-in-2026-venture-capital-mega-rounds"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "Outlook India",
+   "summary": "Iran's Revolutionary Guards said on 25 December they have identified strategic targets including US AI facilities in the Middle East and would strike them if US military action resumes, warning hundreds of billions in AI investment could be destroyed. No specific site was named. Earlier in 2026 Iranian drones reportedly damaged data centres in Bahrain and the UAE.",
+   "title": "Iran Warns US AI Investments Could Be 'Reduced To Ashes' If War Resumes",
+   "topic": "Industry & business",
+   "url": "https://www.outlookindia.com/international/iran-warns-us-ai-investments-could-be-reduced-to-ashes-if-war-resumes"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-26",
+   "source": "Portal Berita RTM (Xinhua)",
+   "summary": "Cambodia's Cabinet approved a National AI Strategy for 2026-2030 at its weekly meeting, RTM reported on 26 December citing Xinhua. The plan aims to modernise public services, drive economic growth and prepare citizens for a technology-driven future, invest in the core parts of a local AI ecosystem, and manage risks through social, technical and regulatory guidelines.",
+   "title": "Kemboja lulus Strategi AI Kebangsaan 2026-2030",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/kemboja-lulus-strategi-ai-kebangsaan-2026-2030/"
+  },
+  {
    "category": "AI Skills & Tools",
    "caution": "Can send live HTTP requests and read Burp proxy history, which may contain credentials and session tokens; keep it on localhost, leave config-editing tools and auto-approve off, and only test systems you are authorised to test.",
    "date": "2026-12-17",
@@ -1320,9 +1412,43 @@
    "url": "https://www.firecrawl.dev/blog/firecrawl-mcp-v3",
    "useCase": "Automation engineering",
    "why": "Useful for pulling vendor advisories and documentation into clean text for Claude when writing integrations or summarising threat reports, instead of pasting pages by hand."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reads your repository, writes test files and runs test commands locally; optional Kane CLI runs send pages to TestMu's cloud and consume KaneAI credits, so keep them off for sensitive internal apps.",
+   "date": "2026-12-24",
+   "kind": "Plugin",
+   "source": "TestMu AI (formerly LambdaTest)",
+   "summary": "Testing skills for Claude Code (v0.1.0, listed 24 December 2026) that read a repository, propose tests, write the ones you approve and triage failures without weakening assertions. It works locally with Playwright or Cypress by default; real-browser runs through TestMu's Kane CLI are optional and off until enabled.",
+   "title": "Kane CLI Agent Tests",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://claude.com/marketplace/plugins/kane-cli-agent-tests",
+   "useCase": "Project development",
+   "why": "Gives your team a repeatable way to get Claude to add and triage tests for integration scripts and internal web tools, keeping a human approval step before tests are written."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reads and writes PDFs in the directory you allow and runs a single-maintainer npm package via npx; restrict OMITLY_ALLOWED_DIR to a scratch folder and pin the version. Review the source before installing.",
+   "date": "2026-12-25",
+   "install": "claude mcp add omitly --env OMITLY_ALLOWED_DIR=/path/agents/may/touch -- npx -y omitly-mcp\n(Requires Node.js 22+)",
+   "kind": "MCP server",
+   "source": "Omitly",
+   "summary": "Local MCP server and Claude plugin (v5.7.x, updated 24-25 December 2026) that finds sensitive content in PDFs, verifies that a redacted PDF no longer exposes text underneath, and merges, splits or extracts pages. Processing runs on your machine, and it adds a /check command plus skills for pre-send and redaction checks.",
+   "title": "Omitly (on-device PDF redaction checks)",
+   "tools": [
+    "Claude apps",
+    "Claude Code"
+   ],
+   "trust": "Community",
+   "url": "https://claude.com/marketplace/plugins/omitly",
+   "useCase": "Quality of life",
+   "why": "Useful before sharing incident reports, evidence packs or vendor documents externally: Claude can confirm redactions actually removed hostnames, IPs or personal data rather than just covering them."
   }
  ],
- "generatedAt": "2026-12-27T07:25:01+08:00",
+ "generatedAt": "2026-12-27T19:08:10+08:00",
  "scanDate": "2026-12-27",
  "threatLevel": {
   "label": "Caution (Waspada)",
