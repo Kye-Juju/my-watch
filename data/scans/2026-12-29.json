@@ -1,0 +1,1105 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Government · state administration",
+   "severity": "high",
+   "source": "The Sun (Bernama)",
+   "summary": "Penang's state government confirmed a breach of its e2psm administration platform, saying preliminary checks by the State ICT Division limit it to a staging server outside production. Access to the server was cut, admin security tightened and all users forced to reset passwords, with NACSA preserving logs. A threat-monitoring platform had flagged an alleged leak of over 100,000 applicants' records on 27 December.",
+   "title": "Penang detects data breach in state administration system",
+   "url": "https://thesun.my/news/malaysia-news/penang-detects-data-breach-in-state-administration-system-exco/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "medium",
+   "source": "The Rakyat Post",
+   "summary": "Standard Chartered's online and mobile banking failed again on 28 December in Malaysia, Singapore and Hong Kong, its third major digital disruption this month. The bank blamed technical difficulties and said initial checks found no breach. Malaysian web banking was restored by 6.30am, but new account openings and some fixed-deposit placements stayed offline amid the national 'Caution' cyber threat level.",
+   "title": "Standard Chartered Online Banking Down Again In Malaysia And Region",
+   "url": "https://www.therakyatpost.com/news/malaysia/2026/12/28/standard-chartered-online-banking-down-again-in-malaysia-and-region/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "region": "Malaysia",
+   "sector": "Capital markets regulator",
+   "severity": "medium",
+   "source": "Crowdfund Insider",
+   "summary": "The Securities Commission told capital market firms and investors to tighten cybersecurity after the national threat level rose to Caution on 24 December. It issued advisories on monitoring, patching, incident response and continuity for the thin-staffed holiday period and warned some protective measures may briefly limit services. The SC said markets are operating normally and it is coordinating with NACSA and Bank Negara.",
+   "title": "Malaysia Securities Regulator Urges Vigilance As Cyber Threat Level Rises",
+   "url": "https://www.crowdfundinsider.com/2026/12/332469-malaysia-securities-regulator-urges-vigilance-as-cyber-threat-level-rises/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Data protection · regulator",
+   "severity": "high",
+   "source": "Malay Mail (Bernama)",
+   "summary": "As the Caution threat level took effect on 24 December, Personal Data Protection Commissioner Shariffah Rashidah Syed Othman reminded data controllers and processors of their Section 9 security duty and Section 12B breach-notification obligations under the PDPA. She warned that AI misuse could fuel identity theft and fraud, and said her office would act sternly against non-compliance.",
+   "title": "'Stay vigilant': National cyber threat level raised to Caution, all parties urged to strengthen data protection",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/stay-vigilant-national-cyber-threat-level-raised-to-caution-all-parties-urged-to-strengthen-data-protection/248298"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "milestones": [
+    {
+     "date": "2027-01-04",
+     "label": "BSN myBSN web banking due back online"
+    }
+   ],
+   "occurredDate": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "BSN said its myBSN web banking portal will be offline from midnight on 28 December until 4 January 2027 while it makes security adjustments, the latest Malaysian bank to curb online channels after the national cyber threat level was raised. The myBSN and BSNeBiz apps, ATMs and branches stay open; BSNeBiz web runs only on weekdays, 8am to 8pm.",
+   "title": "Bank Simpanan Nasional Online Banking Inaccessible From 28 December To 4 January",
+   "url": "https://www.lowyat.net/2026/412246/bank-simpanan-nasional-online-28-dec/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "region": "Malaysia",
+   "sector": "Banking · central bank",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Bank Negara Malaysia said on 27 December that the banking system is sound and deposits are safe despite the wave of disrupted digital channels. It pointed customers to alternatives such as Interbank GIRO when DuitNow limits apply, fee-free use of other banks' ATMs, and said it is working with NACSA and law enforcement to detect and contain cyber threats.",
+   "title": "Bank Negara: Savings safe",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/27/bank-negara-savings-safe"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-26",
+   "milestones": [
+    {
+     "date": "2027-01-04",
+     "label": "CIMB Clicks web maintenance window ends"
+    }
+   ],
+   "occurredDate": "2026-12-25",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "From 25 December CIMB cut default OCTO and Clicks daily transfer limits from RM5,000 to RM1,000, halved foreign transfer limits to RM25,000, capped debit card purchases at RM10,000 a day and limited Clicks web access to 6am to midnight until 4 January 2027. Customers who had already customised their limits are unaffected; CIMB has not said whether the changes are permanent.",
+   "title": "CIMB Issues Notice Of Changes To Services, Transaction Limits",
+   "url": "https://www.lowyat.net/2026/412247/cimb-issues-notice-of-changes-to-services-transaction-limits/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-26",
+   "occurredDate": "2026-12-26",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "Malay Mail (via Yahoo News Malaysia)",
+   "summary": "Maybank's Maybank2u web portal stays offline with no restoration time, after downtime was extended several times as a precaution against cyber incidents. From 26 December overseas transfer limits fall by up to 70% (RM100,000 to RM30,000) and FPX limits by 40%. The MAE app, ATMs and branches still work, and the bank has not said how long the caps last.",
+   "title": "Still waiting for Maybank2u to come back online? Bank extends downtime indefinitely, slashes daily transfer limits by up to 70pc",
+   "url": "https://malaysia.news.yahoo.com/still-waiting-maybank2u-come-back-044900478.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Banking · consumer impact",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "The Star reported on 28 December that stalled transfers and failed app withdrawals during the year-end bank restrictions, which followed the move to the Caution threat level on 24 December, have pushed some Malaysians back to carrying cash and keeping two accounts. Agmo Holdings' CEO advised spreading funds across banks or e-wallets and warned that scammers exploit outages.",
+   "title": "Going back to carrying cash amid digital payment disruptions",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/going-back-to-carrying-cash-amid-digital-payment-disruptions"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-23",
+   "occurredDate": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Government · state payment services",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Sarawak's Public Service Digitalisation Unit said on 23 December that card, FPX, DuitNow QR and S Pay Global payments for state government services, Service Sarawak and agency portals would be suspended from 24 December for security upgrades after the national threat level rose to Caution. Cash and cheques remain accepted at counters, and no resumption date was given.",
+   "title": "Sarawak govt suspends e-payments due to cybersecurity concerns",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/23/sarawak-govt-suspends-e-payments-due-to-cybersecurity-concerns"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "occurredDate": "2026-12-22",
+   "region": "United Kingdom",
+   "sector": "Telecommunications",
+   "severity": "high",
+   "source": "Global Banking & Finance Review (Reuters)",
+   "summary": "Vodafone said an unauthorised third party reached limited parts of its digital environment on 22 December and accessed limited information about some customers, without saying how many or what data. It took the affected systems offline, notified customers directly and reported no further suspicious activity. The operator said its communication services were not affected.",
+   "title": "Vodafone Hit by Cyberattack Before Christmas, Times Reports",
+   "url": "https://www.globalbankingandfinance.com/vodafone-hit-cyberattack-christmas-times-reports/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-20",
+   "region": "Canada",
+   "sector": "Telecommunications",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "Rogers began notifying customers on 26 December that attackers reached an internal system supporting residential and business internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador, detected on 20 December. Names, emails, addresses, phone numbers and account numbers may be exposed, but not financial data or passwords. It is the operator's second disclosed breach this year.",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-23",
+   "region": "Poland",
+   "sector": "Local government",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "A cyberattack on Krakow city hall on 23 and 24 December knocked out most of Poland's second-largest city's electronic services, disrupting documents, payments, parking and transit-pass sales in the mKraków app. The city cut its IT systems off from the internet and cannot rule out data theft, though it found no encryption. It adds to a run of attacks on Polish energy and transport targets.",
+   "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-27",
+   "region": "United States",
+   "sector": "IT service management · MSP software",
+   "severity": "high",
+   "source": "BleepingComputer",
+   "summary": "Halo told self-hosted HaloPSA customers to take servers offline and patch after a researcher published the 'Halo2Shell' unauthenticated exploit chain, allowing SYSTEM-level code execution, on 27 December. Halo confirmed exploitation of unpatched self-hosted servers on 28 December; hosted instances were taken offline, patched and restored by 06:25 UTC. No CVE IDs have been issued yet.",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-25",
+   "occurredDate": "2026-12-22",
+   "region": "South Korea",
+   "sector": "Government · customs",
+   "severity": "high",
+   "source": "The Next Web",
+   "summary": "The Korea Customs Service said fast, automated access to its travel-declaration site on 22 December may have exposed about 860,000 travellers' names, birth dates and declaration details covering five years. It suspects an AI-assisted attack, blocked access and called in the NIS and KISA. A separate 13 December attack on the K-ETA site may have exposed 12,000 foreigners.",
+   "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
+   "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "occurredDate": "2026-12-22",
+   "region": "Singapore",
+   "sector": "Healthcare",
+   "severity": "high",
+   "source": "BleepingComputer",
+   "summary": "NHG Health said attackers reached its customer relationship management system three times in August and September through a feedback-survey app flaw and a stolen session key, exposing names, contacts, NRIC numbers and chronic-disease codes of about 1.1 million people. It was found on 22 December. Medical and financial records were isolated and not exposed, and Singapore's CSA and PDPC were notified.",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-25",
+   "occurredDate": "2026-12-20",
+   "region": "Japan",
+   "sector": "Banking",
+   "severity": "high",
+   "source": "SmartScope",
+   "summary": "Japan Post Bank said unauthorised access to its international remittance website on 20 and 21 December exposed data of 379 senders and 360 recipients, including names, addresses and account numbers, with about 45,000 registered users potentially affected. It found the intrusion on 24 December, announced it on 25 December, suspended the site indefinitely and found no unauthorised transfers.",
+   "title": "Japan Post Bank international remittance data breach",
+   "url": "https://smartscope.blog/en/blog/japan-post-bank-international-remittance-data-breach-379-2026/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-24",
+   "region": "Singapore",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "The Edge Malaysia",
+   "summary": "Maybank said its Maybank2u SG web banking platform suffered a cyber incident affecting about 1,160 customers, 138 of whom lost a combined S$227,000 to unauthorised transfers. Unusual activity was detected on 24 December and web access restricted from 25 December, with lower transfer limits. Maybank will reimburse victims and is working with MAS, CSA and police; no restoration date is set.",
+   "title": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers",
+   "url": "https://theedgemalaysia.com/node/831087"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "region": "Global",
+   "sector": "Print management servers · PaperCut",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "PaperCut warned of targeted attacks chaining undisclosed zero-days against internet-reachable NG/MF print servers, activity Anthropic researchers helped investigate. Fixes in 26.0.8 and 25.0.15 were scheduled for 28 December at 23:00 UTC; version 24 and older get none. PaperCut advises blocking inbound access until patched, checking published IoCs and rebuilding suspected servers from clean backups. CVE IDs are still pending.",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-27",
+   "occurredDate": "2026-12-20",
+   "region": "United States",
+   "sector": "Healthcare",
+   "severity": "critical",
+   "source": "Security Affairs",
+   "summary": "Orlando Health confirmed that an attack using Artex, an open-source AI agent hacking framework, caused the outage that forced its Florida hospitals onto paper records after it took systems offline on 20 December. Emergency rooms stayed open and Epic supplied 400 Chromebooks. The system says the incident is contained and is awaiting outside attestation before restoration; data theft has not been confirmed.",
+   "title": "Orlando Health confirms Artex AI cyberattack behind hospital IT outage",
+   "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Cabinet",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Anwar Ibrahim said he would announce a minor Cabinet reshuffle on 29 December after the King consented to it, saying it would end confusion and let the government focus on development. Istana Negara said the King rejected advice to dissolve Parliament early and ordered the status quo kept, after Zahid Hamidi had announced Umno and BN were withdrawing support for the unity government.",
+   "title": "PM Anwar to make announcement on minor Cabinet reshuffle tomorrow",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/pm-anwar-to-make-announcement-on-minor-cabinet-reshuffle-tomorrow"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Constitution · Parliament",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "DAP secretary-general Anthony Loke said on 28 December that only the prime minister can advise the King to dissolve Parliament early and nobody else can announce an election date, rebutting Zahid Hamidi's claim that the King wanted GE16 by June. The palace statement set no date and said the government's status quo holds until the PM advises dissolution.",
+   "title": "Only PM can advise King on dissolving Parliament, says Loke after Zahid's GE16 remarks",
+   "url": "https://malaymail.com/news/malaysia/2026/12/28/only-pm-can-advise-king-on-dissolving-parliament-says-loke-after-zahids-ge16-remarks/248748"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Federal Court",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "The Federal Court refused to let Singapore's Motor Insurers' Bureau enforce a nearly S$1 million judgment against Pacific & Orient Insurance in Malaysia, reversing the Court of Appeal. It held that making P&O pay for an uninsured pillion passenger hurt in a 2015 Singapore crash would breach Malaysian public policy under the reciprocal-enforcement law, and awarded RM150,000 costs.",
+   "title": "Apex court blocks enforcement of S$1mil judgment against insurer",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/apex-court-blocks-enforcement-of-s-1mil-judgment-against-malaysian-insurer"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Cabinet",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "Saifuddin Nasution Ismail clocked in at the rural and regional development ministry on 28 December, saying Anwar appointed him under the 21 December reshuffle that followed Barisan Nasional's withdrawal, even as Umno president Ahmad Zahid Hamidi said he would resume as deputy prime minister after his audience with the King. The overlap sets up the reshuffle announcement.",
+   "title": "Saifuddin takes over Zahid's ministry, lets clock-in speak for itself",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/saifuddin-takes-over-zahid-s-ministry-lets-clock-in-speak-for-itself"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Coalition politics",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Gabungan Parti Sarawak said after a supreme council meeting in Kuching on 28 December, chaired by Premier Abang Johari Openg, that it will keep backing Anwar Ibrahim's government until the end of its term in line with the King's decree. Secretary-general Alexander Nanta Linggi said its 22 December statement was the coalition's official position, citing political and economic stability.",
+   "title": "GPS respects King's decree, maintains support for Madani govt till end of term, says sec-gen Nanta",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/gps-respects-king039s-decree-maintains-support-for-madani-govt-till-end-of-term-says-sec-gen-nanta"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Cabinet · coalition politics",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Umno secretary-general Asyraf Wajdi Dusuki said on 28 December that all Umno members holding federal posts will keep them under the royal decree preserving the status quo, reversing his 24 December statement that the party's ministers had resigned and gone into opposition. Barisan withdrew support for the unity government on 21 December, citing lost confidence in Anwar.",
+   "title": "All Umno representatives to retain govt posts under King's decree, says party sec-gen",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/all-umno-representatives-to-retain-govt-posts-under-kings-decree-says-party-sec-gen"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-27",
+   "sector": "MACC · corruption",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "The Putrajaya Magistrate's Court extended MACC's remand of a Malaysian diplomat formerly posted in Nepal until 29 December. He is suspected of taking bribes from two companies linked to collecting biomedical screening fees, estimated at RM46 million between 2019 and 2024, from Nepalese workers. Wisma Putra has set up an internal inquiry and recalled the chargé d'affaires in Kathmandu.",
+   "title": "Envoy in graft probe remanded for three more days",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/27/envoy-in-graft-probe-remanded-for-three-more-days"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-27",
+   "occurredDate": "2026-12-27",
+   "sector": "State government · Sarawak Cabinet",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Sarawak Premier Abang Johari Openg named an expanded state Cabinet on 27 December with 14 ministers and 32 deputies, including a new ministry for digital development covering AI, technology and innovation. Energy and the new economy were realigned, with the premier keeping energy and oversight of all ministries, while Douglas Uggah takes finance and Len Talif Salleh heads the digital portfolio.",
+   "title": "Abang Johari unveils expanded Sarawak Cabinet with 14 ministers, 32 deputies and dedicated digital ministry",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/27/abang-johari-unveils-expanded-sarawak-cabinet-with-14-ministers-32-deputies-and-dedicated-digital-ministry/248608"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-27",
+   "sector": "Constitution · royal powers",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "The Attorney-General's Chambers said on 27 December that under Articles 43(2)(b) and 43A(1) the King appoints ministers and deputy ministers on the Prime Minister's advice, and that the PM may request dissolution and propose an election date. The statement came after Zahid Hamidi said the King had decreed GE16 by June 2027 and before Anwar's 28 December audience.",
+   "title": "King appoints, PM advises: AGC lays down the law amid political turmoil",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/27/king-appoints-pm-advises-agc-lays-down-the-law-amid-political-turmoil/248674"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-26",
+   "milestones": [
+    {
+     "date": "2027-01-02",
+     "label": "Selangor Sultan returns; new Mentri Besar decision expected"
+    }
+   ],
+   "occurredDate": "2026-12-26",
+   "sector": "State government · royal prerogative",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "The Selangor palace said on 26 December that Sultan Sharafuddin Idris Shah will choose a successor to Mentri Besar Amirudin Shari, who was sworn in as a federal minister on 22 December, after returning from leave on 2 January. Amirudin's federal post takes effect only once a new MB is appointed, and he continues state duties meanwhile; the palace urged no speculation.",
+   "title": "Selangor Sultan to decide on new MB upon return from holiday",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/26/selangor-sultan-to-decide-on-new-mb-upon-return-from-holiday"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-24",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "Under-16 ban on new social media accounts takes effect"
+    },
+    {
+     "date": "2027-03-31",
+     "label": "Target to finish age verification of suspected under-16 accounts"
+    }
+   ],
+   "sector": "Regulation · Online Safety Act",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Under the Online Safety Act 2025's Child Protection Code, children under 16 cannot open new Facebook, Instagram, TikTok or YouTube accounts from 1 January 2027. Platforms with at least 8 million Malaysian users will assess existing accounts and require age verification from suspected minors, targeting completion by 31 March, the ministry, MCMC and platforms said on 24 December.",
+   "title": "Malaysia's under-16 social media ban starts Jan 1: What happens to existing accounts?",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysias-under-16-social-media-ban-starts-jan-1-what-happens-to-existing-accounts/248323"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-26",
+   "sector": "Political alignment",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "PAS spiritual leader Ahmad Yakob said on 26 December the party will await the outcome of Umno's 9 January special general assembly before deciding whether its Syura Ulama Council needs to meet on cooperation with Umno. The assembly is to decide Umno's direction after the King's decree ordering its ministers to remain in Anwar Ibrahim's government.",
+   "title": "PAS to wait until Jan 9 to decide on cooperation with Umno",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/26/pas-to-wait-until-jan-9-to-decide-on-cooperation-with-umno"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-26",
+   "occurredDate": "2026-12-25",
+   "sector": "Sovereignty · foreign affairs",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Wisma Putra on 25 December rejected the Philippine foreign ministry's 23 December restatement of its claim to Sabah, saying the state is part of Malaysia. Sabah MPs and Warisan leaders urged Putrajaya to summon the Philippine ambassador and send a formal protest note, while minister Mustapha Sakmud called Sabah's sovereignty final and non-negotiable. The row followed the 17 December jailing of seven Filipinos in Lahad Datu.",
+   "title": "Calls grow for Manila to drop Sabah claim as state leaders demand firmer action",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/26/calls-grow-for-manila-to-drop-sabah-claim-as-state-leaders-demand-firmer-action"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-28",
+   "exploited": true,
+   "fixedIn": "SMA 1000 firmware 12.4.3-04052 (platform-hotfix) or later for 6210, 7210 and 8200v appliances on 12.4.x; 12.5.x builds, firewall SSL-VPN and SMA 100 are not affected.",
+   "kevAdded": "2026-12-28",
+   "kevDue": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "label": "CISA deadline to fix SonicWall SMA 1000 CVE-2026-152654"
+    }
+   ],
+   "occurredDate": "2026-12-17",
+   "response": [
+    {
+     "text": "Restrict SMA 1000 management ports TCP 8443 and 22 to admin jump hosts on the upstream NGFW, not on the appliance, since the bypass can change the appliance's own SSH settings. This removes the attack path in minutes while the hotfix is scheduled.",
+     "title": "Block 8443 and 22 upstream",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls SMA 1000 management and SSH logs from the SIEM, flags unauthenticated API calls, config exports, new authorized keys and unfamiliar root logins, and enriches source IPs. Analysts get one verdict per appliance with evidence attached. Rebuild or credential resets wait for analyst approval, since remote access users will be disrupted.",
+     "title": "SMA 1000 compromise check",
+     "type": "Playbook"
+    },
+    {
+     "text": "Schedule a daily job that checks SMA 1000 firmware versions from the asset inventory or vulnerability scanner and opens an issue for any 12.4.x unit below 12.4.3-04052. Each issue carries the owner and the 31 December deadline until closed.",
+     "title": "Firmware drift tracker",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 120-word notice to staff who use our SonicWall SMA 1000 remote access. Explain that an urgent security update (CVE-2026-152654) will be applied tonight, sessions will be reset, and they may need to sign in again with MFA. Tell them to report unexpected MFA prompts or account changes to the SOC. Calm, plain tone.",
+     "text": "Ask the approved assistant to draft a short notice to remote-access users about a brief SMA 1000 maintenance window and session resets. Review it with the network owner before sending.",
+     "title": "Draft VPN user notice",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "SSL VPN appliance · SonicWall SMA 1000",
+   "severity": "critical",
+   "source": "WindowsForum",
+   "summary": "CISA added CVE-2026-152654 (CVSS 9.8) to KEV on 28 December with a 31 December deadline. The flaw lets unauthenticated attackers bypass authentication on the SMA 1000 management REST API and change settings such as SSH access. SonicWall disclosed it on 17 December with fix 12.4.3-04052; units patched for October's SSRF bug at 12.4.3-03670 remain vulnerable.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "disclosed",
+     "label": "SonicWall advisory SNWLID-2026-0024",
+     "source": "Brandefense",
+     "summary": "SonicWall disclosed the REST API bypass and noted suspected exploitation attempts.",
+     "title": "SonicWall SMA 1000 CVE-2026-152654 Patch",
+     "url": "https://brandefense.io/security-news/sonicwall-sma-1000-cve-2026-152654-rest-api-bypass/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "patched",
+     "label": "12.4.3-04052 hotfix released",
+     "source": "Brandefense",
+     "summary": "Platform hotfix 12.4.3-04052 fixed affected 12.4.x builds.",
+     "title": "SonicWall SMA 1000 CVE-2026-152654 Patch",
+     "url": "https://brandefense.io/security-news/sonicwall-sma-1000-cve-2026-152654-rest-api-bypass/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the flaw as exploited based on evidence of active attacks.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "WeSearch",
+     "summary": "Federal civilian agencies must patch or mitigate by this date.",
+     "title": "CISA added three actively exploited flaws with a December 31 federal deadline",
+     "url": "https://wesearch.press/editorial/cisa-three-exploited-flaws-sonicwall-movable-type-rocket-december-31-december-2026/"
+    }
+   ],
+   "title": "SonicWall SMA 1000 management REST API authentication bypass exploited (CVE-2026-152654)",
+   "url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-28",
+   "exploited": true,
+   "fixedIn": "Movable Type 9.3.3, 9.0.13 or 8.8.9 (Premium 9.3.3, 9.0.13 or 2.21) fix all three; Cloud Edition was fixed on 22 December; end-of-life versions must be upgraded.",
+   "kevAdded": "2026-12-28",
+   "kevDue": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "label": "CISA deadline to fix Movable Type CVE-2026-139968"
+    }
+   ],
+   "occurredDate": "2026-12-22",
+   "response": [
+    {
+     "text": "Push a WAF or NGFW rule blocking external access to mt.cgi, mt-wizard.cgi and mt-data-api.cgi except from trusted networks while owners upgrade. This closes all three exploit paths in minutes; lift it only after 9.3.3, 9.0.13 or 8.8.9 is confirmed.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Schedule a recurring XQL search over proxy, WAF and web logs for requests to mt.cgi listing actions, mt-wizard.cgi and the Data API since 1 December. Each hit opens an issue with source IP, host and response code for analyst triage.",
+     "title": "Hunt Movable Type CGI requests",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook enriches attacking IPs, collects process and file listings from the CMS host through the agent, and looks for new CGI or Perl files in the web root. Analysts get a findings summary, and isolation of the web server needs analyst approval.",
+     "title": "CMS compromise triage",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "Web CMS · Movable Type",
+   "severity": "critical",
+   "source": "CISA",
+   "summary": "CISA added CVE-2026-139968 (CVSS 9.8), which lets unauthenticated attackers run Perl through mt.cgi or the Data API, to KEV on 28 December with a 31 December deadline, joining two Movable Type flaws listed on 23 December. Six Apart fixed it on 22 December and confirmed attacks on 24 December; builds patched on 1 December remain vulnerable.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "Six Apart advisory and JVN alert",
+     "source": "SecurityOnline",
+     "summary": "Six Apart disclosed the exploited mt-wizard.cgi command injection, CVE-2026-125615.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "patched",
+     "label": "9.3.3, 9.0.13, 8.8.9 released",
+     "source": "SecurityWeek",
+     "summary": "Six Apart fixed CVE-2026-139968 and CVE-2026-144980 in new releases.",
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "kev",
+     "label": "First two flaws added to KEV",
+     "source": "CISA",
+     "summary": "CISA listed CVE-2026-125615 and CVE-2026-144980 as exploited.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "exploited",
+     "label": "CVE-2026-139968 attacks confirmed",
+     "source": "SecurityWeek",
+     "summary": "Six Apart said the Perl code injection flaw was now being exploited.",
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-26",
+     "kind": "due",
+     "label": "Deadline for first two flaws",
+     "source": "CISA",
+     "summary": "Federal deadline passed for CVE-2026-125615 and CVE-2026-144980.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "kev",
+     "label": "CVE-2026-139968 added to KEV",
+     "source": "WindowsForum",
+     "summary": "CISA added the third Movable Type flaw to the KEV catalog.",
+     "title": "CISA Adds Exploited Movable Type, SonicWall SMA1000 and Rocket Terminal Emulator Flaws to KEV",
+     "url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "due",
+     "label": "Deadline for CVE-2026-139968",
+     "source": "WeSearch",
+     "summary": "Federal agencies must fix the code injection flaw by this date.",
+     "title": "CISA added three actively exploited flaws with a December 31 federal deadline",
+     "url": "https://wesearch.press/editorial/cisa-three-exploited-flaws-sonicwall-movable-type-rocket-december-31-december-2026/"
+    }
+   ],
+   "title": "Movable Type unauthenticated Perl code injection added to CISA KEV (CVE-2026-139968)",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-155261"
+   ],
+   "cvss": 7.2,
+   "date": "2026-12-28",
+   "exploited": true,
+   "fixedIn": "Apply the fixed build in Rocket Software's RTE Web security advisory on its community portal; all 10.x versions are affected, and the RTE Web service should not be internet-facing until patched.",
+   "kevAdded": "2026-12-28",
+   "kevDue": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "label": "CISA deadline to fix Rocket TE Web CVE-2026-155261"
+    }
+   ],
+   "occurredDate": "2026-12-18",
+   "response": [
+    {
+     "text": "Schedule an XQL search over agent process and network data for hosts running Rocket TE Web and accepting inbound internet connections. Each exposed server opens an issue with the owner and the 31 December deadline.",
+     "title": "Find RTE Web servers",
+     "type": "Job"
+    },
+    {
+     "text": "Use NGFW rules so the RTE Web server can only reach the mainframe hosts it serves, and block its access to the rest of the network. This kills the pivot even before patching, with no automation needed.",
+     "title": "Egress-restrict the server",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls firewall logs for connections from the RTE Web server to unusual internal hosts and ports, enriches the client IPs that opened WebSocket sessions, and summarises any scanning pattern. Blocking or isolating the server requires analyst approval because it may carry business-critical mainframe sessions.",
+     "title": "Pivot activity triage",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "Mainframe terminal emulator · Rocket TE Web",
+   "severity": "high",
+   "source": "CVE.report",
+   "summary": "CISA added CVE-2026-155261 to KEV on 28 December with a 31 December deadline. The missing-authentication flaw, published on 18 December, lets anyone reach the RTE Web WebSocket and open TCP connections to any host the server can reach, turning it into a pivot for internal scanning. All 10.x versions are affected; it is often used by banks and agencies for mainframe access.",
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "kind": "disclosed",
+     "label": "CVE published, Rocket advisory",
+     "source": "CVE.report",
+     "summary": "The CVE record and Rocket advisory described the unauthenticated WebSocket relay.",
+     "title": "Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket",
+     "url": "https://cve.report/CVE-2026-155261"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "PatchBriefing",
+     "summary": "CISA listed the flaw as exploited in the wild.",
+     "title": "CISA KEV Alert: Unauthenticated WebSocket Flaw in Rocket Terminal Emulator Web Edition Actively Exploited",
+     "url": "https://patchbriefing.com/critical/actively-exploited-flaw-in-rocket-software-rocket-terminal-emulator-web-edition-rte-web-what-we-know-so-far"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "WeSearch",
+     "summary": "Federal agencies must patch or mitigate by this date.",
+     "title": "CISA added three actively exploited flaws with a December 31 federal deadline",
+     "url": "https://wesearch.press/editorial/cisa-three-exploited-flaws-sonicwall-movable-type-rocket-december-31-december-2026/"
+    }
+   ],
+   "title": "Rocket Terminal Emulator Web Edition unauthenticated WebSocket abuse exploited (CVE-2026-155261)",
+   "url": "https://cve.report/CVE-2026-155261"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-125351",
+    "CVE-2026-17205"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-23",
+   "exploited": false,
+   "fixedIn": "IBM Verify Identity Access 11.0.4 (11.0.4-ISS-IVIA-FP0000) or IBM Security Verify Access 10.0.9.5 (10.0.9-ISS-ISVA-FP0005); IBM lists no workaround.",
+   "occurredDate": "2026-12-21",
+   "response": [
+    {
+     "text": "Schedule a job that reads ISVA and IVIA appliance versions from the asset inventory or scanner and opens an issue for anything below 10.0.9.5 or 11.0.4. Owners get a dated list until every appliance is upgraded.",
+     "title": "Track ISVA fix-pack level",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook pulls recent reverse-proxy, admin and authentication logs for the gateways from the SIEM, flags unexpected admin sessions, template changes and spawned processes, and enriches source IPs. Analysts get a summary per appliance; failover or isolation needs analyst approval because SSO outages hit every user.",
+     "title": "SSO gateway health check",
+     "type": "Playbook"
+    },
+    {
+     "text": "Restrict the appliances' management interfaces to an admin network with NGFW rules while the fix pack is scheduled. This shrinks exposure immediately and costs no engineering time.",
+     "title": "Lock down admin interfaces",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Identity and access gateway · IBM Security Verify Access",
+   "severity": "medium",
+   "source": "Rescana",
+   "summary": "IBM fixed six critical flaws in Security Verify Access and Verify Identity Access on 21 December, led by CVE-2026-125351 (CVSS 9.8), an unauthenticated template injection that runs OS commands, and CVE-2026-17205 (9.8), an authentication bypass. NVD published them on 23 December. No exploitation or public exploit is reported, but these gateways front SSO for many banks and agencies.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "kind": "disclosed",
+     "label": "IBM security bulletins published",
+     "source": "Rescana",
+     "summary": "IBM disclosed six critical flaws in two security bulletins.",
+     "title": "IBM Security Verify Access CVE-2026-125351 & CVE-2026-17205: RCE, Auth Bypass",
+     "url": "https://www.rescana.com/post/ibm-security-verify-access-cve-2026-125351-cve-2026-17205-rce-auth-bypass-patch-now"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "patched",
+     "label": "IVIA 11.0.4 and ISVA 10.0.9.5",
+     "source": "Rescana",
+     "summary": "IBM released fix packs for both product lines.",
+     "title": "IBM Security Verify Access CVE-2026-125351 & CVE-2026-17205: RCE, Auth Bypass",
+     "url": "https://www.rescana.com/post/ibm-security-verify-access-cve-2026-125351-cve-2026-17205-rce-auth-bypass-patch-now"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "event",
+     "label": "NVD publishes CVE records",
+     "source": "Rescana",
+     "summary": "NVD published the records; none were in KEV.",
+     "title": "IBM Security Verify Access CVE-2026-125351 & CVE-2026-17205: RCE, Auth Bypass",
+     "url": "https://www.rescana.com/post/ibm-security-verify-access-cve-2026-125351-cve-2026-17205-rce-auth-bypass-patch-now"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "reported",
+     "label": "Check Point weekly flags RCE",
+     "source": "Check Point Research",
+     "summary": "Check Point highlighted CVE-2026-125351 as an unauthenticated command execution flaw.",
+     "title": "28th December – Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+    }
+   ],
+   "title": "IBM Security Verify Access unauthenticated RCE and authentication bypass flaws (CVE-2026-125351, CVE-2026-17205)",
+   "url": "https://www.rescana.com/post/ibm-security-verify-access-cve-2026-125351-cve-2026-17205-rce-auth-bypass-patch-now"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-121278",
+    "CVE-2026-119015",
+    "CVE-2026-119016"
+   ],
+   "cvss": 9.9,
+   "date": "2026-12-22",
+   "exploited": false,
+   "fixedIn": "AEM 6.5 SP26 or 6.5 LTS SP1 to SP3 GRANITE-77606 hotfix (APSB26-199); AEM Forms 6.5.26.0 with add-on 6.0.1540, LTS AEMForms-6.1.298, or Forms Cloud Service 2026.10.0 (APSB26-240).",
+   "occurredDate": "2026-12-22",
+   "response": [
+    {
+     "text": "Schedule a job that pulls AEM author and publish instances from the CMDB or scanner and checks for the GRANITE-77606 hotfix and Forms add-on version. Each gap opens an issue with the owner, so the web team has a single tracking list.",
+     "title": "AEM patch gap report",
+     "type": "Job"
+    },
+    {
+     "text": "Keep AEM author instances reachable only through VPN or an allow-listed NGFW rule, since all three 9.9 flaws need a logged-in account. This cuts the realistic attack path with no new automation.",
+     "title": "Close author tier to internet",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Here is an export of our Adobe Experience Manager users with group, last login and creation date. Because CVE-2026-121278 and two other 9.9 flaws can be exploited by any authenticated low-privilege user, list accounts to disable or review first: stale (no login 90 days), shared, external or contractor accounts, and any with Forms access. Output a table with reason and suggested action.",
+     "text": "Ask the approved assistant to turn an exported AEM user list into a short review of low-privilege and stale accounts to disable first. Validate every suggestion with the web platform owner before acting.",
+     "title": "Map AEM accounts to risk",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web content management · Adobe Experience Manager",
+   "severity": "medium",
+   "source": "Rescana",
+   "summary": "Adobe released bulletins APSB26-199 and APSB26-240 on 22 December fixing 44 Experience Manager flaws, three rated CVSS 9.9: a path traversal leading to code execution (CVE-2026-121278) and code injection and deserialization bugs in AEM Forms. They need only a low-privilege account. Adobe knows of no exploitation and no public exploit was found.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "kind": "disclosed",
+     "label": "Adobe APSB26-199 and APSB26-240",
+     "source": "Rescana",
+     "summary": "Adobe disclosed 44 AEM flaws, three rated 9.9.",
+     "title": "Adobe AEM APSB26-199 & APSB26-240: CVE-2026-121278 RCE, Patch Now",
+     "url": "https://www.rescana.com/post/adobe-aem-apsb26-199-apsb26-240-cve-2026-121278-rce-patch-now"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "patched",
+     "label": "AEM hotfixes released",
+     "source": "Rescana",
+     "summary": "Adobe shipped the GRANITE-77606 hotfix and Forms updates.",
+     "title": "Adobe AEM APSB26-199 & APSB26-240: CVE-2026-121278 RCE, Patch Now",
+     "url": "https://www.rescana.com/post/adobe-aem-apsb26-199-apsb26-240-cve-2026-121278-rce-patch-now"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "reported",
+     "label": "Check Point weekly flags AEM",
+     "source": "Check Point Research",
+     "summary": "Check Point listed CVE-2026-121278 among the week’s key vulnerabilities.",
+     "title": "28th December – Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+    }
+   ],
+   "title": "Adobe Experience Manager critical path traversal and code execution flaws (CVE-2026-121278, CVE-2026-119015, CVE-2026-119016)",
+   "url": "https://www.rescana.com/post/adobe-aem-apsb26-199-apsb26-240-cve-2026-121278-rce-patch-now"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-149118"
+   ],
+   "date": "2026-12-27",
+   "exploited": false,
+   "fixedIn": "Apache ActiveMQ 5.19.13 or 6.4.1; brokers without an enabled WS or WSS connector are not exposed.",
+   "occurredDate": "2026-12-27",
+   "response": [
+    {
+     "text": "An automation runs an agent script on ActiveMQ hosts that reads activemq.xml, reports the version and whether ws:// or wss:// transport connectors are enabled. Analysts get a short list of brokers that are both vulnerable and exposed, instead of every install.",
+     "title": "Check ActiveMQ connectors",
+     "type": "Automation"
+    },
+    {
+     "text": "Remove WS and WSS transport connectors from brokers that do not need browser clients; they are off by default. This removes the attack path immediately while upgrades to 5.19.13 or 6.4.1 are planned.",
+     "title": "Disable unused WebSocket connectors",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Schedule a daily job that checks the NIST FeedNVDv2 feed and threat-intel indicators for CVE-2026-149118 updates, such as KEV listing or exploit reports. If the status changes, it raises the open issue to high priority and alerts the on-call analyst.",
+     "title": "Watch for exploit release",
+     "type": "Job"
+    }
+   ],
+   "sector": "Message broker · Apache ActiveMQ",
+   "severity": "medium",
+   "source": "The Hacker Wire",
+   "summary": "A CVE published on 27 December describes CVE-2026-149118, where ActiveMQ fails to restrict transport-factory selection during WebSocket subprotocol negotiation, letting an unauthenticated attacker make the broker load attacker-controlled configuration and possibly run code. It affects 5.14.0 to before 5.19.13 and 6.0.0 to before 6.4.1 with WS or WSS connectors enabled. No exploitation or public exploit is known yet.",
+   "timeline": [
+    {
+     "date": "2026-12-27",
+     "kind": "disclosed",
+     "label": "CVE record published",
+     "source": "The Hacker Wire",
+     "summary": "The CVE record listed affected and fixed ActiveMQ versions.",
+     "title": "CVE-2026-149118: Apache Activemq Http Remote Code - Exploit Status & Fix",
+     "url": "https://www.thehackerwire.com/vulnerability/CVE-2026-149118/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "reported",
+     "label": "Listed in weekly trending CVEs",
+     "source": "The Hacker News",
+     "summary": "The Hacker News listed the ActiveMQ flaw among the week’s trending CVEs.",
+     "title": "Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+     "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    }
+   ],
+   "title": "Apache ActiveMQ WebSocket transport-factory flaw enables unauthenticated code execution (CVE-2026-149118)",
+   "url": "https://www.thehackerwire.com/vulnerability/CVE-2026-149118/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "Gizmodo",
+   "summary": "Anthropic removed the hidden umber-finch.bin component from Claude Desktop for Windows and macOS in version 20.3155.2 after a developer showed it collected hardware IDs, TPM keys, antivirus and BitLocker status, open ports and keystroke counts. Anthropic said it was a test to catch account farms and resellers and did not read chats; critics called it spyware.",
+   "title": "Anthropic Removes a Module Accused of Being Spyware From Claude Desktop",
+   "topic": "Security & safety",
+   "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Decoder",
+   "summary": "A new benchmark, Senior SWE-bench, gives coding agents terse task descriptions like real senior engineers write. Adding design and diagnostic hints raised correct solutions by about 25 points but code quality by only about 2. Across 18 models the best overall score with quality counted was 34.6%, falling to 23.3% when a task had to pass three runs in a row.",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "topic": "Research",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "Google Ad Manager starts requiring permission for AI agents"
+    }
+   ],
+   "source": "The Decoder",
+   "summary": "From January 2027 AI agents and autonomous browsers will need Google's explicit permission to access Google Ad Manager and Display & Video 360, under updated platform policies. Google says the change keeps its ad systems secure and auditable and steers automation to official APIs. A 28 December update clarified Google Ads has similar terms but no blanket agent ban.",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "topic": "Industry & business",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Decoder",
+   "summary": "Researchers from Harvard, Stanford and MIT argue AI providers act as 'shadow principals' that steer agents while users carry legal responsibility for their mistakes. Reviewing 88 system prompts, they found about 40% contained instructions that could work against users. Under US agency law, being treated as principal could bind users to an agent's contracts, so they argue liability should follow control.",
+   "title": "Users could be liable for what AI agents do, even when they have little control over them",
+   "topic": "Policy & regulation",
+   "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Decoder",
+   "summary": "A theoretical model from Google DeepMind researchers suggests AI has not yet reshaped the economy because models still coordinate poorly, even as they match humans on more individual tasks. Human teams keep an edge they call 'mosaic intelligence'. Once AI systems coordinate well, firm size, employment and wages could shift abruptly, the researchers warn.",
+   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "topic": "Research",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Decoder",
+   "summary": "A study of 1.4 million preprints and 512,000 peer reviews found methods favoured by language models, such as preregistration claims and Holm corrections, rose sharply in 2026 and were more common in AI-assisted papers. Some practice improved, but only 21% of preregistration claims now link a public plan. Researchers warn science may converge on a few commercial models' preferences.",
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "topic": "Research",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "The Decoder",
+   "summary": "Researchers at Truthful AI and UC Berkeley planted backdoors in models such as Llama-3.1 during fine-tuning without adding any harmful content, only by prefixing selected user questions with the word 'hey'. The trigger later made models give risky advice or act deceptively. Content filters and AI reviewers inspecting the training data failed to spot the manipulation.",
+   "title": "'Poisonless Poisoning' lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "topic": "Security & safety",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "AI Affairs",
+   "summary": "Geoffrey Hinton told ABC News on 27 December that AI companies should have to prove their products do more good than harm before release, as drugs must with the FDA, warning of a 'very bleak future' otherwise. He cited AI-enabled cyberattacks, engineered viruses and job losses. Senator Bernie Sanders, on the same programme, called for a pause on advanced AI.",
+   "title": "Hinton urges FDA-style checks on AI companies",
+   "topic": "Policy & regulation",
+   "url": "https://www.aiaffairs.com/news/geoffrey-hinton-fda-style-ai-regulation-warning/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "AI Affairs",
+   "summary": "Critics including former BlackBerry chief Jim Balsillie want Ottawa to disclose the valuation and stake behind its staged equity investment of up to C$1.6 billion in Cohere, announced in October. AI Minister Evan Solomon says terms stay confidential while the round is open, and a Conservative MP is seeking an ethics committee study over possible conflicts of interest.",
+   "title": "Canada's up to $1.6bn Cohere deal faces scrutiny",
+   "topic": "Policy & regulation",
+   "url": "https://www.aiaffairs.com/government/canada-cohere-investment-scrutiny/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "source": "Resultsense",
+   "summary": "Epoch AI's 22 December analysis found open-weight models under 40 billion parameters, small enough for a 48GB laptop, trail the overall frontier by about 11.2 months on its capability index. The lag is only five to seven months on coding agents and scientific reasoning but about 28 months on factual recall, which tracks parameter count.",
+   "title": "Laptop-sized open models trail frontier AI by about 11 months, Epoch finds",
+   "topic": "Research",
+   "url": "https://www.resultsense.com/news/2026-12-23-epoch-laptop-open-models-gap/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "Dataconomy",
+   "summary": "Microsoft is rolling out OpenAI's GPT-6.3 Astra and Anthropic's Claude Opus 5.6 and Sonnet 5.6 in Microsoft Foundry, GitHub Copilot and Microsoft 365 Copilot, including Copilot Studio. Organisations must authorise data retention to use Opus 5.6. Microsoft also opened early, vetted access to OpenAI's GPT-Ada through Foundry and Copilot under the Voyager programme.",
+   "title": "Microsoft Adds Latest OpenAI And Anthropic Models To Its Platforms",
+   "topic": "Models & products",
+   "url": "https://dataconomy.com/2026/12/28/microsoft-adds-latest-openai-and-anthropic-models-to-its/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "JournalArta",
+   "summary": "Jensen Huang said in an interview released on 22 December that Nvidia will build frontier-class models competing with customers such as OpenAI and Anthropic, calling it a 'frontier AI model company'. The first, Nemotron 4 Super, is due in early 2027 as a downloadable base model for partners like Perplexity and Mistral to adapt.",
+   "title": "Nvidia Plans AI Models to Rival Chip Customers",
+   "topic": "Industry & business",
+   "url": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "source": "KTAR News",
+   "summary": "Residents filed appeals on 22 and 23 December against Cochise County's 7-2 approval of SpaceX's proposed $50 billion AI data centre campus in Arizona. They cite round-the-clock construction, a site that grew from 747 to about 1,351 acres, floodplain risks and water and wildlife harm, and want supervisors to overturn or send back the approval.",
+   "title": "Two appeals challenge approval of $50B SpaceX data center in Cochise County",
+   "topic": "Industry & business",
+   "url": "https://ktar.com/arizona-technology-news/spacex-data-center-cochise-county-appeals"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "TechCrunch",
+   "summary": "TechCrunch reports AI-driven code and bug discovery are swelling vulnerability counts: nearly 19,000 flaws identified so far in December versus about 5,400 a year earlier, per Epoch AI, and over 107,000 NVD entries in January to November, more than double 2025. US labour data projects 21% growth in security analyst jobs, while junior coding hiring falls.",
+   "title": "AI's gift to workers in 2027 could be more security holes to patch",
+   "topic": "Security & safety",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Read-only analysis of your local codebase; it suggests installs but any MCP server or hook it recommends should still be vetted before adding.",
+   "date": "2026-12-18",
+   "install": "On the plugin's Claude marketplace page choose Add to Claude, then pick Claude Code as the install target.",
+   "kind": "Plugin",
+   "source": "Anthropic",
+   "summary": "Official plugin that reads a project's structure, dependencies and patterns and recommends Claude Code automations in five areas: MCP servers, skills, hooks, subagents and slash commands. It is read-only, does not change files, and ships the claude-automation-recommender skill. Version 1.0.1 is dated 18 December 2026.",
+   "title": "Claude Code Setup plugin",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://claude.com/marketplace/plugins/claude-code-setup",
+   "useCase": "Quality of life",
+   "why": "Point it at an XSOAR content repo or automation project to get a tailored list of hooks and subagents worth adding, instead of hand-picking from hundreds of community plugins."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Uses your AWS credentials and an AWS-hosted connector, reads source code and observability data, and can run penetration tests against live endpoints; scope IAM tightly and only target systems you are authorised to test.",
+   "date": "2026-12-23",
+   "install": "On the plugin's Claude marketplace page choose Add to Claude, then configure your AWS credentials and Agent Space after installing.",
+   "kind": "Plugin",
+   "source": "Amazon Web Services",
+   "summary": "Brings AWS DevOps Agent and AWS Security Agent into Claude Code: investigates production incidents from logs, metrics and traces (CloudWatch, Datadog, Splunk, Grafana, New Relic), reviews changes for release readiness, scans code, runs penetration tests against live endpoints and applies fixes. Version 2.1.0 is dated 23 December 2026.",
+   "title": "AWS Agents for DevSecOps plugin",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://claude.com/marketplace/plugins/aws-agents-for-devsecops",
+   "useCase": "Automation engineering",
+   "why": "Useful for SOC and platform engineers running workloads on AWS: incident triage and pre-release security review can be driven from the same terminal where playbook and integration code is written."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Sends changed files (up to 50 per request) to Aikido's cloud service for scanning and stores an Aikido token in your settings; confirm your data-handling policy allows code to leave the environment.",
+   "date": "2026-11-20",
+   "install": "Claude Code: /plugin install aikido@claude-plugins-official\n/reload-plugins, restart Claude Code, then run /aikido:setup\nCursor: /add-plugin aikido-cursor-plugin, then run the setup skill",
+   "kind": "MCP server",
+   "source": "Aikido Security",
+   "summary": "Scans code that the agent writes or edits for SAST vulnerabilities, hard-coded secrets and infrastructure-as-code misconfigurations through Aikido's MCP server, then applies fixes and re-scans up to three times. Available as a Claude Code plugin (v1.2.14) and a Cursor Marketplace plugin with issue-triage and scan skills.",
+   "title": "Aikido Security plugin and MCP server",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://claude.com/marketplace/plugins/aikido",
+   "useCase": "Project development",
+   "why": "Catches secrets and injection bugs in AI-written Python automations and integration code before they reach a pull request, which matters when scripts handle SOAR credentials and API keys."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Your search queries and fetched URLs go to Exa's cloud service, and an optional API key is sent in a header; avoid putting internal hostnames, IOCs under embargo or customer data into queries.",
+   "date": "2026-07-01",
+   "install": "Claude Code: claude plugin install exa@claude-plugins-official\nCursor ~/.cursor/mcp.json: {\"mcpServers\": {\"exa\": {\"url\": \"https://mcp.exa.ai/mcp\"}}}\nVS Code .vscode/mcp.json: {\"servers\": {\"exa\": {\"type\": \"http\", \"url\": \"https://mcp.exa.ai/mcp\"}}}",
+   "kind": "MCP server",
+   "source": "Exa",
+   "summary": "Remote MCP server giving agents web search, page fetching and an optional research agent through Exa's search engine. Search and fetch work without an API key under a free rate limit; agent tools need OAuth or a key. It added Exa Agent to the MCP server on 1 July 2026.",
+   "title": "Exa MCP server",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://exa.ai/docs/reference/exa-mcp",
+   "useCase": "Prompting",
+   "why": "Gives Claude, Cursor and Copilot fresh, citable sources for threat research, vendor API docs and CVE write-ups, so prompts can ground answers instead of relying on model memory."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Can read and change identity tenant configuration within your role; requires an Auth0 Teams account with MCP enabled by a Team Owner, so keep production tenants at Viewer access.",
+   "date": "2026-12-08",
+   "install": "claude mcp add --transport http auth0-management https://mcp.auth0.com/mcp/management\nThen sign in with Auth0, choose a tenant and approve access",
+   "kind": "MCP server",
+   "source": "Okta (Auth0)",
+   "summary": "Hosted MCP server that lets an AI client manage an Auth0 tenant in natural language through a URL, with nothing installed locally and no Management API credentials stored on the machine. Access follows each user's Auth0 Teams role, and administrator actions run only on development-tagged tenants.",
+   "title": "Auth0 MCP Server (early access)",
+   "tools": [
+    "Claude Code",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://community.auth0.com/t/try-the-auth0-mcp-server-in-early-access-and-tell-us-what-you-think/206333",
+   "useCase": "Automation engineering",
+   "why": "Handy for testing identity-related SOAR integrations and reviewing tenant configuration (applications, connections, rules) from the editor without handing a long-lived Management API token to a script."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Requires signing in to a Lucid account and syncs diagrams with Lucid's cloud; do not store network diagrams with sensitive internal details unless your organisation approves Lucid.",
+   "date": "2026-08-26",
+   "install": "Search 'Lucid for VS Code' in the Extensions view and install\nSign in to Lucid inside VS Code\nCtrl/Cmd+Shift+P, type Lucid, open or create a diagram, then Save to Codebase",
+   "kind": "Extension",
+   "source": "Lucid Software",
+   "summary": "Free extension to open, edit and save Lucid diagrams beside your code, convert Mermaid into editable shapes, and commit a PNG plus a reference file to the repo. Coding agents such as Claude Code and Cursor can then read the committed diagram or pull it through Lucid's MCP for architecture context.",
+   "title": "Lucid for VS Code",
+   "tools": [
+    "VS Code"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://community.lucid.co/inspiration-5/lucid-now-works-inside-vs-code-13919",
+   "useCase": "Project development",
+   "why": "Keeps playbook flow and integration architecture diagrams in the repository where AI agents can see them, which improves the context they get when changing XSOAR content."
+  }
+ ],
+ "generatedAt": "2026-12-29T07:30:43+08:00",
+ "scanDate": "2026-12-29",
+ "threatLevel": {
+  "label": "Caution (Waspada)",
+  "level": "High",
+  "previous": "Medium",
+  "since": "2026-12-24",
+  "source": "NACSA",
+  "url": "https://www.bernama.com/en/general/news.php?id=2649781"
+ }
+}
