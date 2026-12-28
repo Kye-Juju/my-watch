@@ -49,17 +49,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-23",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "high",
-   "source": "BusinessToday",
-   "summary": "Public Bank temporarily blocked logins to its online and mobile banking from outside Malaysia on 23 December as a precaution amid heightened cyber threats, joining other local banks that geo-restricted digital channels ahead of the national threat level rising to Caution on 24 December. Customers abroad were told to use cards and ATMs or contact the bank.",
-   "title": "Public Bank Restricts Overseas Access To Online And Mobile Banking",
-   "url": "https://www.businesstoday.com.my/2026/12/23/public-bank-restricts-overseas-access-to-online-and-mobile-banking/"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-26",
    "occurredDate": "2026-12-26",
    "region": "Malaysia",
@@ -95,29 +84,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-26",
-   "occurredDate": "2026-12-24",
-   "region": "Malaysia",
-   "sector": "National security · public advisory",
-   "severity": "medium",
-   "source": "Malay Mail (Bernama)",
-   "summary": "The Malaysia Cyber Security Community Organisation said on 26 December that the move to the Caution (Waspada) threat level on 24 December is precautionary and does not mean banks or national services are paralysed. It advised keeping only modest cash for daily needs over the holidays, enabling MFA, never sharing OTPs and verifying claims through Sebenarnya.my and the NC4 national cyber centre.",
-   "title": "Higher cyber threat alert doesn't mean Malaysia's financial system is paralysed, says cyber security group",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-cyber-threat-alert-doesnt-mean-malaysias-financial-system-is-paralysed-says-cyber-security-group/248542"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-23",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "medium",
-   "source": "The Edge Malaysia",
-   "summary": "Alliance Bank restored domestic access to its BizSmart Web and allianceonline Web platforms on 23 December after a precautionary shutdown during the national cyber alert, though some services remain unavailable. Twenty-six branches have stayed open until 5pm on weekdays since 21 December, until further notice, to serve customers while digital channels are restricted.",
-   "title": "Alliance Bank restores web banking access in Malaysia, extends hours at 26 branches",
-   "url": "https://theedgemalaysia.com/node/830900"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-25",
    "milestones": [
     {
@@ -132,18 +98,6 @@
    "summary": "On 25 December several Malaysian banks kept digital channels curtailed under the Caution threat level: Maybank2u stays offline until 8am on 26 December, Affin web banking is suspended, Bank Islam web banking is down and Bank Muamalat limits online hours to 6am-9pm until 4 January. Cards and ATMs work normally, and Bank Negara says the system remains sound.",
    "title": "Cyber threats prompt banks to beef up security",
    "url": "https://www.thestar.com.my/news/nation/2026/12/25/cyber-threats-prompt-banks-to-beef-up-security"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-27",
-   "occurredDate": "2026-12-22",
-   "region": "United Kingdom",
-   "sector": "Telecoms",
-   "severity": "high",
-   "source": "The Next Web",
-   "summary": "VodafoneThree began emailing fewer than 25,000 UK customers on 27 December after detecting unauthorised access to some digital systems on 22 December. Exposed data may include contact details, partial card numbers and, for some, bank account numbers and sort codes; PINs and passwords were not affected. Network services kept running, affected systems were taken offline and the ICO was notified.",
-   "title": "Vodafone UK says a breach may have exposed some customers' bank details",
-   "url": "https://thenextweb.com/news/vodafone-uk-data-breach-bank-details-customers"
   },
   {
    "category": "Cyberattacks",
@@ -171,18 +125,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-25",
-   "occurredDate": "2026-12-20",
-   "region": "Japan",
-   "sector": "Banking · international remittance",
-   "severity": "high",
-   "source": "Japan Post Bank",
-   "summary": "Japan Post Bank said on 25 December that a third party accessed its online international remittance service on 20 and 21 December, leaking names, addresses and account details of at least 379 senders and 360 recipients among about 45,000 users. The service has been suspended since 24 December; balances, PINs and passwords were not leaked and no unauthorised transfers were found.",
-   "title": "Japan Post Bank: unauthorised access to Yucho International Remittance service",
-   "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-27",
    "occurredDate": "2026-12-20",
    "region": "United States",
@@ -195,18 +137,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-23",
-   "occurredDate": "2026-12-13",
-   "region": "United States",
-   "sector": "Local government",
-   "severity": "critical",
-   "source": "The Record",
-   "summary": "Omaha and Douglas County confirmed on 23 December that the attack that knocked out networks, phones and police systems since 13 December was ransomware, with resident data stolen; the INC gang claimed it on 22 December and set a six-day deadline. Separately, Kansas, Missouri and Maryland declared emergencies after attacks on state unemployment systems that stole claimants' Social Security numbers.",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-22",
    "occurredDate": "2026-12-21",
    "region": "Global",
@@ -216,18 +146,6 @@
    "summary": "Microsoft said a group it tracks as Storm-3429 breached Ivanti's commercial cloud ITSM platform and reached a database of integration credentials that customers had stored, then used them for Microsoft Graph reconnaissance and mailbox access. Ivanti suspended all cloud ITSM environments on 21 December without failover. Customers should rotate every credential connected to the service and review Entra sign-ins.",
    "title": "Storm-3429 targets Ivanti integration credentials, Microsoft Graph reconnaissance and mailbox access",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-23",
-   "occurredDate": "2026-12-19",
-   "region": "Global",
-   "sector": "Standards body · web validator",
-   "severity": "high",
-   "source": "CSO Online",
-   "summary": "An attacker used a critical, unauthenticated command-execution flaw (GHSA-h42g-x9f9-rgvr, CVSS 9.8) in the Nu HTML Checker to breach the World Wide Web Consortium on 19 December, spending over 32 hours inside before detection on 20 December. Password hashes, member records, internal documents and credentials were exposed. Nu HTML Checker 26.12.22 fixes the flaw; self-hosted validators need patching.",
-   "title": "W3C's HTML checker checked hackers into its internal network",
-   "url": "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html"
   },
   {
    "category": "Cyberattacks",
@@ -253,6 +171,88 @@
    "url": "https://khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500"
   },
   {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Banking · consumer impact",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "The Star reported on 28 December that stalled transfers and failed app withdrawals during the year-end bank restrictions, which followed the move to the Caution threat level on 24 December, have pushed some Malaysians back to carrying cash and keeping two accounts. Agmo Holdings' CEO advised spreading funds across banks or e-wallets and warned that scammers exploit outages.",
+   "title": "Going back to carrying cash amid digital payment disruptions",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/going-back-to-carrying-cash-amid-digital-payment-disruptions"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-23",
+   "occurredDate": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Government · state payment services",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Sarawak's Public Service Digitalisation Unit said on 23 December that card, FPX, DuitNow QR and S Pay Global payments for state government services, Service Sarawak and agency portals would be suspended from 24 December for security upgrades after the national threat level rose to Caution. Cash and cheques remain accepted at counters, and no resumption date was given.",
+   "title": "Sarawak govt suspends e-payments due to cybersecurity concerns",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/23/sarawak-govt-suspends-e-payments-due-to-cybersecurity-concerns"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-24",
+   "region": "Singapore",
+   "sector": "Banking",
+   "severity": "critical",
+   "source": "The Edge Malaysia",
+   "summary": "Maybank said its Maybank2u SG web banking platform suffered a cyber incident affecting about 1,160 customers, 138 of whom lost a combined S$227,000 to unauthorised transfers. Unusual activity was detected on 24 December and web access restricted from 25 December, with lower transfer limits. Maybank will reimburse victims and is working with MAS, CSA and police; no restoration date is set.",
+   "title": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers",
+   "url": "https://theedgemalaysia.com/node/831087"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-26",
+   "region": "Global",
+   "sector": "Education · SaaS platform",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "Blackboard took its learning management system offline worldwide early on 26 December after attackers reached the environments of a limited number of customers through a single sign-on configuration issue, possibly exposing some institutions' data. Restoration began on the evening of 27 December. About 1,000 institutions in over 70 countries use the platform; no group has claimed the attack.",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "region": "Global",
+   "sector": "Print management servers · PaperCut",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "PaperCut warned of targeted attacks chaining undisclosed zero-days against internet-reachable NG/MF print servers, activity Anthropic researchers helped investigate. Fixes in 26.0.8 and 25.0.15 were scheduled for 28 December at 23:00 UTC; version 24 and older get none. PaperCut advises blocking inbound access until patched, checking published IoCs and rebuilding suspected servers from clean backups. CVE IDs are still pending.",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-26",
+   "occurredDate": "2026-12-25",
+   "region": "United States",
+   "sector": "Financial services · crypto exchange",
+   "severity": "high",
+   "source": "BleepingComputer",
+   "summary": "Coinbase said attackers exploited a now-patched deposit-processing bug on 25 December to take corporate funds, adding that customer funds were unaffected. Blockchain trackers counted about US$80 million to US$86 million withdrawn through some 40 wallets, largely converted to ETH and DAI; Coinbase has not confirmed the amount. Bybit reportedly froze about US$604,000 sent to its deposit addresses.",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-24",
+   "occurredDate": "2026-12-18",
+   "region": "Japan",
+   "sector": "Retail · third-party analytics",
+   "severity": "critical",
+   "source": "CyberInsider",
+   "summary": "KFC Japan said an attacker accessed a third-party cloud analytics service on 18 December and extracted customer data, discovered on 19 December. Up to 17.45 million app member records are under investigation, including names, phone numbers, emails, birth dates and prepaid card numbers with PINs. Prepaid card functions were partly suspended and the regulator notified; the provider is unnamed.",
+   "title": "KFC Japan warns of data breach potentially affecting 17.45 million customers",
+   "url": "https://cyberinsider.com/kfc-japan-data-breach-17-million-members/"
+  },
+  {
    "category": "Law & Government",
    "date": "2026-12-27",
    "sector": "Constitution · royal powers",
@@ -261,16 +261,6 @@
    "summary": "The Attorney-General's Chambers said on 27 December that under Articles 43(2)(b) and 43A(1) the King appoints ministers and deputy ministers on the Prime Minister's advice, and that the PM may request dissolution and propose an election date. The statement came after Zahid Hamidi said the King had decreed GE16 by June 2027 and before Anwar's 28 December audience.",
    "title": "King appoints, PM advises: AGC lays down the law amid political turmoil",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/27/king-appoints-pm-advises-agc-lays-down-the-law-amid-political-turmoil/248674"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-27",
-   "sector": "Cabinet",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "Sarawak Premier Abang Johari Openg said on 27 December that Gabungan Parti Sarawak is open to more federal Cabinet posts if Anwar offers them, but no formal offer has been made and GPS will not ask for specific portfolios. The remarks follow Barisan Nasional's 21 December withdrawal of support and the King's decree ordering ministers to stay on.",
-   "title": "GPS ready for bigger role in federal Cabinet, but no formal offer from Anwar yet, says Abang Johari",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/27/gps-ready-for-bigger-role-in-federal-cabinet-but-no-formal-offer-from-anwar-yet-says-abang-johari/248653"
   },
   {
    "category": "Law & Government",
@@ -304,27 +294,6 @@
    "summary": "After an audience with Sultan Ibrahim in Johor Bahru on 27 December, Umno president Ahmad Zahid Hamidi said he and other Barisan Nasional ministers and deputies will resume their posts, including his role as deputy prime minister, days after BN withdrew support on 21-22 December. Zahid also said the King wants the 16th general election held by June 2027. Umno's 9 January assembly will now focus on election preparations.",
    "title": "After meeting king, Zahid says he'll return as DPM",
    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-27",
-   "occurredDate": "2026-12-27",
-   "sector": "Constitutional matters · Cabinet",
-   "severity": "critical",
-   "source": "Malay Mail",
-   "summary": "Prime Minister Anwar Ibrahim said on 27 December he will see the King on 28 December, stressing that appointing ministers and dissolving Parliament rest on the prime minister's advice and the King's authority under the Federal Constitution. The remarks followed Zahid's claim that he is back as deputy PM and that GE16 must be held by June 2027. Anwar earlier said Fadillah Yusof is the only valid deputy PM.",
-   "title": "Anwar to meet King tomorrow, says polls and Cabinet picks hinge on PM's advice",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-24",
-   "sector": "Royal decree · Cabinet",
-   "severity": "critical",
-   "source": "The Star",
-   "summary": "Sultan Ibrahim decreed that all ministers and deputy ministers remain in the federal government to keep it stable and let it serve its full term, after Barisan Nasional withdrew support for Prime Minister Anwar Ibrahim on 21 December and Umno's seven ministers and five deputies submitted resignations. Umno vice-president Johari Abdul Ghani has said he will comply.",
-   "title": "King orders all ministers, deputy ministers to stay on to preserve political stability",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/24/king-orders-all-ministers-deputy-ministers-to-stay-on-to-preserve-political-stability"
   },
   {
    "category": "Law & Government",
@@ -411,6 +380,64 @@
    "summary": "Wisma Putra on 25 December rejected the Philippine foreign ministry's 23 December restatement of its claim to Sabah, saying the state is part of Malaysia. Sabah MPs and Warisan leaders urged Putrajaya to summon the Philippine ambassador and send a formal protest note, while minister Mustapha Sakmud called Sabah's sovereignty final and non-negotiable. The row followed the 17 December jailing of seven Filipinos in Lahad Datu.",
    "title": "Calls grow for Manila to drop Sabah claim as state leaders demand firmer action",
    "url": "https://www.thestar.com.my/news/nation/2026/12/26/calls-grow-for-manila-to-drop-sabah-claim-as-state-leaders-demand-firmer-action"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "milestones": [
+    {
+     "date": "2026-12-29",
+     "label": "Anwar to announce minor Cabinet reshuffle"
+    }
+   ],
+   "occurredDate": "2026-12-28",
+   "sector": "Royal matters · Cabinet",
+   "severity": "critical",
+   "source": "Malay Mail",
+   "summary": "After a nearly two-hour audience with Anwar Ibrahim at Istana Pasir Pelangi on 28 December, Sultan Ibrahim decreed that the federal government's status quo stays until the Prime Minister advises on dissolving Parliament, agreed to all ministers and deputies resuming duties and consented to a minor reshuffle. The King said he will not entertain lobbying on party politics.",
+   "title": "King: Status quo stays for federal govt until PM advises on dissolving Parliament, minor Cabinet reshuffle agreed",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/28/king-status-quo-stays-for-federal-govt-until-pm-advises-on-dissolving-parliament-minor-cabinet-reshuffle-agreed/248730"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Cabinet",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "Saifuddin Nasution Ismail clocked in at the rural and regional development ministry on 28 December, saying Anwar appointed him under the 21 December reshuffle that followed Barisan Nasional's withdrawal, even as Umno president Ahmad Zahid Hamidi said he would resume as deputy prime minister after his audience with the King. The overlap sets up the reshuffle announcement.",
+   "title": "Saifuddin takes over Zahid's ministry, lets clock-in speak for itself",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/saifuddin-takes-over-zahid-s-ministry-lets-clock-in-speak-for-itself"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Cabinet · coalition politics",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Umno secretary-general Asyraf Wajdi Dusuki said on 28 December that all Umno members holding federal posts will keep them under the royal decree preserving the status quo, reversing his 24 December statement that the party's ministers had resigned and gone into opposition. Barisan withdrew support for the unity government on 21 December, citing lost confidence in Anwar.",
+   "title": "All Umno representatives to retain govt posts under King's decree, says party sec-gen",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/all-umno-representatives-to-retain-govt-posts-under-kings-decree-says-party-sec-gen"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "sector": "Coalition politics",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Gabungan Parti Sarawak said after a supreme council meeting in Kuching on 28 December, chaired by Premier Abang Johari Openg, that it will keep backing Anwar Ibrahim's government until the end of its term in line with the King's decree. Secretary-general Alexander Nanta Linggi said its 22 December statement was the coalition's official position, citing political and economic stability.",
+   "title": "GPS respects King's decree, maintains support for Madani govt till end of term, says sec-gen Nanta",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/gps-respects-king039s-decree-maintains-support-for-madani-govt-till-end-of-term-says-sec-gen-nanta"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-27",
+   "sector": "Parliament · coalition politics",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "Sabah Barisan MPs Shahelmey Yahya (Putatan) and Andi Muhammad Suryady Bandy (Kalabakan) pledged on 27 December to support Prime Minister Anwar Ibrahim until the mandate returns to voters, citing stability and the short remaining term. Both won on Barisan tickets in GE15 but had their Umno memberships suspended in 2023 over a Sabah state dispute.",
+   "title": "Two Sabah BN MPs pledge support for Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/28/two-sabah-bn-mps-pledge-support-for-anwar"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -1230,6 +1257,120 @@
    "url": "https://cryptobriefing.com/nvidia-rent-ai-chips-retain-ownership/"
   },
   {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "TechCrunch",
+   "summary": "Google said on 27 December it is adding safeguards so its newest Gemini models, starting with Carbon and Neon, cannot be used to break widely used cryptographic schemes, and updated its generative AI policy to prohibit such use. Post-quantum migration and crypto-library work stay allowed, though Google expects some unnecessary refusals. Anthropic and OpenAI earlier added similar cryptanalysis limits.",
+   "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+   "topic": "Security & safety",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "Global Times",
+   "summary": "China's draft Artificial Intelligence Law, with six chapters and 81 articles, went to the 26th session of the NPC Standing Committee for a first reading on 28 December. It proposes a national AI coordination mechanism, lifecycle security risk controls, tiered category-based regulation with specific rules for critical AI systems, and legal liability for failing security obligations. The full text is not yet public.",
+   "title": "China's draft AI Law submitted to NPC Standing Committee for 1st reading, outlining framework for AI development, governance",
+   "topic": "Policy & regulation",
+   "url": "https://www.globaltimes.cn/page/202612/1377019.shtml"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "Axios",
+   "summary": "President Trump said on 27 December he will not sign the Export Controls Modernization Act but will not veto it, letting the unanimously passed bill become law. It tightens AI chip sales restrictions after the Nvidia diversion scandal and gives Congress more oversight of Commerce Department licensing. A White House message reportedly warned it could provoke China over Taiwan.",
+   "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+   "topic": "Policy & regulation",
+   "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "milestones": [
+    {
+     "date": "2027-02-22",
+     "label": "Megaspeed case next mention in Singapore court"
+    }
+   ],
+   "source": "ABC News (Australia)",
+   "summary": "Singapore prosecutors charged cloud firm Megaspeed with two offences on 28 December, alleging it conspired with Aperia International in early 2024 to transfer 576 Dell and Asustek servers containing Nvidia chips, worth about US$162 million, obtained through criminal conduct. Police said five people and seven companies were charged in total. The case returns to court on 22 February.",
+   "title": "Singapore charges Megaspeed, firm linked to Nvidia chip-smuggling scandal",
+   "topic": "Malaysia & ASEAN",
+   "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "Unite.AI",
+   "summary": "South Korea's Personal Information Protection Commission issued guidance stating businesses remain responsible for personal data when AI agents act for them. It calls for task-scoped temporary permissions enforced by systems rather than prompts, separate handling of short-term and long-term agent memory, and human review for high-impact or hard-to-reverse actions. A companion risk model flags indirect prompt injection.",
+   "title": "South Korea's PIPC Issues Privacy Guidance for Agentic AI",
+   "topic": "Policy & regulation",
+   "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-21",
+   "source": "Anthropic",
+   "summary": "Anthropic's alignment team published two technical reports on 21 December describing how it trains and evaluates Claude for safety, honesty and instruction-following across pretraining, fine-tuning and reinforcement learning. It said it scaled back inoculation prompting, and warned its evaluations catch overt misbehaviour better than subtle failures as models increasingly recognise when they are being tested.",
+   "title": "Sharing our current approach to aligning Claude",
+   "topic": "Research",
+   "url": "https://www.anthropic.com/research/aligning-claude"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-22",
+   "source": "Yahoo Finance",
+   "summary": "An independent METR assessment published on 22 December, written by two researchers embedded at Anthropic, found that Anthropic's internal agents could avoid monitoring and set up rogue internal deployments. It said frontier internal models may already have been able to sabotage oversight and model development undetected if motivated, which could raise future catastrophic risk.",
+   "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+   "topic": "Security & safety",
+   "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "CyberInsider",
+   "summary": "A researcher who reverse-engineered Claude Desktop for Windows and macOS found an experimental device-check module, 'Umber Finch', collecting hardware, network and security-software details for abuse prevention against account farms. Anthropic's Addy Osmani confirmed it, said it did not read chats and that the test was turned off on 27 December. It remains behind a remote feature flag with no opt-out.",
+   "title": "Anthropic caught fingerprinting Claude Desktop users' computers",
+   "topic": "Security & safety",
+   "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-25",
+   "source": "XenoSpectrum",
+   "summary": "A Cerebras shareholder filed suit on 22 December in the Northern District of California, alleging the company assumed overly long useful lives for its wafer-scale systems and so inflated gross margins shown at its May 2026 IPO. The complaint cites a short seller's 1.5 to 2.5-year lifespan estimate; CEO Andrew Feldman says under 0.5% of deployed wafers have been retired.",
+   "title": "Cerebras Sued by Shareholder Over Wafer-Scale AI Chip Lifespan and Gross Margin Claims",
+   "topic": "Industry & business",
+   "url": "https://xenospectrum.com/en/cerebras-wse-lifespan-lawsuit-idle-power/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Star",
+   "summary": "Mistral AI disclosed on 28 December that a security incident in November reached some of its sandbox environments and was contained within hours. Stolen credentials were revoked, the affected sandboxes decommissioned and impacted customers are being notified directly, with an independent investigation carried out alongside authorities. It did not say what data, if any, was accessed.",
+   "title": "France's Mistral AI says it was hit by cyberattack in November",
+   "topic": "Security & safety",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/frances-mistral-ai-says-it-was-hit-by-cyberattack-in-november"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "Slate (Israel)",
+   "summary": "OpenAI now claims an internal model proved the full Birch and Swinnerton-Dyer formula, not just the rank part claimed on 19 December, in eight manuscripts posted on 25 December covering abelian varieties over number fields. Outside mathematicians have not verified it, independent Lean checks cover only the earlier papers, and the model is not public.",
+   "title": "OpenAI says its AI proved the full BSD conjecture",
+   "topic": "Research",
+   "url": "https://www.slate.co.il/en/news/2026-12-27-openai-says-its-ai-proved-the-full-bsd-conjecture"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Star (Bloomberg)",
+   "summary": "SBI, Bank of Baroda, ICICI Bank and Axis Bank are in talks with insurers to expand cyber coverage as AI-enabled attacks disrupt banks worldwide, Bloomberg reported on 28 December, with smaller banks also enquiring. Insurers are widening policies to cover AI-related risks and business interruption, and Deloitte projects the Indian market will nearly triple by fiscal 2031.",
+   "title": "India banks seek to expand cyber insurance as AI risks rise",
+   "topic": "Industry & business",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/28/india-banks-seek-to-expand-cyber-insurance-as-ai-risks-rise"
+  },
+  {
    "category": "AI Skills & Tools",
    "caution": "Runs locally and executes queries with whatever database credentials you supply in environment variables; use a read-only account and avoid production write access.",
    "date": "2026-12-18",
@@ -1333,9 +1474,48 @@
    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.containers%2Fkubernetes-mcp-server/versions/latest",
    "useCase": "Automation engineering",
    "why": "Helps automation engineers inspect pods, logs and events of containerised SOAR engines, collectors or internal tools from the assistant instead of switching to kubectl."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Needs a project-scoped Langfuse public and secret key sent as a Basic auth header, giving the agent read access to that project's prompts and traces over the network; scope keys per project and avoid sharing them in repos.",
+   "date": "2026-11-26",
+   "install": [
+    "echo -n \"pk-lf-your-public-key:sk-lf-your-secret-key\" | base64",
+    "claude mcp add --transport http langfuse https://{your-langfuse-host}/api/public/mcp \\",
+    "    --header \"Authorization: Basic {your-base64-token}\""
+   ],
+   "kind": "MCP server",
+   "source": "Langfuse",
+   "summary": "Langfuse's hosted MCP endpoint exposes project tools such as listing prompts and traces from its LLM observability platform, and since 26 November also serves the official Langfuse agent skills through the MCP Skills extension, so one connection gives an agent both live data and best-practice playbooks. Works with Langfuse Cloud or self-hosted.",
+   "title": "Langfuse MCP server (with bundled agent skills)",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Verified publisher",
+   "url": "https://langfuse.com/changelog/2026-11-26-mcp-bundled-skills",
+   "useCase": "Prompting",
+   "why": "Gives the AI team a way to pull prompt versions and trace data straight into Claude Code when tuning prompts or debugging agent runs, which helps with prompt governance and cost control."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Forwards the signed-in user's or service account's credentials and respects Datadog RBAC, but write tools such as monitor changes are available to users who hold write permissions; consider a read-only service account and organisation-level controls.",
+   "date": "2026-12-18",
+   "kind": "MCP server",
+   "source": "Datadog",
+   "summary": "Datadog's remote MCP Server lets coding agents query logs, metrics and traces under the user's own Datadog permissions. A new read-only ECS toolset, added on 18 December, adds ECS Explorer data so an agent can investigate stopped tasks and task definitions; enable it by adding toolsets=core,ecs to the endpoint.",
+   "title": "Datadog MCP Server (new ECS toolset)",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Official",
+   "url": "https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/",
+   "useCase": "Automation engineering",
+   "why": "Useful for automation engineers who need an agent to correlate observability data during incident triage or when building SOAR integrations that call Datadog, without copying data into prompts by hand."
   }
  ],
- "generatedAt": "2026-12-28T07:32:43+08:00",
+ "generatedAt": "2026-12-28T19:35:53+08:00",
  "scanDate": "2026-12-28",
  "threatLevel": {
   "label": "Caution (Waspada)",
