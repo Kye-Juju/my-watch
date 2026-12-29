@@ -61,6 +61,8 @@
     --cat-ai-bg: rgba(45,212,191,0.14);
     --cat-skill: #a3e635;
     --cat-skill-bg: rgba(163,230,53,0.14);
+    --cat-mcp: #fbbf24;
+    --cat-mcp-bg: rgba(251,191,36,0.14);
 
     /* Severity (semantic — kept apart from the blue accent) */
     --sev-critical: #ff5a6e;
@@ -92,9 +94,9 @@
       --accent: #1f6feb; --accent-soft: rgba(31, 111, 235, 0.12);
       --unread: #c8283d; --read: #17803d;
       --trend-my: #257de0; --trend-os: #f47230;
-      --cat-cyber: #0369a1; --cat-law: #6d28d9; --cat-vuln: #be185d; --cat-ai: #0f766e; --cat-skill: #4d7c0f;
+      --cat-cyber: #0369a1; --cat-law: #6d28d9; --cat-vuln: #be185d; --cat-ai: #0f766e; --cat-skill: #4d7c0f; --cat-mcp: #b45309;
       --cat-cyber-bg: rgba(3, 105, 161, 0.10); --cat-law-bg: rgba(109, 40, 217, 0.10); --cat-vuln-bg: rgba(190, 24, 93, 0.10);
-      --cat-ai-bg: rgba(15, 118, 110, 0.10); --cat-skill-bg: rgba(77, 124, 15, 0.10);
+      --cat-ai-bg: rgba(15, 118, 110, 0.10); --cat-skill-bg: rgba(77, 124, 15, 0.10); --cat-mcp-bg: rgba(180, 83, 9, 0.10);
       --sev-critical: #c8283d; --sev-high: #b4530b; --sev-medium: #8a6500; --sev-low: #17803d;
       --sev-critical-bg: rgba(200, 40, 61, 0.10); --sev-high-bg: rgba(180, 83, 11, 0.10);
       --sev-medium-bg: rgba(138, 101, 0, 0.10); --sev-low-bg: rgba(23, 128, 61, 0.10);
@@ -718,7 +720,7 @@
     .topnav-row { padding: 10px 16px 4px; gap: 8px 14px; }
     .nav {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; width: auto;
-      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; overflow: visible;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; gap: 0; overflow: visible;
       padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
       background: var(--bg-0); border-top: 1px solid var(--border);
     }
@@ -874,7 +876,7 @@
 
 <script>
   const CATEGORY_ORDER = [
-    "Cyberattacks", "Law & Government", "Critical Vulnerabilities", "AI Developments", "AI Skills & Tools",
+    "Cyberattacks", "Law & Government", "Critical Vulnerabilities", "AI Developments", "MCP Servers", "AI Skills",
     "Politics", "Environmental Policy", "Working Policy", "Climate Activities", "AI Technology"
   ];
   const CAT_COLOR = {
@@ -882,7 +884,8 @@
     "Law & Government": "var(--cat-law)",
     "Critical Vulnerabilities": "var(--cat-vuln)",
     "AI Developments": "var(--cat-ai)",
-    "AI Skills & Tools": "var(--cat-skill)"
+    "MCP Servers": "var(--cat-mcp)",
+    "AI Skills": "var(--cat-skill)"
   };
   // Which of the four views each category lives in
   // Cyberattacks and Law & Government share one page, filtered with buttons
@@ -891,7 +894,7 @@
   const topicOf = c => NEWS_CATS.includes(c) ? NEWS : c;
   CAT_COLOR[NEWS] = "var(--cat-cyber)";
   let newsFilter = "All";                // "All" | "Cyberattacks" | "Law & Government"
-  const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "AI Skills & Tools": "skills" })[c] || "news";
+  const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "MCP Servers": "skills", "AI Skills": "skills" })[c] || "news";
   const SEVERITIES = ["critical", "high", "medium", "low"];
   const SEVERITY_LABEL = { critical: "Critical", high: "High", medium: "Medium", low: "Low" };
   // CVE lifecycle events, in the order they usually happen
@@ -915,6 +918,7 @@
   let currentData = null;
   let activeCategory = "Cyberattacks";  // the topic chosen in the sidebar
   try { activeCategory = localStorage.getItem("myWatchTopic") || activeCategory; } catch (e) {}
+  if (activeCategory === "AI Skills & Tools") activeCategory = "AI Skills";
   activeCategory = topicOf(activeCategory);
   const searchTerm = "";                 // search was removed; kept so the filter helper stays simple
   let skillTool = "All";                 // skills view: tool filter
@@ -1076,7 +1080,7 @@
   }
 
   // Sidebar: one entry per topic in this brief, with a count that turns red while anything is unread
-  const SHORT = { "Cyber & Government": "News", "Critical Vulnerabilities": "CVEs", "AI Developments": "AI news", "AI Skills & Tools": "AI tools" };
+  const SHORT = { "Cyber & Government": "News", "Critical Vulnerabilities": "CVEs", "AI Developments": "AI news", "MCP Servers": "MCPs", "AI Skills": "Skills" };
   const phone = window.matchMedia("(max-width: 899px)");
   let layoutMode = "boxes", railOpen = false, chartOpen = false;
   try { if (localStorage.getItem("myWatchLayout") === "list") layoutMode = "list"; } catch (e) {}
@@ -1699,6 +1703,12 @@
   }
 
   /* ---- AI skills & tools ---- */
+  // Briefs store one "AI Skills & Tools" category; the app shows MCP servers and everything else (skills, plugins, extensions...) as two tabs
+  function splitTools(b) {
+    (b.articles || []).forEach(a => {
+      if (a.category === "AI Skills & Tools") a.category = /^mcp/i.test(a.kind || "") ? "MCP Servers" : "AI Skills";
+    });
+  }
   // This brief's picks, or every pick from the last 30 days of briefs (newest copy of each, no duplicates)
   function skillSource(raw) {
     const cur = currentData.scanDate;
@@ -1842,7 +1852,7 @@
     const [one, many] = LABEL[view];
 
     const shown = view === "skills" ? skillSource() : getFiltered();
-    const all = view === "skills" ? skillSource(true).length : shown.length;
+    const all = view === "skills" ? filterItems(skillSource(true)).length : shown.length;
     lastShown = { shown, all, one, many };
     renderCounts();
 
@@ -1873,7 +1883,7 @@
 
   const getJSON = p => fetch(p, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   const loadBrief = d => loaded.has(d) ? Promise.resolve(loaded.get(d))
-    : getJSON(`data/scans/${d}.json`).then(b => { loaded.set(d, b); return b; });
+    : getJSON(`data/scans/${d}.json`).then(b => { splitTools(b); loaded.set(d, b); return b; });
 
   // Load a brief and the 30 before it, then rebuild the list the page renders from
   async function ensureLoaded(date) {
