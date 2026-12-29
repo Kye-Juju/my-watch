@@ -29,8 +29,8 @@
     --grid: rgba(139, 150, 181, 0.10);
     --gutter: rgba(6, 10, 26, 0.45);
     --text: #f2f5fc;
-    --text-muted: #8b96b5;
-    --text-dim: #7c88a8;            /* >= 4.5:1 on every dark surface */
+    --text-muted: #c3cbe0;
+    --text-dim: #a6b1cc;            /* >= 7:1 on every dark surface */
     --tip-bg: #0b1226;
     --accent: #2f7bff;
     --accent-soft: rgba(47,123,255,0.16);
@@ -91,7 +91,7 @@
       --bg-0: #f6f7fb; --surface: #ffffff; --surface-2: #f0f2f7; --surface-hover: #eef1f8;
       --border: #dde2ec; --border-strong: #c5cddd; --tip-bg: #ffffff;
       --grid: rgba(60, 70, 100, 0.12); --gutter: rgba(60, 70, 100, 0.06);
-      --text: #141a2b; --text-muted: #4a5470; --text-dim: #5c6782;
+      --text: #141a2b; --text-muted: #323a52; --text-dim: #434c66;
       --accent: #1f6feb; --accent-soft: rgba(31, 111, 235, 0.12);
       --unread: #c8283d; --read: #17803d;
       --trend-my: #257de0; --trend-os: #f47230;
@@ -111,9 +111,10 @@
   }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
+  html { font-size: 17px; }  /* one step up from the 16px default: every rem size grows with it */
   body {
     margin: 0;
-    font-size: 15px;
+    font-size: 16px;
     background: var(--bg-0);
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
