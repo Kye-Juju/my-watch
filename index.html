@@ -63,6 +63,7 @@
     --cat-skill-bg: rgba(163,230,53,0.14);
     --cat-mcp: #fbbf24;
     --cat-mcp-bg: rgba(251,191,36,0.14);
+    --cat-digest: #e8c48a;
 
     /* Severity (semantic — kept apart from the blue accent) */
     --sev-critical: #ff5a6e;
@@ -94,7 +95,7 @@
       --accent: #1f6feb; --accent-soft: rgba(31, 111, 235, 0.12);
       --unread: #c8283d; --read: #17803d;
       --trend-my: #257de0; --trend-os: #f47230;
-      --cat-cyber: #0369a1; --cat-law: #6d28d9; --cat-vuln: #be185d; --cat-ai: #0f766e; --cat-skill: #4d7c0f; --cat-mcp: #b45309;
+      --cat-cyber: #0369a1; --cat-law: #6d28d9; --cat-vuln: #be185d; --cat-ai: #0f766e; --cat-skill: #4d7c0f; --cat-mcp: #b45309; --cat-digest: #8a5a1f;
       --cat-cyber-bg: rgba(3, 105, 161, 0.10); --cat-law-bg: rgba(109, 40, 217, 0.10); --cat-vuln-bg: rgba(190, 24, 93, 0.10);
       --cat-ai-bg: rgba(15, 118, 110, 0.10); --cat-skill-bg: rgba(77, 124, 15, 0.10); --cat-mcp-bg: rgba(180, 83, 9, 0.10);
       --sev-critical: #c8283d; --sev-high: #b4530b; --sev-medium: #8a6500; --sev-low: #17803d;
@@ -148,8 +149,8 @@
   .nav-item .num { font-size: 0.76rem; color: var(--text-dim); font-weight: 400; font-variant-numeric: tabular-nums; }
   .nav-item .num.has-unread { color: var(--unread); }
   .topnav-meta { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: 0.76rem; color: var(--text-dim); }
-  @media (min-width: 1400px) { .topnav-row { flex-wrap: nowrap; } .nav { flex: 0 1 auto; } .topnav-meta { flex: none; flex-wrap: nowrap; white-space: nowrap; } }
-  @media (max-width: 1399px) {
+  @media (min-width: 1600px) { .topnav-row { flex-wrap: nowrap; } .nav { flex: 0 1 auto; } .topnav-meta { flex: none; flex-wrap: nowrap; white-space: nowrap; } }
+  @media (max-width: 1599px) {
     .nav { order: 3; width: 100%; }   /* tabs get their own row below the brand and update info */
     .page .rail { top: 110px; max-height: calc(100vh - 126px); }
   }
@@ -693,6 +694,61 @@
     color: var(--text);
     cursor: pointer;
   }
+
+  /* ---- Reader's Digest ---- */
+  .digest { margin-top: 8px; color: var(--text); }
+  .dg-updated { margin: 0 0 6px; font-size: 0.8rem; color: var(--text-dim); }
+  .dg-headline { margin: 0 0 14px; max-width: 30ch; font-family: var(--font-display); font-size: clamp(1.5rem, 3.2vw, 2.15rem); line-height: 1.15; font-weight: 600; font-variation-settings: "SOFT" 100; text-wrap: balance; }
+  .dg-lead { margin: 0; max-width: 68ch; font-family: var(--font-summary); font-size: 1.04rem; line-height: 1.7; color: var(--text-muted); }
+  .dg-block { margin-top: 36px; }
+  .dg-block > h3 { margin: 0 0 12px; font-family: var(--font-display); font-size: 1.22rem; font-weight: 600; font-variation-settings: "SOFT" 100; }
+  .dg-prose p { margin: 0 0 18px; max-width: 68ch; font-family: var(--font-summary); font-size: 0.98rem; line-height: 1.72; color: var(--text-muted); }
+  .dg-prose h4 { margin: 26px 0 8px; font-family: var(--font-headline); font-size: 1rem; font-weight: 600; color: var(--text); }
+  .dg-prose h4:first-child { margin-top: 0; }
+  /* The one visual: how far Anwar's count sits above the majority line */
+  .dg-majority { margin-top: 26px; max-width: 760px; padding: 18px 20px 16px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+  .dg-maj-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 14px; }
+  .dg-maj-top b { font-family: var(--font-display); font-size: 1.9rem; font-weight: 600; line-height: 1; }
+  .dg-maj-top span { font-size: 0.86rem; color: var(--text-muted); }
+  .dg-bar { position: relative; display: flex; gap: 2px; height: 14px; }
+  .dg-bar i { display: block; height: 100%; border-radius: 4px; }
+  .dg-bar .yes { background: var(--cat-digest); }
+  .dg-bar .no { background: var(--surface-hover); border: 1px solid var(--border); }
+  .dg-line { position: absolute; top: -6px; bottom: -6px; width: 2px; background: var(--text); border-radius: 1px; }
+  .dg-line-label { position: absolute; top: 22px; transform: translateX(-50%); font-size: 0.74rem; color: var(--text); white-space: nowrap; }
+  .dg-maj-note { margin: 30px 0 0; font-size: 0.78rem; color: var(--text-dim); }
+  .dg-numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; margin-top: 14px; max-width: 960px; }
+  .dg-num { padding: 14px 16px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }
+  .dg-num b { display: block; font-family: var(--font-headline); font-size: 1.25rem; font-weight: 600; margin-bottom: 4px; }
+  .dg-num span { font-size: 0.8rem; line-height: 1.45; color: var(--text-muted); }
+  .dg-blocs { display: grid; gap: 0; max-width: 960px; border-top: 1px solid var(--border); }
+  .dg-bloc { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 8rem) minmax(0, 1fr); gap: 4px 20px; padding: 13px 0; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+  .dg-bloc .nm b { display: block; font-family: var(--font-headline); font-weight: 600; }
+  .dg-bloc .nm small, .dg-bloc .st { color: var(--text-dim); font-size: 0.8rem; }
+  .dg-bloc .ps { color: var(--text-muted); line-height: 1.55; }
+  .dg-players { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 14px; }
+  .dg-player { padding: 15px 17px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); }
+  .dg-player h4 { margin: 0 0 2px; font-family: var(--font-headline); font-size: 1rem; font-weight: 600; }
+  .dg-player .role { margin: 0 0 8px; font-size: 0.8rem; color: var(--text-dim); }
+  .dg-player .aff { display: inline-block; margin-bottom: 8px; padding: 2px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 600; color: var(--cat-digest); background: var(--surface-2); border: 1px solid var(--border); }
+  .dg-player p.note { margin: 0; font-family: var(--font-summary); font-size: 0.86rem; line-height: 1.6; color: var(--text-muted); }
+  .dg-timeline { list-style: none; margin: 0; padding: 0; max-width: 760px; border-left: 2px solid var(--border); }
+  .dg-timeline li { position: relative; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 2px 16px; padding: 7px 0 7px 18px; font-size: 0.9rem; }
+  .dg-timeline li::before { content: ""; position: absolute; left: -6px; top: 13px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg-0, var(--surface)); border: 2px solid var(--cat-digest); }
+  .dg-timeline time { color: var(--text-dim); font-variant-numeric: tabular-nums; }
+  .dg-timeline span { color: var(--text-muted); line-height: 1.55; }
+  .dg-list { margin: 0; padding-left: 1.2em; max-width: 68ch; }
+  .dg-list li { margin-bottom: 9px; font-family: var(--font-summary); font-size: 0.94rem; line-height: 1.65; color: var(--text-muted); }
+  .dg-sources { margin: 0; padding-left: 1.4em; max-width: 80ch; font-size: 0.84rem; }
+  .dg-sources li { margin-bottom: 6px; color: var(--text-dim); }
+  .dg-sources a { color: var(--text-muted); }
+  .dg-sources a:hover { color: var(--accent); }
+  .dg-disclaimer { margin: 18px 0 0; max-width: 68ch; font-size: 0.78rem; color: var(--text-dim); }
+  @media (max-width: 899px) {
+    .dg-bloc { grid-template-columns: minmax(0, 1fr) auto; }
+    .dg-bloc .ps { grid-column: 1 / -1; }
+    .dg-timeline li { grid-template-columns: minmax(0, 1fr); }
+  }
   /* ---- AI skills & tools ---- */
   .skill-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 16px; }
   .skills { display: grid; gap: 16px; margin-top: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
@@ -847,6 +903,8 @@
 
     <section id="aiSection" hidden><div id="aiRows"></div></section>
 
+    <section id="digestSection" hidden><article class="digest" id="digest"></article></section>
+
     <section id="skillSection" hidden>
       <div class="skill-bar">
         <div class="seg-switch" role="group" aria-label="Filter by tool" id="skillTools">
@@ -893,8 +951,10 @@
   const NEWS_CATS = ["Cyberattacks", "Law & Government"];
   const topicOf = c => NEWS_CATS.includes(c) ? NEWS : c;
   CAT_COLOR[NEWS] = "var(--cat-cyber)";
+  const DIGEST = "Reader's Digest";       // not a category: a standing explainer stored on the brief as `digest`
+  CAT_COLOR[DIGEST] = "var(--cat-digest)";
   let newsFilter = "All";                // "All" | "Cyberattacks" | "Law & Government"
-  const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "MCP Servers": "skills", "AI Skills": "skills" })[c] || "news";
+  const VIEW_OF = c => ({ "Critical Vulnerabilities": "vulns", "AI Developments": "ai", "MCP Servers": "skills", "AI Skills": "skills", [DIGEST]: "digest" })[c] || "news";
   const SEVERITIES = ["critical", "high", "medium", "low"];
   const SEVERITY_LABEL = { critical: "Critical", high: "High", medium: "Medium", low: "Low" };
   // CVE lifecycle events, in the order they usually happen
@@ -1080,7 +1140,7 @@
   }
 
   // Sidebar: one entry per topic in this brief, with a count that turns red while anything is unread
-  const SHORT = { "Cyber & Government": "News", "Critical Vulnerabilities": "CVEs", "AI Developments": "AI news", "MCP Servers": "MCPs", "AI Skills": "Skills" };
+  const SHORT = { "Cyber & Government": "News", "Critical Vulnerabilities": "CVEs", "AI Developments": "AI news", "MCP Servers": "MCPs", "AI Skills": "Skills", [DIGEST]: "Digest" };
   const phone = window.matchMedia("(max-width: 899px)");
   let layoutMode = "boxes", railOpen = false, chartOpen = false;
   try { if (localStorage.getItem("myWatchLayout") === "list") layoutMode = "list"; } catch (e) {}
@@ -1097,18 +1157,20 @@
     const nav = document.getElementById("nav");
     const cats = [...new Set(currentData.articles.map(a => a.category))].sort((a, b) => orderOf(a) - orderOf(b));
     const topics = [...new Set(cats.map(topicOf))];
+    if (getDigest()) topics.push(DIGEST);
     if (!topics.includes(activeCategory)) activeCategory = topics[0] || NEWS;
     nav.innerHTML = "";
     topics.forEach(topic => {
       const list = currentData.articles.filter(a => topicOf(a.category) === topic);
       const unread = list.filter(a => !seenUrls.has(a.url)).length;
+      const num = topic === DIGEST ? "" : `<span class="num${unread ? " has-unread" : ""}" title="${unread ? unread + " unread" : "All read"}">${unread || list.length}</span>`;
       const b = document.createElement("button");
       b.type = "button";
       b.className = "nav-item";
       if (topic === activeCategory) b.setAttribute("aria-current", "page");
       b.style.setProperty("--c", CAT_COLOR[topic] || "var(--text-muted)");
       b.innerHTML = `<i class="swatch"></i><span class="name">${esc(topic)}</span><span class="short">${esc(SHORT[topic] || topic)}</span>`
-        + `<span class="num${unread ? " has-unread" : ""}" title="${unread ? unread + " unread" : "All read"}">${unread || list.length}</span>`;
+        + num;
       b.onclick = () => setTopic(topic);
       nav.appendChild(b);
     });
@@ -1780,6 +1842,53 @@
     if (b) { skillRange = b.dataset.range; render(); }
   });
 
+  /* ---- Reader's Digest ---- */
+  // Newest digest stored on this brief or an earlier one
+  function getDigest() {
+    if (!currentData) return null;
+    if (currentData.digest) return currentData.digest;
+    const s = scans.find(b => b.scanDate <= currentData.scanDate && b.digest);
+    return s ? s.digest : null;
+  }
+  function renderDigest() {
+    const d = getDigest(), host = document.getElementById("digest");
+    const res = document.getElementById("resultLine");
+    if (!d) { host.innerHTML = ""; res.textContent = ""; return; }
+    res.innerHTML = `<span>${isISO(d.updated) ? "Updated " + esc(fmtFull(d.updated)) : ""}${(d.sources || []).length ? " · " + d.sources.length + " sources" : ""}</span>`;
+    const block = (title, inner) => inner ? `<section class="dg-block"><h3>${esc(title)}</h3>${inner}</section>` : "";
+    const m = d.majority;
+    let maj = "";
+    if (m && m.sitting > 0 && m.backing >= 0) {
+      const yes = Math.min(m.backing, m.sitting), pct = v => (100 * v / m.sitting).toFixed(2) + "%";
+      maj = `<div class="dg-majority" role="img" aria-label="${esc(`${yes} of ${m.sitting} sitting MPs back the government by its own count; ${m.needed} are needed for a majority`)}">
+        <div class="dg-maj-top"><b>${yes} of ${m.sitting}</b><span>sitting MPs back the government, by its count</span></div>
+        <div class="dg-bar"><i class="yes" style="width:${pct(yes)}"></i><i class="no" style="flex:1"></i>
+          ${m.needed ? `<span class="dg-line" style="left:${pct(m.needed)}"></span><span class="dg-line-label" style="left:${pct(m.needed)}">${m.needed} needed</span>` : ""}</div>
+        ${m.note ? `<p class="dg-maj-note">${esc(m.note)}</p>` : ""}</div>`;
+    }
+    const nums = (d.numbers || []).map(n => `<div class="dg-num"><b>${esc(n.value)}</b><span>${esc(n.label)}</span></div>`).join("");
+    const prose = (d.sections || []).map(x => `<h4>${esc(x.title)}</h4><p>${esc(x.body)}</p>`).join("");
+    const blocs = (d.blocs || []).map(b => `<div class="dg-bloc"><div class="nm"><b>${esc(b.name)}</b><small>${esc(b.members || "")}</small></div><div class="st">${esc(b.seats || "")}</div><div class="ps">${esc(b.position || "")}</div></div>`).join("");
+    const players = (d.players || []).map(p => `<article class="dg-player"><h4>${esc(p.name)}</h4><p class="role">${esc(p.role || "")}</p>${p.party ? `<span class="aff">${esc(p.party)}</span>` : ""}<p class="note">${esc(p.note || "")}</p></article>`).join("");
+    const tl = (d.timeline || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))
+      .map(t => `<li><time datetime="${esc(t.date)}">${isISO(t.date) ? esc(fmtFull(t.date)) : esc(t.date)}</time><span>${esc(t.text)}</span></li>`).join("");
+    const list = (arr, cls) => (arr || []).length ? `<ul class="${cls}">${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+    const src = (d.sources || []).map(x => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>${x.outlet ? " · " + esc(x.outlet) : ""}</li>`).join("");
+    host.innerHTML = `
+      ${d.title ? `<p class="dg-updated">${esc(d.title)}</p>` : ""}
+      <h2 class="dg-headline">${esc(d.headline || "")}</h2>
+      <p class="dg-lead">${esc(d.summary || "")}</p>
+      ${maj}
+      ${nums ? `<div class="dg-numbers">${nums}</div>` : ""}
+      ${block("The story so far", prose ? `<div class="dg-prose">${prose}</div>` : "")}
+      ${block("Who sits where", blocs ? `<div class="dg-blocs">${blocs}</div>` : "")}
+      ${block("Key players", players ? `<div class="dg-players">${players}</div>` : "")}
+      ${block("What to watch", list(d.watch, "dg-list"))}
+      ${block("Timeline", tl ? `<ol class="dg-timeline">${tl}</ol>` : "")}
+      ${block("Rules of the game", list(d.facts, "dg-list"))}
+      ${block("Sources", src ? `<ol class="dg-sources">${src}</ol><p class="dg-disclaimer">Written from the sources above as a neutral summary. Seat counts are claims until tested in Parliament.</p>` : "")}`;
+  }
+
   /* ---- Page ---- */
   function setTopic(cat) {
     activeCategory = cat;
@@ -1788,7 +1897,7 @@
     window.scrollTo(0, 0);
   }
 
-  const LABEL = { vulns: ["CVE", "CVEs"], skills: ["pick", "picks"], ai: ["development", "developments"], news: ["story", "stories"] };
+  const LABEL = { digest: ["source", "sources"], vulns: ["CVE", "CVEs"], skills: ["pick", "picks"], ai: ["development", "developments"], news: ["story", "stories"] };
 
   // Header: how many items this topic has and how many are still unread
   let lastShown = null;
@@ -1842,13 +1951,21 @@
 
     const view = VIEW_OF(activeCategory);
     document.getElementById("topicTitle").textContent = activeCategory;
-    ["newsSection", "vulnSection", "aiSection", "skillSection"].forEach(id =>
-      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection" }[view]);
+    ["newsSection", "vulnSection", "aiSection", "skillSection", "digestSection"].forEach(id =>
+      document.getElementById(id).hidden = id !== { news: "newsSection", vulns: "vulnSection", ai: "aiSection", skills: "skillSection", digest: "digestSection" }[view]);
     if (view === "news") renderNewsFilter();
     const vt = document.getElementById("viewToggle");
     vt.hidden = !(view === "news" || view === "ai");
     vt.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === layoutMode)));
     renderRail(view);
+    if (view === "digest") {
+      lastShown = null;
+      renderDigest();
+      document.getElementById("emptyState").hidden = true;
+      renderPane();
+      document.getElementById("footerNote").textContent = "Reader's Digest · refreshed by the brief scan when the political picture changes";
+      return;
+    }
     const [one, many] = LABEL[view];
 
     const shown = view === "skills" ? skillSource() : getFiltered();

@@ -1101,5 +1101,325 @@
   "since": "2026-12-24",
   "source": "NACSA",
   "url": "https://www.bernama.com/en/general/news.php?id=2649781"
+ },
+ "digest": {
+  "title": "Malaysia's political landscape",
+  "updated": "2026-12-29",
+  "headline": "Anwar keeps his majority after BN's walkout, but the race to GE16 has started",
+  "summary": "Barisan Nasional (BN) withdrew its support for Prime Minister Anwar Ibrahim on 21 December and its ministers resigned, saying he had tried to replace Ahmad Zahid Hamidi as deputy prime minister without the party's consent. Anwar says 126 of the 218 sitting MPs still back him, enough for a simple majority but short of the two-thirds needed to amend the constitution. On 28 December the King ordered the government to stay as it is until Anwar advises him to dissolve Parliament, and the next day Anwar named Fadillah Yusof as his only deputy and offered Zahid a lesser cabinet post. Behind the crisis is a year in which BN, with PAS and Perikatan Nasional (PN) help, swept the Johor, Negeri Sembilan and Melaka state elections while Pakatan Harapan (PH) lost ground among Malay voters, and PAS and UMNO are now openly talking about working together again.",
+  "majority": {
+   "backing": 126,
+   "sitting": 218,
+   "needed": 110,
+   "note": "Anwar's own count on 21 December. It has not been tested in a confidence vote."
+  },
+  "numbers": [
+   {
+    "value": "23",
+    "label": "GPS MPs from Sarawak, the largest bloc keeping Anwar in office after BN's exit"
+   },
+   {
+    "value": "222",
+    "label": "Dewan Rakyat seats in total; 148 make the two-thirds needed for constitutional amendments"
+   },
+   {
+    "value": "Dec 2027",
+    "label": "Parliament dissolves automatically if not dissolved earlier; polls must follow within 60 days"
+   },
+   {
+    "value": "3 of 3",
+    "label": "Peninsular state elections in 2026 won by BN, with PN cooperation (Johor, Negeri Sembilan, Melaka)"
+   }
+  ],
+  "sections": [
+   {
+    "title": "Where things stand",
+    "body": "The unity government formed after the hung Parliament of 2022 has lost its biggest Malay-based partner. BN's 30 MPs withdrew their confidence on 21 December, but Sarawak's GPS (23 MPs) and Sabah's GRS said they would keep backing Anwar, and Bersatu president Muhyiddin Yassin offered support through a confidence and supply agreement. No confidence vote has been held, so every count so far is a claim rather than a tested number. The King's statement on 28 December keeps the current cabinet in place until dissolution and says he will not grant further audiences on partisan matters. UMNO is itself divided: at least one UMNO minister, Johari Abdul Ghani, stayed in cabinet in line with the royal decree, while party leaders say the withdrawal stands."
+   },
+   {
+    "title": "How the crisis unfolded",
+    "body": "Zahid said the trigger was Anwar approaching another UMNO leader about the deputy prime minister's post, which he called a breach of clauses 5 and 9 of the November 2022 coalition agreement between BN and PH. Anwar accepted Zahid's resignation and named UMNO vice-president Mohamed Khaled Nordin as deputy, but Khaled did not attend his swearing-in on 22 December. In the same reshuffle Anwar gave up the Finance portfolio, took over Home Affairs, and appointed Johan Mahmood Merican as Finance Minister. After an audience with the King on 27 December, Zahid said the King had decreed that BN return to government and that the general election be held by June 2027; the palace statement the next day confirmed ministers could return but gave no election date, and analysts questioned Zahid's account. On 29 December Anwar confirmed Fadillah as the sole deputy and offered Zahid a post as minister in the Prime Minister's Department; Zahid had not responded at the time of writing."
+   },
+   {
+    "title": "The bigger picture",
+    "body": "2026 was a year of realignment. BN won 48 of 56 seats in Johor in July with PH reduced to eight and PN shut out; in Negeri Sembilan in August a BN-PN pact took 25 of 36 seats even though PH won the largest share of the popular vote; and in Melaka in November BN and PN took 24 of 28. On the opposition side, PAS and Bersatu fell out after a December 2025 crisis in Perlis, Muhyiddin stepped down as PN chairman, and Bersatu expelled Hamzah Zainudin, who later formed Parti Wawasan Negara and returned as opposition leader with PAS backing. Inside PH, former PKR deputy president Rafizi Ramli and Nik Nazmi Nik Ahmad quit the party and gave up their seats in May, followed by the MPs for Subang and Petaling Jaya. The Borneo parties have grown stronger: GPS won 77 of 82 seats in Sarawak on 12 December, which makes Sarawak and Sabah the swing votes in Putrajaya."
+   },
+   {
+    "title": "How each side frames it",
+    "body": "Anwar and PH say the government remains stable and should focus on the economy, and that Zahid chose to resign. UMNO says Anwar broke the coalition agreement and tried to split the party, and wants an early election for a fresh mandate. PAS president Abdul Hadi Awang has backed UMNO's exit and describes PAS-UMNO cooperation as unfinished business from their 2019 Muafakat Nasional pact. GPS and GRS say the government should serve its full term. Some analysts note that if BN returns to power alongside PN, UMNO may be the junior partner, and that PAS has little reason to accept an UMNO prime minister."
+   }
+  ],
+  "blocs": [
+   {
+    "name": "Pakatan Harapan (PH)",
+    "members": "PKR, DAP, Amanah",
+    "seats": "about 75 MPs",
+    "position": "In government. Leads the unity government under Anwar; lost Malay support in the 2026 state polls."
+   },
+   {
+    "name": "Gabungan Parti Sarawak (GPS)",
+    "members": "PBB, PRS, PDP, SUPP",
+    "seats": "23 MPs",
+    "position": "In government. Stood by Anwar after BN's exit; gained cabinet posts in the 29 December reshuffle."
+   },
+   {
+    "name": "Gabungan Rakyat Sabah (GRS) and Sabah allies",
+    "members": "GRS and smaller Sabah parties",
+    "seats": "a handful of MPs",
+    "position": "In government. Says the unity government should serve its full term."
+   },
+   {
+    "name": "Barisan Nasional (BN)",
+    "members": "UMNO, MCA, MIC and others",
+    "seats": "about 30 MPs",
+    "position": "Withdrew support on 21 December; some members stayed in cabinet after the royal decree. Talking to PAS about cooperation."
+   },
+   {
+    "name": "PAS",
+    "members": "Malaysian Islamic Party",
+    "seats": "largest single party in Parliament",
+    "position": "Opposition. Leads Perikatan Nasional; open to working with UMNO."
+   },
+   {
+    "name": "Bersatu and Wawasan",
+    "members": "Bersatu (Muhyiddin), Parti Wawasan Negara (Hamzah)",
+    "seats": "19 Bersatu-elected MPs, split",
+    "position": "Split. Six Muhyiddin-aligned MPs signed a confidence and supply agreement with the government in October; the rest side with Hamzah's Wawasan in opposition."
+   }
+  ],
+  "players": [
+   {
+    "name": "Anwar Ibrahim",
+    "role": "Prime Minister; Home Minister since 22 Dec",
+    "party": "PKR / PH",
+    "note": "Leads the unity government formed in 2022. Says he still has a comfortable majority and that the election will be held before Parliament's term ends."
+   },
+   {
+    "name": "Sultan Ibrahim",
+    "role": "Yang di-Pertuan Agong (King)",
+    "party": "Head of state",
+    "note": "Decreed on 28 December that the government stays in place until the PM advises dissolution. Granted Najib Razak a conditional pardon in September."
+   },
+   {
+    "name": "Ahmad Zahid Hamidi",
+    "role": "UMNO president, BN chairman",
+    "party": "UMNO / BN",
+    "note": "Resigned as deputy PM and led BN out of the government on 21 December. Offered a lesser cabinet post on 29 December; wants an early election."
+   },
+   {
+    "name": "Fadillah Yusof",
+    "role": "Deputy Prime Minister (sole)",
+    "party": "PBB / GPS",
+    "note": "Became the only deputy PM after the reshuffle, reflecting Sarawak's weight in keeping Anwar's majority."
+   },
+   {
+    "name": "Abang Johari Openg",
+    "role": "Premier of Sarawak, GPS chairman",
+    "party": "PBB / GPS",
+    "note": "Won 77 of 82 seats on 12 December. GPS's 23 MPs are the largest bloc keeping Anwar in office."
+   },
+   {
+    "name": "Hajiji Noor",
+    "role": "Chief Minister of Sabah, GRS chairman",
+    "party": "GRS",
+    "note": "Won a second term in November 2025. GRS backs the government serving its full term."
+   },
+   {
+    "name": "Abdul Hadi Awang",
+    "role": "PAS president",
+    "party": "PAS / PN",
+    "note": "Met Zahid on 24 December and supports closer PAS-UMNO cooperation."
+   },
+   {
+    "name": "Ahmad Samsuri Mokhtar",
+    "role": "PN chairman, Terengganu Menteri Besar",
+    "party": "PAS / PN",
+    "note": "Took over PN in February after Muhyiddin stepped down; briefly opposition leader in May and June."
+   },
+   {
+    "name": "Hamzah Zainudin",
+    "role": "Leader of the Opposition",
+    "party": "Parti Wawasan Negara",
+    "note": "Expelled from Bersatu in February; formed Wawasan in June and returned as opposition leader with PAS support."
+   },
+   {
+    "name": "Muhyiddin Yassin",
+    "role": "Bersatu president, former PM",
+    "party": "Bersatu",
+    "note": "Offered to back Anwar on 21 December through a confidence and supply agreement, though only part of Bersatu's MPs follow him."
+   },
+   {
+    "name": "Mohamed Khaled Nordin",
+    "role": "UMNO vice-president",
+    "party": "UMNO / BN",
+    "note": "Named deputy PM on 21 December but did not attend the swearing-in, siding with the party."
+   },
+   {
+    "name": "Najib Razak",
+    "role": "Former Prime Minister",
+    "party": "UMNO",
+    "note": "Serving the rest of his SRC International sentence under house arrest until August 2028 after a conditional royal pardon; his 1MDB appeal is still pending."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2025-11-29",
+    "text": "Sabah state election: GRS wins 29 of 73 seats and Hajiji Noor returns as chief minister."
+   },
+   {
+    "date": "2025-12-28",
+    "text": "Perlis crisis ends with a Bersatu menteri besar replacing PAS's, souring PAS-Bersatu ties."
+   },
+   {
+    "date": "2026-02-13",
+    "text": "Bersatu expels deputy president Hamzah Zainudin after a leadership fight."
+   },
+   {
+    "date": "2026-02-22",
+    "text": "PAS's Ahmad Samsuri Mokhtar becomes PN chairman after Muhyiddin steps down."
+   },
+   {
+    "date": "2026-05-18",
+    "text": "Rafizi Ramli and Nik Nazmi quit PKR and give up their seats; no by-elections are held."
+   },
+   {
+    "date": "2026-06-20",
+    "text": "Hamzah becomes president of Parti Wawasan Negara, a week after returning as opposition leader."
+   },
+   {
+    "date": "2026-07-11",
+    "text": "Johor election: BN wins 48 of 56 seats, PH 8, PN none."
+   },
+   {
+    "date": "2026-08-01",
+    "text": "Negeri Sembilan election: BN-PN pact wins 25 of 36 seats; PH tops the popular vote but loses the state."
+   },
+   {
+    "date": "2026-09-18",
+    "text": "King grants Najib a conditional pardon to serve the rest of his sentence under house arrest."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Melaka election: BN and PN take 24 of 28 seats."
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Dewan Negara passes the 2027 Supply Bill."
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Sarawak election: GPS wins 77 of 82 seats."
+   },
+   {
+    "date": "2026-12-21",
+    "text": "BN withdraws support for Anwar; Zahid resigns as deputy PM; Muhyiddin offers Bersatu's support."
+   },
+   {
+    "date": "2026-12-22",
+    "text": "Reshuffle: Anwar takes Home Affairs and gives Finance to Johan Mahmood Merican; Khaled skips his swearing-in."
+   },
+   {
+    "date": "2026-12-24",
+    "text": "PAS president Hadi visits Zahid; both talk up renewed cooperation."
+   },
+   {
+    "date": "2026-12-28",
+    "text": "Palace: government status quo stays until the PM advises dissolution."
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Minor reshuffle: Fadillah is sole deputy PM; Zahid offered a minister's post in the PM's Department."
+   }
+  ],
+  "watch": [
+   "Whether Zahid accepts the post in the Prime Minister's Department, and whether other UMNO ministers stay or go.",
+   "A formal PAS-UMNO pact, and who it would name as prime minister.",
+   "GPS and GRS: as long as they stay, Anwar keeps a simple majority.",
+   "Election timing: Zahid says by June 2027, the palace gave no date, and the legal deadline is about two months after Parliament's automatic dissolution in December 2027.",
+   "The first Dewan Rakyat sitting of 2027, where any confidence motion would be tested."
+  ],
+  "facts": [
+   "The King appoints as prime minister the MP who, in his judgment, commands a majority, and has discretion over whether to consent to an early dissolution.",
+   "Four seats (Pandan, Setiawangsa, Subang, Petaling Jaya) are vacant and will stay so: no by-election is needed when Parliament has less than two years left.",
+   "Under the 2022 anti-hopping law, an MP who quits their party loses their seat, but one who is expelled keeps it, which is why expelled MPs such as Hamzah still sit.",
+   "This Parliament first met on 19 December 2022, so it dissolves automatically five years later unless dissolved sooner."
+  ],
+  "sources": [
+   {
+    "title": "BN pulls plug on Anwar's unity government, Zahid announces mass Cabinet resignations",
+    "outlet": "Malay Mail",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+   },
+   {
+    "title": "King: Status quo stays for federal govt until PM advises on dissolving Parliament",
+    "outlet": "Borneo Post",
+    "url": "https://www.theborneopost.com/2026/12/28/king-status-quo-stays-for-federal-govt-until-pm-advises-on-dissolving-parliament-minor-cabinet-reshuffle-agreed/"
+   },
+   {
+    "title": "Anwar confirms Fadillah as sole deputy prime minister",
+    "outlet": "New Straits Times",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1608284/updated-anwar-confirms-fadillah-sole-deputy-prime-minister-watch"
+   },
+   {
+    "title": "Malaysia's Anwar rules out Zahid return as deputy PM, offers new role",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role"
+   },
+   {
+    "title": "Istana Negara statement calls Zahid's credibility into question",
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/istana-negara-statement-calls-zahid-s-credibility-into-question"
+   },
+   {
+    "title": "Muhyiddin ready to back Anwar, but not enough numbers if GPS quits",
+    "outlet": "Malaysiakini",
+    "url": "https://www.malaysiakini.com/news/916917-muhyiddin-ready-to-back-anwar-but-not-enough-numbers-if-gps-quits"
+   },
+   {
+    "title": "Hadi says MN remains 'unfinished business', not failed project",
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/hadi-says-mn-remains-unfinished-business-not-failed-project"
+   },
+   {
+    "title": "BN's departure raises questions over Anwar government's future",
+    "outlet": "Media Selangor",
+    "url": "https://mediaselangor.com/en/2026/12/413981"
+   },
+   {
+    "title": "GPS dominates state polls",
+    "outlet": "The Star",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/13/gps-dominates-state-polls"
+   },
+   {
+    "title": "Assessment and Early Analysis of the 2026 Johor State Election Results",
+    "outlet": "RSIS",
+    "url": "https://rsis.edu.sg/rsis-publication/rsis/assessment-and-early-analysis-of-the-2026-johor-state-election-results/"
+   },
+   {
+    "title": "Negeri Sembilan State Election 2026: A Political Watershed",
+    "outlet": "ISEAS",
+    "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-66-negeri-sembilan-state-election-2026-a-political-watershed-by-tricia-yeoh/"
+   },
+   {
+    "title": "BN-PN sweep 24 seats to secure Melaka victory",
+    "outlet": "New Straits Times",
+    "url": "https://www.nst.com.my/amp/news/nation/2026/11/1577851/bn-pn-sweep-24-seats-secure-melaka-victory"
+   },
+   {
+    "title": "Perikatan Nasional's Dramatic Denouement: Where to for Bersatu?",
+    "outlet": "Fulcrum",
+    "url": "https://fulcrum.sg/perikatan-nasionals-dramatic-denouement-where-to-for-bersatu/"
+   },
+   {
+    "title": "Pandan, Setiawangsa seats officially vacant after Rafizi, Nik Nazmi resign as MPs",
+    "outlet": "The Malaysian Reserve",
+    "url": "https://themalaysianreserve.com/2026/06/22/pandan-setiawangsa-seats-officially-vacant-after-rafizi-nik-nazmi-resign-as-mps/"
+   },
+   {
+    "title": "Najib granted house arrest for remainder of sentence, subject to RM50m fine",
+    "outlet": "New Straits Times",
+    "url": "https://www.nst.com.my/amp/news/nation/2026/09/1535336/najib-granted-house-arrest-remainder-sentence-subject-rm50m-fine-watch"
+   }
+  ]
  }
 }
