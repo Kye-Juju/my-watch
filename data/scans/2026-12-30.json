@@ -14,18 +14,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-29",
-   "occurredDate": "2026-12-19",
-   "region": "Malaysia",
-   "sector": "Banking · payments",
-   "severity": "medium",
-   "source": "Pocket News",
-   "summary": "ABM, AIBIM and ADFIM said on 29 December that the temporary RM10,000 cap on DuitNow Transfer, DuitNow QR and Shared ATM Network instant transfers, in force since 19 December as a cyber precaution, applies per transaction rather than per day. Larger payments can go through IBG or RENTAS, and banks warned further precautions may briefly interrupt services.",
-   "title": "RM10,000 DuitNow Limit Applies Per Transaction, Not Per Day, Banking Associations Clarify",
-   "url": "https://pocketnews.com.my/2026/12/29/rm10000-duitnow-limit-applies-per-transaction-not-per-day-banking-associations-clarify/"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-24",
    "occurredDate": "2026-12-24",
    "region": "Malaysia",
@@ -71,17 +59,6 @@
    "summary": "Standard Chartered said on 29 December that online and mobile banking were restored across all channels after the 28 December outage in Malaysia, Singapore and Hong Kong, and stated the disruption was not cybersecurity-related. It is separate from the bank's early-December suspension across Asia and Africa over 'unusual but limited activity'. Malaysian users were told to keep the SC Mobile app and log in again.",
    "title": "Standard Chartered Restores Digital Banking Services",
    "url": "https://www.lowyat.net/2026/412313/standard-chartered-digital-banking/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-27",
-   "region": "Malaysia",
-   "sector": "Capital markets regulator",
-   "severity": "medium",
-   "source": "Crowdfund Insider",
-   "summary": "The Securities Commission told capital market firms and investors to tighten cybersecurity after the national threat level rose to Caution on 24 December. It issued advisories on monitoring, patching, incident response and continuity for the thin-staffed holiday period and warned some protective measures may briefly limit services. The SC said markets are operating normally and it is coordinating with NACSA and Bank Negara.",
-   "title": "Malaysia Securities Regulator Urges Vigilance As Cyber Threat Level Rises",
-   "url": "https://www.crowdfundinsider.com/2026/12/332469-malaysia-securities-regulator-urges-vigilance-as-cyber-threat-level-rises/"
   },
   {
    "category": "Cyberattacks",
@@ -210,18 +187,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-26",
-   "occurredDate": "2026-12-24",
-   "region": "United Kingdom & Germany",
-   "sector": "Publishing · research infrastructure",
-   "severity": "high",
-   "source": "The Next Web",
-   "summary": "Springer Nature took Nature, SpringerLink, BioMed Central and its SNAPP submission system for over 1,000 journals offline on 24 December after finding evidence of a cybersecurity incident. It says access returns in stages this week and it sees no evidence research records were affected, but has not said what happened or whether unpublished manuscripts are safe.",
-   "title": "Nature's publisher expects its sites to start returning this week",
-   "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-29",
    "occurredDate": "2026-12-07",
    "region": "Global",
@@ -231,18 +196,6 @@
    "summary": "Attackers uploaded 14 credential-stealing collections to Red Hat's Ansible Galaxy on 7 December, abusing an import worker that runs ansible-doc on uploads; one queried the database for users' GitHub OAuth tokens. Galaxy has been offline since 26 December and credentials were rotated. Users should revoke Galaxy's GitHub OAuth app, rotate publishing tokens and verify December downloads.",
    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users' GitHub OAuth Tokens",
    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-28",
-   "occurredDate": "2026-12-24",
-   "region": "United States",
-   "sector": "Education",
-   "severity": "medium",
-   "source": "The Record",
-   "summary": "The University of Arizona cut access to systems using school credentials, including Microsoft 365, after a cyberattack that began on 24 December, leaving most campus systems and WiFi down. Winter session classes were delayed as of 28 December and staff had no email. The university, with over 54,000 students, has not said what kind of attack it was.",
-   "title": "University of Arizona delays classes after cyberattack",
-   "url": "https://therecord.media/arizona-cyberattack-university-ai"
   },
   {
    "category": "Law & Government",
@@ -315,23 +268,6 @@
    "date": "2026-12-29",
    "milestones": [
     {
-     "date": "2026-12-31",
-     "label": "Deadline for Umno ministers to declare support or be dropped"
-    }
-   ],
-   "occurredDate": "2026-12-29",
-   "sector": "Cabinet",
-   "severity": "critical",
-   "source": "Malay Mail",
-   "summary": "Anwar Ibrahim announced a minor reshuffle in Ipoh on 29 December with the King's consent: Lukanisman Awang Sauni replaces Zambry Abdul Kadir as Higher Education Minister, and Ahmad Zahid Hamidi, no longer deputy prime minister, is offered a special-duties post in the PM's Department. Fadillah Yusof stays sole DPM. Umno ministers must declare their position by 31 December; swearing-in is set for early January.",
-   "title": "Cabinet reshuffle: Zahid offered PM’s Department post, Lukanisman named Higher Education Minister",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-zahid-offered-pms-department-post-lukanisman-named-higher-education-minister/248824"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-29",
-   "milestones": [
-    {
      "date": "2027-01-01",
      "label": "Cybercrimes Act 2026 (Act 889) comes into force"
     }
@@ -343,17 +279,6 @@
    "summary": "The Prime Minister's Office said the Cybercrimes Act 2026 (Act 889), replacing the Computer Crimes Act 1997, takes effect on 1 January 2027 under an appointment-of-date order gazetted on 28 December. It covers offences in Parts III to VI and crimes under other laws committed through computer systems. The Act passed the Dewan Rakyat on 1 July, received royal assent on 1 December and was gazetted on 11 December.",
    "title": "PMO: New cybercrime law with cross-border powers kicks in Jan 1",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-29",
-   "occurredDate": "2026-12-29",
-   "sector": "Government-linked companies",
-   "severity": "medium",
-   "source": "Malay Mail",
-   "summary": "Anwar said on 29 December he has accepted the resignations of Barisan Nasional political appointees in government-linked companies and agencies, arguing these posts fall outside the King's decree preserving the ministerial line-up. Ministers overseeing the bodies will handle the process. Umno Youth chief Akmal Saleh argued the reshuffle breaches the decree's status quo order.",
-   "title": "Anwar accepts resignations of political appointees in GLCs, government agencies",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/29/anwar-accepts-resignations-of-political-appointees-in-glcs-government-agencies/248825"
   },
   {
    "category": "Law & Government",
@@ -1194,6 +1119,375 @@
    "url": "https://github.com/affaan-m/ECC/releases",
    "useCase": "Project development",
    "why": "A ready-made set of review and test-first workflows your AI team can adopt selectively with the minimal profile, rather than writing every agent and hook from scratch."
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "date": "2026-12-28",
+   "exploited": true,
+   "fixedIn": "Movable Type 9.3.3, 9.0.13 or 8.8.9 (Premium 9.3.3, 9.0.13 or 2.21) fix all three; Cloud Edition was fixed on 22 December; end-of-life versions must be upgraded.",
+   "kevAdded": "2026-12-28",
+   "kevDue": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "label": "CISA deadline to fix Movable Type CVE-2026-139968"
+    }
+   ],
+   "occurredDate": "2026-12-22",
+   "response": [
+    {
+     "text": "Push a WAF or NGFW rule blocking external access to mt.cgi, mt-wizard.cgi and mt-data-api.cgi except from trusted networks while owners upgrade. This closes all three exploit paths in minutes; lift it only after 9.3.3, 9.0.13 or 8.8.9 is confirmed.",
+     "title": "WAF virtual patch",
+     "type": "Better alternative"
+    },
+    {
+     "text": "Schedule a recurring XQL search over proxy, WAF and web logs for requests to mt.cgi listing actions, mt-wizard.cgi and the Data API since 1 December. Each hit opens an issue with source IP, host and response code for analyst triage.",
+     "title": "Hunt Movable Type CGI requests",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook enriches attacking IPs, collects process and file listings from the CMS host through the agent, and looks for new CGI or Perl files in the web root. Analysts get a findings summary, and isolation of the web server needs analyst approval.",
+     "title": "CMS compromise triage",
+     "type": "Playbook"
+    }
+   ],
+   "sector": "Web CMS · Movable Type",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "CISA added CVE-2026-139968, which lets unauthenticated attackers run Perl code through Movable Type, to KEV on 28 December with a 31 December federal deadline, joining two Movable Type flaws listed on 23 December. Six Apart shipped fixes on 22 December and has confirmed active exploitation; builds patched only on 1 December remain vulnerable.",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "kind": "disclosed",
+     "label": "Six Apart advisory and JVN alert",
+     "source": "SecurityOnline",
+     "summary": "Six Apart disclosed the exploited mt-wizard.cgi command injection, CVE-2026-125615.",
+     "title": "CVE-2026-125615: Movable Type RCE Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "patched",
+     "label": "9.3.3, 9.0.13, 8.8.9 released",
+     "source": "SecurityWeek",
+     "summary": "Six Apart fixed CVE-2026-139968 and CVE-2026-144980 in new releases.",
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "kev",
+     "label": "First two flaws added to KEV",
+     "source": "CISA",
+     "summary": "CISA listed CVE-2026-125615 and CVE-2026-144980 as exploited.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "exploited",
+     "label": "CVE-2026-139968 attacks confirmed",
+     "source": "SecurityWeek",
+     "summary": "Six Apart said the Perl code injection flaw was now being exploited.",
+     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    },
+    {
+     "date": "2026-12-26",
+     "kind": "due",
+     "label": "Deadline for first two flaws",
+     "source": "CISA",
+     "summary": "Federal deadline passed for CVE-2026-125615 and CVE-2026-144980.",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "kev",
+     "label": "CVE-2026-139968 added to KEV",
+     "source": "WindowsForum",
+     "summary": "CISA added the third Movable Type flaw to the KEV catalog.",
+     "title": "CISA Adds Exploited Movable Type, SonicWall SMA1000 and Rocket Terminal Emulator Flaws to KEV",
+     "url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "due",
+     "label": "Deadline for CVE-2026-139968",
+     "source": "WeSearch",
+     "summary": "Federal agencies must fix the code injection flaw by this date.",
+     "title": "CISA added three actively exploited flaws with a December 31 federal deadline",
+     "url": "https://wesearch.press/editorial/cisa-three-exploited-flaws-sonicwall-movable-type-rocket-december-31-december-2026/"
+    }
+   ],
+   "title": "Movable Type unauthenticated Perl code injection added to CISA KEV (CVE-2026-139968)",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-30",
+   "region": "Malaysia",
+   "sector": "Capital market · intermediaries",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "At an editors' briefing on 30 December, Finance Minister Johan Mahmood Merican said recent cyber incidents in the capital market were confined to individual intermediaries and caused no systemic disruption to trading or market infrastructure. No unauthorised transactions have been reported, some services are back after security checks, and the Securities Commission is overseeing containment. The BNM governor and NACSA's chief attended.",
+   "title": "Malaysia's capital market weathers cyber incidents, no unauthorised transactions reported, says finance minister",
+   "url": "https://www.malaymail.com/news/money/2026/12/30/malaysias-capital-market-weathers-cyber-incidents-no-unauthorised-transactions-reported-says-finance-minister/248986"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "region": "Malaysia",
+   "sector": "Banking · regulator directive",
+   "severity": "high",
+   "source": "Utusan Malaysia",
+   "summary": "Bank Negara Malaysia told Utusan, in a report published on 30 December, that banks must regularly run cybersecurity assessments, security tests and cyber resilience drills so critical banking and payment systems keep running or recover quickly. BNM is coordinating industry threat sharing, flagged AI-enabled scams and quantum risk, and said it will keep tightening its RMiT requirements and monitor compliance closely.",
+   "title": "Institusi perbankan wajib uji daya tahan siber secara berkala",
+   "url": "https://www.utusan.com.my/ekonomi/2026/12/institusi-perbankan-wajib-uji-daya-tahan-siber-secara-berkala/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-29",
+   "region": "Pakistan",
+   "sector": "Banking · digital payments",
+   "severity": "high",
+   "source": "Dawn",
+   "summary": "Pakistani banks partly or fully shut digital services on 29 December amid cyberattack threats, Dawn reported on 30 December. Most bank channels returned that night, but Easypaisa, JazzCash, Upaisa and other fintech apps stayed offline. The IT ministry and a national CERT official linked the outages to cyber threats, and CERT warned attackers could use AI against digital banking.",
+   "title": "Cyberattack fears disrupt banking services",
+   "url": "https://www.dawn.com/news/2054679/cyberattack-fears-disrupt-banking-services"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-08",
+   "region": "United States",
+   "sector": "Open-source infrastructure · Apache",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "The Apache Software Foundation disclosed on 30 December that an intruder, detected on 8 December, reached internal systems, backups and stored credentials through a public Apache Syncope demo that handed out admin logins and shipped a command-running connector (CVE-2026-149407). ASF says project source code and releases were not affected, took the demo down and rotated exposed credentials.",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-30",
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "label": "Deadline for Zahid and Umno ministers to accept Cabinet posts"
+    }
+   ],
+   "sector": "Cabinet · reshuffle",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Umno president Ahmad Zahid Hamidi has until 31 December to accept Prime Minister Anwar Ibrahim's offer of a minister's post in the Prime Minister's Department, which would require a fresh oath. Anwar says the minor reshuffle had the King's consent. Fadillah Yusof is now the sole deputy prime minister and Lukanisman Awang Sauni replaces the dropped Zambry Abdul Kadir.",
+   "title": "All eyes on Zahid's decision",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/30/all-eyes-on-zahids-decision"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-29",
+   "sector": "Government · GLC appointments",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Speaking in Ipoh on 29 December, Anwar said the King's status quo decree does not cover Umno political appointees who resigned from government-linked companies and agencies; those posts are for the prime minister and ministers to decide. He said most Umno ministers were retained on performance, that Zahid's letter cited loss of confidence, and that the government has 130 MPs without Umno.",
+   "title": "GLCs unaffected by King's decree, says Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/30/glcs-unaffected-by-kings-decree-says-anwar"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-159194"
+   ],
+   "cvss": 9.9,
+   "date": "2026-12-23",
+   "exploited": true,
+   "fixedIn": "Upgrade to Forgejo 17.0.5, or 15.0.15 on the LTS branch; until then disable Actions with ENABLED=false in the [actions] section.",
+   "occurredDate": "2026-12-22",
+   "response": [
+    {
+     "text": "Set ENABLED=false under [actions] on any Forgejo instance that allows untrusted sign-ups until it runs 17.0.5 or 15.0.15. This removes the exploit path immediately with no automation to build. Instances limited to trusted staff can stay on while the upgrade is scheduled.",
+     "title": "Disable Actions until patched",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A daily job queries the asset inventory or vulnerability scanner for Forgejo hosts and their version and opens an issue for anything below 17.0.5 or 15.0.15. Each issue names the owner and whether Actions is enabled. It closes automatically when the fixed version is seen.",
+     "title": "Forgejo version sweep",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook pulls Forgejo Actions logs for pull_request_target runs since 1 December, flags pull requests whose base is not a normal branch, and lists the secrets each affected repository holds. Analysts get a per-repository verdict, and rotating CI secrets or tokens needs the repository owner's approval.",
+     "title": "Secret exposure review",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Write a 100-word brief for our DevOps platform owners: Forgejo CVE-2026-159194 (CVSS 9.9) let a signed-in user run an attacker workflow under pull_request_target with repository secrets; it was exploited against Codeberg on 22 December 2026 and fixed in 17.0.5 and 15.0.15 on 23 December. Ask them to upgrade, disable Actions until then, review pull_request_target runs and rotate exposed secrets.",
+     "text": "Ask the approved assistant for a short brief to the DevOps owners on why Forgejo must be upgraded and secrets reviewed. Check versions against the Forgejo release notes before sending.",
+     "title": "Brief the platform team",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Self-hosted Git forge · Forgejo",
+   "severity": "high",
+   "source": "ForeThreat",
+   "summary": "A signed-in user could open a pull request with an unexpected base reference so that an attacker-supplied workflow ran under pull_request_target with repository secrets. It was exploited against the Forgejo organisation on Codeberg on 22 December, and Forgejo 17.0.5 and 15.0.15 fixed it on 23 December (CVSS 9.9). It is not in CISA KEV.",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "kind": "exploited",
+     "label": "Exploit used against Codeberg",
+     "source": "ForeThreat",
+     "summary": "Codeberg said a contributor used the exploit against the Forgejo organisation and paused Actions.",
+     "title": "Forgejo fixes exploited CVE-2026-159194 workflow flaw that exposed repository secrets, in 17.0.5 and 15.0.15",
+     "url": "https://forethreat.com/news/forgejo-cve-2026-159194-pull-request-workflow-secrets-exploited/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "event",
+     "label": "Forgejo posts temporary mitigation",
+     "source": "ForeThreat",
+     "summary": "Forgejo warned of the unpatched flaw and advised disabling Actions.",
+     "title": "Forgejo fixes exploited CVE-2026-159194 workflow flaw that exposed repository secrets, in 17.0.5 and 15.0.15",
+     "url": "https://forethreat.com/news/forgejo-cve-2026-159194-pull-request-workflow-secrets-exploited/"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "disclosed",
+     "label": "CVE records published",
+     "source": "ForeThreat",
+     "summary": "CVE-2026-159194 and two lower-rated Forgejo flaws were published.",
+     "title": "Forgejo fixes exploited CVE-2026-159194 workflow flaw that exposed repository secrets, in 17.0.5 and 15.0.15",
+     "url": "https://forethreat.com/news/forgejo-cve-2026-159194-pull-request-workflow-secrets-exploited/"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "patched",
+     "label": "17.0.5 and 15.0.15 released",
+     "source": "ForeThreat",
+     "summary": "Security releases shipped and Forgejo said Actions could be re-enabled after upgrading.",
+     "title": "Forgejo fixes exploited CVE-2026-159194 workflow flaw that exposed repository secrets, in 17.0.5 and 15.0.15",
+     "url": "https://forethreat.com/news/forgejo-cve-2026-159194-pull-request-workflow-secrets-exploited/"
+    }
+   ],
+   "title": "Forgejo Actions pull_request_target flaw exploited to reach repository secrets (CVE-2026-159194)",
+   "url": "https://forethreat.com/news/forgejo-cve-2026-159194-pull-request-workflow-secrets-exploited/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "9to5Mac",
+   "summary": "OpenAI now lets ChatGPT Plus, Pro and Business users with Codex Cloud describe an iPhone or iPad app, try a live browser preview and request changes without a Mac. Previews support a subset of SwiftUI and do not install the app; building, signing and installing a native app still needs a Mac with Xcode.",
+   "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+   "topic": "Agents & developer tools",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-29",
+   "source": "Huawei Central (citing Nikkei Asia)",
+   "summary": "Citing Nikkei Asia, the report says DeepSeek, Moonshot and other Chinese labs are widening their use of Huawei Ascend chips, with DeepSeek V4.1-Flash running on both Nvidia and Ascend 950DT hardware and Kimi K3.2 Flash serving on domestic chips. MiniMax is said to be developing its M4 model with Huawei as US curbs tighten.",
+   "title": "DeepSeek, Moonshot, and more are choosing Huawei AI chips to rival Nvidia",
+   "topic": "Industry & business",
+   "url": "https://www.huaweicentral.com/deepseek-moonshot-and-more-choosing-huawei-ai-chips-to-rival-nvidia/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "The Next Web",
+   "summary": "The Pentagon removed CXMT, China's largest memory maker, from its 1260H list of Chinese military companies in a Federal Register notice on 28 December, citing an appeals ruling in the Hesai case on due process. It may relist the firm on other grounds, and a separate federal procurement ban on CXMT chips still starts in December 2027.",
+   "title": "US takes Chinese chipmaker CXMT off its military list after court ruling",
+   "topic": "Policy & regulation",
+   "url": "https://thenextweb.com/news/us-removes-cxmt-pentagon-chinese-military-list"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "milestones": [
+    {
+     "date": "2027-01-12",
+     "label": "Enflame shareholder vote on Tencent supply deal"
+    }
+   ],
+   "source": "The Next Web",
+   "summary": "Tencent bought about 2.17 billion yuan of AI chips and services from Enflame in the first 11 months of 2026, 86% of the chipmaker's sales. A proposed deal would guarantee Tencent's accelerator deliveries through 2028; Enflame shareholders vote on 12 January. The shift reflects US limits on Tencent's access to Nvidia hardware.",
+   "title": "Tencent spent $322M on Enflame's AI chips and services in 11 months",
+   "topic": "Industry & business",
+   "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "Crypto Briefing",
+   "summary": "China's National Computer Virus Emergency Response Center warned of a Windows Trojan posing as a system service that mines more than 30 cryptocurrencies on AI developers' GPUs while stealing logins from AI coding assistants, messaging apps and 18 browsers. It throttles mining by GPU temperature and uses obfuscation, encrypted WebSocket traffic and layered persistence to avoid removal.",
+   "title": "China's virus response center warns of crypto mining Trojan targeting AI developers",
+   "topic": "Security & safety",
+   "url": "https://cryptobriefing.com/china-warns-crypto-mining-trojan-ai-developers/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-29",
+   "source": "The Record",
+   "summary": "Sony emailed PlayStation users after Christmas about a privacy policy revised on 29 September that allows personal data to be used to develop and train AI and machine learning models, with no opt-out. The policy does not say which data is used or whether training has started. Sony reports about 127 million monthly users.",
+   "title": "PlayStation: Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "topic": "Policy & regulation",
+   "url": "https://therecord.media/playstation-privacy-policy-ai"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "Rein Security",
+   "summary": "Researchers found Amazon's Health AI agent in One Medical and Amazon Pharmacy trusted user-editable saved memories, letting them pose as admins, extract its system prompt and about 58 internal tools, and run some on the backend against their own test profiles. Amazon fixed the issues in rounds after a June report; the findings were published on 28 December.",
+   "title": "Amazon Health AI agent research: memory-driven privilege escalation",
+   "topic": "Security & safety",
+   "url": "https://reinsec.io/blog/amazon-health-ai-agent-research"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-23",
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "label": "Colorado, California, Illinois, New York and Washington AI laws take effect"
+    }
+   ],
+   "source": "CIO Dive",
+   "summary": "A cluster of US state AI laws starts on 1 January 2027: Colorado's rules for AI in consequential decisions, California's AI layoff disclosures, Illinois's frontier AI safety act, New York's RAISE Act on frontier model safety and incident reporting, and Washington's companion chatbot rules. Some Illinois duties phase in later, and Colorado's law faces a legal challenge.",
+   "title": "5 state AI laws to watch in 2027",
+   "topic": "Policy & regulation",
+   "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Remote server run by Notion that can read and change every page the authorising account can reach, including deleting pages and editing comments; scope the connecting account to the teamspaces the agent needs and avoid workspace-wide tokens.",
+   "date": "2026-12-15",
+   "install": "Claude Code: claude mcp add --transport http notion https://mcp.notion.com/mcp\nThen run /mcp in Claude Code and complete OAuth\nCursor: add {\"mcpServers\": {\"notion\": {\"url\": \"https://mcp.notion.com/mcp\"}}} to .cursor/mcp.json\nVS Code: add a 'notion' server with type http and that URL to .vscode/mcp.json, then run MCP: List Servers",
+   "kind": "MCP server",
+   "milestones": [
+    {
+     "date": "2027-02-23",
+     "label": "Notion MCP legacy SSE endpoint shuts down"
+    }
+   ],
+   "source": "Notion",
+   "summary": "Notion's hosted MCP server at mcp.notion.com lets agents search, read, create and edit pages, databases, comments and meeting notes over OAuth. The 15 December update added a tool to read files attached to pages and made download links non-expiring; the legacy SSE endpoint shuts down on 23 February 2027.",
+   "title": "Notion MCP server (hosted)",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+   "useCase": "Project development",
+   "why": "Lets the team pull runbooks, playbook design notes and sprint docs kept in Notion straight into Claude Code or Cursor while writing XSOAR content, and write results back without copy-paste."
   }
  ],
  "digest": {
@@ -1516,7 +1810,7 @@
    "The first Dewan Rakyat sitting of 2027, where any confidence motion would be tested."
   ]
  },
- "generatedAt": "2026-12-30T07:27:51+08:00",
+ "generatedAt": "2026-12-30T19:16:24+08:00",
  "scanDate": "2026-12-30",
  "threatLevel": {
   "label": "Caution (Waspada)",
