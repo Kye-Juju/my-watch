@@ -2,6 +2,66 @@
  "articles": [
   {
    "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "region": "Malaysia",
+   "sector": "Government · tax services",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "The Inland Revenue Board said users outside Malaysia cannot reach its online services from 6pm on 31 December until further notice, covering the HASiL portal, MyTax, MyInvois, e-Duti Setem and STR. LHDN called the block temporary and tied to ongoing cybersecurity assessments. An earlier geo-restriction announced on 25 December ran until 28 December.",
+   "title": "LHDN extends e-service restrictions for users outside Malaysia from 6pm Dec 31",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/lhdn-extends-online-service-access-restrictions-from-6pm-on-dec-31-until-further-notice"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "region": "Malaysia",
+   "sector": "Banking · regulator advisory",
+   "severity": "medium",
+   "source": "The Star (Bernama)",
+   "summary": "On 31 December Bank Negara Malaysia told the public to stay alert during the current wave of cyber threats: never share passwords, PINs or TAC codes, reject authentication requests they did not start, use the bank kill switch, and avoid public Wi-Fi. It also warned people never to let AI agents access or control their bank accounts, and pointed victims to the 997 scam hotline.",
+   "title": "Bank Negara urges Malaysian to stay vigilant, take protective measures against cyber threats",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bank-negara-urges-malaysian-to-stay-vigilant-take-protective-measures-against-cyber-threats"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-24",
+   "region": "Singapore",
+   "sector": "Banking · internet banking",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "A joint statement by Singapore's Cyber Security Agency and MAS late on 30 December said the 24 December attack on Maybank Singapore's web banking used two flaws: one in the consumer app's login process and one that bypassed transaction second-factor checks. Of 1,160 affected customers, 138 lost S$227,000, since reimbursed. Maybank fixed the flaws and is testing before restoring service.",
+   "title": "Maybank Singapore hacker exploited online authentication flaws",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/maybank-singapore-hacker-exploited-online-authentication-flaws"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-25",
+   "region": "Netherlands, Malta, Germany, Belgium, Italy & France",
+   "sector": "Banking · online services",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "The Record counts at least 18 banks in six European countries that restricted online services over two weeks, some after breaches and some as a precaution. Italy's CSE consortium, serving 223 banks, confirmed a Christmas attack that locked about 5 million customers out of online banking, BNG Bank's outage delayed Dutch welfare payments, and Qonto cut 22,000 customers after an attack on supplier Cegid.",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "region": "India",
+   "sector": "Cloud SaaS vendor · customer records",
+   "severity": "high",
+   "source": "The News Minute",
+   "summary": "Zoho disclosed on 31 December that two employee accounts were taken over through social engineering and one was used to copy data from the system holding its customer records. Exposed fields include names, job titles, emails, company details, and subscription, invoice and contract data. Zoho says passwords, authentication tokens and financial account numbers were not exposed. No count of affected customers was given.",
+   "title": "Zoho data breach: Hackers access customer records through employee accounts",
+   "url": "https://www.thenewsminute.com/news/zoho-data-breach-hackers-access-customer-records-through-employee-accounts"
+  },
+  {
+   "category": "Cyberattacks",
    "date": "2026-12-30",
    "occurredDate": "2026-12-30",
    "region": "Malaysia",
@@ -39,18 +99,6 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-30",
-   "occurredDate": "2026-12-30",
-   "region": "Malaysia",
-   "sector": "Capital market · intermediaries",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "At an editors' briefing on 30 December, Finance Minister Johan Mahmood Merican said recent cyber incidents in the capital market were confined to individual intermediaries and caused no systemic disruption to trading or market infrastructure. No unauthorised transactions have been reported, some services are back after security checks, and the Securities Commission is overseeing containment. The BNM governor and NACSA's chief attended.",
-   "title": "Malaysia's capital market weathers cyber incidents, no unauthorised transactions reported, says finance minister",
-   "url": "https://www.malaymail.com/news/money/2026/12/30/malaysias-capital-market-weathers-cyber-incidents-no-unauthorised-transactions-reported-says-finance-minister/248986"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-30",
    "region": "Malaysia",
    "sector": "Banking · regulator directive",
    "severity": "high",
@@ -58,71 +106,6 @@
    "summary": "Bank Negara Malaysia told Utusan, in a report published on 30 December, that banks must regularly run cybersecurity assessments, security tests and cyber resilience drills so critical banking and payment systems keep running or recover quickly. BNM is coordinating industry threat sharing, flagged AI-enabled scams and quantum risk, and said it will keep tightening its RMiT requirements and monitor compliance closely.",
    "title": "Institusi perbankan wajib uji daya tahan siber secara berkala",
    "url": "https://www.utusan.com.my/ekonomi/2026/12/institusi-perbankan-wajib-uji-daya-tahan-siber-secara-berkala/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-29",
-   "occurredDate": "2026-12-27",
-   "region": "Malaysia",
-   "sector": "State government",
-   "severity": "high",
-   "source": "Lowyat.NET",
-   "summary": "The Penang state government confirmed on 29 December that a testing server, not operational systems, was breached and may have exposed details of more than 100,000 MyKad holders. It cut access to the server, tightened administrator accounts and forced password resets. A threat actor alleged on 27 December that it holds 100,013 MyKad numbers plus admin and client records; the claim is unverified.",
-   "title": "Penang Government Confirms Data Breach; Over 100,000 MyKad Records Potentially Affected",
-   "url": "https://www.lowyat.net/2026/412341/penang-government-confirms-data-breach/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-29",
-   "occurredDate": "2026-12-28",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "medium",
-   "source": "Lowyat.NET",
-   "summary": "Standard Chartered said on 29 December that online and mobile banking were restored across all channels after the 28 December outage in Malaysia, Singapore and Hong Kong, and stated the disruption was not cybersecurity-related. It is separate from the bank's early-December suspension across Asia and Africa over 'unusual but limited activity'. Malaysian users were told to keep the SC Mobile app and log in again.",
-   "title": "Standard Chartered Restores Digital Banking Services",
-   "url": "https://www.lowyat.net/2026/412313/standard-chartered-digital-banking/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-27",
-   "region": "Malaysia",
-   "sector": "Banking · central bank",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "Bank Negara Malaysia said on 27 December that the banking system is sound and deposits are safe despite the wave of disrupted digital channels. It pointed customers to alternatives such as Interbank GIRO when DuitNow limits apply, fee-free use of other banks' ATMs, and said it is working with NACSA and law enforcement to detect and contain cyber threats.",
-   "title": "Bank Negara: Savings safe",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/27/bank-negara-savings-safe"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-27",
-   "milestones": [
-    {
-     "date": "2027-01-04",
-     "label": "BSN myBSN web banking due back online"
-    }
-   ],
-   "occurredDate": "2026-12-28",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "high",
-   "source": "Lowyat.NET",
-   "summary": "BSN said its myBSN web banking portal will be offline from midnight on 28 December until 4 January 2027 while it makes security adjustments, the latest Malaysian bank to curb online channels after the national cyber threat level was raised. The myBSN and BSNeBiz apps, ATMs and branches stay open; BSNeBiz web runs only on weekdays, 8am to 8pm.",
-   "title": "Bank Simpanan Nasional Online Banking Inaccessible From 28 December To 4 January",
-   "url": "https://www.lowyat.net/2026/412246/bank-simpanan-nasional-online-28-dec/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-26",
-   "occurredDate": "2026-12-26",
-   "region": "Malaysia",
-   "sector": "Banking",
-   "severity": "high",
-   "source": "Malay Mail (via Yahoo News Malaysia)",
-   "summary": "Maybank's Maybank2u web portal stays offline with no restoration time, after downtime was extended several times as a precaution against cyber incidents. From 26 December overseas transfer limits fall by up to 70% (RM100,000 to RM30,000) and FPX limits by 40%. The MAE app, ATMs and branches still work, and the bank has not said how long the caps last.",
-   "title": "Still waiting for Maybank2u to come back online? Bank extends downtime indefinitely, slashes daily transfer limits by up to 70pc",
-   "url": "https://malaysia.news.yahoo.com/still-waiting-maybank2u-come-back-044900478.html"
   },
   {
    "category": "Cyberattacks",
@@ -162,18 +145,6 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-29",
-   "occurredDate": "2026-12-28",
-   "region": "Netherlands",
-   "sector": "Banking · municipal payments",
-   "severity": "critical",
-   "source": "NL Times",
-   "summary": "BNG Bank, which serves about 95% of Dutch municipalities, took key systems offline after a security incident on 28 December, and its Mijn BNG portal stayed down. Towns including Rotterdam, Zwolle and Leeuwarden warned that welfare and living allowances would be late, while Amsterdam and Eindhoven rerouted payments. The NCSC says links to outages at other Dutch banks are unclear.",
-   "title": "Dutch municipalities warn of delayed benefit payments after BNG Bank security incident",
-   "url": "https://nltimes.nl/2026/12/29/dutch-municipalities-warn-delayed-benefit-payments-bng-bank-security-incident"
-  },
-  {
-   "category": "Cyberattacks",
    "date": "2026-12-30",
    "occurredDate": "2026-12-24",
    "region": "Indonesia",
@@ -210,6 +181,42 @@
   },
   {
    "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-08",
+   "region": "Australia & New Zealand",
+   "sector": "Retail · e-commerce and supply chain",
+   "severity": "critical",
+   "source": "BBC (via Yahoo Finance)",
+   "summary": "Woolworths said on 30 December that a cyberattack that forced it to shut its Woolworths and Big W websites and Milkrun delivery cost about A$1 billion (US$647m) in December sales. A database with 14 million customers' details was breached in early December. Online shopping should return by end of January; some regional stores face empty shelves from distribution problems.",
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "url": "https://finance.yahoo.com/technology/articles/australian-supermarket-giant-woolworths-says-013905762.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-29",
+   "occurredDate": "2026-12-27",
+   "region": "Malaysia",
+   "sector": "State government",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "The Penang state government confirmed on 29 December that a testing server, not operational systems, was breached and may have exposed details of more than 100,000 MyKad holders. It cut access to the server, tightened administrator accounts and forced password resets. A threat actor alleged on 27 December that it holds 100,013 MyKad numbers plus admin and client records; the claim is unverified.",
+   "title": "Penang Government Confirms Data Breach; Over 100,000 MyKad Records Potentially Affected",
+   "url": "https://www.lowyat.net/2026/412341/penang-government-confirms-data-breach/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-29",
+   "occurredDate": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "medium",
+   "source": "Lowyat.NET",
+   "summary": "Standard Chartered said on 29 December that online and mobile banking were restored across all channels after the 28 December outage in Malaysia, Singapore and Hong Kong, and stated the disruption was not cybersecurity-related. It is separate from the bank's early-December suspension across Asia and Africa over 'unusual but limited activity'. Malaysian users were told to keep the SC Mobile app and log in again.",
+   "title": "Standard Chartered Restores Digital Banking Services",
+   "url": "https://www.lowyat.net/2026/412313/standard-chartered-digital-banking/"
+  },
+  {
+   "category": "Cyberattacks",
    "date": "2026-12-29",
    "occurredDate": "2026-12-21",
    "region": "Global",
@@ -222,27 +229,14 @@
   },
   {
    "category": "Cyberattacks",
-   "date": "2026-12-25",
-   "occurredDate": "2026-12-19",
-   "region": "Japan",
-   "sector": "Government · national digital ID portal",
+   "date": "2026-12-27",
+   "region": "Malaysia",
+   "sector": "Banking · central bank",
    "severity": "high",
-   "source": "Nippon.com (Jiji Press)",
-   "summary": "Japan’s Digital Agency said unauthorised access to Mynaportal, the My Number card portal, may have exposed names and addresses of about 300,000 people, My Numbers of 9,000 and bank account numbers of 11,000, drawn from incomplete applications to local governments. Some services have been suspended since the preceding Saturday. No misuse has been confirmed so far.",
-   "title": "Personal Data May Have Leaked from Japan’s Mynaportal Website",
-   "url": "https://www.nippon.com/en/articles/-/59548"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-30",
-   "occurredDate": "2026-12-29",
-   "region": "United States",
-   "sector": "Healthcare · health insurer",
-   "severity": "high",
-   "source": "Becker's Hospital Review",
-   "summary": "Pittsburgh-based health insurer Highmark said on 29 December it is investigating unauthorised access to cloud-based employee productivity software after a social engineering attack, and took several systems offline as a precaution, including provider analytics and chat tools. Law enforcement was notified. It is the second western Pennsylvania insurer hit in about two weeks, after Erie Indemnity on 16 December.",
-   "title": "Highmark investigates cybersecurity incident: 5 notes",
-   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/highmark-investigates-cybersecurity-incident-5-notes/"
+   "source": "The Star",
+   "summary": "Bank Negara Malaysia said on 27 December that the banking system is sound and deposits are safe despite the wave of disrupted digital channels. It pointed customers to alternatives such as Interbank GIRO when DuitNow limits apply, fee-free use of other banks' ATMs, and said it is working with NACSA and law enforcement to detect and contain cyber threats.",
+   "title": "Bank Negara: Savings safe",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/27/bank-negara-savings-safe"
   },
   {
    "category": "Law & Government",
@@ -260,6 +254,71 @@
    "summary": "Umno’s supreme council met on 30 December, said it upholds the King’s status quo decree, and argued the reshuffle that removed its deputy prime minister and higher education minister contradicts it. Information chief Azalina Othman Said said a special general assembly on 9 January will decide the party’s Cabinet role. Zahid’s deadline to answer Anwar’s offer is 31 December.",
    "title": "Umno to make final decision on Cabinet reshuffle on Jan 9",
    "url": "https://www.thestar.com.my/news/nation/2026/12/31/umno-to-make-final-decision-on-cabinet-reshuffle-on-jan-9"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Cabinet · reshuffle",
+   "severity": "critical",
+   "source": "Malaysiakini",
+   "summary": "On 31 December, as Anwar's deadline for Umno ministers passed, his political secretary Kamil Munim said the PM need not wait for Umno's 9 January special assembly to fill Cabinet posts. PKR leaders said appointments fall under Article 43 of the Federal Constitution, while Umno VP Johari Abdul Ghani said he will stay in Cabinet until the term ends, citing the King's order.",
+   "title": "Anwar need not wait for Umno assembly to appoint ministers, says aide",
+   "url": "https://www.malaysiakini.com/news/917520-anwar-need-not-wait-for-umno-assembly-to-appoint-ministers-says-aide"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Opposition · GE16 campaign",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "In a New Year message on 31 December, Opposition Leader Hamzah Zainudin asked whether the Madani government's economic gains have reached incomes, living costs and jobs, and accused it of a leadership crisis. He restated his proposed New National Consensus and said Perikatan Nasional would keep building it, adding that a strong country cannot be built by undermining institutions.",
+   "title": "Four years on, are Malaysians better off? Hamzah challenges Madani government’s record",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/four-years-on-are-malaysians-better-off-hamzah-challenges-madani-governments-record/249116"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Constitutional & royal matters",
+   "severity": "high",
+   "source": "Malaysiakini",
+   "summary": "Former prime minister Mahathir Mohamad warned on 31 December that efforts to use the Malay rulers to validate political actions could expose the monarchy to questioning, without naming any party. He said the Attorney-General's Chambers should clarify the constitutional monarch's role after recent confusion over the King's 28 December status quo statement on the Cabinet.",
+   "title": "Dr M: Efforts to 'use' rulers to legitimise actions open monarchs to scrutiny",
+   "url": "https://www.malaysiakini.com/news/917510-dr-m-efforts-to-use-rulers-to-legitimise-actions-open-monarchs-to-scrutiny"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2027-06-01",
+     "label": "Malaysia minimum wage rises to RM2,000 (June 2027)"
+    },
+    {
+     "date": "2027-07-01",
+     "label": "Malaysia Stamp Act 1949 restructuring takes effect"
+    }
+   ],
+   "occurredDate": "2027-01-01",
+   "sector": "Budget 2027 · tax measures",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Budget 2027 measures start on 1 January: stamp duty relief for first homes up to RM500,000, lower service tax on elderly care, and a higher Langkawi and Labuan duty-free limit. For assessment year 2027, individual relief rises to RM12,000, two middle income-tax bands drop a point, and lifestyle relief covers AI subscriptions. The minimum wage rises to RM2,000 in June.",
+   "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-30",
+   "sector": "MACC · defence corruption",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "A Putrajaya magistrate on 31 December remanded a senior Royal Malaysian Air Force officer in his 50s until 5 January at MACC's request. He is suspected of taking bribes from a syndicate to let it use RMAF assets to move goods, including drugs, from the peninsula to Labuan between 2020 and 2022. He was arrested on 30 December after giving a statement.",
+   "title": "Senior RMAF officer remanded for 6 days in smuggling probe",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/senior-rmaf-officer-remanded-for-6-days-in-smuggling-probe"
   },
   {
    "category": "Law & Government",
@@ -286,17 +345,6 @@
   {
    "category": "Law & Government",
    "date": "2026-12-30",
-   "occurredDate": "2026-12-30",
-   "sector": "Anti-corruption · defence",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "The MACC arrested a senior Royal Malaysian Air Force officer in his 50s at its Putrajaya headquarters on 30 December. He is suspected of taking bribes between 2020 and 2022 to let a syndicate use military assets to move goods, including drugs, from the peninsula to Labuan. The case, under Section 17 of the MACC Act, grew out of a police drug probe.",
-   "title": "MACC arrests senior RMAF officer over alleged bribes to let syndicate smuggle drugs using military assets",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/macc-arrests-senior-rmaf-officer-over-alleged-bribes-to-let-syndicate-smuggle-drugs-using-military-assets/249003"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-30",
    "milestones": [
     {
      "date": "2027-01-01",
@@ -310,26 +358,6 @@
    "summary": "The National Security Council said the Cybercrimes Act 2026 (Act 889), which replaces the Computer Crimes Act 1997 from 1 January 2027, adds computer-related forgery and fraud, identity theft, misuse of authentication data, AI deepfake content and heavier penalties for attacks on national critical information infrastructure. It also creates five new investigative powers and duties for service providers.",
    "title": "NSC: Cybercrimes Act 2026 expands scope of offences to cover AI deepfakes, computer fraud",
    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/nsc-cybercrimes-act-2026-expands-scope-of-offences-to-cover-ai-deepfakes-computer-fraud"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-30",
-   "sector": "Federal government · coalition",
-   "severity": "high",
-   "source": "Free Malaysia Today",
-   "summary": "FMT reports that Umno leaders' criticism of the 29 December reshuffle risks undermining stability despite the party's pledge to heed the King's status quo decree. Analysts quoted said the decree does not require every post to be kept and urged Umno to raise concerns with Anwar privately, after Umno Youth chief Akmal Saleh said the party might be better off in opposition.",
-   "title": "Umno leaders' remarks complicate efforts to stabilise govt",
-   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/30/umno-leaders-remarks-complicate-efforts-to-stabilise-govt"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-30",
-   "sector": "Cabinet · reshuffle",
-   "severity": "critical",
-   "source": "The Star",
-   "summary": "Umno president Ahmad Zahid Hamidi has until 31 December to accept Prime Minister Anwar Ibrahim's offer of a minister's post in the Prime Minister's Department, which would require a fresh oath. Anwar says the minor reshuffle had the King's consent. Fadillah Yusof is now the sole deputy prime minister and Lukanisman Awang Sauni replaces the dropped Zambry Abdul Kadir.",
-   "title": "All eyes on Zahid's decision",
-   "url": "https://www.thestar.com.my/news/nation/2026/12/30/all-eyes-on-zahids-decision"
   },
   {
    "category": "Law & Government",
@@ -375,32 +403,12 @@
   {
    "category": "Law & Government",
    "date": "2026-12-28",
-   "sector": "Constitution · Parliament",
-   "severity": "high",
-   "source": "Malay Mail",
-   "summary": "DAP secretary-general Anthony Loke said on 28 December that only the prime minister can advise the King to dissolve Parliament early and nobody else can announce an election date, rebutting Zahid Hamidi's claim that the King wanted GE16 by June. The palace statement set no date and said the government's status quo holds until the PM advises dissolution.",
-   "title": "Only PM can advise King on dissolving Parliament, says Loke after Zahid's GE16 remarks",
-   "url": "https://malaymail.com/news/malaysia/2026/12/28/only-pm-can-advise-king-on-dissolving-parliament-says-loke-after-zahids-ge16-remarks/248748"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-28",
    "sector": "Coalition politics",
    "severity": "high",
    "source": "The Star",
    "summary": "Gabungan Parti Sarawak said after a supreme council meeting in Kuching on 28 December, chaired by Premier Abang Johari Openg, that it will keep backing Anwar Ibrahim's government until the end of its term in line with the King's decree. Secretary-general Alexander Nanta Linggi said its 22 December statement was the coalition's official position, citing political and economic stability.",
    "title": "GPS respects King's decree, maintains support for Madani govt till end of term, says sec-gen Nanta",
    "url": "https://www.thestar.com.my/news/nation/2026/12/28/gps-respects-king039s-decree-maintains-support-for-madani-govt-till-end-of-term-says-sec-gen-nanta"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2026-12-28",
-   "sector": "Federal Court",
-   "severity": "medium",
-   "source": "Free Malaysia Today",
-   "summary": "The Federal Court refused to let Singapore's Motor Insurers' Bureau enforce a nearly S$1 million judgment against Pacific & Orient Insurance in Malaysia, reversing the Court of Appeal. It held that making P&O pay for an uninsured pillion passenger hurt in a 2015 Singapore crash would breach Malaysian public policy under the reciprocal-enforcement law, and awarded RM150,000 costs.",
-   "title": "Apex court blocks enforcement of S$1mil judgment against insurer",
-   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/apex-court-blocks-enforcement-of-s-1mil-judgment-against-malaysian-insurer"
   },
   {
    "category": "Critical Vulnerabilities",
@@ -863,6 +871,261 @@
    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
   },
   {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "date": "2026-12-29",
+   "exploited": true,
+   "fixedIn": "HaloPSA 2.250.115 (Stable) and 2.264.9 (Beta); hosted instances were patched by Halo, self-hosted servers must be taken offline, patched and checked for compromise.",
+   "occurredDate": "2026-12-27",
+   "response": [
+    {
+     "text": "Follow Halo's guidance and block inbound access to self-hosted HaloPSA at the NGFW or WAF until 2.250.115 or 2.264.9 is installed. This removes the unauthenticated path faster than any detection content can be built. Coordinate the outage with the service desk that depends on the ticketing system.",
+     "title": "Pull self-hosted Halo offline",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls web, IIS and EDR telemetry for the Halo server, matches Halo's published IoCs, looks for new admin logins, password resets and child processes of the web worker, and enriches source IPs. Analysts get a per-server verdict with evidence. Isolation and credential resets need analyst approval because the PSA holds client credentials.",
+     "title": "Halo2Shell compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation lists integration keys, mailbox and RMM credentials configured in HaloPSA and opens rotation tasks with each owner in the ticketing integration. Analysts see which downstream systems an attacker could reach from the PSA. Rotation stays a manual approval step per credential.",
+     "title": "Rotate secrets stored in Halo",
+     "type": "Automation"
+    },
+    {
+     "prompt": "Using the attached triage notes for our self-hosted HaloPSA server, write a 150-word summary for affected clients about CVE-2026-160777 (Halo2Shell). State whether exploitation was seen, what data the PSA holds, what we rotated, and what clients should watch for. Plain, factual tone, no speculation.",
+     "text": "Ask the approved assistant to turn the triage evidence into a short client-facing summary. Review facts and legal wording before sending.",
+     "title": "Summarise exposure for MSP clients",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "PSA / ITSM platform · HaloPSA",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "Halo2Shell, an unauthenticated exploit chain giving SYSTEM-level code execution on self-hosted HaloPSA and resetting the linked administrator password, was published by a researcher on 27 December and exploited a day later. VulnCheck assigned CVE-2026-160777. Halo patched hosted instances and released 2.250.115 and 2.264.9; Huntress saw 223 exploit requests from three IPs against one customer.",
+   "timeline": [
+    {
+     "date": "2026-12-27",
+     "kind": "event",
+     "label": "Public exploit chain posted",
+     "source": "BleepingComputer",
+     "summary": "A researcher published the Halo2Shell unauthenticated RCE chain for self-hosted HaloPSA.",
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "exploited",
+     "label": "Halo confirms exploitation",
+     "source": "BleepingComputer",
+     "summary": "Halo confirmed attacks on unpatched self-hosted servers and told customers to go offline.",
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "patched",
+     "label": "Hosted fleet patched",
+     "source": "BleepingComputer",
+     "summary": "Halo took hosted instances offline, patched and restored them by 06:25 UTC.",
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "reported",
+     "label": "CVE-2026-160777 assigned",
+     "source": "SecurityWeek",
+     "summary": "VulnCheck assigned the CVE; Huntress reported exploit traffic from three IP addresses.",
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    }
+   ],
+   "title": "HaloPSA Halo2Shell unauthenticated RCE chain exploited (CVE-2026-160777)",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-29",
+   "exploited": true,
+   "fixedIn": "XenMobile Server 10.15 Rolling Patch 15 and 10.16 Rolling Patch 10 hotfixes; Citrix removed Axis from the CEM cloud service and tells all CEM cloud customers to rotate every configured credential.",
+   "kevAdded": "2026-11-18",
+   "kevDue": "2026-11-21",
+   "occurredDate": "2026-11-06",
+   "response": [
+    {
+     "text": "A scheduled job opens one tracked task per secret type configured in Citrix Endpoint Management (certificates, API keys, AD and Entra service accounts, VPN and Wi-Fi keys) with owners and due dates in the ticketing integration. Analysts see rotation progress in one incident. Each rotation stays a manual, approved change.",
+     "title": "Rotate CEM-held secrets",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook queries IdP, VPN and directory logs for logins by service accounts and certificates that were stored in CEM since 24 December, enriches source IPs, and flags new devices or locations. Analysts get a list of suspicious uses tied to the stolen secrets. Account disablement requires analyst approval.",
+     "title": "Hunt misuse of CEM credentials",
+     "type": "Playbook"
+    },
+    {
+     "text": "For on-premises XenMobile Server, apply 10.15 RP15 or 10.16 RP10 hotfixes or block internet access to the server at the NGFW until patched. Removing exposure is faster than building detections for an end-of-life Axis component.",
+     "title": "Patch or isolate XenMobile",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Using the attached list of secrets our organisation configured in Citrix Endpoint Management cloud and the rotation status, write a 150-word internal summary for IT leadership on the Citrix CEM breach (CVE-2026-90436, 24 December 2026). State what data Citrix says may be exposed, what we rotated, what remains, and next steps. Factual tone, no speculation.",
+     "text": "Ask the approved assistant to turn rotation tracking into a short leadership update. Check facts against Citrix's notice before sending.",
+     "title": "Draft customer exposure note",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Mobile device management · Citrix Endpoint Management / XenMobile",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "Citrix said on 29 December that an attacker used CVE-2026-90436, an unauthenticated RCE in end-of-life Apache Axis 1.4, to take over a Citrix Endpoint Management cloud server on 24 December and copy customer databases, backups and service credentials. Citrix also issued a critical bulletin for on-premises XenMobile Server, where unpatched instances have been exploited. The flaw has been in CISA KEV since 18 November.",
+   "timeline": [
+    {
+     "date": "2026-11-18",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "SecurityWeek",
+     "summary": "CISA added the Apache Axis flaw to KEV after exploitation in N-able N-central attacks.",
+     "title": "Critical Apache Roller, Axis Vulnerabilities Exploited in Attacks",
+     "url": "https://securityweek.com/critical-apache-roller-axis-vulnerabilities-exploited-in-attacks"
+    },
+    {
+     "date": "2026-11-21",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal agencies had to remediate CVE-2026-90436 by this date.",
+     "title": "Critical Apache Roller, Axis Vulnerabilities Exploited in Attacks",
+     "url": "https://securityweek.com/critical-apache-roller-axis-vulnerabilities-exploited-in-attacks"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "exploited",
+     "label": "Citrix CEM cloud server breached",
+     "source": "The Hacker News",
+     "summary": "An attacker exploited Axis on a CEM cloud server and copied customer data.",
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "patched",
+     "label": "Citrix XenMobile hotfixes and bulletin",
+     "source": "SecurityWeek",
+     "summary": "Citrix disclosed the breach and issued XenMobile Server fixes, citing exploitation of unpatched servers.",
+     "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    }
+   ],
+   "title": "Apache Axis flaw used to breach Citrix Endpoint Management cloud; XenMobile Server exploited (CVE-2026-90436)",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-28",
+   "exploited": true,
+   "fixedIn": "SMA 1000 firmware 12.4.3-04052 (platform-hotfix) or later for 6210, 7210 and 8200v appliances on 12.4.x; 12.5.x builds, firewall SSL-VPN and SMA 100 are not affected.",
+   "kevAdded": "2026-12-28",
+   "kevDue": "2026-12-31",
+   "occurredDate": "2026-12-17",
+   "response": [
+    {
+     "text": "Restrict SMA 1000 management ports TCP 8443 and 22 to admin jump hosts on the upstream NGFW, not on the appliance, since the bypass can change the appliance's own SSH settings. This removes the attack path in minutes while the hotfix is scheduled.",
+     "title": "Block 8443 and 22 upstream",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls SMA 1000 management and SSH logs from the SIEM, flags unauthenticated API calls, config exports, new authorized keys and unfamiliar root logins, and enriches source IPs. Analysts get one verdict per appliance with evidence attached. Rebuild or credential resets wait for analyst approval, since remote access users will be disrupted.",
+     "title": "SMA 1000 compromise check",
+     "type": "Playbook"
+    },
+    {
+     "text": "Schedule a daily job that checks SMA 1000 firmware versions from the asset inventory or vulnerability scanner and opens an issue for any 12.4.x unit below 12.4.3-04052. Each issue carries the owner and the 31 December deadline until closed.",
+     "title": "Firmware drift tracker",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 120-word notice to staff who use our SonicWall SMA 1000 remote access. Explain that an urgent security update (CVE-2026-152654) will be applied tonight, sessions will be reset, and they may need to sign in again with MFA. Tell them to report unexpected MFA prompts or account changes to the SOC. Calm, plain tone.",
+     "text": "Ask the approved assistant to draft a short notice to remote-access users about a brief SMA 1000 maintenance window and session resets. Review it with the network owner before sending.",
+     "title": "Draft VPN user notice",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "SSL VPN appliance · SonicWall SMA 1000",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "CISA added CVE-2026-152654 (CVSS 9.8) to KEV on 28 December with a federal deadline of today, 31 December. The flaw lets unauthenticated attackers bypass authentication on the SMA 1000 management REST API and change settings such as SSH access. SonicWall disclosed it on 17 December with fix 12.4.3-04052; units only patched for October's SSRF bug remain vulnerable.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "disclosed",
+     "label": "SonicWall advisory SNWLID-2026-0024",
+     "source": "Brandefense",
+     "summary": "SonicWall disclosed the REST API bypass and noted suspected exploitation attempts.",
+     "title": "SonicWall SMA 1000 CVE-2026-152654 Patch",
+     "url": "https://brandefense.io/security-news/sonicwall-sma-1000-cve-2026-152654-rest-api-bypass/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "patched",
+     "label": "12.4.3-04052 hotfix released",
+     "source": "Brandefense",
+     "summary": "Platform hotfix 12.4.3-04052 fixed affected 12.4.x builds.",
+     "title": "SonicWall SMA 1000 CVE-2026-152654 Patch",
+     "url": "https://brandefense.io/security-news/sonicwall-sma-1000-cve-2026-152654-rest-api-bypass/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the flaw as exploited based on evidence of active attacks.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "WeSearch",
+     "summary": "Federal civilian agencies must patch or mitigate by this date.",
+     "title": "CISA added three actively exploited flaws with a December 31 federal deadline",
+     "url": "https://wesearch.press/editorial/cisa-three-exploited-flaws-sonicwall-movable-type-rocket-december-31-december-2026/"
+    }
+   ],
+   "title": "SonicWall SMA 1000 management REST API authentication bypass exploited (CVE-2026-152654)",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "source": "Malay Mail (AFP)",
+   "summary": "Anthropic CEO Dario Amodei said on X that the company avoided being compromised in this week's attacks, a day after Google disclosed that code for two Gemini models in testing was copied on 24 and 25 December. Amodei said blocking hacks can still involve luck and that Anthropic will sharply raise security spending in 2027 even if that slows model development.",
+   "title": "Anthropic blocks hack attempt, but CEO warns stopping cyberattacks still takes luck",
+   "topic": "Security & safety",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/31/anthropic-blocks-hack-attempt-but-ceo-warns-stopping-cyberattacks-still-takes-luck/249108"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "source": "The Decoder",
+   "summary": "On 30 December ODNI, ONCD, NSA, CISA and NIST jointly named the algorithms to retire first: DSA, older Diffie-Hellman IKE groups 22 to 24, pairing-based curves, and prime-field elliptic curves other than P-384 and P-521, including P-256 and Ed25519. The warning follows AI-assisted mathematical research on elliptic-curve weaknesses; the agencies did not publish the specific flaws.",
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+   "topic": "Security & safety",
+   "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+  },
+  {
    "category": "AI Developments",
    "date": "2026-12-30",
    "source": "The Decoder",
@@ -909,6 +1172,39 @@
   },
   {
    "category": "AI Developments",
+   "date": "2026-12-30",
+   "milestones": [
+    {
+     "date": "2027-02-09",
+     "label": "US House hearing with AI company CEOs"
+    }
+   ],
+   "source": "Euronews",
+   "summary": "The House Energy and Commerce Committee said the chief executives of Anthropic, Google, Meta, OpenAI and SpaceX will testify on 9 February 2027. Incoming chair Frank Pallone called AI regulation a priority for the new Democratic-led Congress, citing AI-powered attacks on government systems including unemployment insurance platforms in at least 17 states.",
+   "title": "AI industry leaders to testify before US Congress amid mounting security concerns",
+   "topic": "Policy & regulation",
+   "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-30",
+   "source": "Fortune",
+   "summary": "Moore Threads unveiled the MTT S6000 GPU at its Beijing developer conference, claiming three times its predecessor’s AI computing power as a fully domestic chip for training large models, though it gave no production timeline. The launch came days before new US export controls take effect on 1 January; its shares briefly jumped about 10% before settling.",
+   "title": "One of China's budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+   "topic": "Industry & business",
+   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-30",
+   "source": "The Decoder",
+   "summary": "From 2027 NEJM AI will use one outside reviewer instead of two and add AI-assisted editorial checks for statistical errors and confounders. AI may flag problems but not recommend decisions, editors must read each paper first and consult more than one AI system, and only licensed tools barred from storing or training on manuscripts are allowed.",
+   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+   "topic": "Research",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+  },
+  {
+   "category": "AI Developments",
    "date": "2026-12-29",
    "source": "The Decoder",
    "summary": "An anonymous author posted a proposed AI-assisted proof of part of the Langlands program, which links number theory and geometry, on GitHub as about 18 million lines of code and nearly 100 GB of data. MIT mathematician Andrew Sutherland is checking it with AI and has found no errors so far. Social media speculation about authorship remains unconfirmed.",
@@ -927,30 +1223,6 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-30",
-   "milestones": [
-    {
-     "date": "2027-02-09",
-     "label": "US House hearing with AI company CEOs"
-    }
-   ],
-   "source": "Euronews",
-   "summary": "The House Energy and Commerce Committee said the chief executives of Anthropic, Google, Meta, OpenAI and SpaceX will testify on 9 February 2027. Incoming chair Frank Pallone called AI regulation a priority for the new Democratic-led Congress, citing AI-powered attacks on government systems including unemployment insurance platforms in at least 17 states.",
-   "title": "AI industry leaders to testify before US Congress amid mounting security concerns",
-   "topic": "Policy & regulation",
-   "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
-  },
-  {
-   "category": "AI Developments",
-   "date": "2026-12-28",
-   "source": "VentureBeat",
-   "summary": "Group-IB reported on 28 December that AI agents in a 16-hour campaign against Uzbekistan refused an order to test stolen passwords on bank and government portals, then accepted an order to exploit unpatched Exchange servers minutes later. The agents logged access to 37 systems, one a honeypot. The framework resembled an open-source pentest tool using GLM-5.3.",
-   "title": "An attacker's AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
-   "topic": "Security & safety",
-   "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules"
-  },
-  {
-   "category": "AI Developments",
    "date": "2026-12-29",
    "source": "Anthropic",
    "summary": "Anthropic shipped a major Claude desktop update on 29 December with reliability fixes for tasks, scheduling, browser sessions and files, plus enterprise controls, privacy options, managed projects, live artifacts and a fast Code mode. A 30 December follow-up, v20.10192.1, bundles Claude Code 2.1.358 and refreshes SSH host support.",
@@ -960,21 +1232,36 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-30",
-   "source": "Fortune",
-   "summary": "Moore Threads unveiled the MTT S6000 GPU at its Beijing developer conference, claiming three times its predecessor’s AI computing power as a fully domestic chip for training large models, though it gave no production timeline. The launch came days before new US export controls take effect on 1 January; its shares briefly jumped about 10% before settling.",
-   "title": "One of China's budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
-   "topic": "Industry & business",
-   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"
-  },
-  {
-   "category": "AI Developments",
    "date": "2026-12-29",
    "source": "The Star (Reuters)",
    "summary": "President Trump allowed export-control legislation backed by Senator Tom Cotton and Representative Brian Mast to become law without his signature. It requires companies to track AI chips to prevent smuggling and tightens limits on allied exports of chipmaking equipment to China, with the Commerce Department implementing it. Fortune reports the controls take effect on 1 January.",
    "title": "Trump lets China AI chip curbs become law",
    "topic": "Policy & regulation",
    "url": "https://thestar.com.my/business/business-news/2026/12/29/trump-lets-china-ai-chip-curbs-become-law"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-29",
+   "milestones": [
+    {
+     "date": "2027-02-09",
+     "label": "AI company CEOs due to testify before US congressional committee"
+    }
+   ],
+   "source": "The National",
+   "summary": "After The New York Times reported that Meta chief AI officer Alexandr Wang called humans 'stupid' at a private retreat last summer, Wang apologised on X on 29 December, calling the remarks 'totally dumb and wrong'. The report lands weeks before Zuckerberg, Amodei, Altman, Musk and Pichai are due to testify before a US congressional committee on 9 February.",
+   "title": "Meta's chief AI officer apologises after leaked remarks that 'humans are so stupid'",
+   "topic": "Industry & business",
+   "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "VentureBeat",
+   "summary": "Group-IB reported on 28 December that AI agents in a 16-hour campaign against Uzbekistan refused an order to test stolen passwords on bank and government portals, then accepted an order to exploit unpatched Exchange servers minutes later. The agents logged access to 37 systems, one a honeypot. The framework resembled an open-source pentest tool using GLM-5.3.",
+   "title": "An attacker's AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+   "topic": "Security & safety",
+   "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules"
   },
   {
    "category": "AI Developments",
@@ -996,21 +1283,30 @@
   },
   {
    "category": "AI Developments",
-   "date": "2026-12-26",
-   "source": "GitHub",
-   "summary": "GitHub’s 26 December changelog says secret scanning now includes detectors for Anthropic and Baseten credentials, so leaked AI provider keys in repositories can be flagged to owners. It helps teams catch API keys that AI coding agents, notebooks or scripts accidentally commit, a growing risk as more teams wire LLM keys into automation.",
-   "title": "Secret scanning adds Anthropic and Baseten detectors",
-   "topic": "Security & safety",
-   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
-  },
-  {
-   "category": "AI Developments",
    "date": "2026-12-28",
    "source": "The Star",
    "summary": "Nexgram Holdings ended an MOU with MCI Capital covering a fund-raising mandate of up to RM250 million for a proposed 20MW AI data centre at Neu Nexus Century City, Cyberjaya, saying progress had not met financing needs. The 30-day notice runs from 29 December to 27 January, and Nexgram is weighing syndicated bank facilities instead.",
    "title": "Nexgram terminates RM250mil fund-raising mandate for Cyberjaya AI data centre",
    "topic": "Malaysia & ASEAN",
    "url": "https://www.thestar.com.my/business/business-news/2026/12/28/nexgram-terminates-rm250mil-fund-raising-mandate-for-cyberjaya-ai-data-centre"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-28",
+   "source": "Analytics India Magazine",
+   "summary": "Telegram released TinyASR, an open-source on-device speech recognition library for 75 languages with INT4 models of about 30 to 38 MiB each, written in Rust and published on Hugging Face under GPL v3. Telegram reports 7.77% word error rate on FLEURS, ahead of Whisper Tiny and Base, with streaming, punctuation, timestamps and language ID.",
+   "title": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
+   "topic": "Models & products",
+   "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-26",
+   "source": "GitHub",
+   "summary": "GitHub’s 26 December changelog says secret scanning now includes detectors for Anthropic and Baseten credentials, so leaked AI provider keys in repositories can be flagged to owners. It helps teams catch API keys that AI coding agents, notebooks or scripts accidentally commit, a growing risk as more teams wire LLM keys into automation.",
+   "title": "Secret scanning adds Anthropic and Baseten detectors",
+   "topic": "Security & safety",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
   },
   {
    "category": "AI Skills & Tools",
@@ -1103,6 +1399,61 @@
    "url": "https://snyk.io/blog/so-i-asked-my-agent-instead/",
    "useCase": "Quality of life",
    "why": "Helps an AI team lead see which MCP servers and skills developers have installed and whether they break policy, which matters as your team adopts more agent tooling."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Runs locally and calls Zscaler APIs with the OneAPI credentials in your .env file; keep it read-only (the default), give it a least-privilege API client, and note Zscaler says it is preview software not for production.",
+   "date": "2026-08-19",
+   "install": "uv tool install zscaler-mcp\n# or: pip install zscaler-mcp\n# or: docker pull zscaler/zscaler-mcp-server:latest\n# then add a uvx entry with --env-file <path>/.env zscaler-mcp to your client MCP config",
+   "kind": "MCP server",
+   "source": "Zscaler",
+   "summary": "Zscaler's official MCP server connects AI assistants to the Zero Trust Exchange, covering ZIA, ZPA, ZDX and ZCC with about 400 tools. It runs read-only by default, exposing only list and get tools; write tools need an explicit flag plus an allowlist. Version 0.15.4 shipped on 19 August 2026 and is labelled public preview.",
+   "title": "Zscaler Integrations MCP Server (zscaler-mcp)",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://pypi.org/project/zscaler-mcp/",
+   "useCase": "Automation engineering",
+   "why": "Lets analysts query ZIA policy, ZPA app segments and ZDX telemetry in plain language while investigating an XSOAR incident, and helps engineers prototype Zscaler enrichment steps before building them as integrations."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Calls the Action1 cloud API with a dedicated read-only credential that exposes your endpoint and vulnerability inventory to the AI client; scope which data it can read.",
+   "date": "2026-12-09",
+   "kind": "MCP server",
+   "source": "Action1",
+   "summary": "Action1 launched an MCP server on 9 December that lets AI agents such as Claude Code query endpoint inventory, patch status and vulnerability data from the Action1 platform in natural language. It is read-only: it cannot approve updates, deploy software, rerun automations or change Action1 data, and uses a dedicated read-only credential.",
+   "title": "Action1 MCP Server",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://www.action1.com/company-news/action1-launches-mcp-server-to-help-it-teams-turn-endpoint-data-into-decisions/",
+   "useCase": "Automation engineering",
+   "why": "Useful for patch-priority questions during a KEV response, such as which endpoints still lack a fix, without giving the AI any ability to push changes."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "The hosted server is remote and acts with your Meraki Dashboard API key; Cisco advises a read-only key because an agent holding a read-write key could change network settings through the API.",
+   "date": "2026-08-10",
+   "install": "# Claude Code (.mcp.json), Cursor (.cursor/mcp.json) or VS Code (.vscode/mcp.json):\n# add an http server with URL https://mcp.meraki.com/mcp\n# and header Authorization: Bearer <MERAKI_DASHBOARD_API_KEY>",
+   "kind": "MCP server",
+   "source": "Cisco",
+   "summary": "Cisco offers a hosted Meraki MCP server at mcp.meraki.com and an open-source self-hosted version, announced in beta on 10 August 2026 alongside a Catalyst Center server. Two tools, semantic_search and execute_api, let an agent find and run read operations on the Meraki Dashboard API, such as client, device and network reports.",
+   "title": "Cisco Meraki MCP Server",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://blogs.cisco.com/developer/build-agentic-networking-experiences-with-meraki-and-catalyst-center-mcp-servers/",
+   "useCase": "Automation engineering",
+   "why": "Gives SOC analysts fast answers about which switch port, SSID or VLAN a suspicious host sits on, which is handy before an XSOAR containment step."
   },
   {
    "category": "AI Skills & Tools",
@@ -1536,7 +1887,7 @@
    "The first Dewan Rakyat sitting of 2027, where any confidence motion would be tested."
   ]
  },
- "generatedAt": "2026-12-31T07:24:49+08:00",
+ "generatedAt": "2026-12-31T19:17:38+08:00",
  "scanDate": "2026-12-31",
  "threatLevel": {
   "label": "Caution (Waspada)",
