@@ -1,0 +1,1648 @@
+{
+ "articles": [
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "region": "Malaysia",
+   "sector": "Government · tax services",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "The Inland Revenue Board said users outside Malaysia cannot reach its online services from 6pm on 31 December until further notice, covering the HASiL portal, MyTax, MyInvois, e-Duti Setem and STR. LHDN called the block temporary and tied to ongoing cybersecurity assessments. An earlier geo-restriction announced on 25 December ran until 28 December.",
+   "title": "LHDN extends e-service restrictions for users outside Malaysia from 6pm Dec 31",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/lhdn-extends-online-service-access-restrictions-from-6pm-on-dec-31-until-further-notice"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "region": "Malaysia",
+   "sector": "Banking · regulator advisory",
+   "severity": "medium",
+   "source": "The Star (Bernama)",
+   "summary": "On 31 December Bank Negara Malaysia told the public to stay alert during the current wave of cyber threats: never share passwords, PINs or TAC codes, reject authentication requests they did not start, use the bank kill switch, and avoid public Wi-Fi. It also warned people never to let AI agents access or control their bank accounts, and pointed victims to the 997 scam hotline.",
+   "title": "Bank Negara urges Malaysian to stay vigilant, take protective measures against cyber threats",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bank-negara-urges-malaysian-to-stay-vigilant-take-protective-measures-against-cyber-threats"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-30",
+   "region": "Malaysia",
+   "sector": "Government · national cyber response",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "At a Putrajaya briefing on 30 December with the NACSA chief executive and the Bank Negara governor, Finance Minister Johan Mahmood Merican said holiday-period cyberattacks were largely contained, with no systemic disruption to banking, trading or market infrastructure and no reported customer losses. Some banks keep browser access restricted while mobile apps remain available, and no unusual cash withdrawals were seen.",
+   "title": "Financial system remains secure despite cyberattacks, says Finance Minister",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/30/financial-system-remains-secure-despite-cyberattacks-says-finance-minister"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-24",
+   "region": "Malaysia",
+   "sector": "Travel · airline ticketing systems",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "The Malaysian Association of Tour and Travel Agents says intruders broke into agents’ ticketing systems and issued flight tickets without consent, with fraudulent transactions likely starting on 24 December. Losses could run to millions of ringgit, and agents may be held liable under IATA’s Billing and Settlement Plan. MATTA is consulting IATA, airlines and police and urges agents to monitor ticketing activity.",
+   "title": "MATTA looking into cyberattack on travel, ticketing agents",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/30/matta-looking-into-cyberattack-on-travel-ticketing-agents"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-30",
+   "region": "Malaysia",
+   "sector": "Banking · payment controls",
+   "severity": "medium",
+   "source": "Lowyat.NET",
+   "summary": "In a joint statement on 30 December, ABM, AIBIM and ADFIM clarified that the temporary RM10,000 cap on DuitNow transfers, DuitNow QR and instant ATM transfers, introduced as a precaution against large unauthorised transfers, applies per transaction rather than per day. IBG and RENTAS remain alternatives, and the industry says it is reviewing the limits with the authorities.",
+   "title": "Banking Associations: RM10,000 Limit Is Per Transaction, Not Daily Limit",
+   "url": "https://www.lowyat.net/2026/412348/banking-associations-rm10000-not-daily/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "region": "Malaysia",
+   "sector": "Banking · regulator directive",
+   "severity": "high",
+   "source": "Utusan Malaysia",
+   "summary": "Bank Negara Malaysia told Utusan, in a report published on 30 December, that banks must regularly run cybersecurity assessments, security tests and cyber resilience drills so critical banking and payment systems keep running or recover quickly. BNM is coordinating industry threat sharing, flagged AI-enabled scams and quantum risk, and said it will keep tightening its RMiT requirements and monitor compliance closely.",
+   "title": "Institusi perbankan wajib uji daya tahan siber secara berkala",
+   "url": "https://www.utusan.com.my/ekonomi/2026/12/institusi-perbankan-wajib-uji-daya-tahan-siber-secara-berkala/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-29",
+   "occurredDate": "2026-12-27",
+   "region": "Malaysia",
+   "sector": "State government",
+   "severity": "high",
+   "source": "Lowyat.NET",
+   "summary": "The Penang state government confirmed on 29 December that a testing server, not operational systems, was breached and may have exposed details of more than 100,000 MyKad holders. It cut access to the server, tightened administrator accounts and forced password resets. A threat actor alleged on 27 December that it holds 100,013 MyKad numbers plus admin and client records; the claim is unverified.",
+   "title": "Penang Government Confirms Data Breach; Over 100,000 MyKad Records Potentially Affected",
+   "url": "https://www.lowyat.net/2026/412341/penang-government-confirms-data-breach/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-29",
+   "occurredDate": "2026-12-28",
+   "region": "Malaysia",
+   "sector": "Banking",
+   "severity": "medium",
+   "source": "Lowyat.NET",
+   "summary": "Standard Chartered said on 29 December that online and mobile banking were restored across all channels after the 28 December outage in Malaysia, Singapore and Hong Kong, and stated the disruption was not cybersecurity-related. It is separate from the bank's early-December suspension across Asia and Africa over 'unusual but limited activity'. Malaysian users were told to keep the SC Mobile app and log in again.",
+   "title": "Standard Chartered Restores Digital Banking Services",
+   "url": "https://www.lowyat.net/2026/412313/standard-chartered-digital-banking/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "region": "Malaysia",
+   "sector": "Banking · cyber resilience spending",
+   "severity": "medium",
+   "source": "Free Malaysia Today",
+   "summary": "TA Securities expects Malaysian banks to spend more in 2027 on threat detection, data protection, system upgrades and disaster recovery after a wave of AI-assisted attacks on regional banks. It notes Bank Negara ordered stronger defences in December and set a temporary RM10,000 per-transaction cap, and that smaller banks will feel the cost most.",
+   "title": "Malaysian banks face mounting cybersecurity costs in 2027",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/31/malaysian-banks-face-mounting-cybersecurity-costs-in-2027"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-25",
+   "region": "Netherlands, Malta, Germany, Belgium, Italy & France",
+   "sector": "Banking · online services",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "The Record counts at least 18 banks in six European countries that restricted online services over two weeks, some after breaches and some as a precaution. Italy's CSE consortium, serving 223 banks, confirmed a Christmas attack that locked about 5 million customers out of online banking, BNG Bank's outage delayed Dutch welfare payments, and Qonto cut 22,000 customers after an attack on supplier Cegid.",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-29",
+   "region": "Slovakia",
+   "sector": "Government · prime minister’s office",
+   "severity": "high",
+   "source": "The Record",
+   "summary": "Slovakia’s Government Office, which supports the prime minister and cabinet, said late on 29 December that it took some services offline after a cyberattack and its website showed a maintenance notice. It says essential public services keep running and the techniques resemble known campaigns against governments and critical infrastructure. No attribution was given; a separate 1 December incident hit the deputy PM’s office.",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-27",
+   "region": "United States",
+   "sector": "Government · state judiciary",
+   "severity": "critical",
+   "source": "The Record",
+   "summary": "A cyberattack that began on 27 December took down the Rhode Island Judiciary’s website, email, e-filing, public records portal and juror platform. The chief justice suspended court dates until 6 January across most courts, keeping only emergency and liberty-related matters. Federal agencies are helping recovery; officials have not said whether it was ransomware and no group has claimed it.",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-11-07",
+   "region": "United States",
+   "sector": "Healthcare · hospital system",
+   "severity": "critical",
+   "source": "KPRC Click2Houston",
+   "summary": "A filing with the Texas Attorney General shows 7,972,996 Texans were affected by unauthorised access to Baylor Scott & White Health data between 7 and 11 November. Exposed details vary but can include names, birth dates, contact details and Social Security numbers. The health system says its electronic health record and patient care were not affected.",
+   "title": "Nearly 8 million Texans affected by Baylor Scott & White Health data breach",
+   "url": "https://www.click2houston.com/news/texas/2026/12/31/nearly-8-million-texans-affected-by-baylor-scott-white-health-data-breach/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-30",
+   "region": "France",
+   "sector": "Government · driving licence services",
+   "severity": "critical",
+   "source": "Permis Mag",
+   "summary": "France Titres (formerly ANTS) halted national driving-licence application processing from the evening of 30 December after an intrusion into its IT system. Interior Minister Laurent Nuñez announced the suspension on 31 December and said no data was stolen; no restart date was given. The agency suffered a separate breach affecting up to 11.7 million accounts in April 2026.",
+   "title": "Cyberattaque ANTS : les demandes de permis de conduire suspendues",
+   "url": "https://www.permismag.com/cyberattaque-ants-suspend-demandes-permis-conduire/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "region": "New Zealand",
+   "sector": "Law enforcement · police online services",
+   "severity": "high",
+   "source": "1News",
+   "summary": "New Zealand Police took its Vetting Portal and Media Event Publisher offline on 31 December while investigating suspicious activity on a web server, saying core operational systems were unaffected. It follows a Christmas Eve attack on a vendor-run police system, from which information may have been taken before the vendor and the NCSC shut it down.",
+   "title": "NZ Police shut down multiple online services after 'suspicious activity'",
+   "url": "https://www.1news.co.nz/2026/12/31/nz-police-shut-down-multiple-online-services-after-suspicious-activity/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-29",
+   "region": "China",
+   "sector": "Banking · corporate payments",
+   "severity": "high",
+   "source": "Caixin Global",
+   "summary": "Shenzhen's financial regulator told banks and payment providers on 29 December to tighten monitoring of direct corporate payment connections and refer suspicious transactions to police, after hackers using AI tools stole funds from business accounts. The Ministry of Public Security issued a separate warning the same day, following earlier breaches at more than 50 payment firms.",
+   "title": "China Tightens Corporate Payment Controls After AI-Assisted Thefts",
+   "url": "https://www.caixinglobal.com/2026-12-31/china-tightens-corporate-payment-controls-after-ai-assisted-thefts-102520762.html"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-31",
+   "region": "Asia-Pacific (India, Japan, Singapore, Hong Kong, China, Cambodia, Malaysia)",
+   "sector": "Banking · regional threat wave",
+   "severity": "high",
+   "source": "Reuters (via Investing.com)",
+   "summary": "Reuters lists bank and broker incidents across Asia from 19 to 30 December: Malaysian payment caps, Bank of India and Axis Bank incidents, unauthorised trades at 13 Hong Kong brokerages, Cambodia's interbank transfer cap, a Japan Post Bank remittance leak, Maybank Singapore and Endowus breaches, and India's central bank ordering banks to simulate credential and payment attacks.",
+   "title": "Factbox: Asian financial firms tighten online controls amid cyber threats over holidays",
+   "url": "https://www.investing.com/news/economy-news/factboxasian-financial-firms-tighten-online-controls-amid-cyber-threats-over-holidays-5108467"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "region": "Italy",
+   "sector": "Banking · shared IT supplier",
+   "severity": "high",
+   "source": "Reuters (via Investing.com)",
+   "summary": "Reuters reports about 30 Italian financial firms, including Deutsche Bank's and Eurizon's Italian operations, had customer data stolen in a late-September to early-October attack on DXC-owned Xchanging Italy. Notifications were delayed by talks with Italy's data protection authority, which is investigating; Saxo SIM said addresses and social security numbers were taken but not login credentials.",
+   "title": "Exclusive: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-29",
+   "occurredDate": "2026-12-21",
+   "region": "Ireland",
+   "sector": "Retail · e-commerce checkout",
+   "severity": "medium",
+   "source": "The Irish Times",
+   "summary": "Irish retailer Dunnes Stores said unauthorised activity on the checkout pages of its fashion and home website may have exposed card details, phone numbers, emails and order values for purchases between 21 and 22 December. A third-party supplier flagged the activity; the grocery site was unaffected and the Data Protection Commission is assessing the notification.",
+   "title": "Dunnes Stores warns customers credit card details may have been compromised in cyberattack",
+   "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-19",
+   "region": "Japan",
+   "sector": "Government · national digital ID services",
+   "severity": "critical",
+   "source": "BleepingComputer",
+   "summary": "Japan's Digital Agency took passport, pension, driver's licence, tax and corporate registration application services offline after unauthorised access to My Number Portal-linked systems discovered on 19 December. Names and addresses of about 300,000 people, and for a smaller group ID and bank account numbers, may be exposed. Restoration is targeted for January.",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2027-01-06",
+     "label": "First Cabinet meeting of 2027"
+    },
+    {
+     "date": "2027-01-09",
+     "label": "Umno special assembly decides on staying in government"
+    }
+   ],
+   "occurredDate": "2026-12-31",
+   "sector": "Cabinet · coalition politics",
+   "severity": "critical",
+   "source": "Free Malaysia Today",
+   "summary": "Anwar Ibrahim said all Umno ministers kept in the reshuffle will resume duties except party president Ahmad Zahid Hamidi, who 'is no longer a minister'. Khaled Nordin, Johari Ghani, Azalina Othman Said and Noraini Ahmad confirmed they will attend the 6 January Cabinet meeting, while Umno's supreme council left its position to a 9 January special assembly.",
+   "title": "All Umno ministers to return, except Zahid, says Anwar",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/all-umno-ministers-to-return-except-zahid-says-anwar"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Constitutional & royal matters",
+   "severity": "high",
+   "source": "Malaysiakini (Bernama)",
+   "summary": "Speaking at the Gema Syukur 2027 event in Putrajaya on New Year's Eve, Anwar said Sultan Ibrahim had urged stronger trust and accountability in national administration, including in the Madani government, warning that neglect could fuel divisions driven by vested interests. The King separately issued a New Year message urging Malaysians to defend national unity.",
+   "title": "PM relays Agong's call for greater accountability, warning against vested interests",
+   "url": "https://www.malaysiakini.com/news/917556-pm-relays-agongs-call-for-greater-accountability-warning-against-vested-interests"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Federal government · policy priorities",
+   "severity": "medium",
+   "source": "The Star (Bernama)",
+   "summary": "In a New Year's Eve post, Anwar said the government's 2027 priorities are raising household incomes and living standards and completing institutional reforms, with tougher action on corruption, leakages and abuse of power. He described 2027 as the final year of the administration's term and said Malaysia ended 2026 with a resilient economy.",
+   "title": "Improving people's living standards, completing institutional reforms 2027 priorities, says PM Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/31/improving-people039s-living-standards-completing-institutional-reforms-2027-priorities-says-pm-anwar"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2027-01-09",
+     "label": "Umno special general assembly on Cabinet role"
+    }
+   ],
+   "occurredDate": "2026-12-30",
+   "sector": "Cabinet · coalition politics",
+   "severity": "critical",
+   "source": "The Star",
+   "summary": "Umno’s supreme council met on 30 December, said it upholds the King’s status quo decree, and argued the reshuffle that removed its deputy prime minister and higher education minister contradicts it. Information chief Azalina Othman Said said a special general assembly on 9 January will decide the party’s Cabinet role. Zahid’s deadline to answer Anwar’s offer is 31 December.",
+   "title": "Umno to make final decision on Cabinet reshuffle on Jan 9",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/31/umno-to-make-final-decision-on-cabinet-reshuffle-on-jan-9"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Cabinet · reshuffle",
+   "severity": "critical",
+   "source": "Malaysiakini",
+   "summary": "On 31 December, as Anwar's deadline for Umno ministers passed, his political secretary Kamil Munim said the PM need not wait for Umno's 9 January special assembly to fill Cabinet posts. PKR leaders said appointments fall under Article 43 of the Federal Constitution, while Umno VP Johari Abdul Ghani said he will stay in Cabinet until the term ends, citing the King's order.",
+   "title": "Anwar need not wait for Umno assembly to appoint ministers, says aide",
+   "url": "https://www.malaysiakini.com/news/917520-anwar-need-not-wait-for-umno-assembly-to-appoint-ministers-says-aide"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Opposition · GE16 campaign",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "In a New Year message on 31 December, Opposition Leader Hamzah Zainudin asked whether the Madani government's economic gains have reached incomes, living costs and jobs, and accused it of a leadership crisis. He restated his proposed New National Consensus and said Perikatan Nasional would keep building it, adding that a strong country cannot be built by undermining institutions.",
+   "title": "Four years on, are Malaysians better off? Hamzah challenges Madani government’s record",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/four-years-on-are-malaysians-better-off-hamzah-challenges-madani-governments-record/249116"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-31",
+   "sector": "Constitutional & royal matters",
+   "severity": "high",
+   "source": "Malaysiakini",
+   "summary": "Former prime minister Mahathir Mohamad warned on 31 December that efforts to use the Malay rulers to validate political actions could expose the monarchy to questioning, without naming any party. He said the Attorney-General's Chambers should clarify the constitutional monarch's role after recent confusion over the King's 28 December status quo statement on the Cabinet.",
+   "title": "Dr M: Efforts to 'use' rulers to legitimise actions open monarchs to scrutiny",
+   "url": "https://www.malaysiakini.com/news/917510-dr-m-efforts-to-use-rulers-to-legitimise-actions-open-monarchs-to-scrutiny"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2027-06-01",
+     "label": "Malaysia minimum wage rises to RM2,000 (June 2027)"
+    },
+    {
+     "date": "2027-07-01",
+     "label": "Malaysia Stamp Act 1949 restructuring takes effect"
+    }
+   ],
+   "occurredDate": "2027-01-01",
+   "sector": "Budget 2027 · tax measures",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Budget 2027 measures start on 1 January: stamp duty relief for first homes up to RM500,000, lower service tax on elderly care, and a higher Langkawi and Labuan duty-free limit. For assessment year 2027, individual relief rises to RM12,000, two middle income-tax bands drop a point, and lifestyle relief covers AI subscriptions. The minimum wage rises to RM2,000 in June.",
+   "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-31",
+   "occurredDate": "2026-12-30",
+   "sector": "MACC · defence corruption",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "A Putrajaya magistrate on 31 December remanded a senior Royal Malaysian Air Force officer in his 50s until 5 January at MACC's request. He is suspected of taking bribes from a syndicate to let it use RMAF assets to move goods, including drugs, from the peninsula to Labuan between 2020 and 2022. He was arrested on 30 December after giving a statement.",
+   "title": "Senior RMAF officer remanded for 6 days in smuggling probe",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/senior-rmaf-officer-remanded-for-6-days-in-smuggling-probe"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-30",
+   "sector": "Cabinet · coalition politics",
+   "severity": "high",
+   "source": "Malay Mail",
+   "summary": "Umno Youth chief Akmal Saleh said Anwar Ibrahim, who claims 128 MPs against the 112 needed, can govern without Umno and BN ministers, and disputed calling the changes a minor reshuffle. Ministers who remain Umno members must tell the prime minister by 31 December whether they will stay or be dropped automatically.",
+   "title": "With 128 MPs, Anwar can govern without BN in Cabinet, says Umno Youth as it challenges reshuffle",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/with-128-mps-anwar-can-govern-without-bn-in-cabinet-says-umno-youth-as-it-challenges-reshuffle/249006"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-30",
+   "sector": "Cabinet · coalition politics",
+   "severity": "medium",
+   "source": "Malay Mail",
+   "summary": "Former higher education minister Zambry Abd Kadir denied trying to persuade GPS and GRS to withdraw support for the unity government, saying Anwar phoned him before the 29 December reshuffle without giving reasons. He was replaced by GPS’s Lukanisman Awang Sauni. Zambry said he accepts the decision and that holding different political views is not betrayal.",
+   "title": "Zambry rejects claims he was dropped from Cabinet over alleged bid to get GPS, GRS to withdraw support for Anwar",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/zambry-rejects-claims-he-was-dropped-from-cabinet-over-alleged-bid-to-get-gps-grs-to-withdraw-support-for-anwar/249005"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-30",
+   "sector": "Legislation · cybercrime",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "The National Security Council said the Cybercrimes Act 2026 (Act 889), which replaces the Computer Crimes Act 1997 from 1 January 2027, adds computer-related forgery and fraud, identity theft, misuse of authentication data, AI deepfake content and heavier penalties for attacks on national critical information infrastructure. It also creates five new investigative powers and duties for service providers.",
+   "title": "NSC: Cybercrimes Act 2026 expands scope of offences to cover AI deepfakes, computer fraud",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/nsc-cybercrimes-act-2026-expands-scope-of-offences-to-cover-ai-deepfakes-computer-fraud"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-30",
+   "occurredDate": "2026-12-29",
+   "sector": "Government · GLC appointments",
+   "severity": "high",
+   "source": "The Star",
+   "summary": "Speaking in Ipoh on 29 December, Anwar said the King's status quo decree does not cover Umno political appointees who resigned from government-linked companies and agencies; those posts are for the prime minister and ministers to decide. He said most Umno ministers were retained on performance, that Zahid's letter cited loss of confidence, and that the government has 130 MPs without Umno.",
+   "title": "GLCs unaffected by King's decree, says Anwar",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/30/glcs-unaffected-by-kings-decree-says-anwar"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2026-12-29",
+   "sector": "Constitution · rule of law",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "Malaysian Bar president Anand Raj said Barisan Nasional's withdrawal from the unity government tested a Federal Constitution that did not anticipate unstable coalition governments, since first-past-the-post produced strong majorities for six decades. He urged unity government parties to work together and use the rest of the parliamentary term for legislative reform once the situation settles.",
+   "title": "Political turmoil has tested Federal Constitution, says Bar",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/political-turmoil-has-tested-federal-constitution-says-bar"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "cvss": 9.3,
+   "date": "2026-12-31",
+   "exploited": true,
+   "fixedIn": "HaloPSA 2.250.115 (Stable) and 2.264.9 (Beta); hosted instances were patched by Halo, self-hosted servers must be taken offline, patched and checked for compromise.",
+   "kevAdded": "2026-12-31",
+   "occurredDate": "2026-12-27",
+   "response": [
+    {
+     "text": "Follow Halo's guidance and block inbound access to self-hosted HaloPSA at the NGFW or WAF until 2.250.115 or 2.264.9 is installed. This removes the unauthenticated path faster than any detection content can be built. Coordinate the outage with the service desk that depends on the ticketing system.",
+     "title": "Pull self-hosted Halo offline",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls web, IIS and EDR telemetry for the Halo server, matches Halo's published IoCs, looks for new admin logins, password resets and child processes of the web worker, and enriches source IPs. Analysts get a per-server verdict with evidence. Isolation and credential resets need analyst approval because the PSA holds client credentials.",
+     "title": "Halo2Shell compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "An automation lists integration keys, mailbox and RMM credentials configured in HaloPSA and opens rotation tasks with each owner in the ticketing integration. Analysts see which downstream systems an attacker could reach from the PSA. Rotation stays a manual approval step per credential.",
+     "title": "Rotate secrets stored in Halo",
+     "type": "Automation"
+    },
+    {
+     "prompt": "Using the attached triage notes for our self-hosted HaloPSA server, write a 150-word summary for affected clients about CVE-2026-160777 (Halo2Shell). State whether exploitation was seen, what data the PSA holds, what we rotated, and what clients should watch for. Plain, factual tone, no speculation.",
+     "text": "Ask the approved assistant to turn the triage evidence into a short client-facing summary. Review facts and legal wording before sending.",
+     "title": "Summarise exposure for MSP clients",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "PSA / ITSM platform · HaloPSA",
+   "severity": "critical",
+   "source": "Windows Forum",
+   "summary": "CISA added the HaloPSA authentication bypass behind the Halo2Shell chain to KEV on 31 December. Abusing Slack-import flags on /api/Tickets lets anonymous requests run SQL, create admin API apps and reset admin passwords, then execute commands on the Windows host. Exploit code appeared on 27 December and attacks on self-hosted servers began the next day.",
+   "timeline": [
+    {
+     "date": "2026-12-27",
+     "kind": "event",
+     "label": "Public exploit chain posted",
+     "source": "BleepingComputer",
+     "summary": "A researcher published the Halo2Shell unauthenticated RCE chain for self-hosted HaloPSA.",
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "exploited",
+     "label": "Halo confirms exploitation",
+     "source": "BleepingComputer",
+     "summary": "Halo confirmed attacks on unpatched self-hosted servers and told customers to go offline.",
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "patched",
+     "label": "Hosted fleet patched",
+     "source": "BleepingComputer",
+     "summary": "Halo took hosted instances offline, patched and restored them by 06:25 UTC.",
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "reported",
+     "label": "CVE-2026-160777 assigned",
+     "source": "SecurityWeek",
+     "summary": "VulnCheck assigned the CVE; Huntress reported exploit traffic from three IP addresses.",
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "event",
+     "label": "NHS England Digital alert",
+     "source": "Windows Forum",
+     "summary": "NHS England Digital warned that further exploitation of self-hosted HaloPSA was likely.",
+     "title": "CISA Flags Actively Exploited HaloPSA Authentication Bypass CVE-2026-160777: Patch Self-Hosted Servers",
+     "url": "https://windowsforum.com/news/cisa-flags-actively-exploited-halopsa-authentication-bypass-cve-2026-160777-patch-self-hosted-servers.459345/"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Windows Forum",
+     "summary": "CISA added CVE-2026-160777 to the Known Exploited Vulnerabilities catalog.",
+     "title": "CISA Flags Actively Exploited HaloPSA Authentication Bypass CVE-2026-160777: Patch Self-Hosted Servers",
+     "url": "https://windowsforum.com/news/cisa-flags-actively-exploited-halopsa-authentication-bypass-cve-2026-160777-patch-self-hosted-servers.459345/"
+    }
+   ],
+   "title": "HaloPSA Halo2Shell authentication bypass exploited, added to CISA KEV (CVE-2026-160777)",
+   "url": "https://windowsforum.com/news/cisa-flags-actively-exploited-halopsa-authentication-bypass-cve-2026-160777-patch-self-hosted-servers.459345/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-30",
+   "exploited": true,
+   "fixedIn": "Nu HTML Checker 26.12.22 (vnu.war, vnu-jar and Docker image); the command-line checker alone is not affected.",
+   "kevAdded": "2026-12-29",
+   "kevDue": "2027-01-01",
+   "occurredDate": "2026-12-22",
+   "response": [
+    {
+     "text": "A scheduled job runs an XQL query over agent inventory and process data for Java processes loading vnu.jar or vnu.war and for the validator's Docker image. It opens one issue per host with version and exposure. Analysts get a list of internal HTML checkers that CI pipelines or docs teams quietly run.",
+     "title": "Hunt self-hosted validators",
+     "type": "Job"
+    },
+    {
+     "text": "For each vulnerable host, a playbook collects child processes of the Java service, outbound connections and recent SSH key or credential file access, then enriches destinations. Analysts get a per-host verdict modelled on the W3C intrusion path. Isolation and credential rotation wait for analyst approval.",
+     "title": "Validator compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "Upgrading to 26.12.22 or removing public access to the validator endpoint at the NGFW closes the path faster than detection content. The CLI version is unaffected, so teams can switch pipelines to it. Confirm owners before blocking, since build jobs may depend on it.",
+     "title": "Patch or unpublish the service",
+     "type": "Better alternative"
+    },
+    {
+     "prompt": "Write a 120-word notice for our developers about CVE-2026-161211 in the Nu HTML Checker (vnu). Explain that the web service mode (vnu.war, Docker, servlet) allows unauthenticated command execution and was used to breach W3C, that version 26.12.22 fixes it, and that the CLI is not affected. Ask owners to upgrade or switch to the CLI by 2 January.",
+     "text": "Ask the approved assistant for a short notice to engineering teams explaining the risk and the upgrade. Review technical details before sending.",
+     "title": "Draft developer notice",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Web validation service · Nu.Validator",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "A flaw in the Nu HTML Checker web service lets unauthenticated attackers supply malicious schemas and run commands as the service account. It was used on 19 to 20 December to breach the W3C, where the attacker stole password hashes, mailboxes, source code and credentials. Version 26.12.22 fixed it on 22 December and CISA added it to KEV on 29 December.",
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "kind": "exploited",
+     "label": "W3C validator breached",
+     "source": "The Hacker News",
+     "summary": "An attacker began a 32-hour intrusion into W3C through its public validator servers.",
+     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "disclosed",
+     "label": "W3C publishes incident account",
+     "source": "Cloud Security Alliance",
+     "summary": "W3C disclosed the breach and reset all account passwords.",
+     "title": "Nu HTML Checker RCE: The W3C Breach and Self-Hosted Validators",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nu-html-checker-rce-w3c-breach-20261223-cs/"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "patched",
+     "label": "Version 26.12.22 released",
+     "source": "Cloud Security Alliance",
+     "summary": "Maintainer tagged 26.12.22 and published advisory GHSA-h42g-x9f9-rgvr.",
+     "title": "Nu HTML Checker RCE: The W3C Breach and Self-Hosted Validators",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nu-html-checker-rce-w3c-breach-20261223-cs/"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "The Hacker News",
+     "summary": "CISA added CVE-2026-161211 to KEV with three other exploited flaws.",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal agencies must patch or mitigate under BOD 26-04 by this date.",
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    }
+   ],
+   "title": "Nu HTML Checker (Nu.Validator) unauthenticated RCE behind the W3C breach (CVE-2026-161211)",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-149358"
+   ],
+   "cvss": 9.3,
+   "date": "2026-12-29",
+   "exploited": true,
+   "fixedIn": "Service Pack 1.15.0 for boss, boss one and boss micro; SP 1.15.0 hotfix 20260501 for boss mini; release 2.x is not affected.",
+   "kevAdded": "2026-12-29",
+   "kevDue": "2027-01-01",
+   "occurredDate": "2026-12-21",
+   "response": [
+    {
+     "text": "A scheduled job matches OT asset inventory, NGFW logs and external attack-surface results for CAREL boss web interfaces and flags any reachable from IT or the internet. Analysts get a list of sites such as data-centre cooling, malls and cold storage. Results feed a ticket for each facilities owner.",
+     "title": "Find exposed boss consoles",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook pulls authentication and configuration-change logs from boss supervisors or the jump host, flags logins by the built-in service account and setpoint changes outside maintenance windows, and enriches source IPs. Analysts get evidence for each site. Any network block on an OT controller needs facilities approval first.",
+     "title": "Admin login anomaly review",
+     "type": "Playbook"
+    },
+    {
+     "text": "Moving boss supervisors behind an OT firewall zone with allow-listed jump hosts and applying the service pack removes the attack path. This is faster than building detections for each site. Schedule changes with facilities to avoid cooling disruption.",
+     "title": "Segment and rotate first",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Building automation (OT) · CAREL boss",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "CAREL's boss supervisors for HVAC and refrigeration ship a built-in privileged account with predictable credentials, letting an unauthenticated attacker with web interface access gain admin control. CAREL said it saw zero-day exploitation in November and published its advisory around 21 December; CISA added the flaw to KEV on 29 December. Fixed service packs have existed since mid-2026.",
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "kind": "disclosed",
+     "label": "CAREL advisory confirms exploitation",
+     "source": "SecurityWeek",
+     "summary": "CAREL warned the flaw had been exploited in the wild in November 2026.",
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "reported",
+     "label": "Patch guidance published",
+     "source": "SecurityOnline",
+     "summary": "Coverage listed SP 1.15.0 and the boss mini hotfix as the fixed releases.",
+     "title": "CVE-2026-149358: CAREL Boss Actively Exploited, Patch Now",
+     "url": "https://securityonline.info/carel-boss-vulnerability-cve-2026-149358/"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "The Hacker News",
+     "summary": "CISA added CVE-2026-149358 to KEV.",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal agencies must patch or mitigate CAREL boss by this date.",
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    }
+   ],
+   "title": "CAREL boss HVAC and refrigeration supervisors exploited via predictable admin credentials (CVE-2026-149358)",
+   "url": "https://securityonline.info/carel-boss-vulnerability-cve-2026-149358/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-52728",
+    "CVE-2020-15175"
+   ],
+   "cvss": 8.9,
+   "date": "2026-12-30",
+   "exploited": true,
+   "fixedIn": "GenericObject plugin 2.14.15 or later; GLPI 9.5.2 or later for CVE-2020-15175.",
+   "kevAdded": "2026-12-29",
+   "kevDue": "2027-01-01",
+   "response": [
+    {
+     "text": "An automation queries the GLPI API or CMDB for the GenericObject plugin version and GLPI core version on every instance and writes the result to the issue. Analysts see at once which servers sit in the 2.12.0 to 2.14.14 range. It runs read-only and needs only an API token with inventory rights.",
+     "title": "Check GLPI plugin versions",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook pulls web server logs and EDR file events for the GLPI host, looks for new PHP files, unusual object-type edits and requests to pluginimage.send.php, and enriches source IPs. Analysts get a timeline of suspicious requests. Taking the server offline requires analyst approval because the help desk depends on it.",
+     "title": "GLPI web shell sweep",
+     "type": "Playbook"
+    },
+    {
+     "text": "Placing GLPI behind VPN or identity-aware access at the NGFW removes anonymous internet reach while the plugin is upgraded. It also reduces exposure to future plugin flaws. Coordinate with the service desk before changing access paths.",
+     "title": "Restrict GLPI to internal users",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "IT asset management · GLPI",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "CISA added two GLPI flaws to KEV on 29 December. In GenericObject 2.12.0 to 2.14.14, a user allowed to edit object types can inject PHP that runs on the server; CISA says attackers chained it with an authorisation weakness for unauthenticated code execution. An older pluginimage.send.php flaw that exposes files, including logs and sessions, was also added.",
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "The Hacker News",
+     "summary": "CISA added CVE-2026-52728 and CVE-2020-15175 to KEV, citing active exploitation.",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "reported",
+     "label": "Exploitation chain detailed",
+     "source": "SecurityWeek",
+     "summary": "SecurityWeek reported the injection was chained with an authorisation flaw for unauthenticated RCE.",
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "SecurityWeek",
+     "summary": "Federal agencies must patch or mitigate both GLPI flaws by this date.",
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    }
+   ],
+   "title": "GLPI GenericObject plugin code injection chained to unauthenticated RCE (CVE-2026-52728)",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-107101",
+    "CVE-2026-107105"
+   ],
+   "cvss": 10,
+   "date": "2026-12-30",
+   "exploited": true,
+   "fixedIn": "HX Primary 10.0.x and 5.3.3 need Security Content 999.108/999.208 or later, 5.3.0-5.3.2 need 999.109/999.209, and HX-DMZ needs 999.110/999.210 plus HX-DMZ Hotfix 1.",
+   "kevAdded": "2026-12-30",
+   "kevDue": "2027-01-02",
+   "milestones": [
+    {
+     "date": "2027-01-02",
+     "label": "CISA deadline to fix Trellix HX CVE-2026-13403 chain"
+    }
+   ],
+   "occurredDate": "2026-12-12",
+   "response": [
+    {
+     "text": "Restrict the HX WebUI, SSH and port 3000 to a management VLAN on the NGFW today, ahead of patch validation. This removes the unauthenticated path in minutes and buys time to confirm content versions.",
+     "title": "Lock down HX management plane",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls HX audit logs, PDF-endpoint requests and new admin sessions, then enriches source IPs with threat intel. Analysts get a per-console verdict; rebuilding or rotating PKI requires analyst and owner approval.",
+     "title": "HX console compromise triage",
+     "type": "Playbook"
+    },
+    {
+     "text": "A daily job queries asset inventory for Trellix HX appliances and opens an issue for any below the fixed security content level. Each issue tracks the 2 January KEV deadline and owner.",
+     "title": "HX content version check",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 120-word executive brief: CISA added Trellix HX CVE-2026-13403 (CVSS 10 SSRF to command execution) and auth bypasses CVE-2026-107101/107105 to KEV on 30 Dec 2026, due 2 Jan 2027. Explain why a compromised EDR console threatens every endpoint, list actions: restrict management access, apply security content 999.108+ or HX-DMZ Hotfix 1, hunt for new admin sessions, rotate PKI if compromised.",
+     "text": "Ask the approved assistant for a short executive note on why the EDR console itself is a high-value target. Verify fixed versions against Trellix’s advisory before sending.",
+     "title": "Brief leadership on EDR exposure",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "EDR management console · Trellix HX",
+   "severity": "critical",
+   "source": "SecurityOnline",
+   "summary": "CISA added three Trellix HX flaws to KEV on 30 December with a 2 January deadline: an unauthenticated SSRF in the PDF endpoint (CVE-2026-13403, CVSS 10.0) and two authentication bypasses that chain to command execution and file upload. Trellix confirmed attacks on 5 December and began pushing fixes on 12 December. Compromised consoles need PKI rotation.",
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "kind": "exploited",
+     "label": "Trellix confirms zero-day attacks",
+     "source": "The Hacker News",
+     "summary": "Trellix confirmed exploitation against a small number of HX customers.",
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "patched",
+     "label": "Trellix starts pushing fixes",
+     "source": "SecurityOnline",
+     "summary": "Trellix began distributing security content updates and HX-DMZ Hotfix 1.",
+     "title": "Trellix HX zero-day CVE-2026-13403",
+     "url": "https://securityonline.info/trellix-hx-zero-day-cve-2026-13403/"
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "event",
+     "label": "Added to EU KEV catalog",
+     "source": "The Hacker News",
+     "summary": "All three CVEs entered the EU Known Exploited Vulnerabilities catalog.",
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "reported",
+     "label": "NCSC-NL exploitation warning",
+     "source": "The Hacker News",
+     "summary": "NCSC-NL said attackers abused the unauthenticated flaws.",
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Windows Forum",
+     "summary": "CISA added all three HX flaws to KEV based on active exploitation.",
+     "title": "CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/"
+    },
+    {
+     "date": "2027-01-02",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Windows Forum",
+     "summary": "US federal agencies must remediate the HX flaws by this date.",
+     "title": "CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/"
+    }
+   ],
+   "title": "Trellix HX console SSRF command execution and authentication bypass chain added to CISA KEV (CVE-2026-13403, CVE-2026-107101, CVE-2026-107105)",
+   "url": "https://securityonline.info/trellix-hx-zero-day-cve-2026-13403/"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "cvss": 7.2,
+   "date": "2026-12-30",
+   "exploited": true,
+   "fixedIn": "vCenter 9.1.2.0100, 8.0 U3n (also the VCF 5.x async patch) and 9.0.2.0400 per VMSA-2026-0012.1; no workaround.",
+   "kevAdded": "2026-12-30",
+   "kevDue": "2027-01-02",
+   "milestones": [
+    {
+     "date": "2027-01-02",
+     "label": "CISA deadline to fix VMware vCenter CVE-2026-149566"
+    }
+   ],
+   "occurredDate": "2026-12-17",
+   "response": [
+    {
+     "text": "A scheduled job pulls vCenter versions from the VMware integration or CMDB and opens issues for anything below the fixed builds. Each issue carries the 2 January deadline and the Supervisor upgrade caveat for 9.0.2.0400.",
+     "title": "vCenter build compliance job",
+     "type": "Job"
+    },
+    {
+     "text": "A playbook reviews vCenter SSO admin logins, SMTP or sendmail configuration changes and new shell activity over 30 days, then enriches source IPs. Analysts get a timeline per appliance; disabling accounts requires approval.",
+     "title": "vCenter admin abuse review",
+     "type": "Playbook"
+    },
+    {
+     "text": "Limit vCenter management to a jump host and enforce MFA through the IdP while patching. Because exploitation needs admin rights, cutting credential exposure removes most of the risk immediately.",
+     "title": "Restrict vCenter admin access",
+     "type": "Better alternative"
+    }
+   ],
+   "sector": "Virtualisation management · VMware vCenter",
+   "severity": "high",
+   "source": "cve.now",
+   "summary": "CISA added vCenter CVE-2026-149566, an authenticated command injection in the sendmail workflow (CVSS 7.2), to KEV on 30 December with a 2 January deadline. Broadcom fixed it on 17 December in VMSA-2026-0012 and added a 9.0 fix the next day. It needs admin access, so it lets intruders with stolen vCenter credentials run commands on the appliance.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "disclosed",
+     "label": "Broadcom publishes VMSA-2026-0012",
+     "source": "Forethreat",
+     "summary": "Broadcom disclosed 13 VMware flaws including the vCenter sendmail command injection.",
+     "title": "Broadcom patches 13 VMware flaws in VMSA-2026-0012, including three critical guest-to-host code execution bugs",
+     "url": "https://forethreat.com/news/vmware-vmsa-2026-0012-esx-vcenter-workstation-fusion-critical-vm-escape/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "patched",
+     "label": "Fixes for 9.1 and 8.0 U3n",
+     "source": "Forethreat",
+     "summary": "Fixed vCenter builds shipped for the 9.1 and 8.0 lines.",
+     "title": "Broadcom patches 13 VMware flaws in VMSA-2026-0012, including three critical guest-to-host code execution bugs",
+     "url": "https://forethreat.com/news/vmware-vmsa-2026-0012-esx-vcenter-workstation-fusion-critical-vm-escape/"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "event",
+     "label": "9.0.2.0400 fix added",
+     "source": "Forethreat",
+     "summary": "Advisory revision 0012.1 added a fix for the vCenter 9.0 branch.",
+     "title": "Broadcom patches 13 VMware flaws in VMSA-2026-0012, including three critical guest-to-host code execution bugs",
+     "url": "https://forethreat.com/news/vmware-vmsa-2026-0012-esx-vcenter-workstation-fusion-critical-vm-escape/"
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "Windows Forum",
+     "summary": "CISA listed the flaw as exploited in the wild.",
+     "title": "CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/"
+    },
+    {
+     "date": "2027-01-02",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "Windows Forum",
+     "summary": "US federal agencies must patch vCenter by this date.",
+     "title": "CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",
+     "url": "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/"
+    }
+   ],
+   "title": "VMware vCenter sendmail command injection exploited, added to CISA KEV (CVE-2026-149566)",
+   "url": "https://cve.now/SZB-7a6fc91346"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "cvss": 9.3,
+   "date": "2026-12-30",
+   "exploited": true,
+   "fixedIn": "NetScaler ADC and Gateway 14.1-73.32 or later, 13.1-63.21 or later, and FIPS/NDcPP 13.1-37.277 (Citrix CTX696939).",
+   "occurredDate": "2026-12-24",
+   "response": [
+    {
+     "text": "An automation runs on each patched NetScaler to terminate active ICA, VPN and AAA sessions and records the result in the incident. This evicts any session tokens stolen before patching.",
+     "title": "Kill sessions after patch",
+     "type": "Automation"
+    },
+    {
+     "text": "A playbook queries gateway logs for sessions without matching authentication events, logins from new ASNs and the scanner IPs in the report, then enriches users through the IdP. Forcing password resets requires analyst approval.",
+     "title": "NetScaler session theft hunt",
+     "type": "Playbook"
+    },
+    {
+     "text": "A weekly job compares NetScaler firmware against the fixed builds and newer advisories and opens issues for lagging appliances. Analysts see which gateways are internet-facing and still vulnerable.",
+     "title": "Edge firmware drift check",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 90-word notice to staff: we patched our Citrix NetScaler remote-access gateways against CVE-2026-19490 after a global attack campaign on 24 Dec 2026 that stole session cookies. All active sessions have been ended; users must sign in again with MFA. Ask staff to report unexpected MFA prompts to the SOC. Keep the tone calm and non-technical.",
+     "text": "Ask the approved assistant for a short notice to remote users about forced re-login after session resets. Review wording with the network team before sending.",
+     "title": "Draft VPN user advisory",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "VPN and ADC appliance · Citrix NetScaler",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "A mass scan on 24 December probed 9,337 NetScaler endpoints in 69 countries for CVE-2026-19490, an authentication bypass patched in August, and 94 returned valid session cookies within eight seconds, The Hacker News reported on 30 December. The operator also tested newer NetScaler flaws. Gateways configured as SSL VPN, ICA Proxy or AAA servers are exposed if unpatched.",
+   "timeline": [
+    {
+     "date": "2026-08-19",
+     "kind": "disclosed",
+     "label": "Citrix discloses auth bypass",
+     "source": "Feedly",
+     "summary": "Citrix published CVE-2026-19490 with fixed NetScaler builds.",
+     "title": "CVE-2026-19490",
+     "url": "https://feedly.com/cve/CVE-2026-19490"
+    },
+    {
+     "date": "2026-08-21",
+     "kind": "reported",
+     "label": "Citrix urges customers to fix",
+     "source": "Help Net Security",
+     "summary": "Coverage listed affected builds and fixed versions 14.1-73.32 and 13.1-63.21.",
+     "title": "Citrix urges customers to fix critical NetScaler authentication bypass (CVE-2026-19490)",
+     "url": "https://www.helpnetsecurity.com/2026/08/21/citrix-netscaler-gateway-cve-2026-19490/"
+    },
+    {
+     "date": "2026-09-07",
+     "kind": "event",
+     "label": "Singapore CSA exploitation alert",
+     "source": "Cyber Security Agency of Singapore",
+     "summary": "CSA warned of active exploitation and a public proof of concept.",
+     "title": "Active Exploitation of Vulnerability in NetScaler ADC and NetScaler Gateway",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-115/"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "exploited",
+     "label": "Mass scan steals 94 sessions",
+     "source": "The Hacker News",
+     "summary": "Scanning of 9,337 endpoints yielded valid sessions on 94 gateways.",
+     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "reported",
+     "label": "Campaign details published",
+     "source": "The Hacker News",
+     "summary": "Report linked the scan to a NetScaler C2 framework and newer flaw checks.",
+     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    }
+   ],
+   "title": "Citrix NetScaler Gateway authentication bypass mass-exploited for session theft (CVE-2026-19490)",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cvss": 9.8,
+   "date": "2026-12-28",
+   "exploited": true,
+   "fixedIn": "SMA 1000 firmware 12.4.3-04052 (platform-hotfix) or later for 6210, 7210 and 8200v appliances on 12.4.x; 12.5.x builds, firewall SSL-VPN and SMA 100 are not affected.",
+   "kevAdded": "2026-12-28",
+   "kevDue": "2026-12-31",
+   "occurredDate": "2026-12-17",
+   "response": [
+    {
+     "text": "Restrict SMA 1000 management ports TCP 8443 and 22 to admin jump hosts on the upstream NGFW, not on the appliance, since the bypass can change the appliance's own SSH settings. This removes the attack path in minutes while the hotfix is scheduled.",
+     "title": "Block 8443 and 22 upstream",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A playbook pulls SMA 1000 management and SSH logs from the SIEM, flags unauthenticated API calls, config exports, new authorized keys and unfamiliar root logins, and enriches source IPs. Analysts get one verdict per appliance with evidence attached. Rebuild or credential resets wait for analyst approval, since remote access users will be disrupted.",
+     "title": "SMA 1000 compromise check",
+     "type": "Playbook"
+    },
+    {
+     "text": "Schedule a daily job that checks SMA 1000 firmware versions from the asset inventory or vulnerability scanner and opens an issue for any 12.4.x unit below 12.4.3-04052. Each issue carries the owner and the 31 December deadline until closed.",
+     "title": "Firmware drift tracker",
+     "type": "Job"
+    },
+    {
+     "prompt": "Write a 120-word notice to staff who use our SonicWall SMA 1000 remote access. Explain that an urgent security update (CVE-2026-152654) will be applied tonight, sessions will be reset, and they may need to sign in again with MFA. Tell them to report unexpected MFA prompts or account changes to the SOC. Calm, plain tone.",
+     "text": "Ask the approved assistant to draft a short notice to remote-access users about a brief SMA 1000 maintenance window and session resets. Review it with the network owner before sending.",
+     "title": "Draft VPN user notice",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "SSL VPN appliance · SonicWall SMA 1000",
+   "severity": "critical",
+   "source": "The Hacker News",
+   "summary": "CISA added CVE-2026-152654 (CVSS 9.8) to KEV on 28 December with a federal deadline of today, 31 December. The flaw lets unauthenticated attackers bypass authentication on the SMA 1000 management REST API and change settings such as SSH access. SonicWall disclosed it on 17 December with fix 12.4.3-04052; units only patched for October's SSRF bug remain vulnerable.",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "kind": "disclosed",
+     "label": "SonicWall advisory SNWLID-2026-0024",
+     "source": "Brandefense",
+     "summary": "SonicWall disclosed the REST API bypass and noted suspected exploitation attempts.",
+     "title": "SonicWall SMA 1000 CVE-2026-152654 Patch",
+     "url": "https://brandefense.io/security-news/sonicwall-sma-1000-cve-2026-152654-rest-api-bypass/"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "patched",
+     "label": "12.4.3-04052 hotfix released",
+     "source": "Brandefense",
+     "summary": "Platform hotfix 12.4.3-04052 fixed affected 12.4.x builds.",
+     "title": "SonicWall SMA 1000 CVE-2026-152654 Patch",
+     "url": "https://brandefense.io/security-news/sonicwall-sma-1000-cve-2026-152654-rest-api-bypass/"
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "kev",
+     "label": "Added to CISA KEV",
+     "source": "CISA",
+     "summary": "CISA listed the flaw as exploited based on evidence of active attacks.",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "due",
+     "label": "CISA remediation deadline",
+     "source": "WeSearch",
+     "summary": "Federal civilian agencies must patch or mitigate by this date.",
+     "title": "CISA added three actively exploited flaws with a December 31 federal deadline",
+     "url": "https://wesearch.press/editorial/cisa-three-exploited-flaws-sonicwall-movable-type-rocket-december-31-december-2026/"
+    }
+   ],
+   "title": "SonicWall SMA 1000 management REST API authentication bypass exploited (CVE-2026-152654)",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "source": "MarkTechPost",
+   "summary": "Alibaba's Qwen team released Qwen-Audio-4 on 30 December: a full-duplex Live model for real-time conversation, an ASR model covering 153 languages and a TTS model covering 138 languages and 24 dialects. TTS tops Artificial Analysis's voice board at 1,370 Elo. The models are API-only, with Live priced at about US$0.039 per active minute.",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "topic": "Models & products",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "milestones": [
+    {
+     "date": "2027-01-30",
+     "label": "OpenAI retires ChatGPT Classic"
+    }
+   ],
+   "source": "TechCrunch",
+   "summary": "TechCrunch's year-end shutdown tracker notes OpenAI will retire ChatGPT Classic on 30 January 2027 after merging Chat and Work into one experience in December, with Codex kept separate in the desktop app. It also lists Character.ai's consumer platform sale closing around 31 December and the year-end closure of AI dating app Sitch.",
+   "title": "The AI graveyard: OpenAI to retire ChatGPT Classic on January 30, 2027",
+   "topic": "Models & products",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "source": "Digital Trends",
+   "summary": "Two paying Claude subscribers filed a proposed class action in federal court in San Francisco on 30 December over 'Umber Finch', a Claude Desktop check that ran on under 10% of accounts between 15 and 27 December. The 56-page complaint brings 11 claims including invasion of privacy and seeks damages and consent before future checks. Anthropic said it targeted account resale.",
+   "title": "Anthropic is now being sued for snooping around Claude users' computers",
+   "topic": "Security & safety",
+   "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "source": "The Decoder",
+   "summary": "The Decoder reports a test in which swapping a single word in a passage moved commercial AI-text detector Pangram from rating it 100 percent AI-written to fully human. The result adds to evidence that detector verdicts are brittle, a concern for schools, publishers and platforms that use such scores to judge authorship or police AI-generated content.",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "topic": "Research",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-31",
+   "source": "TechCrunch",
+   "summary": "Using Crunchbase and PitchBook data, TechCrunch counts at least 185 new US venture-backed unicorns in 2026, most of them AI companies spanning models, AI-native applications and hardware. The largest by listed valuation were Blue Origin at over US$140 billion, Prometheus at US$41 billion and Axiom Solutions International at US$37.5 billion.",
+   "title": "Nearly 190 new unicorns were minted in 2026, here they are",
+   "topic": "Industry & business",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-30",
+   "source": "Android Headlines",
+   "summary": "A proposed class action filed on 18 December in the Northern District of California alleges Meta's Muse agent read private Signal messages through Android notifications without consent, bypassing limits set during setup, and accessed health and bank data. It cites the California Invasion of Privacy Act and federal wiretap law and seeks US$5,000 per violation; Meta had not responded.",
+   "title": "Meta's Muse AI Read Private Signal Messages Without Permission, Lawsuit Claims",
+   "topic": "Security & safety",
+   "url": "https://androidheadlines.com/2026/12/meta-muse-ai-lawsuit-signal-messages.html"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2026-12-27",
+   "source": "BetaNews",
+   "summary": "Meta launched Muse Network, letting users connect their Muse agent with other people's agents to coordinate schedules, trips and shared projects. Users pick who to connect with and what each agent may share, and by default an agent asks before sharing anything beyond those limits. Meta also made Spaces, Muse's personalisation feature, shareable between users.",
+   "title": "Meta launches Muse Network to allow AI agents to work together on projects and plans",
+   "topic": "Agents & developer tools",
+   "url": "https://betanews.com/article/meta-launches-muse-network-ai-agents-collaboration/"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Remote server at cloud.tenable.com that can read, and depending on role change, scans, tags and policies in your Tenable tenant; needs a Tenable One licence, OAuth sessions last 30 days and API keys should be scoped to a least-privilege user.",
+   "date": "2026-12-17",
+   "install": "claude mcp add --transport http tenable https://cloud.tenable.com/mcp/\nThen run /mcp in Claude Code and sign in.",
+   "kind": "MCP server",
+   "source": "Tenable",
+   "summary": "Tenable-hosted MCP endpoint exposing Tenable One exposure data (assets, vulnerabilities, scans, tags, dashboards, reports, agents and policies) as tools for any MCP client over HTTP. Sign in with OAuth or send X-ApiKeys headers; actions run with the user's Tenable role. Tenable's 17 December release extended Hexa AI with model choice.",
+   "title": "Tenable Hexa AI MCP Server",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://docs.tenable.com/vulnerability-management/Content/getting-started/hexa-AI-MCP.htm",
+   "useCase": "Automation engineering",
+   "why": "Lets analysts pull vulnerability and asset context into Claude or Copilot while building XSOAR enrichment or patch-prioritisation content, without writing new Tenable API wrappers."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reaches your JFrog Platform with the permissions of the token you supply, either self-hosted or remote; self-managed builds now require JFrog support login to download, so verify the package source before installing.",
+   "date": "2026-11-03",
+   "kind": "MCP server",
+   "source": "JFrog",
+   "summary": "JFrog's MCP server connects MCP-capable AI assistants to the JFrog Platform so they can work with its repositories and data through natural language. The self-managed edition reached general availability in October and received installation fixes and dependency security upgrades in releases 1.148.15 and 1.148.26 in early November 2026.",
+   "title": "JFrog MCP Server (self-managed 1.148)",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://docs.jfrog.com/releases/docs/jfrog-mcp-server-release-information",
+   "useCase": "Project development",
+   "why": "Useful when scripting supply-chain checks or answering 'which builds pulled this vulnerable package' questions from the IDE during incident response."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Remote server tied to a Functionize Studio account that runs tests against the applications you point it at; available to customers and trial users, so keep test targets to non-production environments.",
+   "date": "2026-10-08",
+   "kind": "MCP server",
+   "source": "Functionize",
+   "summary": "Connects Functionize Studio to coding agents so you can ask in plain language for a smoke or regression suite; Studio builds and runs it against your app and reports failures in the same chat. Agents can pass the change's requirement and touched code as context. A Claude Code plugin adds skills for using Studio.",
+   "title": "Functionize MCP Server",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "Cursor",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://www.functionize.com/blog/functionize-brings-app-context-to-coding-agents-with-the-new-functionize-mcp-server",
+   "useCase": "Project development",
+   "why": "Gives the AI development team a way to generate and run end-to-end tests for internal SOC portals and automation UIs straight from Claude Code or Copilot."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Reaches your ServiceNow instance with the signed-in user's rights, including write-capable ITSM tools; test against a sub-production instance and confirm plan requirements with your ServiceNow admin first.",
+   "date": "2026-09-10",
+   "kind": "MCP server",
+   "source": "ServiceNow",
+   "summary": "Generally available MCP servers for ServiceNow ITSM, ITOM, CMDB and SPM let MCP clients such as Claude and Copilot pull related incidents, assess change risk and conflicts, analyse alerts for service impact and search CMDB topology. Calls run in the signed-in user's context, so existing ACLs and roles apply.",
+   "title": "ServiceNow out-of-the-box MCP servers (ITSM, ITOM, CMDB, SPM)",
+   "tools": [
+    "Claude Code",
+    "Claude apps",
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://www.servicenow.com/community/itsm-blog/servicenow-launches-out-of-the-box-mcp-servers-for-claude/ba-p/3596376",
+   "useCase": "Automation engineering",
+   "why": "Helps when designing XSOAR-to-ServiceNow ticketing flows: you can query live incident and CMDB data from the assistant to check mappings and change-risk logic."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Sends dependency names and versions to Sonatype's remote MCP server at mcp.guide.sonatype.com using your API token; the bundled skill intervenes before package installs.",
+   "date": "2026-09-09",
+   "install": "Install from the Claude plugin directory or Cursor marketplace (Cursor: /add-plugin sonatype-cursor-plugin)\nSet SONATYPE_GUIDE_TOKEN to a token from guide.sonatype.com/settings/tokens",
+   "kind": "MCP server",
+   "source": "Sonatype",
+   "summary": "Claude Code plugin (v1.0.0) that connects Claude to Sonatype's hosted MCP server to scan project dependencies for known vulnerabilities, recommend secure versions and rate components on security, licensing and quality. It includes a skill that runs before npm, pip or cargo installs. A Sonatype plugin with the same MCP server is in Cursor's marketplace.",
+   "title": "Sonatype Guide plugin (MCP server)",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Official",
+   "url": "https://claude.com/plugins/sonatype-guide",
+   "useCase": "Project development",
+   "why": "Stops the assistant pulling vulnerable Python packages into automation scripts and XSOAR integrations, and gives a quick licence check for code the AI team ships."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Admin-only remote endpoint authenticated with a bearer token that can change pipelines and routes; restrict the token, prefer read-only questions in production and log assistant sessions.",
+   "date": "2026-07-22",
+   "kind": "MCP server",
+   "source": "Cribl",
+   "summary": "Built into the Cribl Leader since Cribl 4.19, the MCP endpoint lets AI clients read Sources, Destinations, Worker Groups, Pipelines, metrics, alerts and Search Notebooks and run supported actions. Calls use the connected user's identity and permissions, and access is limited to Cribl admins. A standalone Docker image remains available.",
+   "title": "Cribl MCP Server (embedded in Cribl Leader)",
+   "tools": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "trust": "Official",
+   "url": "https://cribl.io/blog/cribl-mcp-server-interact-with-cribl-using-the-ai-tools-you-already-use/",
+   "useCase": "Automation engineering",
+   "why": "If Cribl feeds your XSIAM tenant, you can ask the assistant which pipeline drops or reshapes a log source while debugging missing fields in parsing rules."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Stores a Falcon API client ID and secret with Workflow read/write scope and can deploy and trigger workflows in your CID; use a test tenant or narrowly scoped API client.",
+   "date": "2026-08-27",
+   "install": "/plugin install crowdstrike-falcon-fusion\n(if not listed: /plugin marketplace add CrowdStrike/fusion-skills, then install again)\n/crowdstrike-falcon-fusion:setup",
+   "kind": "Plugin",
+   "source": "CrowdStrike",
+   "summary": "Claude Code plugin whose orchestrator skill routes to sub-skills that write Falcon Fusion SOAR workflow YAML from plain language using real action IDs from your tenant, validate it locally and against the API, deploy and version it, trigger and debug runs, and manage Next-Gen SIEM lookup files.",
+   "title": "CrowdStrike Falcon Fusion skills plugin",
+   "tools": [
+    "Claude Code"
+   ],
+   "trust": "Official",
+   "url": "https://www.crowdstrike.com/tech-hub/ng-siem/build-falcon-fusion-workflows-with-claude-code/",
+   "useCase": "Automation engineering",
+   "why": "A worked example of skills-driven SOAR content development that your team can study or adapt for XSOAR playbook YAML, with validation steps that mirror demisto-sdk checks."
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Connects Cursor to Dash's hosted service through MCP and needs a Dash account; review what agent and repository metadata it sends before enabling it across the team.",
+   "date": "2026-10-13",
+   "kind": "Plugin",
+   "source": "Dash Security",
+   "summary": "Cursor Marketplace plugin that brings Dash Security's agent discovery, posture management, governance and runtime protection into Cursor through the Dash MCP server and built-in security skills, so developers can query Dash security context and investigate risk without leaving the editor.",
+   "title": "Dash Security plugin for Cursor",
+   "tools": [
+    "Cursor"
+   ],
+   "trust": "Official",
+   "url": "https://dash.security/blog/dash-security-launches-on-the-cursor-marketplace",
+   "useCase": "Quality of life",
+   "why": "Relevant for an AI team lead who must show governance over coding agents: it surfaces agent posture and risk inside Cursor where the team works."
+  }
+ ],
+ "digest": {
+  "blocs": [
+   {
+    "members": "PKR, DAP, Amanah",
+    "name": "Pakatan Harapan (PH)",
+    "position": "In government. Leads the unity government under Anwar; lost Malay support in the 2026 state polls.",
+    "seats": "about 75 MPs"
+   },
+   {
+    "members": "PBB, PRS, PDP, SUPP",
+    "name": "Gabungan Parti Sarawak (GPS)",
+    "position": "In government. Stood by Anwar after BN's exit; gained cabinet posts in the 29 December reshuffle.",
+    "seats": "23 MPs"
+   },
+   {
+    "members": "GRS and smaller Sabah parties",
+    "name": "Gabungan Rakyat Sabah (GRS) and Sabah allies",
+    "position": "In government. Says the unity government should serve its full term.",
+    "seats": "a handful of MPs"
+   },
+   {
+    "members": "UMNO, MCA, MIC and others",
+    "name": "Barisan Nasional (BN)",
+    "position": "Withdrew support on 21 December; some members stayed in cabinet after the royal decree. Talking to PAS about cooperation.",
+    "seats": "about 30 MPs"
+   },
+   {
+    "members": "Malaysian Islamic Party",
+    "name": "PAS",
+    "position": "Opposition. Leads Perikatan Nasional; open to working with UMNO.",
+    "seats": "largest single party in Parliament"
+   },
+   {
+    "members": "Bersatu (Muhyiddin), Parti Wawasan Negara (Hamzah)",
+    "name": "Bersatu and Wawasan",
+    "position": "Split. Six Muhyiddin-aligned MPs signed a confidence and supply agreement with the government in October; the rest side with Hamzah's Wawasan in opposition.",
+    "seats": "19 Bersatu-elected MPs, split"
+   }
+  ],
+  "facts": [
+   "The King appoints as prime minister the MP who, in his judgment, commands a majority, and has discretion over whether to consent to an early dissolution.",
+   "Four seats (Pandan, Setiawangsa, Subang, Petaling Jaya) are vacant and will stay so: no by-election is needed when Parliament has less than two years left.",
+   "Under the 2022 anti-hopping law, an MP who quits their party loses their seat, but one who is expelled keeps it, which is why expelled MPs such as Hamzah still sit.",
+   "This Parliament first met on 19 December 2022, so it dissolves automatically five years later unless dissolved sooner."
+  ],
+  "headline": "Anwar keeps his majority after BN's walkout, but the race to GE16 has started",
+  "majority": {
+   "backing": 126,
+   "needed": 110,
+   "note": "Anwar's own count on 21 December. It has not been tested in a confidence vote.",
+   "sitting": 218
+  },
+  "numbers": [
+   {
+    "label": "GPS MPs from Sarawak, the largest bloc keeping Anwar in office after BN's exit",
+    "value": "23"
+   },
+   {
+    "label": "Dewan Rakyat seats in total; 148 make the two-thirds needed for constitutional amendments",
+    "value": "222"
+   },
+   {
+    "label": "Parliament dissolves automatically if not dissolved earlier; polls must follow within 60 days",
+    "value": "Dec 2027"
+   },
+   {
+    "label": "Peninsular state elections in 2026 won by BN, with PN cooperation (Johor, Negeri Sembilan, Melaka)",
+    "value": "3 of 3"
+   }
+  ],
+  "players": [
+   {
+    "name": "Anwar Ibrahim",
+    "note": "Leads the unity government formed in 2022. Says he still has a comfortable majority and that the election will be held before Parliament's term ends.",
+    "party": "PKR / PH",
+    "role": "Prime Minister; Home Minister since 22 Dec"
+   },
+   {
+    "name": "Sultan Ibrahim",
+    "note": "Decreed on 28 December that the government stays in place until the PM advises dissolution. Granted Najib Razak a conditional pardon in September.",
+    "party": "Head of state",
+    "role": "Yang di-Pertuan Agong (King)"
+   },
+   {
+    "name": "Ahmad Zahid Hamidi",
+    "note": "Resigned as deputy PM and led BN out of the government on 21 December. Offered a lesser cabinet post on 29 December; wants an early election.",
+    "party": "UMNO / BN",
+    "role": "UMNO president, BN chairman"
+   },
+   {
+    "name": "Fadillah Yusof",
+    "note": "Became the only deputy PM after the reshuffle, reflecting Sarawak's weight in keeping Anwar's majority.",
+    "party": "PBB / GPS",
+    "role": "Deputy Prime Minister (sole)"
+   },
+   {
+    "name": "Abang Johari Openg",
+    "note": "Won 77 of 82 seats on 12 December. GPS's 23 MPs are the largest bloc keeping Anwar in office.",
+    "party": "PBB / GPS",
+    "role": "Premier of Sarawak, GPS chairman"
+   },
+   {
+    "name": "Hajiji Noor",
+    "note": "Won a second term in November 2025. GRS backs the government serving its full term.",
+    "party": "GRS",
+    "role": "Chief Minister of Sabah, GRS chairman"
+   },
+   {
+    "name": "Abdul Hadi Awang",
+    "note": "Met Zahid on 24 December and supports closer PAS-UMNO cooperation.",
+    "party": "PAS / PN",
+    "role": "PAS president"
+   },
+   {
+    "name": "Ahmad Samsuri Mokhtar",
+    "note": "Took over PN in February after Muhyiddin stepped down; briefly opposition leader in May and June.",
+    "party": "PAS / PN",
+    "role": "PN chairman, Terengganu Menteri Besar"
+   },
+   {
+    "name": "Hamzah Zainudin",
+    "note": "Expelled from Bersatu in February; formed Wawasan in June and returned as opposition leader with PAS support.",
+    "party": "Parti Wawasan Negara",
+    "role": "Leader of the Opposition"
+   },
+   {
+    "name": "Muhyiddin Yassin",
+    "note": "Offered to back Anwar on 21 December through a confidence and supply agreement, though only part of Bersatu's MPs follow him.",
+    "party": "Bersatu",
+    "role": "Bersatu president, former PM"
+   },
+   {
+    "name": "Mohamed Khaled Nordin",
+    "note": "Named deputy PM on 21 December but did not attend the swearing-in, siding with the party.",
+    "party": "UMNO / BN",
+    "role": "UMNO vice-president"
+   },
+   {
+    "name": "Najib Razak",
+    "note": "Serving the rest of his SRC International sentence under house arrest until August 2028 after a conditional royal pardon; his 1MDB appeal is still pending.",
+    "party": "UMNO",
+    "role": "Former Prime Minister"
+   }
+  ],
+  "sections": [
+   {
+    "body": "The unity government formed after the hung Parliament of 2022 has lost its biggest Malay-based partner. BN's 30 MPs withdrew their confidence on 21 December, but Sarawak's GPS (23 MPs) and Sabah's GRS said they would keep backing Anwar, and Bersatu president Muhyiddin Yassin offered support through a confidence and supply agreement. No confidence vote has been held, so every count so far is a claim rather than a tested number. The King's statement on 28 December keeps the current cabinet in place until dissolution and says he will not grant further audiences on partisan matters. UMNO is itself divided: at least one UMNO minister, Johari Abdul Ghani, stayed in cabinet in line with the royal decree, while party leaders say the withdrawal stands.",
+    "title": "Where things stand"
+   },
+   {
+    "body": "Zahid said the trigger was Anwar approaching another UMNO leader about the deputy prime minister's post, which he called a breach of clauses 5 and 9 of the November 2022 coalition agreement between BN and PH. Anwar accepted Zahid's resignation and named UMNO vice-president Mohamed Khaled Nordin as deputy, but Khaled did not attend his swearing-in on 22 December. In the same reshuffle Anwar gave up the Finance portfolio, took over Home Affairs, and appointed Johan Mahmood Merican as Finance Minister. After an audience with the King on 27 December, Zahid said the King had decreed that BN return to government and that the general election be held by June 2027; the palace statement the next day confirmed ministers could return but gave no election date, and analysts questioned Zahid's account. On 29 December Anwar confirmed Fadillah as the sole deputy and offered Zahid a post as minister in the Prime Minister's Department; Zahid had not responded at the time of writing.",
+    "title": "How the crisis unfolded"
+   },
+   {
+    "body": "2026 was a year of realignment. BN won 48 of 56 seats in Johor in July with PH reduced to eight and PN shut out; in Negeri Sembilan in August a BN-PN pact took 25 of 36 seats even though PH won the largest share of the popular vote; and in Melaka in November BN and PN took 24 of 28. On the opposition side, PAS and Bersatu fell out after a December 2025 crisis in Perlis, Muhyiddin stepped down as PN chairman, and Bersatu expelled Hamzah Zainudin, who later formed Parti Wawasan Negara and returned as opposition leader with PAS backing. Inside PH, former PKR deputy president Rafizi Ramli and Nik Nazmi Nik Ahmad quit the party and gave up their seats in May, followed by the MPs for Subang and Petaling Jaya. The Borneo parties have grown stronger: GPS won 77 of 82 seats in Sarawak on 12 December, which makes Sarawak and Sabah the swing votes in Putrajaya.",
+    "title": "The bigger picture"
+   },
+   {
+    "body": "Anwar and PH say the government remains stable and should focus on the economy, and that Zahid chose to resign. UMNO says Anwar broke the coalition agreement and tried to split the party, and wants an early election for a fresh mandate. PAS president Abdul Hadi Awang has backed UMNO's exit and describes PAS-UMNO cooperation as unfinished business from their 2019 Muafakat Nasional pact. GPS and GRS say the government should serve its full term. Some analysts note that if BN returns to power alongside PN, UMNO may be the junior partner, and that PAS has little reason to accept an UMNO prime minister.",
+    "title": "How each side frames it"
+   }
+  ],
+  "sources": [
+   {
+    "outlet": "Malay Mail",
+    "title": "BN pulls plug on Anwar's unity government, Zahid announces mass Cabinet resignations",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+   },
+   {
+    "outlet": "Borneo Post",
+    "title": "King: Status quo stays for federal govt until PM advises on dissolving Parliament",
+    "url": "https://www.theborneopost.com/2026/12/28/king-status-quo-stays-for-federal-govt-until-pm-advises-on-dissolving-parliament-minor-cabinet-reshuffle-agreed/"
+   },
+   {
+    "outlet": "New Straits Times",
+    "title": "Anwar confirms Fadillah as sole deputy prime minister",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1608284/updated-anwar-confirms-fadillah-sole-deputy-prime-minister-watch"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "title": "Malaysia's Anwar rules out Zahid return as deputy PM, offers new role",
+    "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "title": "Istana Negara statement calls Zahid's credibility into question",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/istana-negara-statement-calls-zahid-s-credibility-into-question"
+   },
+   {
+    "outlet": "Malaysiakini",
+    "title": "Muhyiddin ready to back Anwar, but not enough numbers if GPS quits",
+    "url": "https://www.malaysiakini.com/news/916917-muhyiddin-ready-to-back-anwar-but-not-enough-numbers-if-gps-quits"
+   },
+   {
+    "outlet": "Free Malaysia Today",
+    "title": "Hadi says MN remains 'unfinished business', not failed project",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/hadi-says-mn-remains-unfinished-business-not-failed-project"
+   },
+   {
+    "outlet": "Media Selangor",
+    "title": "BN's departure raises questions over Anwar government's future",
+    "url": "https://mediaselangor.com/en/2026/12/413981"
+   },
+   {
+    "outlet": "The Star",
+    "title": "GPS dominates state polls",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/13/gps-dominates-state-polls"
+   },
+   {
+    "outlet": "RSIS",
+    "title": "Assessment and Early Analysis of the 2026 Johor State Election Results",
+    "url": "https://rsis.edu.sg/rsis-publication/rsis/assessment-and-early-analysis-of-the-2026-johor-state-election-results/"
+   },
+   {
+    "outlet": "ISEAS",
+    "title": "Negeri Sembilan State Election 2026: A Political Watershed",
+    "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-66-negeri-sembilan-state-election-2026-a-political-watershed-by-tricia-yeoh/"
+   },
+   {
+    "outlet": "New Straits Times",
+    "title": "BN-PN sweep 24 seats to secure Melaka victory",
+    "url": "https://www.nst.com.my/amp/news/nation/2026/11/1577851/bn-pn-sweep-24-seats-secure-melaka-victory"
+   },
+   {
+    "outlet": "Fulcrum",
+    "title": "Perikatan Nasional's Dramatic Denouement: Where to for Bersatu?",
+    "url": "https://fulcrum.sg/perikatan-nasionals-dramatic-denouement-where-to-for-bersatu/"
+   },
+   {
+    "outlet": "The Malaysian Reserve",
+    "title": "Pandan, Setiawangsa seats officially vacant after Rafizi, Nik Nazmi resign as MPs",
+    "url": "https://themalaysianreserve.com/2026/06/22/pandan-setiawangsa-seats-officially-vacant-after-rafizi-nik-nazmi-resign-as-mps/"
+   },
+   {
+    "outlet": "New Straits Times",
+    "title": "Najib granted house arrest for remainder of sentence, subject to RM50m fine",
+    "url": "https://www.nst.com.my/amp/news/nation/2026/09/1535336/najib-granted-house-arrest-remainder-sentence-subject-rm50m-fine-watch"
+   }
+  ],
+  "summary": "Barisan Nasional (BN) withdrew its support for Prime Minister Anwar Ibrahim on 21 December and its ministers resigned, saying he had tried to replace Ahmad Zahid Hamidi as deputy prime minister without the party's consent. Anwar says 126 of the 218 sitting MPs still back him, enough for a simple majority but short of the two-thirds needed to amend the constitution. On 28 December the King ordered the government to stay as it is until Anwar advises him to dissolve Parliament, and the next day Anwar named Fadillah Yusof as his only deputy and offered Zahid a lesser cabinet post. Behind the crisis is a year in which BN, with PAS and Perikatan Nasional (PN) help, swept the Johor, Negeri Sembilan and Melaka state elections while Pakatan Harapan (PH) lost ground among Malay voters, and PAS and UMNO are now openly talking about working together again.",
+  "timeline": [
+   {
+    "date": "2025-11-29",
+    "text": "Sabah state election: GRS wins 29 of 73 seats and Hajiji Noor returns as chief minister."
+   },
+   {
+    "date": "2025-12-28",
+    "text": "Perlis crisis ends with a Bersatu menteri besar replacing PAS's, souring PAS-Bersatu ties."
+   },
+   {
+    "date": "2026-02-13",
+    "text": "Bersatu expels deputy president Hamzah Zainudin after a leadership fight."
+   },
+   {
+    "date": "2026-02-22",
+    "text": "PAS's Ahmad Samsuri Mokhtar becomes PN chairman after Muhyiddin steps down."
+   },
+   {
+    "date": "2026-05-18",
+    "text": "Rafizi Ramli and Nik Nazmi quit PKR and give up their seats; no by-elections are held."
+   },
+   {
+    "date": "2026-06-20",
+    "text": "Hamzah becomes president of Parti Wawasan Negara, a week after returning as opposition leader."
+   },
+   {
+    "date": "2026-07-11",
+    "text": "Johor election: BN wins 48 of 56 seats, PH 8, PN none."
+   },
+   {
+    "date": "2026-08-01",
+    "text": "Negeri Sembilan election: BN-PN pact wins 25 of 36 seats; PH tops the popular vote but loses the state."
+   },
+   {
+    "date": "2026-09-18",
+    "text": "King grants Najib a conditional pardon to serve the rest of his sentence under house arrest."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Melaka election: BN and PN take 24 of 28 seats."
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Dewan Negara passes the 2027 Supply Bill."
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Sarawak election: GPS wins 77 of 82 seats."
+   },
+   {
+    "date": "2026-12-21",
+    "text": "BN withdraws support for Anwar; Zahid resigns as deputy PM; Muhyiddin offers Bersatu's support."
+   },
+   {
+    "date": "2026-12-22",
+    "text": "Reshuffle: Anwar takes Home Affairs and gives Finance to Johan Mahmood Merican; Khaled skips his swearing-in."
+   },
+   {
+    "date": "2026-12-24",
+    "text": "PAS president Hadi visits Zahid; both talk up renewed cooperation."
+   },
+   {
+    "date": "2026-12-28",
+    "text": "Palace: government status quo stays until the PM advises dissolution."
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Minor reshuffle: Fadillah is sole deputy PM; Zahid offered a minister's post in the PM's Department."
+   }
+  ],
+  "title": "Malaysia's political landscape",
+  "updated": "2026-12-29",
+  "watch": [
+   "Whether Zahid accepts the post in the Prime Minister's Department, and whether other UMNO ministers stay or go.",
+   "A formal PAS-UMNO pact, and who it would name as prime minister.",
+   "GPS and GRS: as long as they stay, Anwar keeps a simple majority.",
+   "Election timing: Zahid says by June 2027, the palace gave no date, and the legal deadline is about two months after Parliament's automatic dissolution in December 2027.",
+   "The first Dewan Rakyat sitting of 2027, where any confidence motion would be tested."
+  ]
+ },
+ "generatedAt": "2027-01-01T07:16:20+08:00",
+ "scanDate": "2027-01-01",
+ "threatLevel": {
+  "label": "Caution (Waspada)",
+  "level": "High",
+  "previous": "Medium",
+  "since": "2026-12-24",
+  "source": "NACSA",
+  "url": "https://www.bernama.com/en/general/news.php?id=2649781"
+ }
+}
