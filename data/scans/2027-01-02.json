@@ -151,18 +151,6 @@
   {
    "category": "Cyberattacks",
    "date": "2027-01-01",
-   "occurredDate": "2026-12-15",
-   "region": "Singapore",
-   "sector": "Technology · cloud storage",
-   "severity": "medium",
-   "source": "The Star (The Straits Times/ANN)",
-   "summary": "Plaud, maker of AI note-taking devices, detected unauthorised activity in part of its AWS cloud storage on 15 December 2026 and informed police. On 31 December it confirmed that some customers' files were accessed and began notifying them. It has not said how many users were affected. Singapore raised its national cyber threat alert level on 21 December.",
-   "title": "AI start-up Plaud, which runs a note-taking platform, hit by cybersecurity incident in Singapore",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/ai-start-up-plaud-which-runs-a-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2027-01-01",
    "occurredDate": "2026-12-30",
    "region": "South Korea",
    "sector": "Education · third-party email vendor",
@@ -187,17 +175,6 @@
   {
    "category": "Cyberattacks",
    "date": "2026-12-31",
-   "region": "Netherlands & Belgium",
-   "sector": "Banking",
-   "severity": "critical",
-   "source": "The Star (Reuters)",
-   "summary": "On 31 December 2026 the Dutch central bank reported a 'strong increase' in apparently AI-aided cyber incidents at banks. ASN Bank halted new account openings. NIBC savers could not log in, and Ayvens' app was down. Municipal lender BNG restricted access until at least 1 January, and Belgium's Degroof Petercam suspended platform access. The central bank has seen no wider disruption to payments.",
-   "title": "Dutch banks face big increase in cyber incidents, central bank says",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/dutch-banks-face-big-increase-in-cyber-incidents-central-bank-says"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-31",
    "region": "United States",
    "sector": "Government · state services",
    "severity": "critical",
@@ -205,28 +182,6 @@
    "summary": "On 31 December 2026 Governor Abigail Spanberger declared a 45-day state of emergency, releasing up to US$12 million and activating the National Guard for cyber support. Attacks on 24-25 December hit Department of Social Services applications, and a .NET-related attack affected four agencies and a vendor. Virginia is at least the fifth US state to declare a cyber emergency in December, after Maryland, Missouri, Kansas and Wyoming.",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-29",
-   "region": "Germany",
-   "sector": "Manufacturing · industrial automation / OT",
-   "severity": "high",
-   "source": "SecurityWeek",
-   "summary": "Phoenix Contact, a major German supplier of industrial automation equipment, said on 28 December 2026 that an intrusion led to data theft and business disruption. It took IT systems offline and said the attack pattern suggests preparation for ransomware. Disruption was expected through the end of the week. There is no confirmed encryption and no evidence that its products were compromised.",
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
-  },
-  {
-   "category": "Cyberattacks",
-   "date": "2026-12-31",
-   "region": "Italy",
-   "sector": "Retail · luxury goods",
-   "severity": "medium",
-   "source": "The Star (Reuters)",
-   "summary": "Italian luxury group Brunello Cucinelli said on 31 December 2026 that it received an extortion demand from attackers threatening to publish stolen corporate data. The data may include personal details of customers and employees. The demand may be linked to a 16 December intrusion involving AI tools. Operations continue normally, and the company will notify authorities and affected people once exposure is confirmed.",
-   "title": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/italy039s-brunello-cucinelli-receives-payment-demand-after-cyberattack"
   },
   {
    "category": "Law & Government",
@@ -312,22 +267,6 @@
    "summary": "MCMC's multi-layered age verification took effect on 1 January 2027, barring under-16s from opening new accounts on Facebook, Instagram, TikTok and YouTube. It applies to licensed platforms with at least eight million Malaysian users. Verification of existing accounts is being phased in, with completion targeted for 31 March, and MCMC will require monthly compliance reports.",
    "title": "Malaysia begins under-16 age checks on Facebook, Instagram, TikTok and YouTube; existing accounts by March 31",
    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-begins-under-16-age-checks-on-facebook-instagram-tiktok-and-youtube-existing-accounts-by-march-31/249204"
-  },
-  {
-   "category": "Law & Government",
-   "date": "2027-01-01",
-   "milestones": [
-    {
-     "date": "2027-01-05",
-     "label": "Remand of two RMAF officers in MACC probe expires"
-    }
-   ],
-   "sector": "MACC",
-   "severity": "high",
-   "source": "The Star",
-   "summary": "A Putrajaya magistrate on 1 January remanded two RMAF officers for five days. MACC says they took bribes from a syndicate to move goods, including drugs, to Labuan on military assets. MACC chief Abd Halim Aman confirmed a Section 17 investigation. Separately, Bernama reported police detaining nine more suspects in Sabah, tied to a 96.6kg methamphetamine seizure.",
-   "title": "Two Air Force officers remanded in graft probe linked to drug smuggling case",
-   "url": "https://www.thestar.com.my/news/nation/2027/01/01/two-air-force-officers-remanded-in-graft-probe-linked-to-drug-smuggling-case"
   },
   {
    "category": "Law & Government",
@@ -838,70 +777,6 @@
   {
    "category": "Critical Vulnerabilities",
    "cves": [
-    "CVE-2026-161211"
-   ],
-   "date": "2026-12-29",
-   "exploited": true,
-   "fixedIn": "Fixed in nu.validator:validator and vnu-jar 26.12.22.",
-   "kevAdded": "2026-12-29",
-   "kevDue": "2027-01-01",
-   "occurredDate": "2026-12-22",
-   "response": [
-    {
-     "text": "An automation queries va_cves for CVE-2026-161211 and searches software inventory for vnu-jar or validator services. The analyst gets hosts and CI pipelines running vulnerable versions. It only reports findings to the owning teams.",
-     "title": "Find vnu-jar instances",
-     "type": "Automation"
-    },
-    {
-     "text": "A playbook looks for child processes spawned by the Java validator service, unusual outbound connections and new files on the host. The analyst gets a process tree and verdict. Isolating the host requires analyst approval.",
-     "title": "Validator host triage",
-     "type": "Playbook"
-    },
-    {
-     "text": "Internal validator services rarely need internet exposure, so restrict them to build networks or block custom schema parameters at the WAF. This removes the unauthenticated entry point. Upgrade to 26.12.22 before reopening access.",
-     "title": "Stop exposing the checker",
-     "type": "Better alternative"
-    }
-   ],
-   "sector": "Web validation service · Nu Html Checker (vnu)",
-   "severity": "high",
-   "source": "CISA",
-   "summary": "CISA added CVE-2026-161211 to KEV on 29 December with a 1 January 2027 deadline. An unauthenticated attacker can submit a malicious schema to the Nu Html Checker web service and run commands as its service account. It was used to breach the W3C on 19 to 20 December; version 26.12.22 of validator and vnu-jar fixes it.",
-   "timeline": [
-    {
-     "date": "2026-12-19",
-     "kind": "exploited",
-     "label": "W3C breached via validator",
-     "source": "The Hacker News",
-     "summary": "Attackers exploited the validator on 19 to 20 December, then moved through W3C systems.",
-     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    },
-    {
-     "date": "2026-12-29",
-     "kind": "kev",
-     "label": "Added to CISA KEV",
-     "source": "CISA",
-     "summary": "CISA added the Nu Html Checker flaw to KEV alongside GLPI and CAREL flaws.",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "date": "2027-01-01",
-     "kind": "due",
-     "label": "CISA federal deadline",
-     "source": "CISA",
-     "summary": "US federal agencies had until 1 January 2027 to fix or retire the service.",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "title": "Nu Html Checker unauthenticated schema RCE used in W3C breach, added to CISA KEV (CVE-2026-161211)",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "category": "Critical Vulnerabilities",
-   "cves": [
     "CVE-2026-52728",
     "CVE-2020-15175"
    ],
@@ -1150,6 +1025,177 @@
    "url": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs",
    "useCase": "Quality of life",
    "why": "Keeps separate interpreters for demisto-sdk, integration unit tests and standalone automation scripts in one repo, which reduces 'wrong venv' errors for the team."
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-30",
+   "occurredDate": "2026-11-23",
+   "region": "United States",
+   "sector": "Healthcare · health insurance",
+   "severity": "critical",
+   "source": "SecurityWeek",
+   "summary": "US health insurer Oscar Health has notified about 8.1 million people after three separate incidents: a compromised employee account used to copy member data on 22-23 November, fraudulent provider-portal accounts created on 24 November, and credential-stuffing logins around 12 December. Exposed data includes Social Security numbers and clinical details. Notifications began on 23 December.",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2026-12-28",
+   "occurredDate": "2026-12-22",
+   "region": "United Kingdom",
+   "sector": "Telecoms",
+   "severity": "high",
+   "source": "SecurityWeek",
+   "summary": "VodafoneThree, which serves about 28 million UK customers, said it found unauthorised access to limited parts of its digital environment on 22 December and disclosed it on 27 December. Limited customer information was accessed, affected users were emailed and the affected services were taken offline. Voice and data services were not affected, and regulators were informed.",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2027-01-01",
+   "occurredDate": "2026-12-31",
+   "region": "United States",
+   "sector": "Technology · monitoring SaaS partner network",
+   "severity": "medium",
+   "source": "The Star (Reuters)",
+   "summary": "Datadog said on 31 December it had fixed a security issue affecting some partner network accounts after an employee's credentials leaked. According to a notice reported by The Information, an unauthorised party used a stored application key to reach one partner's API keys, organisation settings and user contacts. Datadog says other systems and customers were not affected.",
+   "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+   "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/hackers-breached-datadog-system-and-accessed-sensitive-data-the-information-reports"
+  },
+  {
+   "category": "Cyberattacks",
+   "date": "2027-01-01",
+   "occurredDate": "2026-12-29",
+   "region": "United States",
+   "sector": "Software · SaaS admin console (third-party access)",
+   "severity": "high",
+   "source": "The Hacker News",
+   "summary": "PDF software maker Foxit says attackers used a cross-tenant authorisation flaw in its Admin Console to read customer integration settings and credentials, after mass malicious sign-ins to Foxit SSO apps in Microsoft Entra tenants. Unusual activity was seen on 29 December and customers were notified from 31 December. Foxit urges revoking the app's client secrets, since its hotfix does not revoke them.",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2027-01-02",
+   "sector": "National security · drug syndicate probe",
+   "severity": "high",
+   "source": "Free Malaysia Today",
+   "summary": "Bukit Aman's narcotics chief said on 2 January that police are examining possible links between a Sabah drug syndicate that used two RMAF bases and political financing. The syndicate allegedly moved about three tonnes of drugs worth RM156 million since August 2024. Five suspects are held under SOSMA since 28 December, nine more were arrested on 31 December and five remain at large.",
+   "title": "Cops probing political links to drug syndicate that used RMAF assets",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/cops-probing-political-links-to-drug-syndicate-that-used-rmaf-assets"
+  },
+  {
+   "category": "Law & Government",
+   "date": "2027-01-02",
+   "sector": "Foreign policy",
+   "severity": "medium",
+   "source": "The Star",
+   "summary": "Prime Minister Anwar Ibrahim said on 2 January that the renewed US and Israeli strikes on Iran breach Iran's sovereignty and the UN Charter and must stop. He urged the new US Congress, which convenes on 3 January, to help end the attacks, called for talks between Washington and Tehran, and told Malaysians in the region to keep in touch with Malaysian missions.",
+   "title": "PM Anwar: New US, Israel strikes on Iran deplorable",
+   "url": "https://www.thestar.com.my/news/nation/2027/01/02/pm-anwar-new-us-israel-strikes-on-iran-deplorable"
+  },
+  {
+   "category": "AI Developments",
+   "date": "2027-01-01",
+   "source": "CNBC",
+   "summary": "New York's RAISE Act took effect on 1 January 2027, bringing large frontier AI developers such as OpenAI, Anthropic, Google and Meta under state rules. Covered developers must publish safety frameworks and report serious safety incidents to the state within 72 hours, with civil penalties for violations. Illinois' frontier AI safety law also took effect on 1 January.",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "topic": "Policy & regulation",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "category": "AI Skills & Tools",
+   "caution": "Agent sessions and scheduled automations can run terminal commands, edit files and keep a host online for remote sessions; review workspace trust and keep the preview automation settings off unless needed.",
+   "date": "2026-12-15",
+   "kind": "Extension",
+   "source": "Microsoft",
+   "summary": "The December 2026 VS Code release adds agent-assisted testing (send failures from Test Explorer to Copilot and 'Fix Test Failure'), preview programmatic tool calling where Copilot writes short scripts to chain tool calls, custom agent handoffs, background scheduled automations and GA of sharing a dev machine to continue agent sessions elsewhere.",
+   "title": "VS Code 1.151: agent-assisted testing and programmatic tool calling",
+   "tools": [
+    "VS Code"
+   ],
+   "trust": "Official",
+   "url": "https://code.visualstudio.com/updates/v1_151",
+   "useCase": "Project development",
+   "why": "Agent-assisted test fixing and custom agent handoffs (planner to implementer) suit Python and XSOAR script development with unit tests, and programmatic tool calling cuts round trips and tokens on multi-step tasks."
+  },
+  {
+   "category": "Critical Vulnerabilities",
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "cvss": 8.8,
+   "date": "2027-01-02",
+   "exploited": true,
+   "fixedIn": "Fixed in iOS and iPadOS 27.3, Safari 27.3 and the matching macOS and visionOS 27.3 releases, plus iPadOS 26.7.4.",
+   "occurredDate": "2026-12-14",
+   "response": [
+    {
+     "text": "Set an MDM compliance rule requiring iOS and iPadOS 27.3 or later and block corporate email and SSO for devices below it through conditional access. This closes the exposure faster than any SOC automation. Give users a short grace period and a clear update notice before blocking.",
+     "title": "Enforce minimum iOS version",
+     "type": "Better alternative"
+    },
+    {
+     "text": "A scheduled XSOAR job pulls the device list from the MDM integration and flags managed iPhones and iPads on iOS 27.0 to 27.2.1. It opens or updates one ticket per owner team with device counts and users. It only reports and does not change devices.",
+     "title": "Daily vulnerable-iPhone report",
+     "type": "Job"
+    },
+    {
+     "text": "For flagged devices of high-risk users, a playbook revokes IdP sessions and refresh tokens so stolen Safari cookies stop working, then asks the user to update. The analyst gets a list of revoked sessions per user. Require analyst approval before revoking sessions for executives.",
+     "title": "Revoke sessions on risky devices",
+     "type": "Playbook"
+    },
+    {
+     "prompt": "Write a 120-word staff advisory about CVE-2026-132519 and the d0wnp0ur iOS exploit kit: iPhones on iOS 27.0 to 27.2.1 can be attacked just by visiting a compromised website. Tell staff to update to iOS 27.3 or later today and how to check their version. Then write 5 bullet points for SOC analysts on signs of session-cookie theft to look for in IdP sign-in logs.",
+     "text": "Use the approved assistant to draft a short staff advisory and an analyst checklist for this exploit kit. Analysts get ready-to-send wording plus sign-in log checks for stolen sessions. Review the draft before sending it to staff.",
+     "title": "Brief users on d0wnp0ur",
+     "type": "AI prompt"
+    }
+   ],
+   "sector": "Browser engine · Apple iOS / Safari",
+   "severity": "high",
+   "source": "Apple",
+   "summary": "Apple fixed this WebKit memory-corruption flaw in iOS 27.3 on 14 December. On 2 January, researchers from iVerify and Report URI said a live 'd0wnp0ur' exploit kit on compromised websites chains it with a sandbox escape to steal Safari cookies and other data from iPhones on iOS 27.0 to 27.2.1, with no user interaction beyond visiting the page. The kit is still unreliable.",
+   "timeline": [
+    {
+     "date": "2026-12-14",
+     "kind": "disclosed",
+     "label": "Apple advisory published",
+     "source": "Apple",
+     "summary": "Apple disclosed the WebKit out-of-bounds write in its iOS 27.3 security notes.",
+     "title": "About the security content of iOS 27.3 and iPadOS 27.3",
+     "url": "https://support.apple.com/en-us/150141"
+    },
+    {
+     "date": "2026-12-14",
+     "kind": "patched",
+     "label": "iOS 27.3 fix released",
+     "source": "Apple",
+     "summary": "iOS, iPadOS, Safari, macOS and visionOS 27.3 shipped the fix.",
+     "title": "About the security content of iOS 27.3 and iPadOS 27.3",
+     "url": "https://support.apple.com/en-us/150141"
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "exploited",
+     "label": "Exploit code served on websites",
+     "source": "The Hacker News",
+     "summary": "Report URI saw experimental exploit code delivered in hidden frames on compromised sites from 29 December.",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
+    {
+     "date": "2027-01-02",
+     "kind": "reported",
+     "label": "iVerify details d0wnp0ur kit",
+     "source": "The Hacker News",
+     "summary": "iVerify described the chain targeting iOS 27.0 to 27.2.1 to steal cookies, keychain data and more.",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    }
+   ],
+   "title": "Apple WebKit out-of-bounds write used in d0wnp0ur iOS 27 exploit kit (CVE-2026-132519)",
+   "url": "https://support.apple.com/en-us/150141"
   }
  ],
  "digest": {
@@ -1510,7 +1556,7 @@
    "Election timing: the legal deadline is about two months after Parliament's automatic dissolution in December 2027."
   ]
  },
- "generatedAt": "2027-01-02T07:08:21+08:00",
+ "generatedAt": "2027-01-02T18:59:49+08:00",
  "scanDate": "2027-01-02",
  "threatLevel": {
   "label": "Caution (Waspada)",
